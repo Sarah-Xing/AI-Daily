@@ -4077,6 +4077,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1128-1230-academic">
+        <header class="round-header">
+          <h2 id="round-1128-1230-academic">11 月 28 日 12:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：威斯康星大学麦迪逊分校、微软<br>核心价值问题：循环语言模型靠反复调用同一模块来增加每 token 的计算量，但多跑几遍到底改变了什么，这些变化能不能反过来教会模型本身？<br>方法：把预训练的 OLMo-2-1B 改造成循环模型后，先分析深层执行如何重排候选 token 的概率，再用深层执行生成的续写作为监督，只训练共享循环模块做单遍执行，不用参考答案或正确性过滤，称为 preference write-back。<br>为什么值得看：在六个数学推理基准上，目标深度下的更新模型全面超过同数据、同 token 预算的非循环对照，平均相对准确率提升最高达 46.2%；在带输入注入的模型上，单遍训练反而优于全深度训练；GSM8K 上只在后几遍应用更新过的模块就能恢复几乎全部四遍增益。这说明循环模型能从自己的深层行为里学到东西，为低成本提升推理计算提供了新思路。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7532491944296644608">Learning from Recurrence: Internalizing Depth-Induced Preferences in Looped Language Models</a>
+            <p class="keywords">关键词：循环语言模型（looped language models）、深度推理（depth-induced reasoning）、preference write-back、数学推理（mathematical reasoning）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1128-morning-academic">
         <header class="round-header">
           <h2 id="round-1128-morning-academic">11 月 28 日早报</h2>
