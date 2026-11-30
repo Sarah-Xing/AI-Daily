@@ -5970,7 +5970,7 @@
             <section class="round" aria-labelledby="round-1130-supplement-academic">
         <header class="round-header">
           <h2 id="round-1130-supplement-academic">11 月 30 日补推</h2>
-          <span class="count">2 条</span>
+          <span class="count">9 条</span>
         </header>
         <ol class="items">
           <li class="item">
@@ -5983,7 +5983,42 @@
             <a class="source-link" href="https://arxiv.org/abs/2611.37874">Semantic Sound Separation with Latent Mixture Invariant Training</a>
             <p class="keywords">关键词：声音分离（sound separation）、语义嵌入（semantic embedding）、MixIT、音频检索（audio retrieval）、零样本检索（zero-shot retrieval）</p>
           </li>
-        </ol>
+                  <li class="item">
+            <p>机构：NVIDIA（印度班加罗尔、浦那）<br>核心价值问题：TDT 模型转录准确，但把模型层面的效率变成 GPU 上的高性能服务并不容易——编码和解码的执行需求不同，通用推理引擎难以同时兼顾两者。怎样在 H100 上把 Parakeet TDT 0.6B 的推理真正跑到生产水平？<br>方法：提出面向生产的分阶段推理引擎：行打包 FP8 编码、形状特化融合、持久化大核解码（无每步启动、无 host 同步），前端处理与编码重叠，配合精度门控的帧合并（带序列长度恢复）与选择性剪枝，无需端到端微调。在 1024 条/批的规模下，H100 上每秒转录 50,058 秒音频。<br>为什么值得看：吞吐是所测 TensorRT 基线的 14 倍，平均 WER 反而更低，单位音频能耗降 8.9 倍——开源 ASR 模型从“能跑”到“生产可用”的关键一跃，对部署有直接参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36848">Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B</a>
+            <p class="keywords">关键词：TDT（token-and-duration transducer）、ASR 推理加速（ASR inference acceleration）、Parakeet、生产部署（production deployment）、能效（energy efficiency）</p>
+          </li>
+          <li class="item">
+            <p>机构：Spotify<br>核心价值问题：现代语音合成多是神经编解码器加 LLM 式 codec 码预测的两段结构，在低保真语音上效果不错，但要输出高保真波形，标准做法是训练时把目标波形直接喂给编解码器输入，依赖模型自己学出好码本。能不能让编解码器在训练中就隐式学会带宽扩展，用低保真输入输出高保真语音？<br>方法：提出新的编解码器训练方式：输入低保真语音、输出高保真语音，迫使模型在学习码本的同时隐式完成带宽扩展任务，无需额外模块。<br>为什么值得看：TTS 效果优于标准做法，带宽扩展本身也达到 SOTA 水平；编解码器是语音合成与语音大模型的核心组件，这一改法双重受益。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36094">Codec training with implicit bandwidth extension for high fidelity speech synthesis</a>
+            <p class="keywords">关键词：神经编解码器（neural codec）、带宽扩展（bandwidth extension）、语音合成（speech synthesis）、高保真语音（high-fidelity speech）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院自动化研究所、中国科学院大学人工智能学院<br>核心价值问题：TTS 合成语音已是微调语音大模型的常用监督来源，但这种离线 SFT 只把 TTS 当离线教师，不给学生的在线生成任何反馈，于是情感扁平、语速不稳、音量不当等在线声学错误一直纠不过来。能不能用 TTS 在线指导语音大模型纠正自己的声学错误？<br>方法：提出 TAPD，用冻结的可控 TTS 模型作轻量声学教师，对语音大模型（学生）做在线策略蒸馏：学生每 rollout 一段后，TAPD 在每个音频块边界评估累计语音前缀，把新块对应的尾部教师强制 NLL 作为局部反馈，映射到学生的音频 token 策略上；无需共享分词、输出空间或教师 logits，可做异构声学蒸馏。<br>为什么值得看：在多个副语言维度上，TAPD 的学生侧平均指令遵循率都是最好的，比配对的 TTS 合成 SFT 高 5.53 和 5.06 个百分点（两种教师设置下）；给语音大模型的副语言生成补上了一块一直缺失的在线反馈。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36091">TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in Speech Language Models</a>
+            <p class="keywords">关键词：副语言生成（paralinguistic generation）、策略蒸馏（policy distillation）、语音大模型（speech language model）、TTS</p>
+          </li>
+          <li class="item">
+            <p>机构：Birtal Lab（乌干达坎帕拉）<br>核心价值问题：方言阿拉伯语 ASR 的 WER 数字很难横向比较，因为文本归一化、解码设置、数据划分常常不报告；对真正要给用户选模型的人来说，这个数字到底可不可信？苏丹阿拉伯语 Whisper 的评测能不能做到可复现？<br>方法：用完全明确的协议重评 Whisper 在苏丹阿拉伯语上的表现：独立复现公开微调 checkpoint 的报告分数（67.38 对 67.7 WER）；阿拉伯语正字法归一化让跨语料 WER 降 10.8–12.7 点；零样本 Whisper large-v3 在 WER 上追平微调小模型；新划分的说话人无关集上 LoRA 适配只对同语料未见说话人有帮助；还发现一个广泛使用的语料镜像把音频和错误的转录配对了（3547 行里只有 85 行对齐）。<br>为什么值得看：低资源方言 ASR 的可复现评测范本——很多跨语料误差其实是拼写约定、不是识别错；还揪出一个数据质量大坑，并开源了划分、归一化器、评分代码和对齐检查器。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.35185">What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic</a>
+            <p class="keywords">关键词：WER 评测（WER evaluation）、苏丹阿拉伯语（Sudanese Arabic）、Whisper、低资源方言（low-resource dialect）、数据质量（data quality）</p>
+          </li>
+          <li class="item">
+            <p>机构：东京大学、Sakana AI<br>核心价值问题：TTS 模型从转录语音里学发音，却要读书面文本；日语里大量书面汉字词在口语中很少出现、光看字形很难读对。口语和书面语的词汇鸿沟到底有多大？能不能用大规模合成语音把它补上？<br>方法：先量化了这个鸿沟（对比 24.7 万小时播客转录与书面文本：等量文本里书面汉字词种类接近口语的两倍，9.4% 含汉字的书面句里有在播客中出现不到十次的词），再建了 139k 小时（5900 万条已验证语句）的 HardToRead 数据集：覆盖 12.6 万个口语罕见、书面高频的词–读音对（都是基模型读错的），由 ruby 引导的教师模型按给定读音合成。<br>为什么值得看：在 15,150 句发音基准 SpeechFreq-Yomi 上，加入 HTR 数据集后目标句纯文本 TTS 准确率从 52.9% 提到 92.3%，与 ruby 引导的教师持平；数据规模大、提升幅度大，解决的是日语 TTS 的真实痛点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37197">Quantifying and Bridging the Spoken–Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis</a>
+            <p class="keywords">关键词：日语 TTS（Japanese TTS）、汉字读音（kanji reading）、合成数据（synthetic data）、注音引导（ruby-guided synthesis）、口语书面鸿沟（spoken-written vocabulary gap）</p>
+          </li>
+          <li class="item">
+            <p>机构：LY Corporation（东京）、卡内基梅隆大学<br>核心价值问题：神经编解码器里的 RVQ 在隐空间做多级残差量化，精度仍有上限。能不能把残差量化搬到波形域，逐次迭代地重建波形，让每一级都直接优化重建质量？<br>方法：提出 WaveRVQ：每次迭代计算输入波形与重建波形之间的残差，再经编码器、量化器、解码器处理，最终波形由各次迭代输出相加得到；重建损失直接算在求和后的重建波形上，鼓励每一级生成对最终重建有直接贡献的波形成分。<br>为什么值得看：多数指标上优于传统 RVQ；噪声下联合语音编码+增强 MOS 从 3.23 提到 3.51；SpeechLM 做 TTS 时 WER 从 15.1% 降到 10.8%——编解码器量化方式的创新，编码和下游 TTS 双受益，作者里有 Shinji Watanabe。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36921">WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding</a>
+            <p class="keywords">关键词：残差向量量化（residual vector quantization）、神经音频编解码（neural audio coding）、波形域（waveform domain）、语音增强（speech enhancement）、SpeechLM</p>
+          </li>
+          <li class="item">
+            <p>机构：Timekettle、新疆大学<br>核心价值问题：同声传译要在不完整的语音输入下同时决定“什么时候译”和“译什么”，质量与延迟难以兼得；已有的流式方法要么依赖外部对齐工具，要么需要单独的读/写策略。能不能从离线模型里直接推导出流式监督，做出开源的端到端同传模型？<br>方法：提出 Babelfish，基于 Qwen3-Omni-30B-A3B-Instruct 微调：用离线模型给教师翻译打分（条件是逐步变长的音频前缀），分数变化指示目标内容何时有足够语音支撑，据此构造 prefix-to-prefix 训练数据（翻译与发射时间均为伪标签，无需外部对齐工具）；推理时以 320ms 为块处理语音，每块后决定发射或等待，无需 VAD 或单独的读/写策略，有界音频窗口与文本上下文可处理任意长未切分流。<br>为什么值得看：11 套测试集里 10 套 COMET 最高（胜过 Hy-SimulMT 和四家商业同传服务），平均延迟 1.74/2.08 秒（英中/中英），开源权重和代码；同声传译是核心方向，开源模型打赢商业服务、质量–延迟权衡很强。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37088">Babelfish: Balancing Quality and Latency in SimulST</a>
+            <p class="keywords">关键词：同声传译（simultaneous speech translation）、流式翻译（streaming translation）、Qwen3-Omni、质量延迟权衡（quality-latency tradeoff）、开源模型（open-source model）</p>
+          </li>
+</ol>
       </section>
 <section class="round" aria-labelledby="round-1130-morning-academic">
         <header class="round-header">
