@@ -5967,7 +5967,25 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
-      <section class="round" aria-labelledby="round-1130-morning-academic">
+            <section class="round" aria-labelledby="round-1130-supplement-academic">
+        <header class="round-header">
+          <h2 id="round-1130-supplement-academic">11 月 30 日补推</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：台湾大学（NTU AI-CoRE）<br>核心价值问题：统一音频模型既能理解又能生成，但已有的后训练方法想提升理解能力，通常要靠真实音频语料或外部模型（合成器、教师、裁判）。模型能不能自己生成训练数据、自己教自己，同时把理解、评判、生成三项能力一起提上去？<br>方法：提出 Crossfeed 后训练框架，模型用自己生成的描述、转录和对话脚本合成非语音声音和语音，再从自己的输出里构造带标签数据和偏好对，自我训练提升三项能力；还发现自合并（保留每次微调更新的一半）能让各能力的提升更一致。<br>为什么值得看：零外部数据、无教师模型就实现统一音频模型的自我提升，在 UNISON 和 Audex-2B 上多数理解、评判、生成评测都有提升，给音频大模型“自己造数据、自己进步”提供了一条可复制的路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36734">Crossfeed: Self-Improving Unified Audio Models across Understanding, Judging, and Generation with Zero External Data</a>
+            <p class="keywords">关键词：统一音频模型（unified audio model）、自改进后训练（self-improving post-training）、零外部数据（zero external data）、语音理解与生成（audio understanding and generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：伊利诺伊大学厄巴纳-香槟分校、Google DeepMind<br>核心价值问题：无监督声音分离（MixIT）能在无标签混合音频上训练，但没有语义、还容易过分离；文本条件分离语义强，却要监督的单源音频-文本对和推理时手动给提示词。能不能不靠提示词、不用孤立声源，直接从混合音频里学出带语义的声源表示？<br>方法：提出 latent MixIT，把标准波形 MixIT 目标搬到预训练音频嵌入空间，从混合音频中学习声源特异的语义嵌入；再结合音频域分离目标，减少过分离、在多个架构上都提升分离效果；还提出 FUSS Retrieval Benchmark，做声源感知的零样本音频-文本检索。<br>为什么值得看：无提示、混合监督就能学出语义声源嵌入，单次推理的检索性能接近用真实声源得到的 oracle 嵌入，明显超过无监督嵌入，尤其在低能量声源上；给声音分离和音频检索搭了一座桥。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37874">Semantic Sound Separation with Latent Mixture Invariant Training</a>
+            <p class="keywords">关键词：声音分离（sound separation）、语义嵌入（semantic embedding）、MixIT、音频检索（audio retrieval）、零样本检索（zero-shot retrieval）</p>
+          </li>
+        </ol>
+      </section>
+<section class="round" aria-labelledby="round-1130-morning-academic">
         <header class="round-header">
           <h2 id="round-1130-morning-academic">11 月 30 日早报</h2>
           <span class="count">2 条</span>
