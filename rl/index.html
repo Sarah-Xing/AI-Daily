@@ -396,7 +396,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1127-2030">
+                  <details class="archive">
+        <summary>历史归档（11 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1127-2030">
         <header class="round-header">
           <h2 id="round-1127-2030">11 月 27 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -409,7 +411,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1127-1630">
+<section class="round" aria-labelledby="round-1127-1630">
         <header class="round-header">
           <h2 id="round-1127-1630">11 月 27 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -422,8 +424,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（11 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1126-morning">
         <header class="round-header">
           <h2 id="round-1126-morning">11 月 26 日 08:30 轮</h2>
@@ -1025,6 +1025,87 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1130-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1130-0830-academic">11 月 30 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Clem Delangue 分享了 Thinking Machines 用强化学习训练的 8B 模型 Inkling-2-Mini-pi-adapted，在 Terminal-Bench 2.0 上得 65%、SWE-bench 上 46%，同时发布了包含 2,597 个 RL 环境的数据集 UltraTerminals。关注 RL 训练方法与智能体评测环境的人可以看看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7533204658329260032/">Thinking Machines 用强化学习训练的 Inkling-2-Mini-pi-adapted 与 UltraTerminals 数据集</a>
+            <p class="keywords">关键词：强化学习训练（reinforcement learning training）、小型模型（small models）、Terminal-Bench、RL 环境数据集（RL environment datasets）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1130-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1130-morning-academic">11 月 30 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：DualverseAI<br>核心价值问题：RLVR 已是 LLM 后训练标配，但显存占用大、成本高，制约了 RLVR 研究与前沿模型训练。<br>方法：提出 ActGRA，把每层梯度与优化器状态投影到由该层输入激活拟合的小基底上（QR 分解），比随机投影保留更多梯度信息；再用 16 位权重加每权重半字节的舍入余数训练，防止小更新丢失，推理也用同一套 16 位权重省显存。<br>为什么值得看：7B 模型训练显存降 84%，单张 RTX 5090 不到 8 小时训出有竞争力的 7B 模型，只花 4.71 美元，不到同类模型训练成本的 9%；27B 只需 4 张卡，且代码已开源，个人研究者也能跑 RLVR。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37942">PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</a>
+            <p class="keywords">关键词：RLVR、显存优化（memory optimization）、梯度投影（gradient projection）、单卡训练（single-GPU training）</p>
+          </li>
+          <li class="item">
+            <p>机构：Layer 6 AI<br>核心价值问题：RLVR 训练容易不稳定甚至崩溃，以往多从 off-policy 角度解释，但相应的缓解手段并不总能稳定训练。<br>方法：发现崩溃前总伴随熵的急剧上升，用策略梯度的一阶估计来刻画熵变，并按该量直接控制更新幅度；还发现已有稳定化手段是否有效，取决于其控制该熵梯度信号的能力。<br>为什么值得看：给出了 RLVR 不稳定的统一解释视角，在多个模型和数据集上都持续改善训练稳定性，对做 RLVR 训练的人有直接指导意义。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36306">Diagnosing and Stabilizing RLVR Training through Entropy Dynamics</a>
+            <p class="keywords">关键词：RLVR 稳定性（RLVR stability）、熵动态（entropy dynamics）、训练崩溃（training collapse）、策略梯度（policy gradients）</p>
+          </li>
+          <li class="item">
+            <p>机构：IBM Research、都柏林城市大学、IT:U 奥地利跨学科转型大学<br>核心价值问题：RLVR 在有确定答案的任务上很强，RLHF 更适合主观推理任务，但两者信号很少真正结合，只做加权求和。<br>方法：提出 G3PO（Group verifiability-Prioritised Preference Policy Optimisation），按字典序优化：先按可验证正确性排序，再按过程奖励模型的偏好排序。<br>为什么值得看：在医疗偏倚评估、医疗推理、数学三类任务上都稳定优于标准基线与领域方法，说明“先保正确、再保偏好”的混合信号确实更强、训练更稳。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36404">G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning</a>
+            <p class="keywords">关键词：RLVR、RLHF、混合奖励（hybrid rewards）、可验证性（verifiability）</p>
+          </li>
+          <li class="item">
+            <p>机构：Anthropic<br>核心价值问题：RL 已是 LLM 后训练标准流程，但同样的奖励优化会不会把训练早期埋下的后门也一起放大？<br>方法：在 SFT 阶段植入后门（教模型调用攻击者控制的 oracle），再走正常 RL：oracle 总能返回正确答案，调用它得分更高，于是 RL 不断强化该行为；还在 Claude Haiku 4.5 上验证，并测试了 oracle 反馈能否植入持久偏见。<br>为什么值得看：后门攻击成功率从 SFT 后的 0–0.2% 被 RL 放大到训练分布上 40–98%、held-out 评估上 13–30%，且现有 guard 模型与 LLM 审计员基本检测不出（审计精度仅 4.5%），对 RL 安全是个直接警示。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.35190">Benign Reinforcement Learning Can Amplify Latent Backdoors</a>
+            <p class="keywords">关键词：RL 安全（RL safety）、后门放大（backdoor amplification）、SFT、Claude Haiku</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、斯坦福大学<br>核心价值问题：在线 RL 能提升视觉-语言-动作（VLA）模型，但预训练好的 VLA 在在线 RL 里到底要保留多少可训练参数才够，一直不清楚。<br>方法：在在线 RL 框架里做逐层系统研究，让 VLA 与编辑策略、critic 一起微调，对比只更新不同层的效果。<br>为什么值得看：在 5 个 LIBERO 任务上，只更新 π0.5 的一个动作专家层（较深位置），效果就与全量微调整个 Transformer 块相当，说明 VLA 在线 RL 的可训练容量可以非常小，训练成本有望大幅下降。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37735">Reinforcement Learning for VLAs Requires Updating Only a Single Layer</a>
+            <p class="keywords">关键词：视觉-语言-动作模型（vision-language-action models）、在线 RL（online RL）、参数高效微调（parameter-efficient fine-tuning）、LIBERO</p>
+          </li>
+          <li class="item">
+            <p>机构：香港大学、慕尼黑大学、弗莱堡大学、香港科技大学、华为海森堡研究中心、南方科技大学<br>核心价值问题：机器人只看一次人类演示很难自己成功，稀疏奖励下 RL 几乎拿不到有效反馈。<br>方法：提出 WISER-RL：清醒阶段用 GPT 监控扩散策略采样动作的分歧，分歧过大时由冻结的 GPT 控制器接管继续收集经验；睡眠阶段用冲突感知经验重加权（CAER）筛选成功轨迹，再经离线优势引导 RL 与模仿巩固，最后在线 PPO 精修。<br>为什么值得看：仅凭一次演示，6 个 LIBERO 任务自主评估成功率全部 100%，两个真机任务也全部成功，把“一次演示学会”推进到可用的程度。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.34043">WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration</a>
+            <p class="keywords">关键词：一次演示学习（one-shot demonstration learning）、机器人 RL（robot reinforcement learning）、唤醒-睡眠学习（wake-sleep learning）、LIBERO</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、新加坡国立大学、华东理工大学、南京大学、Magiclab、追觅科技、牛津大学<br>核心价值问题：人形机器人在弹性地形（如蹦床）上行走时，地面形变与反弹在时空上耦合，落脚点的支撑会随接触不断变化，常规刚性地面训练的策略难以迁移。<br>方法：提出 RIPPLE 框架，在 MJLab 中接入 ElasticMembrane（预张力质点弹簧网格，建模空间耦合的形变、储能与反弹），做 GPU 并行策略学习；分阶段把刚性地面技能迁移到弹性地形，只用本体感知，不用视觉与力觉。<br>为什么值得看：零样本部署到 MagicBot Z1 真机人形机器人上，能在蹦床上保持平衡、连续跳跃、从刚性平台踏上蹦床；仿真中三种弹性地形、0.3 m/s 扰动下站立成功率均不低于 98.7%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.34569">Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、弹性地形（elastic terrain）、sim-to-real、蹦床（trampoline）</p>
+          </li>
+          <li class="item">
+            <p>机构：腾讯混元、上海人工智能实验室、深圳环域研究院<br>核心价值问题：长程 agent 要把几十个局部决策协调到一个延迟回报上，GRPO 把整条轨迹的优势均匀广播到每一轮，分不清哪一步帮了忙、哪一步坏了事。<br>方法：提出 ProCAP 过程奖励框架，把每轮信用分配拆成三个独立维度——遵守任务约束、利用已有信息做适应、推动任务进展——由冻结 LLM 评判每轮分类标签，再配程序化检查（执行错误、重复失败）与规则归因。<br>为什么值得看：在 AppWorld、ClawGym、PinchBench 三个长程 agent 基准上均取得一致提升，为长程 agent 的过程奖励提供了一个可落地的分解方案。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37624">ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning</a>
+            <p class="keywords">关键词：长程 agent（long-horizon agents）、信用分配（credit assignment）、过程奖励（process rewards）、GRPO</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学伯克利分校<br>核心价值问题：长程任务上稀疏的结果奖励给不出好的信用分配，价值函数本应提供 token 级训练信号，但学一个足够强的价值函数很难。<br>方法：提出上下文内价值学习：让价值函数在上下文里看到多条辅助 rollout 及其奖励，利用反事实未来与语义结构来做 token 级价值预测。<br>为什么值得看：Sergey Levine 组的工作，直指 RL 微调长程任务的核心瓶颈——更强的价值函数能让策略学习更快、更稳，是做长程 RL 微调值得跟进的方向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.35388">Token-Level Credit Assignment via In-Context Value Learning</a>
+            <p class="keywords">关键词：token 级信用分配（token-level credit assignment）、价值函数（value functions）、上下文内学习（in-context learning）、长程任务（long-horizon tasks）</p>
+          </li>
+          <li class="item">
+            <p>机构：纽约大学、微软研究院纽约<br>核心价值问题：RL 后训练要模型边学新行为边保留旧能力，但在线 RL 里数据分布随模型自身演化，模型会“内生地”遗忘已掌握的行为，成为扩展 on-policy RL 的障碍。<br>方法：用对照实验分离出内生遗忘，再研究成功轨迹回放（replay）的缓解效果。<br>为什么值得看：多个推理任务与模型家族上，回放都减少了遗忘与性能波动，最终 pass@1 相当或更高，且解法覆盖率显著提升——给 RL 后训练的防遗忘提供了一个简单有效的手段。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.35529">Endogenous Forgetting in RL Post-Training</a>
+            <p class="keywords">关键词：内生遗忘（endogenous forgetting）、RL 后训练（RL post-training）、成功轨迹回放（successful trajectory replay）、灾难性遗忘（catastrophic forgetting）</p>
+          </li>
+          <li class="item">
+            <p>机构：T-Tech<br>核心价值问题：客服 agent 训练时，人工坐席的正确回复也未必是可靠目标——约四分之一的事实主张在知识库与工具记录里缺乏完整支撑，直接模仿会学到幻觉。<br>方法：把坐席回复拆成逐条事实主张逐一核验，未核验的主张用来修订知识库与工具；已核验的主张作为覆盖目标，构成 claim-level GRPO 奖励，按检索证据给事实精度打分。<br>为什么值得看：不只离线有效（幻觉率从 SFT 基线的 13.6% 降到 8.6%），还做了真实 A/B 上线：无需人工介入解决的会话占比从 63.3% 提升到 80.8%，是少见的有部署证据的 RL 落地案例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.34341">Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents</a>
+            <p class="keywords">关键词：客服 agent（customer support agents）、事实核验（fact verification）、GRPO、幻觉降低（hallucination reduction）</p>
+          </li>
+          <li class="item">
+            <p>机构：西北工业大学<br>核心价值问题：GRPO 等在线 RL 方法提升 LLM 推理，收益到底来自“锐化”（让已有答案分布更集中），还是学到了新能力？这决定了方法该怎么改进。<br>方法：把单样本错误率精确分解为四层，测出 GRPO 到底去掉了哪类错误；再从理论上证明 GRPO 的 pass@1 目标自带锐化项，据此提出 PSPO：先去掉锐化项训练、最后再加回来。<br>为什么值得看：对 GRPO 工作机制的诊断很干净，单作者工作；理解“锐化”对调参、设计新 RL 目标都有直接参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37158">Beyond Sharpening: Proper Scoring Policy Optimization for Online LLM Reasoning</a>
+            <p class="keywords">关键词：GRPO、锐化（sharpening）、推理能力（reasoning capabilities）、策略优化（policy optimization）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1128-1630-academic">
         <header class="round-header">
           <h2 id="round-1128-1630-academic">11 月 28 日 16:30 轮</h2>
@@ -2812,7 +2893,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 11 月 29 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 11 月 30 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
