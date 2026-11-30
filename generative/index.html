@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1130-0830">
+        <header class="round-header">
+          <h2 id="round-1130-0830">11 月 30 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Daniela Chordia-Doll 介绍了 Synthesia 的 Syren：把文字直接变成可观看的视频，还能在 Claude 和 ChatGPT 里使用。需要快速把文字稿转成视频内容的人可以看看这个新工具。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7533196916650725376/">Synthesia Syren：文字直接生成可观看的视频</a>
+            <p class="keywords">关键词：文字转视频（text-to-video）、Synthesia、AI 视频生成（AI video generation）、Claude、ChatGPT</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1129-1230">
         <header class="round-header">
           <h2 id="round-1129-1230">11 月 29 日 12:30 轮</h2>
@@ -442,7 +455,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1127-1630">
+                                                                  <details class="archive">
+        <summary>历史归档（11 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1127-1630">
         <header class="round-header">
           <h2 id="round-1127-1630">11 月 27 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -460,7 +475,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1127-morning">
+<section class="round" aria-labelledby="round-1127-morning">
         <header class="round-header">
           <h2 id="round-1127-morning">11 月 27 日早报</h2>
           <span class="count">6 条</span>
@@ -498,8 +513,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（11 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1126-morning">
         <header class="round-header">
           <h2 id="round-1126-morning">11 月 26 日 08:30 轮</h2>
@@ -4103,6 +4116,104 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1130-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1130-morning-academic">11 月 30 日早报</h2>
+          <span class="count">18 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：英伟达<br>核心价值问题：长视频加同步声音的生成既要保持线性注意力的高效、又要把音频流与视频流在时间上对齐，还要在几步蒸馏后不损失质量。<br>方法：把 SANA-Video 2.0 的混合线性注意力骨干扩到 16B，用 2B 音频流经时间对齐交叉注意力与 14B 视频模型逐层交换信息，先冻结视频权重旁路启动音频、再联合训练全部参数，并以跨隐空间少步蒸馏从 33B 的 MiniMax-H3 学习 4 步与 8 步学生。<br>为什么值得看：单卡 GB200 上 4 步学生 2.9 秒生成 5 秒 768p 带音视频，比 50 步教师快约 45 倍、HPSv3 得分反而更高，8 步学生 14.7 秒生成 15 秒片段，快于 LTX-2.5 蒸馏版的 20.8 秒，是音视频同步长视频走向实用的重要一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37711">SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation</a>
+            <p class="keywords">关键词：音视频生成（audio-video generation）、长视频（long-form video）、线性注意力（linear attention）、少步蒸馏（few-step distillation）</p>
+          </li>
+          <li class="item">
+            <p>机构：小米 LLM Core、北京大学、中国科学技术大学<br>核心价值问题：开源文生图模型面对隐含内容未明说、多重显式约束的请求时力不从心，而多模态 agent 虽能推理与核验，却要在每个请求上同时决定“做什么操作”与“每个操作拿到什么信息”。<br>方法：提出 GenDAG，让 agent 为每个请求合成查询自适应的有向无环图，边携带类型化的中间结果连接 12 个算子，执行前由检查器做类型检查并返回可修复的诊断，生成后用视觉检查对照显式与推断出的需求指导再生。<br>为什么值得看：用未经微调的 Qwen-Image-2.1 在 WISE 得 88.70、T2I-CoReBench 得 89.32，超过 GPT-Image-2 与 Nano Banana Pro 的直接生成，在 GenEval2 上仅落后 GPT-Image-2 1.51 分，说明开源模型加 agentic 规划已能匹敌专有图像生成器。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36311">GenDAG: Rivaling Proprietary Image Generators with Open Models and Agentic Planning</a>
+            <p class="keywords">关键词：文生图（text-to-image）、agentic 规划（agentic planning）、开源模型（open-source models）、有向无环图（directed acyclic graphs）</p>
+          </li>
+          <li class="item">
+            <p>机构：博世<br>核心价值问题：自动驾驶闭环验证需要七路环视视频流同时满足三维几何一致、多分钟稳定、响应反事实操作、跑到实时传感器速率，现有方法总在其中一两项上妥协。<br>方法：把物理状态演化与神经传感器合成解耦，显式 3D 模拟器推进交通动态并把高精地图与 3D 框投影进各路标定相机，28 块因果扩散 Transformer 只负责照片级渲染；四阶段课程从双向环视教师经块因果学生、少步自强制蒸馏走到 Antiphon Forcing，并配以精确原位旋转位置重基与编译 FP8 内核。<br>为什么值得看：实时档 480p 单步七路同步 10.85 FPS 超过 10 Hz 相机时钟、七路 FVD 80.19，高保真档 720p 四步七路 FVD 84.35，且连续环绕 rollout 在 209 秒后仍保持光度稳定，另可作 3DGS 修复器平均提升 1.26 dB PSNR。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36334">BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving</a>
+            <p class="keywords">关键词：环视视频世界模型（surround-view video world models）、自动驾驶（autonomous driving）、实时渲染（real-time rendering）、闭环验证（closed-loop validation）</p>
+          </li>
+          <li class="item">
+            <p>机构：贝壳<br>核心价值问题：视频生成、动作生成、3D 场景生成三类世界模型各用不同的视觉表征，现有方法为每个任务单独适配基础表征，难以复用为统一接口，还可能丢失原表征的信息。<br>方法：提出 World-R0 通用世界表征，用非对称蒸馏做后训练——因果编码器同时受双向视频教师与单帧图像教师监督，只看当前与过去帧就能学到时序动态与细粒度语义，并提出特征能量感知移位调制，让噪声 schedule 与表征的能量分布对齐。<br>为什么值得看：在五个冻结编码器探测任务上与双向 V-JEPA2.1-L 大致相当，同时支持因果更新与时间压缩；视频生成三数据集 gFVD 全部优于 V-RAE，LIBERO 动作生成平均成功率 97.75%，RE10K 上无相机位姿输入做 3D 高斯场景生成 gFVD 93.21，证明一种表征可以同时服务三类世界模型。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37003">World-R0: A Unified Representation for World Modeling</a>
+            <p class="keywords">关键词：世界表征（world representations）、统一表征（unified representations）、视频生成（video generation）、机器人动作（robot actions）</p>
+          </li>
+          <li class="item">
+            <p>机构：南洋理工大学 S-Lab、帝国理工学院、牛津大学、ACE Robotics<br>核心价值问题：视频世界模型能生成逼真的外观与运动，但场景状态隐含在模型内部，物体与质量、摩擦等物理属性无法直接控制，视觉逼真也不等于物理正确。<br>方法：提出 Mundo 可定制世界模型，用视觉语言 agent 从场景的多视角图恢复物体布局、经自动视觉验证与数值拟合精炼成可编辑、可执行的场景程序，物理引擎执行程序算出运动与接触，再由视频模型按代理帧渲染出带原场景外观的视频。<br>为什么值得看：在 CA-1M 上把最强基线 Boxer 的 3D 代理重建 F1 从 41.0 提到 51.3，相机控制视频生成在 ScanNet++ 与 Tanks and Temples 上 PSNR 最高，物理交互视频的轨迹 IoU 达 0.83，说明“可执行程序加视频渲染”的组合能同时保住可控性与外观。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37932">Mundo: Towards Customizable World Models</a>
+            <p class="keywords">关键词：可定制世界模型（customizable world models）、物理引擎（physics engines）、场景程序（scene programs）、视频生成（video generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：南京大学、阿里巴巴 ATH、CASIA、香港科技大学<br>核心价值问题：现有交互世界模型评测多看短期画质与动作跟随，无法判断生成世界在长达数分钟的使用中是否依然可控、是否记得之前见过的内容、演化是否连贯。<br>方法：构建 300 个任务、60–180 秒 rollout 的基准，分持续控制与重访记忆两套任务，含组合输入、反复改向控制与六类延迟/重复重访轨迹，用自动视觉与运动度量加逐场景检查表，从动作可控、感知质量、物理与因果有效性、时间一致、重访记忆五个维度评测 12 个交互世界模型。<br>为什么值得看：评测揭示了各模型不同的能力画像——外观一致性相近的模型在重访记忆上差异显著，相机响应准确也可能与物理因果薄弱并存，而连贯的场景演化是普遍短板，补上了长程交互可靠性评测的空白。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36088">LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction</a>
+            <p class="keywords">关键词：交互世界模型评测（interactive world model evaluation）、长程交互（long-horizon interaction）、重访记忆（revisitation memory）、基准（benchmark）</p>
+          </li>
+          <li class="item">
+            <p>机构：Induce Media Labs、独立研究者<br>核心价值问题：现有视频生成方法多把一段连续视频延到几分钟、或规划几十个镜头的故事，而一部两小时的故事片约有一千个镜头，一个场景确立的事实必须在几十个场景后仍然成立。<br>方法：提出 Continuo 引擎，以故事台账为核心——带故事时间的类型化事实，每条注明写作者、规则与核查修复记录；每场戏只取它依赖的台账子图进上下文、每镜头在渲染前都经代码对照台账检查，并引入请求空间评测，直接评判发给视频模型的镜头请求而非成片。<br>为什么值得看：在 9 部故事片、7,635 个镜头的 Scene-Pair Eval 上，Continuo 的镜头请求被三 LLM 评审团答对 80%，比 StoryEngine、ViMax、VideoMemory、CineCrew 等基线最高 66% 高出 14 个百分点，且在相隔 16–39 个场景的物体回归问题上优势更大，说明长片连贯性的丢失主要发生在规划而非渲染。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37030">Continuo: Ledger-Based Planning and Request-Space Evaluation for Ultra-Long-Form Video Generation</a>
+            <p class="keywords">关键词：超长视频生成（ultra-long-form video generation）、故事台账（story ledger）、长片连贯性（long-form coherence）、镜头规划（shot planning）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、阿里巴巴高德<br>核心价值问题：给视频扩散模型配推理 agent 改写提示词本应改善物理真实性，但现有物理感知方法收益很小，问题可能不在推理本身、而在 agent 的知识没能以目标模型听得懂的方式写进提示词。<br>方法：提出 FantasyEvo，为每个视频扩散模型自进化学习一套专属 harness——可读的提示词写作规则：评判 agent 按物理标准给生成视频打分，进化 agent 根据失败项修订规则，只有在留出任务上提升的修订才保留，测试时 harness 冻结、每任务只需一次 agent 调用与一次视频调用。<br>为什么值得看：在三个视频扩散模型、Physics-IQ 与 StEvo 两个基准上，FantasyEvo 比原始提示词平均提升 8.5 与 24.7 分、比最强物理感知方法高 3.4 与 13.3 分，且 harness 具有接收端特异性——换模型用会掉 3.9 分，揭示了“怎么告诉模型”本身是值得学习的知识。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37090">FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation</a>
+            <p class="keywords">关键词：物理真实视频生成（physically faithful video generation）、提示词 harness（prompt harness）、视频扩散模型（video diffusion models）、自进化（self-evolution）</p>
+          </li>
+          <li class="item">
+            <p>机构：地平线<br>核心价值问题：世界-动作模型要把预测性场景表征直接变成驾驶决策，但上车部署必须在车载算力内处理多相机上下文与长程动态，且规划器还得随轨迹假设的演化取回正确的证据。<br>方法：重新设计驾驶证据的表征与动作转换方式，保留细粒度视觉证据、把标定环视观测压缩为紧凑多视角表征，与语义对齐的结构化导航联合建模；训练时预测未来外观、几何与语义，部署时只保留轨迹通路；TrajLoop 随轨迹假设演化更新块局部条件。<br>为什么值得看：约 35K 小时真实驾驶数据训练后，NAVSIM v1 上 GRPO 后 92.5 PDMS、NAVSIM v2 navtest 91.8 EPDMS，且在四条城市路线约 240 公里实车中以 10 Hz 车载规划、平均每百公里仅 3–5 次安全相关人工干预，是世界-动作模型真正上路的配方。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.35081">EponaX: Recipes for Training and Deploying World-Action Models in the Real World</a>
+            <p class="keywords">关键词：世界-动作模型（world-action models）、自动驾驶（autonomous driving）、车载部署（on-vehicle deployment）、轨迹规划（trajectory planning）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学（深圳）、DexForce、佛山大学<br>核心价值问题：机器人学习需要既真实又带可靠动作标注的演示数据，仿真合成视觉差距大、纯视频生成又难以保证物理一致的交互与对齐的动作标签。<br>方法：提出 DemoFoundry，把编码 agent 与生成式渲染结合：agent 先从已有机器人 episode 构建 1,884 对对齐的真实–代理视频对来训练视频渲染器，再为新场景写可执行交互程序，物理模拟产出带对齐机器人状态与动作的代理视频，渲染器据此转成照片级观测。<br>为什么值得看：用生成演示训练的策略优于纯仿真训练、接近同等数量真实演示训练的水平，且生成成本在规模化后低于人类遥操作，为机器人数据规模化提供了一条不依赖目标任务人类演示的路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.34671">DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering</a>
+            <p class="keywords">关键词：机器人数据规模化（robot data scaling）、演示生成（demonstration generation）、照片级渲染（photorealistic rendering）、编码 agent（coding agents）</p>
+          </li>
+          <li class="item">
+            <p>机构：慕尼黑工业大学、慕尼黑机器学习中心<br>核心价值问题：机器人操作成败不仅取决于看得见的轨迹，还取决于看不见的交互力，但视觉世界模型与策略模型的表征里是否编码了力，尚无系统测量。<br>方法：把“力感知”拆成三项能力——何时施加接触力、力如何随交互变化、力有多大，用轻量读出头探测 13 个冻结的图像、视频、世界模型与策略模型的表征，训练数据是两套带同步视频与力测量的操作数据集。<br>为什么值得看：多数模型能判断何时接触、却测不准力有多大，V-JEPA 是例外但最多也只解释 17% 的接触力方差，机器人后训练也未可靠改善这一能力，而直接用力标签微调 V-JEPA 却能改善并迁移，说明力是值得与几何、视频质量、任务成功并列评估的量。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.34422">Can Visual World Models See Force?</a>
+            <p class="keywords">关键词：力感知（force perception）、视觉世界模型（visual world models）、机器人操作（robot manipulation）、表征探测（representation probing）</p>
+          </li>
+          <li class="item">
+            <p>机构：高通 AI 研究院<br>核心价值问题：把自回归语言模型转为扩散生成的研究多集中在全注意力架构，更高效的混合卷积–注意力架构如何转换仍未被探索。<br>方法：提出 DiCALM，把 LFM2 家族的因果门控短卷积逐步扩展为双向捕捉局部上下文，配合掩码预热与自回归–扩散联合训练，将模型从自回归转为掩码扩散生成。<br>为什么值得看：在 350M 与 1.2B 两个规模上与同等微调的 LFM2.5 自回归模型性能相当，解码平均加速 1.4 倍以上、最高 1.79 倍，证明混合架构也能享受扩散并行解码的速度红利。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.33919">DiCALM: Converting Autoregressive Convolution-Attention Language Models into Discrete Diffusion Language Models</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、自回归转换（autoregressive conversion）、混合架构（hybrid architectures）、并行解码（parallel decoding）</p>
+          </li>
+          <li class="item">
+            <p>机构：麻省理工学院、丰田研究院<br>核心价值问题：无分类器引导对扩散与流模型的成功至关重要，却在经验与理论上都缺乏理解，连它为什么会导致模式坍缩都没有解析解释。<br>方法：提出解析模型，把条件分布建模为均值落在椭球上的高斯混合、无条件分布建模为近似该混合的单个高斯，利用混合流在缩放下的封闭性，推导出所有噪声尺度与引导强度下被引导分布的闭式解，并在预训练的大规模图像扩散模型上验证理论预测。<br>为什么值得看：解析解表明无分类器引导会引起沿均值轴的偏移，以及向对应于零噪声条件样本的奇点持续偏斜与集中，从机制上解释了模式坍缩的来源，为理解与控制引导提供了理论工具。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.33719">Understanding Mode Collapse in Diffusion Models under Classifier-Free Guidance</a>
+            <p class="keywords">关键词：无分类器引导（classifier-free guidance）、模式坍缩（mode collapse）、扩散模型（diffusion models）、理论分析（theoretical analysis）</p>
+          </li>
+          <li class="item">
+            <p>机构：伦敦大学学院、香港科技大学、北京大学、联发科英国研究院、微软亚洲研究院、蔚山国立科学技术院<br>核心价值问题：知识蒸馏在自回归模型上非常有效，但对扩散语言模型是否同样有效尚不清楚，经典前向 KL 蒸馏甚至出现反直觉的失效。<br>方法：首次系统研究扩散语言模型的蒸馏，揭示前向 KL 的两处失效——学生困惑度不随教师数据量单调改善、同等语料下不如直接用原扩散去噪目标训练，并提出统一的无数据蒸馏框架：离线阶段吸收教师静态语料知识，在线阶段沿学生自身逆过程做轨迹损失、置信度重加权与信任域锚定。<br>为什么值得看：MDLM 上 10.5M 学生 GPT-2 困惑度 24.75、优于 110M 教师的 27.04，Dream-7B 蒸馏到 93M 学生把 Qwen-2.5 困惑度从前向 KL 基线的 25.23 降到 19.83，同时保持零样本通用能力，说明扩散语言模型的蒸馏需要按采样时状态对齐来重新设计。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.33670">Rethinking Knowledge Distillation for Diffusion Language Models</a>
+            <p class="keywords">关键词：知识蒸馏（knowledge distillation）、扩散语言模型（diffusion language models）、无数据蒸馏（data-free distillation）、困惑度（perplexity）</p>
+          </li>
+          <li class="item">
+            <p>机构：华为加拿大<br>核心价值问题：视觉机器人操作越来越依赖数十亿参数的模型，但标准模仿学习利用容量的效率很低，精细操作更需要空间精度与转移动态，而非单纯堆规模。<br>方法：提出仅 9.9M 参数的 Parvulus，训练时用三个辅助生成解码器（下一帧视频流、去噪自重建、动态变化预测）把空间几何与动态信息注入共享表征，推理时全部解码器剥离，只留动作流匹配解码器以超过 100 Hz 运行。<br>为什么值得看：在 LIBERO 40 个任务上 90–92% 成功率、追平大 100 倍以上的模型，延迟低于 10 ms、内存不到 20 MB，且完全从 LIBERO 语料从头训练、不用互联网规模预训练，刷新了语言条件策略的参数效率前沿。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.37870">Parvulus: A 10M-Scale World Action Model for Robot Manipulation</a>
+            <p class="keywords">关键词：世界动作模型（world action models）、机器人操作（robot manipulation）、参数效率（parameter efficiency）、轻量模型（lightweight models）</p>
+          </li>
+          <li class="item">
+            <p>机构：卡塔尼亚大学、洛桑联邦理工学院<br>核心价值问题：LLM 评判员存在位置、冗长等评估偏见，而扩散大语言模型能以双向注意力通读输入，理论上更适合当评判员，但此前从未有人系统评测过扩散模型当评判员的表现。<br>方法：首次评测扩散大语言模型当评判员，在九种评估偏见上对比三个扩散评判员（Mercury-2、LLaDA-2.1-flash、DiffusionGemma）与三个能力匹配的自回归评判员，并引入“范式偏见”——评判员偏好或贬低与其自身范式（扩散或自回归）相同的模型所生成的回答。<br>为什么值得看：人类一致性上两种范式统计等价，每对比较中扩散评判员至少与自回归评判员一样精确稳健，同架构配对中扩散版快 5–7 倍；同时发现 6 个评判员中有 2 个会给本范式的回答打低分，自我偏好偏见在两种范式中都存在，提醒用 LLM 评判员标注数据时要警惕范式偏见。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36705">Diffusion Large Language Models as Judges: Accuracy, Latency and Biases</a>
+            <p class="keywords">关键词：LLM 评判员（LLM judges）、扩散语言模型（diffusion language models）、评估偏见（evaluation biases）、延迟（latency）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、中国科学院大学、腾讯<br>核心价值问题：生成式视频模型正成为强大的渲染器，却没有 HTML/CSS 引擎或 Blender 那种可预测的控制接口，其能力从训练中隐式涌现，很难事先知道它能可靠执行什么。<br>方法：提出神经渲染编译器 NeurCo，离线探测冻结视频模型、为每个部署构建模型专属能力手册，再把用户意图表示为对象、约束、事件与相机的模型无关中间表示，按手册编译成模型专属执行策略；并引入 380 个组合多需求任务的 VComBench 基准。<br>为什么值得看：在 Wan 上需求满足率从 46.8% 提到 52.3%、MiniMax H3 上从 66.5% 提到 69.3%，且与提示词增强方法叠加仍有增益，说明“先实测能力、再按能力编译”能让生成式视频模型变得可编程。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.34680">Neural Rendering Compiler: Generative Video Models as Programmable Renderers</a>
+            <p class="keywords">关键词：神经渲染（neural rendering）、视频模型可编程性（programmable video models）、能力手册（capability manuals）、编译器（compilers）</p>
+          </li>
+          <li class="item">
+            <p>机构：波士顿大学、南加州大学、多伦多大学、谷歌<br>核心价值问题：多数图像取证只问“图是不是生成的”，不问“是哪台生成器生成的、与其它模型是什么关系”，而新生成器每周出现、其中很多是少数基座模型的微调，注册列表永远不完整。<br>方法：提出 LineagePrint，把冻结取证特征投影到区分已注册生成器的子空间、再对每组输出取平均得到一张“指纹”，用同流程处理的输出校准中心与阈值，以发现未见过的生成器并验证家族归属。<br>为什么值得看：每组 8 张图即可在 10 种处理流程下以 AUROC 0.89 把 29 个未见模型与 12 个已注册生成器分开（最强基线 0.82），家族归属验证 AUROC 0.92，且轻量微调与权重合并多归属于基座、重度风格微调则很少归属，揭示了生成器指纹的家族继承边界。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.36977">Fingerprints Run in the Family: Open-World Lineage Attribution of Generative Models</a>
+            <p class="keywords">关键词：生成器溯源（generator attribution）、模型指纹（model fingerprints）、图像取证（image forensics）、开放世界归属（open-world attribution）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1129-morning-academic">
         <header class="round-header">
           <h2 id="round-1129-morning-academic">11 月 29 日早报</h2>
@@ -4180,7 +4291,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1127-0830-academic">
+                        <details class="archive">
+        <summary>历史归档（11 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1127-0830-academic">
         <header class="round-header">
           <h2 id="round-1127-0830-academic">11 月 27 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -4193,7 +4306,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1127-morning-academic">
+<section class="round" aria-labelledby="round-1127-morning-academic">
         <header class="round-header">
           <h2 id="round-1127-morning-academic">11 月 27 日早报</h2>
           <span class="count">1 条</span>
@@ -4206,8 +4319,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（11 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1126-2030-academic">
         <header class="round-header">
           <h2 id="round-1126-2030-academic">11 月 26 日 20:30 轮</h2>
@@ -6689,7 +6800,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 11 月 29 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 11 月 30 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
