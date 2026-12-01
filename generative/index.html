@@ -383,6 +383,34 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1130-2030">
+        <header class="round-header">
+          <h2 id="round-1130-2030">11 月 30 日 20:30 轮</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items>
+          <li class="item">
+            <p>Higgsfield 创始人 Alex Mashrabov 宣布公司单日销售额创下 1880 万美元的新纪录，11 月生成量超过 2.9 亿次、环比增长 32%，其中约一半来自企业客户。关注 AI 视频生成商业化进展的人可以看看这个数字。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/amashrabov_we-just-hit-a-new-record-188m-in-sales-share-7533342656639340545-Uvxp/">Higgsfield 单日销售额创纪录：1880 万美元，11 月生成量超 2.9 亿次</a>
+            <p class="keywords">关键词：AI 视频生成（AI video generation）、商业化（commercialization）、Higgsfield、单日销售额（daily sales record）</p>
+          </li>
+          <li class="item">
+            <p>StepFun 发布了 Step 5：一个 600B 总参数、27B 激活参数的 MoE 模型，在 Intelligence Index 上拿到 40 分、比 Step 5 Preview 高 11 分，上下文长达 100 万 token，每任务成本 2.53 美元。关注国产大模型新进展的人可以看看这份评测。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/stepfun-has-launched-step-5-gaining-11-points-share-7533352113364520960-AK8x/">StepFun 发布 Step 5：600B MoE 模型，Intelligence Index 40 分</a>
+            <p class="keywords">关键词：MoE 模型（Mixture-of-Experts models）、Step 5、Intelligence Index、长上下文（long context）</p>
+          </li>
+          <li class="item">
+            <p>Towards Data Science 转了一份编码工具内的实测对比：在各自的编码工具里动手跑基准，Gemini 4 Neon 拿到 39%，GPT-6.2 Sol 只有 8.3%。想了解新一代模型实际编码能力差距的人可以看看这份对比。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/inside-its-own-tool-gemini-4-neon-jumped-share-7533350000055988224-EL9a/">Gemini 4 Neon 与 GPT-6.2 Sol 的编码工具实测对比：39% vs 8.3%</a>
+            <p class="keywords">关键词：编码基准（coding benchmarks）、Gemini 4 Neon、GPT-6.2 Sol、模型对比（model comparison）</p>
+          </li>
+          <li class="item">
+            <p>韩国 KT 发布了 Mi:dm K 3.0 Pro：一个 120B 参数的 Mamba+注意力+MoE 推理模型，在 Intelligence Index 上拿到 11 分，SaaS 自动化能力强但 token 消耗大，现已上架 OpenRouter。关注推理模型与韩国大模型进展的人可以看看。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/korea-telecom-kt-has-just-launched-midm-ugcPost-7533346818034761728-2SXn/">KT 发布 Mi:dm K 3.0 Pro：120B 推理模型，登陆 OpenRouter</a>
+            <p class="keywords">关键词：推理模型（reasoning models）、Mamba、MoE 模型（Mixture-of-Experts models）、OpenRouter</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1130-1630">
         <header class="round-header">
           <h2 id="round-1130-1630">11 月 30 日 16:30 轮</h2>
@@ -4142,6 +4170,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1130-2030-academic">
+        <header class="round-header">
+          <h2 id="round-1130-2030-academic">11 月 30 日 20:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items>
+          <li class="item">
+            <p>机构：伊利诺伊大学厄巴纳-香槟分校（UIUC）、卡内基梅隆大学（CMU）、罗格斯大学、普林斯顿大学、斯坦福大学、耶鲁大学<br>核心价值问题：语言模型训完就被冻结，想变好要么再训一轮，要么靠提示词或推理时算力——能不能让模型靠自己的推理直接改写自己的权重、越用越好？<br>方法：给一个 27B 开源模型自己的权重、带评分的练习题答案和运行自己的能力，让它用代码读写权重、做成对测试，只在自己的测试支持时才提交修改；还给了一个权重块被噪声损坏的副本，让它自己定位并修复，全程不走梯度、不用优化器、不用更强的模型。<br>为什么值得看：模型自己的修改让它在 490 道没见过的题上准确率提高 6.6 分，连续八个会话只升不降；损坏的副本被修复后，在没见过的图像任务上恢复到原模型 83% 的准确率。这指向递归自我改进的一条新路：改进模型可能变成一次对话，而不是一次训练。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/pierre-de-lacaze-b11026b_language-models-can-rewrite-their-own-weights-share-7533340643402907648-8NC5/">Language Models Can Rewrite Their Own Weights</a>
+            <p class="keywords">关键词：自我改进（self-improvement）、权重改写（weight rewriting）、递归自我改进（recursive self-improvement）、语言模型（language models）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1130-morning-academic">
         <header class="round-header">
           <h2 id="round-1130-morning-academic">11 月 30 日早报</h2>
