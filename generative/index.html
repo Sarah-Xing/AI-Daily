@@ -383,6 +383,24 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1201-morning">
+        <header class="round-header">
+          <h2 id="round-1201-morning">12 月 1 日早报</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Mistral 11 月 30 日发布 Mistral Multimodal Embed（代号 Clipstral）：1.24B 参数的开源双编码器，把图像、短视频片段与多语文本映射进同一个 1024 维向量空间；官方称它在 37 个零样本基准上是 4B 参数以内开源多模态模型中图像与视频检索最强的。权重与推理代码按 Apache 2.0 开源，单块 H100/H200 即可部署；只做检索与分类、不做对话与生成。</p>
+            <a class="source-link" href="https://mistral.ai/news/mistral-multimodal-embed/">Mistral 发布 Clipstral：1.24B 开源多模态嵌入模型，图、短视频与多语文本进同一向量空间（Mistral 官方博客，一手）</a>
+            <p class="keywords">关键词：多模态嵌入（multimodal embeddings）、开源模型（open-source models）、图像检索（image retrieval）、视频检索（video retrieval）</p>
+          </li>
+          <li class="item">
+            <p>Ai2 11 月 30 日发布 Olmicro：五个全开源基础语言模型（275M–2.7B），统一用 80% 循环 Gated DeltaNet 层加 20% 全注意力层的混合架构、64K 上下文；最大的 2.7B 在 OlmoBaseEval 上平均 56.5 分，接近 SmolLM3 3B 的 56.7 分、训练 token 却少一半以上。权重、训练数据、代码、评估结果全部公开，另附 1,707 个训练中间检查点。</p>
+            <a class="source-link" href="https://huggingface.co/blog/allenai/olmicro">Ai2 发布 Olmicro：五个全开源小模型，275M–2.7B，附 1,707 个训练中间检查点（Hugging Face 官方博客，一手）</a>
+            <p class="keywords">关键词：小语言模型（small language models）、全开源（fully open-source）、混合架构（hybrid architecture）、Ai2</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1130-2030">
         <header class="round-header">
           <h2 id="round-1130-2030">11 月 30 日 20:30 轮</h2>
@@ -463,7 +481,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1128-1630">
+                                                                  <details class="archive">
+        <summary>历史归档（11 月 28 日及之前）</summary>
+<section class="round" aria-labelledby="round-1128-1630">
         <header class="round-header">
           <h2 id="round-1128-1630">11 月 28 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -476,7 +496,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1128-morning">
+<section class="round" aria-labelledby="round-1128-morning">
         <header class="round-header">
           <h2 id="round-1128-morning">11 月 28 日早报</h2>
           <span class="count">5 条</span>
@@ -509,8 +529,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（11 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1127-1630">
         <header class="round-header">
           <h2 id="round-1127-1630">11 月 27 日 16:30 轮</h2>
@@ -4170,6 +4188,99 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1201-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1201-morning-academic">12 月 1 日早报</h2>
+          <span class="count">17 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：加州大学尔湾分校<br>核心价值问题：扩散模型缺乏学习数据显式语义表示的内在机制，现有表示对齐方法只把表示当训练时正则项、生成时丢弃。<br>方法：推导变分下界，把已有表示对齐方法还原为特例；关键设计是把对齐后的表示反馈回降噪器——每步先从当前噪声状态预测一个表示，再以它为条件去噪。<br>为什么值得看：ImageNet 256×256 类条件生成上，RAD 以少 70 倍的训练迭代达到训练 7M 步的 SiT 的 FID，同时保留判别特性；少采样步时尤其有效，可迁移到文本条件图像生成；代码与模型公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.38485">Representation-Augmented Diffusions</a>
+            <p class="keywords">关键词：扩散模型（diffusion models）、表示对齐（representation alignment）、图像生成（image generation）、FID</p>
+          </li>
+          <li class="item">
+            <p>机构：罗格斯大学、加州大学尔湾分校、约翰斯·霍普金斯大学<br>核心价值问题：像素空间扩散收敛慢，根源在高噪声下像素后验均值模糊，而自监督特征的后验均值形成保留内容的语义原型；语义隐空间扩散虽收敛快，却依赖会丢失细节的解码器。<br>方法：单网络统一速度损失学习，高噪声阶段跟随冻结 DINOv2 特征定语义、低噪声阶段转像素抠细节，采样走像素空间 ODE、无编码器/解码器。<br>为什么值得看：ImageNet FID-50k 为 1.43（256×256）、1.59（512×512），同网络 20 个 epoch 训练 FID-10k 从 92.8 降至 38.8；3.3B 模型 GenEval 0.88，优于对比的像素空间模型，同时保留细节纹理与渲染文字；代码公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.38522">Semantic Detour Flow: Pixel Diffusion that Decides Semantics First</a>
+            <p class="keywords">关键词：像素扩散（pixel diffusion）、语义先行（semantics-first）、图像生成（image generation）、DINOv2</p>
+          </li>
+          <li class="item">
+            <p>机构：康考迪亚大学、Mila—魁北克人工智能研究所、多伦多大学<br>核心价值问题：环境动力学常依赖 agent 看不见的因素（摩擦、执行器响应），只看近几帧的 JEPA 世界模型无法区分仅动力学不同的环境，规划随之退化。<br>方法：JEPA 世界模型 LeMémoire：把当前世界中执行过的每次转移存入记忆，从中读出动力学编码条件化预测；测试时只写记忆、不改权重、不接触隐藏因素。<br>为什么值得看：PushT 越界成功率从 50% 升至 72%，未见动力学 +18 个点，12 组配对比较中有 11 组显著优于测试时训练；仅限当前 episode 的历史编码器只能恢复不到一半的增益，增益来自跨 episode 的经验。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.38780">LeMémoire: Memory-Conditioned JEPA World Models for Planning in Changing Worlds</a>
+            <p class="keywords">关键词：世界模型（world models）、JEPA、记忆条件（memory conditioning）、规划（planning）</p>
+          </li>
+          <li class="item">
+            <p>机构：波恩大学、拉马尔机器学习与人工智能研究所、英伟达<br>核心价值问题：以往视频世界模型多为单 agent 视角，不考虑共享世界中的其他 agent；多 agent 第一人称视频世界模型仍是空白。<br>方法：跨视角注意力块加 URoPE 几何位置编码保持各 agent 视角一致；Body-Ray 第二分支以其他 agent 的 3D 关节点为条件；同一模型处理可变数量的 agent、任意可用上下文视角、有无姿态输入均可；用身体姿态反事实编辑评估生成视角是否跟随各 agent 的运动变化。<br>为什么值得看：首个多 agent 第一人称视频世界模型，在视觉质量与跨视角复现他人姿态上优于全部对比的多 agent 基线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.38893">MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control</a>
+            <p class="keywords">关键词：多 agent 视频世界模型（multi-agent video world models）、第一人称视频（egocentric video）、姿态控制（pose control）、几何编码（geometric encoding）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、吉林大学、PrimalVerse、浙江大学<br>核心价值问题：具身 4D 世界建模需要同时生成 RGB 视频与几何点图，现有模型参数大、相机与动作条件不对齐，推理成本高。<br>方法：双流扩散 Transformer 共享主干联合生成 RGB 视频与点图，stop-gradient 横向连接把 RGB 上下文传给几何流；循环核心加逻辑深度特定条件与多出口监督，减少主干参数并支持可调推理深度；相机参数与机器人运动渲染到共享像素网格（Plücker 射线场加 Rendering-Aligned Action Fields），统一对齐相机与动作条件。<br>为什么值得看：相机多样的 RoboTwin 基准上 27.91 dB PSNR、3D 点误差 3.67 cm，参数比非循环基线少 35.7%；两循环推理延迟降低 25.7%、PSNR 仅降 0.15 dB；用其生成视图增广策略，操作成功率提升 61.8 个百分点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41903">LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control</a>
+            <p class="keywords">关键词：具身世界模型（embodied world models）、4D 生成（4D generation）、机器人（robotics）、循环计算（looped computation）</p>
+          </li>
+          <li class="item">
+            <p>机构：莱斯大学、约翰斯·霍普金斯大学<br>核心价值问题：视频生成模型能用像素解推理题，但成功率随推理 horizon（依赖步骤数）增长而崩溃；单次生成联合去噪全部帧，中间结果无法在依赖步骤计算前固定。<br>方法：可见缓存把隐藏状态（累计和、物体位姿、球速等）渲染进画面，链式多遍生成每遍只以前一遍末帧与不变指令为条件、只走下一步；无需架构改动，只需在带任务缓存的渲染视频上做图生视频微调，推理时模型自己读写缓存。<br>为什么值得看：6 个程序化任务上，Wan2.2-TI2V-5B 在 horizon 4 的平均成功率从 0.16 升至 0.66，horizon 8 保持 0.54（单遍为 0.07）；增益迁移到 LongCat-Video；缓存与链式缺一不可。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.40215">Memento: Long-Horizon Reasoning in Video Generation by Writing States into Pixels</a>
+            <p class="keywords">关键词：视频生成推理（video generation reasoning）、长程推理（long-horizon reasoning）、状态缓存（state caching）、链式生成（chained generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学、新加坡国立大学、南洋理工大学<br>核心价值问题：自回归扩散模型把运动与外观纠缠、物理建模差，难以做长视频自回归生成。<br>方法：语义增量 token 只编码帧间变化、预测语义特征演化而非重建外观，chunk 级独立编码支持长视频 chunk 级因果生成；每 chunk 仅 32 个 token，约为 480p 一帧约 1,500 个 SigLIP token 的 1/50；DeTAR 配 VLM 从首帧原生推理（可选视频或文本输入）加扩散渲染器。<br>为什么值得看：捕捉物理动力学、生成远超 5 秒训练片段、零样本迁移运动、细粒度时序控制。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.40891">Semantic Delta Tokens for Autoregressive Video Generation</a>
+            <p class="keywords">关键词：自回归视频生成（autoregressive video generation）、语义 token（semantic tokens）、物理动力学（physical dynamics）、长视频（long-form video）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京交通大学、中关村学院、清华大学<br>核心价值问题：交互式视频世界模型按 chunk 生成，chunk 生成中途到达的动作要等下一 chunk，存在关键延迟瓶颈。<br>方法：发现“去噪惯性”是根因：少步采样中第一步去噪基本决定动作轨迹，后续步骤几乎不读动作、只做跨动作共享的精修；Swerve 在新动作下重写第一步、部分保留已完成步骤可复用的精修、重新分配剩余步骤以保持原计算预算，帧掩码实现 chunk 内精确子控制；训练无关、即插即用。<br>为什么值得看：minWM 上响应比默认等待快 2.61 倍，HY-WorldPlay 上快 1.87 倍，相对完全重生成的 LPIPS 为 0.040 与 0.025，视觉质量无损（VBench −0.03%）；与已有训练无关加速器正交，HY-WorldPlay 响应加速可进一步提至 2.70 倍。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.40351">Swerve, Don't Wait: In-Flight Action Response for Interactive World Models</a>
+            <p class="keywords">关键词：交互式世界模型（interactive world models）、动作响应（action response）、低延迟（low latency）、视频生成（video generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：华中科技大学、苏州大学、中国科学技术大学、大连理工大学<br>核心价值问题：文生视频常“数不对、数不稳”：计数估计在去噪早期不可靠，而全局布局到后期已难修正。<br>方法：训练无关框架 OTC 分离数值对齐的锚点生成与时序传播：Observe 用自注意力簇加交叉注意力识别草稿锚点隐变量中的实例，Think 做局部编辑并重数验证，Carry 用数值锚点隐变量作空间参考生成视频；Carry-CFG 结合文本引导与干净锚点或重噪锚点条件预测之差，对实例区域分配更强锚点引导。<br>为什么值得看：CountBench 上 4 个视频扩散骨干的计数准确率平均提升 9.0 个百分点、时序计数一致性提升 6.6 个百分点，优于 NUMINA。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.39442">Count Once, Carry Through: A Training-Free Framework for Numerically Aligned Text-to-Video Generation</a>
+            <p class="keywords">关键词：文生视频（text-to-video）、计数对齐（count alignment）、训练无关（training-free）、扩散模型（diffusion models）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、中国人民大学、上海戏剧学院、北京航空航天大学、GigaAI<br>核心价值问题：长多镜头视频常有物理不一致（如手指穿过杯子），修复缺陷需要定位失败并引导重生成，同时不改变请求内容。<br>方法：GIVER 构建固定的主客体交互图（SOIG），节点编码分镜视觉需求、边编码逻辑前置条件；用图验证可复用资产并在需要时修复，再跑两个局部循环：L1 检查首帧初始状态，L2 检查所需视频行为与可见伪影并保留选定的首帧；失败节点证据指导对生成字段的目标修订，候选重新按同一需求复查。<br>为什么值得看：ViMax-Bench 与 ST-Bench-10 上在自动与盲法人工评估中均领先，自动严重伪影率分别为 0.70% 与 2.80%，且比平面验证配置少用约 24–25% 的生成与编辑操作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.39307">Verify What Matters: Cost-Aware Long Video Generation with GIVER</a>
+            <p class="keywords">关键词：长视频生成（long video generation）、物理一致性（physical consistency）、验证（verification）、多镜头（multi-shot）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学、深澜实验室、北京邮电大学、中关村实验室、电子科技大学、南方科技大学<br>核心价值问题：视频生成的物理一致性评估中，定性与定量测试用不同场景，难以分离物理误差与场景难度；现有基准难以可信地度量生成视频对物理规律的符合程度。<br>方法：同一受控场景上五级评估（定性到定量），594 个输入、1,231 个评估样本、23 个任务、6 个物理家族（含光学、电磁学、热物理）加独立声学扩展；从物理定律导出无量纲目标、无需实拍参考；深度修正使运动捕捉数据的深度比误差从 12.5% 降至 4.6%。<br>为什么值得看：专有模型领先开源模型（平均 L0 分 3.41 对 2.53，满分 5）；MiniMax-H3 与 Seedance 2.5 的物理定律一致性随时间窗口先升后降，揭示生成视频的物理一致性随时间衰减的问题。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.40807">PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative</a>
+            <p class="keywords">关键词：视频物理一致性（video physical consistency）、评测基准（evaluation benchmark）、物理定律（physical laws）、生成视频（generated video）</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学、阿里巴巴集团<br>核心价值问题：已有多人参考视频生成基准多人覆盖有限且允许文字外观描述，无法区分模型从文字还是视觉参考获取身份线索；身份保持与人-动作对应的规模瓶颈未被系统揭示。<br>方法：GroupRefBench 用无外观的索引指令与身份锚定协议做解耦评估，每样本 3–10 人；评测 20 个模型；构建 GroupRef100K（多样参考图加无外观索引动作指令）；基于此训练的 GroupRef 用图像索引文本 token 与对应参考图 token 之间的共享可学习锚点。<br>为什么值得看：在 GroupRefBench 与 OpenS2V-Eval 上身份保持与总分表现良好，为多人参考视频生成提供了基准与训练数据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41197">GroupRef: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References</a>
+            <p class="keywords">关键词：多人视频生成（multi-person video generation）、身份保持（identity preservation）、评测基准（evaluation benchmark）、参考图像（reference images）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、北京智源人工智能研究院、北京邮电大学<br>核心价值问题：流式视频理解需要低延迟实时响应，自回归视觉语言模型逐 token 生成，解码延迟与序列长度耦合，成为实时交互的瓶颈。<br>方法：首个面向流式视频理解的块扩散视觉语言模型：pre-answer gating 把响应时机控制与答案去噪分离；块级上下文管理（块内冻结上下文、跨块刷新、压缩并逐出旧历史）；共享上下文打包（多块共享去重 KV 前缀）降低长程流训练的计算冗余。<br>为什么值得看：在主动响应、实时交互与历史问答上达 SOTA，首输出延迟更低、吞吐更高。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.38688">StreamDLM: Streaming Video Understanding with Diffusion Large Language Model</a>
+            <p class="keywords">关键词：流式视频理解（streaming video understanding）、扩散语言模型（diffusion language models）、低延迟（low latency）、实时交互（real-time interaction）</p>
+          </li>
+          <li class="item">
+            <p>机构：萨里大学 SketchX<br>核心价值问题：文生图扩散模型只读文本、不“写”；提示遵循的提升一直来自给模型更好的文本去读，而非让模型自己写出所画内容。<br>方法：模型在生成图像的同时用同一 rectified flow 把描述生成为文本编码器状态流，单层 LM 读出头转成文字；骨干用 LoRA 适配、文本 MLP 提供描述容量；描述像表示对齐目标：训练时塑造画图用的权重，图像本身不读它；资源极小：13M 文本 token、约 17 GH200 GPU 小时。<br>为什么值得看：SD3.5 上 GenEval 从 68.4 升至 74.3，FLUX.2 上从 76.3 升至 79.0，高于匹配的纯图像微调对照（73.4 与 77.2），增益来自“写”而非对齐或训练描述本身；盲法 MLLM 评判在细节上更偏好其图像（56% 与 60% 的已决对子），用户研究确认；关闭描述后网络保持原架构与推理成本。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.38889">Draw and Tell: Teaching Text-to-Image Diffusion Models to Describe What They Draw</a>
+            <p class="keywords">关键词：文生图（text-to-image）、自描述生成（self-describing generation）、提示遵循（prompt following）、扩散模型（diffusion models）</p>
+          </li>
+          <li class="item">
+            <p>机构：俄罗斯高等经济大学、莫斯科国立大学、Constructor University<br>核心价值问题：改善扩散模型隐空间的已有方法依赖 DINO 等外部预训练视觉编码器，能否只用 DiT 自身的表示来监督 VAE 调优尚不明确。<br>方法：利用分类器引导（CFG）可增强 DiT 内部特征这一发现，把冻结预训练 DiT 在低噪声下的 CFG 增强特征作为对齐目标，反向传播经可训练 DiT 到 VAE 编码器；不用外部表示模型，直接用 DiT 自身的 CFG 增强特征监督 VAE 端到端调优。<br>为什么值得看：调优后的 VAE 在不同 DiT 骨干尺寸上均提升生成质量，与 DINO 监督的 VAE 相当；用更大 DiT 调优的 VAE 效果更好，支持扩散表示作为可扩展监督源；配调优 VAE 与 CFG 增强特征对齐训练的 DiT，无 CFG 时 ImageNet gFID 3.73，有 CFG 时 1.43。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41506">GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion</a>
+            <p class="keywords">关键词：VAE 训练（VAE training）、扩散模型（diffusion models）、表示对齐（representation alignment）、图像生成（image generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：西安利物浦大学、北京理工大学、华中科技大学、北京大学、香港科技大学（广州）、合肥大学<br>核心价值问题：隐视频生成模型做时序压缩，每组连续帧编码为一个隐表示，碰撞这类毫秒级事件常被生成错：Wan2.2 与 LTX-Video 在 224 个落球碰撞测试中全部失败。<br>方法：建 LatentClock-Bench：约 120,000 个模拟视频（球撞地面、墙或另一球），已知碰撞时间、球速、球尺寸；提出自适应隐时钟（ALC）：保持每组帧数不变、在碰撞时间附近集中帧以缩短该距离，并在编解码训练中监督碰撞后速度。<br>为什么值得看：LatentClock-Bench 上碰撞失败率从 28.1% 降至 4.8%，LTX-Video 重生成的 152 个视频中失败从 121 降至 30。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.39271">The Latent Clock: Predicting and Repairing Collision Failure in Video Generation</a>
+            <p class="keywords">关键词：视频生成（video generation）、碰撞建模（collision modeling）、时序压缩（temporal compression）、隐空间（latent space）</p>
+          </li>
+          <li class="item">
+            <p>机构：内盖夫本-古里安大学<br>核心价值问题：世界模型评估常用隐误差、方差解释、LPIPS、SSIM 等指标，但这些指标都有一个很少报告的平凡参照——把最近观测复制向前；绝对分数高未必意味着模型真的学到了动力学。<br>方法：在 DINO-WM、其独立复训、JEPA-WM、LeWM 四个已发布世界模型上，各用其官方代码与验证划分、一次通过内同时计算预测分与基线分；提出 lift = (v − floor)/(ceiling − floor)，证明其对读出归一化不变。<br>为什么值得看：只复制上一帧，在 38 个（模型、环境、读出）组合中有 28 个就超过 0.5 的绝对阈值，DINO-WM 之外全部 4 个 PushT LPIPS 基线都不如复制上一帧；提醒领域：评估世界模型必须报告相对复制基线的提升，而非只看绝对分数。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.39709">Persistence Floors: What Copying the Last Frame Already Scores in World-Model Evaluation</a>
+            <p class="keywords">关键词：世界模型评估（world model evaluation）、基线（baselines）、复制基线（copy baseline）、评测方法（evaluation methodology）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1130-2030-academic">
         <header class="round-header">
           <h2 id="round-1130-2030-academic">11 月 30 日 20:30 轮</h2>
@@ -4294,7 +4405,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1128-2030-academic">
+                        <details class="archive">
+        <summary>历史归档（11 月 28 日及之前）</summary>
+<section class="round" aria-labelledby="round-1128-2030-academic">
         <header class="round-header">
           <h2 id="round-1128-2030-academic">11 月 28 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -4307,7 +4420,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1128-1230-academic">
+<section class="round" aria-labelledby="round-1128-1230-academic">
         <header class="round-header">
           <h2 id="round-1128-1230-academic">11 月 28 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -4320,7 +4433,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1128-morning-academic">
+<section class="round" aria-labelledby="round-1128-morning-academic">
         <header class="round-header">
           <h2 id="round-1128-morning-academic">11 月 28 日早报</h2>
           <span class="count">6 条</span>
@@ -4358,8 +4471,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（11 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1127-0830-academic">
         <header class="round-header">
           <h2 id="round-1127-0830-academic">11 月 27 日 08:30 轮</h2>
@@ -6867,7 +6978,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 11 月 30 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 1 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
