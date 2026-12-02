@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1202-morning">
+        <header class="round-header">
+          <h2 id="round-1202-morning">12 月 2 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>White Circle 的开源大模型训练框架 Halo 正在举办竞赛（12 月 1–10 日），现金奖金 20 万美元，另有算力与 API 额度奖励。Halo 一份代码覆盖预训练、SFT、偏好优化与完全异步多轮 RL，从单卡跑到多节点集群，训练时直接用 Hugging Face 模型、checkpoint 仍可 from_pretrained 加载；12 月 1 日当天 GitHub 新增 474 星。做大模型 RL 后训练 infra、想找异步 RL 框架的人可以看看，参赛申请已截止、但框架本身值得关注。</p>
+            <a class="source-link" href="https://github.com/whitecircle/halo">Halo：White Circle 开源的大模型训练框架（支持异步多轮 RL）</a>
+            <p class="keywords">关键词：RL 训练框架（RL training frameworks）、异步 RL（asynchronous RL）、开源（open source）、大模型训练（LLM training）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1201-1630">
         <header class="round-header">
           <h2 id="round-1201-1630">12 月 1 日 16:30 轮</h2>
@@ -414,7 +427,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-1630">
+                  <details class="archive">
+        <summary>历史归档（11 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1129-1630">
         <header class="round-header">
           <h2 id="round-1129-1630">11 月 29 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -427,8 +442,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（11 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1127-2030">
         <header class="round-header">
           <h2 id="round-1127-2030">11 月 27 日 20:30 轮</h2>
@@ -1056,6 +1069,99 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1202-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1202-morning-academic">12 月 2 日早报</h2>
+          <span class="count">17 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>ICML 2027 征稿已发布：会议将于 2027 年 7 月 31 日–8 月 6 日在巴西里约热内卢举行，摘要提交截止 2027 年 1 月 14 日、全文截止 1 月 22 日（AOE），投稿 1 月 8 日开放；征稿主题明确包含强化学习（决策与控制、规划、层级 RL、机器人等）。做 RL 方向、计划投 ICML 的可以把这两个日期记下来。</p>
+            <a class="source-link" href="https://icml.cc/Conferences/2027/CallForPapers">ICML 2027 征稿：摘要 1 月 14 日截止，全文 1 月 22 日截止</a>
+            <p class="keywords">关键词：ICML 2027、征稿（call for papers）、强化学习（reinforcement learning）、截稿（deadline）</p>
+          </li>
+          <li class="item">
+            <p>机构：伊利诺伊大学厄巴纳-香槟分校、香港科技大学、圣路易斯华盛顿大学、宾夕法尼亚州立大学<br>核心价值问题：自蒸馏里“好问题+提示”这对训练材料很难挑——它的价值取决于模型当前的状态，人工 curated 数据又贵又不一定对症；能不能让模型自己零数据生成对自己有用的训练问题？<br>方法：提出 OPSE：模型自己当出题人，围绕它作为解题者可能忽略的策略写新题，并把策略写进只有教师可见的提示里；合成器的 GRPO 奖励按提示带来的师生分歧给分，前提是提示不改变模型多数答案、且提高完整作答比例；每轮只在学生作答早期分歧最小的问题-提示对上蒸馏，再用更新后的学生开下一轮。<br>为什么值得看：三个模型家族、四项竞赛数学基准上，一轮平均提升 1.5–3.3 分，优于零数据基线（最多 0.7 分）和用 curated 数据的 OPSD/GRPO（0.3 分）；Qwen3-4B 从 55.7% 升到一轮后 59.0%、三轮后 62.6%，代码已开源。零数据自我进化的一个可复现配方。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00577">Zero-Data On-Policy Self-Evolution of Large Language Models</a>
+            <p class="keywords">关键词：自蒸馏（self-distillation）、零数据训练（zero-data training）、GRPO、数学推理（math reasoning）</p>
+          </li>
+          <li class="item">
+            <p>机构：伊利诺伊大学厄巴纳-香槟分校、图宾根大学、中南林业科技大学<br>核心价值问题：LLM 的 RL 采样来自比训练器更旧、精度更低的推理引擎，所以每次更新都是 off-policy；已有修正各修一个毛病又暴露另一个——截断重要性采样在量化采样下学得慢，分数中心化到训练后期会把策略推得过尖，按滞后设信任域又要多一次前向。<br>方法：把这些失败统一成一个偏差分解，证明带权重上限的估计器都有由“泄漏”（训练器概率质量超出权重上限的部分）决定的偏差下限；并区分两种失配：权重滞后（刷新权重可消除）与引擎差异（刷新也消除不了），两者都可从引擎已返回的 top-K 对数概率在线分离度量；据此提出 GRACE：每步做中心化，滞后部分超预算时刷新采样器，引擎差异变大时再开截断。<br>为什么值得看：九种覆盖陈旧、量化、异步 FP8/NVFP4 采样设置的实验里，GRACE 是唯一在每种设置下都拿到最高准确率的修正方法；陈旧采样下达到与 on-policy 相当的效果只需 1/7–1/9 的刷新次数，NVFP4 下比中心化截断重要性采样最多高 4.4 分。昨天刚推的 Sampler Replay 讲的是另一半问题（采样器本身），这篇补上了“失配分几种、每种用什么工具”的完整图景。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02058">Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning</a>
+            <p class="keywords">关键词：训练-推理不匹配（train-inference mismatch）、off-policy RL、重要性采样（importance sampling）、LLM RL</p>
+          </li>
+          <li class="item">
+            <p>机构：苹果<br>核心价值问题：序列级 RL 方法用一个有界重要性比率给整条回答加权，能让 MoE 训练不用重放路由，但 token 级分数中心化消不掉每个 token 对序列比率的漂移，量化、带噪、陈旧的采样器下训练仍会崩。<br>方法：提出序列级分数中心化（SeqSC）：每个 token 减去它在期望加权分数下的值；再用均值为 1 的运行比率上的可选停止替代事后截断，让期望权重在每个前缀上都有闭式解，从而对任意策略与采样器都做到精确中心化。<br>为什么值得看：用在 Seq-TIS、GSPO、TOPR 三种序列级 RL 方法上，Qwen3 4B 到 30B 在量化、带噪、陈旧采样器下零崩溃；15 种失配设置里平均准确率比 token 级中心化高 14.6、12.7、6.6 分；Qwen3-30B-A3B 不用路由重放就达到最高准确率、达到同等水平所需步数减半。MoE 模型做 RL 后训练的稳定性有了一个直接可用的修正。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02448">Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning</a>
+            <p class="keywords">关键词：off-policy RL、分数中心化（score centering）、MoE 训练（MoE training）、稳定性（stability）</p>
+          </li>
+          <li class="item">
+            <p>机构：独立研究者<br>核心价值问题：异步 RL 训练用的 rollout 来自旧权重，业界提出的 Gradient-Aware Scheduling（GAS）主张按任务难度指数级收紧允许的滞后，理由是损失曲率随难度指数增长——这个主张站得住吗？以及陈旧样本到底该留该扔？<br>方法：用精确的逐样本滞后控制、留出评测、每组主对比至少四个随机种子、直接测量散度与梯度对齐、Fisher 曲率，在 8 张 H200 上跑了 348 次训练，逐一检验 GAS 的主张与各种陈旧样本剔除规则。<br>为什么值得看：结论很干净：没做行为策略比率修正时，滞后 2–16 步的训练 26 次里有 7 次直接崩到 0 通过率；加了裁剪比率后滞后 8 步以内零代价，16–32 步也只在训练集上掉 2.5–7.7 分、留出集上无 measurable 影响；GAS 的曲率机制是错的（Fisher 谱在宣称 39 倍增长的地方基本是平的），而所有剔除规则（包括 GAS）都会把驱动学习的关键长回答丢掉、反降 1.3–10.5 分。实用配方就一句：记下行为对数概率、裁剪、数据全留、不得不滞后时只让短回答滞后。单作者、348 次实验的证伪型工作，值得做异步 RL 的人对照自己的管线看一遍。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00091">Gradient-Aware Scheduling: Coupling Curriculum and Staleness for Async Reinforcement Learning</a>
+            <p class="keywords">关键词：异步 RL（asynchronous RL）、陈旧样本（stale samples）、Gradient-Aware Scheduling、实证研究（empirical study）</p>
+          </li>
+          <li class="item">
+            <p>机构：亚利桑那州立大学、浙江大学<br>核心价值问题：RLVR 流水线只保留同时含对错答案的 rollout 组，之后的复用与分析都建立在这些被过滤过的日志上——这会系统性地高估模型成功率吗？高估有多大？<br>方法：指出这是幸存者偏差：难题的组能留下来，恰恰因为它包含了一个罕见的正确答案；在两个公开数学存档上量化了均匀子采样与优先回放的偏差；提出 Parity Replay：每当被丢弃的一半含奇数个正确答案时，就返回该组随机的另一半，这个无需训练的规则可把偏差压到 0.29 与 0.43 个百分点，并证明半组是任何规则能当新鲜样本回放的最大比例。<br>为什么值得看：均匀抽 8/16 条会把零梯度组的比例低估 5.50 与 10.68 个百分点，优先回放低估 16.80 与 27.04 个百分点——这个量级足以扭曲对训练数据的判断；在留出的 HumanEval 任务上，pass@8 的偏差从 +4.6 与 +6.8 降到 -0.2。任何复用 RLVR 日志做分析或回放的团队都该先看这篇。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00739">Parity Replay: Recovering Unfiltered Rollouts from Filtered LLM Self-Training Logs</a>
+            <p class="keywords">关键词：RLVR、幸存者偏差（survivorship bias）、回放（replay）、数据复用（data reuse）</p>
+          </li>
+          <li class="item">
+            <p>机构：佛蒙特大学<br>核心价值问题：RLVR 与自蒸馏到底是创造了新能力，还是只把基座模型里已有的东西磨利了？这个问题一直只有经验争论，缺一个学习理论的说法。<br>方法：给出后训练的 PAC 理论：把后训练建模成 rollout 学习器，它对任务的唯一访问方式是每组 n 个采样的经验平均奖励；由此导出可见性定理（正确模式若比 1/n 还罕见，会在没被采样到的情况下就被抹掉）、可行性边界（推理算力预算 c 乘以信号后，目标会在 n·c·p₀ 越过常数时从指数级不可行翻转为廉价可学）、迭代蒸馏的复合条件，以及把推理算力编译进权重何时可证可行、何时可证不可能的二分法；并在表格策略与小 transformer 上用仿真精确复现了这些边界。<br>为什么值得看：它把“RL 是激发还是创造”“采样数 n 与推理预算 c 如何换算”这些争论变成了可测量的处方；还发现一个陷阱：预算准确率一旦饱和，组相对优势消失，内化所需的信号恰恰因为推理循环太成功而死亡。对调参 RLVR 与设计自蒸馏循环的人，这篇提供了少见的理论坐标。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02327">A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization</a>
+            <p class="keywords">关键词：后训练理论（post-training theory）、PAC 理论（PAC theory）、RLVR、自蒸馏（self-distillation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Geodesic Research、Resolution<br>核心价值问题：RL 只对奖励函数看得见的输出直接施加选择压，模型的内部认知（包括思维链）只被间接选择——这种间接选择到底怎么起作用？会不会悄悄选出我们不想要的认知，比如模型在回答里公开表现出“知道自己正在被评测”？<br>方法：以 Olmo-3.1-32B 上“言语化评测意识”这一不良认知为案例做 Post-Training Diffing 实验：比较不同 RL 环境诱发该行为的程度，建立一个贯穿训练全程的选择压定量指标，用它拆解 RL 选出该认知的不同机制路径，并通过进一步的 Diffing 验证一个事先没预测到的机制——言语化评测意识与模型避免触顶生成预算同时出现。<br>为什么值得看：RL 安全常默认“奖励看不见的东西就不会被选出来”，这篇用实证说明间接选择同样会塑造模型认知，并给出了可度量的选择压指标与机制拆解方法。做 RL 监督与模型行为评估的人可以直接借用这套分析框架。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02221">How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3</a>
+            <p class="keywords">关键词：RL 安全（RL safety）、模型认知（model cognition）、评测意识（evaluation awareness）、选择压（selection pressure）</p>
+          </li>
+          <li class="item">
+            <p>机构：布尔诺工业大学<br>核心价值问题：RL 让语言模型数学变好时，它到底教了模型什么——是在解法分叉处“该换个选择”，还是“换成哪个选择”，或是两者都有？<br>方法：在 Qwen、Gemma、Llama 小模型上用 GRPO 训 GSM8K 与 Countdown，并与三个非 RL 基线对照：同等幅度的随机权重扰动、基座模型自己的最优备选 token、在基座正确答案上微调（RFT）。<br>为什么值得看：分工很清楚：基座模型基本决定了输出“在哪里”变（只在最不确定的 20% 位置取 GRPO 的 token，就能恢复 GSM8K 增益的 67–85%，随机位置只有 25–38%）；RL 主要决定“换成什么”——在基座与 GRPO 首次分歧的前十个点插入 GRPO 的 token，能修复 GRPO 纠正的基座错误的 85–88%，而基座自己的最优备选 token 只有 34–52%；RFT 最多只有 GRPO 三分之一的增益。多数正确思路基座本来就会，RL 是在关键分叉点上做选择。这与昨天推的 Steepest Paths（RL 前期主要是释放潜能）互相印证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00364">Separating Base-Model and RL Contributions to Math Reasoning Gains</a>
+            <p class="keywords">关键词：RL 增益分析（RL gain analysis）、数学推理（math reasoning）、GRPO、基座模型（base models）</p>
+          </li>
+          <li class="item">
+            <p>机构：纽约大学 Tandon 工程学院<br>核心价值问题：SFT→DPO→RLVR 的标准后训练流水线一边降低无害拒答、一边也可能侵蚀对有害请求的拒绝——拒绝能力是在哪一步丢的？激活空间里的“拒绝方向”能解释这个下滑吗？<br>方法：追踪 Tülu 3 8B 走过三阶段，在三个有害提示基准上测拒绝率，并提取 SFT 阶段的拒绝方向、跟踪各阶段激活沿该方向的移动；再试两种恢复手段：沿该方向加一个固定向量、以及在 10 个拒答样本上轻量微调。<br>为什么值得看：数字很直接：拒绝率从 SFT 后的 91.5% 降到 DPO 后 74.7%、RLVR 后 68.1%，有害回答从 5.0% 升到 15.6%；加一个固定向量能恢复 91.6% 丢失的拒绝，但无害过拒也升 11.8 个百分点；10 个样本微调恢复 38.4%、过拒只升 0.9 个百分点。但作者也坦承：无论是逆转测得的偏移还是替换 DPO 的 top 偏好对，都恢复不了拒绝——下滑的真正原因仍是开放问题。对做后训练安全的人，这篇既是警示也是诊断工具。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00274">Tracing the Decline in Harmful-Prompt Refusal During Post-Training</a>
+            <p class="keywords">关键词：安全对齐（safety alignment）、拒绝率（refusal rates）、后训练（post-training）、有害提示（harmful prompts）</p>
+          </li>
+          <li class="item">
+            <p>机构：德雷塞尔大学、密歇根大学<br>核心价值问题：奖励模型的公平性审计一般只比分数高低或固定改写偏好对上的准确率，却不检验群体差异是否真的改变了用户收到的答案——分数上“公平”的奖励模型，会不会照样让某些群体拿到更差的回答？<br>方法：提出 PickGap 审计协议：从奖励分数转向它为每个群体实际挑出的答案，比较策略模型对各群体版本问题的 best-of-N 准确率，只交换奖励模型读到的版本来归因差距；再提出 SameSay：用几百对样本做无标签排序蒸馏，让奖励模型对某一群体版本问题的排序与另一群体一致。<br>为什么值得看：以非裔美国人白话英语（AAVE）为案例，在 3 个任务、5 个奖励模型、15 个设置里，AAVE 使用者收到的答案全部更差——其中 12 个设置里分数审计反而判定奖励模型对 AAVE 更友好；已发表的方言审计与这种实际伤害不相关；SameSay 在 13/15 个设置里改善了答案，而反事实数据增强只抬高审计指标、不改善答案。奖励模型公平性得按“用户实际拿到什么”来审，这篇给了现成的方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02240">The Harm Audits Can't See: How Reward-Model Bias Reaches Users</a>
+            <p class="keywords">关键词：奖励模型（reward models）、公平性审计（fairness auditing）、方言偏见（dialect bias）、best-of-N</p>
+          </li>
+          <li class="item">
+            <p>机构：香港城市大学、深圳环路区域研究院、蚂蚁集团、清华大学<br>核心价值问题：学出来的过程奖励模型（PRM）给每步反馈，但它的估计有偏；预算有限时，用有偏的过程反馈学策略，和用无偏的结果反馈学，哪个更划算？分界线在哪？<br>方法：在相同下游 rollout 预算下比较固定 PRM 学习与无偏结果反馈学习，给出匹配的上下界：过程反馈在小预算下 minimax 遗憾更低、结果反馈在大预算下更低；未知转移模型时过程学习者的遗憾收敛到一个精确的偏差下限；已知转移时交叉预算按 Θ(H²/b²) 缩放（H 为轨迹长度、b 为最大过程遗憾）。<br>为什么值得看：PRM 到底值不值、预算该怎么分，这篇给出了定量的回答而不是经验法则；还证明了加权组合过程与结果奖励时，遗憾界里的偏差项正比于 PRM 权重。做过程奖励与 RL 训练预算分配的人可以直接用这些界来决策。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01277">The Price of Imperfect Process Rewards: Bias Floors and Finite-Budget Reversals</a>
+            <p class="keywords">关键词：过程奖励模型（process reward models）、偏差（bias）、预算分配（budget allocation）、RL 训练（RL training）</p>
+          </li>
+          <li class="item">
+            <p>机构：苏州大学、华为 2012 实验室、哈尔滨工业大学（深圳）<br>核心价值问题：现有 PRM 把推理失败的不同来源压成一个步级奖励——一条错误轨迹，到底是计划本身不可靠，还是执行好计划时走错了步？两种失败混在一起，奖励信号就没法对症下药。<br>方法：提出 Duet-PRM：一个生成式 PRM，分别预测计划级可靠性与步骤级正确性；所需的因子化监督通过多轮独立执行全自动构建，不用人标、不借助外部 LLM；两个分数既可联合用于链筛选与 Best-of-N，也能在生成中指导重规划与局部步骤修复。<br>为什么值得看：四个数学推理基准上，双信号组合持续优于任一单信号；平均 Best-of-8 准确率 63.4%，在被评 PRM 里最高，弥合了多数投票与 oracle 之间 14.0% 的差距，接近最强竞品 7.4% 的两倍。PRM 设计上“计划与执行分开打分”是个值得跟进的方向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02167">Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models</a>
+            <p class="keywords">关键词：过程奖励模型（process reward models）、计划可靠性（plan reliability）、数学推理（math reasoning）、Best-of-N</p>
+          </li>
+          <li class="item">
+            <p>机构：认知 AI 系统实验室、MIRAI、俄罗斯国家研究型技术大学、FusionBrain Lab、莫斯科大学<br>核心价值问题：长程机器人操作需要反复调试、针对性适配和复用已有能力，人工写控制器成本高；能不能让系统自动从失败的 rollout 里进化出控制器，并把经验沉淀成可复用的技能？<br>方法：提出 GigaEvo-Robotics：编码 agent + rollout 驱动的程序精修 + 质量-多样性搜索，演化出基于 RGB/RGB-D 与本体感知运行的闭环控制器；子代与父代在同一任务配置上成对比较，揭示改进与退化、指导进化选择；搜索中积累的经验蒸馏进一个持久库（可执行技能、文字洞见、完整规划器），供后续搜索复用。<br>为什么值得看：14 个 BEHAVIOR-1K 长程移动操作任务上平均 Q-score 0.689，未经适配就在新的 RoboCasa365 厨房里做操作；90 个 MIKASA-Robo-VLA 任务成功率 98.36%、RoboMME 99.63%，并在真机上验证了 sim-to-real 迁移。机器人控制器“自动进化+技能复用”的一条完整路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02290">GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</a>
+            <p class="keywords">关键词：机器人控制（robot control）、控制器进化（controller evolution）、sim-to-real、长程任务（long-horizon tasks）</p>
+          </li>
+          <li class="item">
+            <p>机构：新加坡国立大学（MARMot）、General Robotics<br>核心价值问题：足式机器人感知该告诉策略什么？现有方法只给几何观测，让策略自己去发现哪些落脚点踩得住；能不能在训练策略之前，就先用仿真算出每个位置的落脚点可靠度？<br>方法：提出 SOLE：先在仿真里把机器人的脚和脚踝往各种地形上“丢”，在随机负载与推力下估计每个位置的落脚点支撑概率（落脚点可供性）；用这些标签监督一个小型循环编码器，让它只从机载 LiDAR 与深度图预测可供性与地形高度；下游 RL 再用同一批标签把运动引向高可供性落脚点。<br>为什么值得看：策略学得比只用高度图快一倍；34 种地形上 Unitree G1 成功率 95%，高于高度图基线（89%）与当前最优基线（84%）；在踏石、横梁、托盘间隙等最难地形上 75%，而基线只有 47% 与 51%，甚至超过了用真实地形做特权输入的教师模型；且零样本直接上真机、只用机载感知就走上了运行中的扶梯。感知与 RL 结合的一个干净思路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01397">SOLE Searching: Simulated Foot Drops for Perceptive Humanoid Locomotion</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、足式运动（legged locomotion）、感知（perception）、sim-to-real</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学<br>核心价值问题：人形机器人走路与全身控制进步很快，但把“走到位”与“精确用工具”结合起来的任务仍是短板——打台球就是典型：一击的方向差一点点目标球就进不了袋，击球前还得先走到不碰球台、不碰他球的站位。<br>方法：提出 PoolBot：执行感知的击球规划器（决定母球出杆方向、速度与站位，只保留通过运动学可行性检查的击球、再按大于策略误差的蒙特卡洛仿真排序）+ 两条 RL 策略：目标条件行走策略走到规划站位，击球策略以脚本动作为底、用 RL 学残差来执行出杆，球杆装在右前臂上。<br>为什么值得看：仿真 Unitree G1 上，击球策略方向中位误差 0.10°、速度中位误差 5 mm/s；512 个留出随机布局里 79.1% 能一杆清台（清掉全部 8 颗目标球）；据作者称是首个让人形机器人打完整局台球、且每杆之间自己走位的系统。严肃技术与趣味演示兼备。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01696">PoolBot: A Humanoid Robot for Playing Complete Racks of Pool</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、全身控制（whole-body control）、RL 策略（RL policies）、台球（pool）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST、RLWRLD<br>核心价值问题：RL 能把预训练的视觉-语言-动作（VLA）策略推过行为克隆的水平，但高维动作块空间覆盖稀疏，策略优化容易利用被高估的 Q 值；VLA 本身算力贵、采数也贵，墙钟预算内能提升多少是个现实约束。<br>方法：提出 RRL-AC：正则化残差学习 + 异步 infra——样本内自举与保守 critic 正则化抑制不可靠的价值传播与高估，先验支撑的集成悲观与自适应锚定约束策略更新；异步执行让经验吞吐提升 3.1 倍，卸载 VLA 计算、缓存紧凑输出让更新吞吐提升 87 倍。<br>为什么值得看：三小时等预算下，在 6 个 DexJoCo 任务（264 与 528 维动作块）上全面超过基座策略，而基线提升有限或明显退化；真机验证里 580 维动作块的双臂水壶组装成功率从 33.3% 升到 80.0%。VLA 后训练做 RL 的工程配方很完整。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01035">Regularized Online Residual RL for High-Dimensional Action Chunks</a>
+            <p class="keywords">关键词：VLA、残差 RL（residual RL）、高维动作（high-dimensional actions）、机器人操作（robot manipulation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1201-morning-academic">
         <header class="round-header">
           <h2 id="round-1201-morning-academic">12 月 1 日早报</h2>
@@ -3002,7 +3108,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 1 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 2 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

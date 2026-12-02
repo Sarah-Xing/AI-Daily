@@ -383,6 +383,37 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1202-0830">
+        <header class="round-header">
+          <h2 id="round-1202-0830">12 月 2 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Databricks 上线了 Z.ai 的 GLM-5.4，面向编程与 AI 代理工作负载，可通过 Unity Gateway 调用。关心开源大模型部署渠道的人可以看看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7533929407841779715/">Z.ai GLM-5.4 现已在 Databricks 上线</a>
+            <p class="keywords">关键词：GLM-5.4、开源大模型（open-source models）、Databricks、AI 编程（AI coding）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1202-morning">
+        <header class="round-header">
+          <h2 id="round-1202-morning">12 月 2 日早报</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>百度 ERNIE 多模态团队开源 Unlimited SVG：基于 DeepSeek-OCR，DeepEncoder 把 2048×2048 图片压成 1024 个视觉 token，MoE 解码器逐 token 只激活约 0.5B 参数，输出分层、可编辑的 SVG 代码，MIT 协议，权重与推理代码在 Hugging Face 与 GitHub 上线。它不像传统描摹工具那样描像素边，而是认出内容再重画，对 logo、图标、CAD 图与图表很实用；但官方未公布任何基准分数、技术报告称即将发布，本地运行需 NVIDIA GPU 与 trust_remote_code。</p>
+            <a class="source-link" href="https://huggingface.co/baidu/Unlimited-SVG">百度开源 Unlimited SVG：把图片重绘成可编辑的矢量图（Hugging Face 模型页，一手）</a>
+            <p class="keywords">关键词：SVG 生成（SVG generation）、图像矢量化（image vectorization）、开源模型（open-source models）、百度（Baidu）</p>
+          </li>
+          <li class="item">
+            <p>12 月 1 日三款开源/开放创作工具同日亮相：ComfyReel 把剧本、镜头生成（MiniMax H3）、音乐与多轨剪辑做进 ComfyUI 的一体式 AI 电影工作室（MIT 协议）；Ticktoon 是面向编程 agent 的程序化视频引擎，用 WebCodecs 同步渲染、附 9 个 agent skill 配方；Meshy 开放 Mac 桌面版 beta，文字/参考图转可 3D 打印的关节模型。创作工具正在变成 agent 可调用的渲染后端；但三者均为社区/初创发布，成熟度未经独立验证。</p>
+            <a class="source-link" href="https://betabriefing.ai/channels/the-builders-canvas/briefings/2026-12-01/">12 月 1 日开源创作工具：ComfyReel、Ticktoon 与 Meshy Mac 桌面版（媒体综述）</a>
+            <p class="keywords">关键词：AI 电影工作室（AI film studios）、程序化视频（programmatic video）、3D 建模（3D modeling）、开源工具（open-source tools）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1201-2030">
         <header class="round-header">
           <h2 id="round-1201-2030">12 月 1 日 20:30 轮</h2>
@@ -542,7 +573,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-1230">
+                                                                  <details class="archive">
+        <summary>历史归档（11 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1129-1230">
         <header class="round-header">
           <h2 id="round-1129-1230">11 月 29 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -555,8 +588,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（11 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1128-1630">
         <header class="round-header">
           <h2 id="round-1128-1630">11 月 28 日 16:30 轮</h2>
@@ -4262,6 +4293,89 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1202-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1202-morning-academic">12 月 2 日早报</h2>
+          <span class="count">15 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：英伟达、多伦多大学<br>核心价值问题：稀疏 MoE 架构让语言模型以 3–10% 的激活量扩到万亿参数，但视觉生成器一直没跟上：专家数增加、每 token 激活数不变时，收益很快见顶——这个“稀疏上限”到底从哪来？<br>方法：提出 Repr-MoE：用预训练视觉知识为生成器打底（对齐去噪器中间特征与冻结视觉编码器，或在语义隐空间中生成），同时保留标准 top-K 路由；并配多头隐专家与 MuonH 优化器。<br>为什么值得看：ImageNet 256×256 上专家数从 256 增至 1024 时无引导 FID 最多降 23%；SOTA FID 无引导 1.32、有引导 0.98（80 epoch）；约一半单图 FLOPs 达到稠密模型的有引导 FID；文生图 11.2B 模型仅激活 10% 参数就在 GenEval 等基准上超过强像素空间基线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41781">Scaling Mixture-of-Experts Image Generators with Better Representations</a>
+            <p class="keywords">关键词：MoE 图像生成（MoE image generation）、稀疏架构（sparse architectures）、表示对齐（representation alignment）、FID</p>
+          </li>
+          <li class="item">
+            <p>机构：INSAIT（索非亚大学）、vivo<br>核心价值问题：结构化隐扩散已能生成高质量的单个 3D 物体高斯表示，但场景级的生成仍受限于范围与保真度——能不能直接快速生成整个室内 3D Gaussian 场景？<br>方法：提出 GaussianDiT：用预训练 3DGS 基础模型学紧凑结构化的全场景高斯编码器（GaussianVAE，带分层自适应解码器、可变数量高斯基元），再用单个流 Transformer 做空间隐扩散生成。<br>为什么值得看：在 7,000+ 室内场景语料上，几何覆盖率从 40.6% 升至 64.1%（对自回归基线）；采样一个场景约 2 秒，比 GaussianGPT 快 458 倍——场景级 3D 生成的速度与质量双突破。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02454">GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion</a>
+            <p class="keywords">关键词：3D 场景生成（3D scene generation）、3D 高斯（3D Gaussian）、扩散模型（diffusion models）、室内场景（indoor scenes）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学、阿里巴巴、上海交通大学、浙江大学<br>核心价值问题：交互式视频世界模型需要高保真、时序连贯的视觉反馈，但低分辨率隐变量与加速采样会拖垮画质；标准后端先用原生 VAE 解码、再单独做视频精修，串行开销大。<br>方法：提出 Video-PiD：流式像素空间扩散渲染器，每 chunk 一次前向就把生成隐变量直接渲染为高分辨率、时序连贯的视频，统一解码、上采样与细节合成；视觉 Transformer 组织时空上下文、并行因果像素分支合成细节，配扰动条件渐进课程与时空对抗后训练实现一步渲染。<br>为什么值得看：在 2560×1440、GenRender-300 上，5 个视频生成器的四项感知指标全部提升，同时提速 2.06–2.09 倍、峰值显存降 8.1–11.2%——视频世界模型落地的关键渲染后端。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01206">Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、流式渲染（streaming rendering）、扩散模型（diffusion models）、高分辨率视频（high-resolution video）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学<br>核心价值问题：扩散 Transformer 超出训练分辨率采样会丢全局结构、产出伪影，且注意力成本随 token 数平方增长——两个问题其实同源：注意力对同一图像区域重复计数，提示词的注意力被稀释。<br>方法：提出 Native View Attention（NVA）：训练免的注意力算子，按区域只计一次（不需要细节处把区域 token 池化为一个，关键处保留并共享该区域的计数），从而把每个 token 的注意力对象数固定下来、成本变为线性。<br>为什么值得看：在 FLUX.1-dev 与 Qwen-Image 上超越既往训练免方法（全局保真度、提示词对齐与人类偏好），且最快——8192² 时比稠密注意力快 8.4 倍。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41443">Native View Attention: Training-Free Ultra-High-Resolution Image Generation in Linear Time</a>
+            <p class="keywords">关键词：超高分辨率生成（ultra-high-resolution generation）、注意力机制（attention mechanisms）、训练无关（training-free）、FLUX</p>
+          </li>
+          <li class="item">
+            <p>机构：澳大利亚国立大学<br>核心价值问题：语言模型写代码、渲染器成图的“代码生成图像”已成新范式，但一直缺系统评测：开源模型能不能从强模型那学来这个能力？有程序在手，能不能做出更好的训练奖励？<br>方法：系统评测前沿与开源 LLM 的代码图像生成；两阶段后训练（蒸馏+SFT，再 GRPO）训出 Pictor-27B；并对照“只看图、只看程序、图+程序都看”三种奖励。<br>为什么值得看：图+程序双视角奖励比基座提升 18.0 个 GenEval2 GM 分（仅程序 15.5、仅图 14.3）；后训后 Pictor-27B 在 GenEval2 与 PRISM-Bench 上达到或超过教师混合模型——代码生成图像这一新范式的标杆性评测。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02434">Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards</a>
+            <p class="keywords">关键词：代码生成图像（code-based image generation）、评测基准（evaluation benchmark）、后训练（post-training）、奖励设计（reward design）</p>
+          </li>
+          <li class="item">
+            <p>机构：蚂蚁集团<br>核心价值问题：自回归流式视频生成能低延迟、长程合成，但把在线策略训练扩到基础模型时，传统多 chunk 反传要为每个监督 chunk 各留一张计算图，峰值显存随 rollout 长度增长——14B 视频模型根本训不动。<br>方法：提出 GOCS：把全窗口轨迹构建与梯度计算分离——先无梯度 rollout、构造单个全窗口分布匹配目标，再按时间顺序逐 chunk 回放并立即反传；在停止梯度跨 chunk 转移、精确缓存回放等条件下，证明逐 chunk 反传与全窗口同时反传梯度等价。<br>为什么值得看：峰值生成器显存从 O(|G|M+C) 降至 O(M+C)；Wan2.1-T2V-14B 的 480p 在线策略训练单卡不到 60GB；1.3B 与 14B 尺度、四步多分辨率下均达 SOTA 流式性能。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01998">GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation</a>
+            <p class="keywords">关键词：流式视频生成（streaming video generation）、在线策略训练（online policy training）、显存优化（memory optimization）、Wan</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、快手 KlingAI、南京大学、香港中文大学<br>核心价值问题：流式交互视频生成里，用户用连续文本指令引导演变的视频叙事，但现有因果视频扩散模型常出现跨事件不合理转场与事件内重复行为——缺显式的语义推理与长程规划。<br>方法：提出 Semantic Forcing：自回归语言模型规划器持续预测时空对齐的视觉语义 token（带上下文感知的思维链），驱动因果扩散渲染器做流式合成，并用语义引导的记忆检索保持长程一致；自建 EventVid 数据集（250 万单事件 + 24.5 万多事件视频）。<br>为什么值得看：把“语义演进”显式建模进流式交互视频生成，在语义连贯性、指令跟随与视觉质量上优于现有流式方法，是交互式视频生成的语义规划路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41909">Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation</a>
+            <p class="keywords">关键词：交互视频生成（interactive video generation）、语义规划（semantic planning）、流式生成（streaming generation）、视频叙事（video narrative）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院大学、西湖大学<br>核心价值问题：空间世界建模要跨视角收集证据、并维持在持久状态里以预测未观测视角，但如何组织与访问这些随时间累积的信息，一直是核心难题。<br>方法：提出世界图灵机（WTM）：给 3D 世界建模配一个可学习读写的 Address-Content 记忆——读前先预测、写时用残差纠正内容并用观测的几何证据更新地址；局部与全局预测目标训练跨视角的获取、保持与推理。<br>为什么值得看：在 ScanNet 上超越新视角合成与前馈 3D 重建基线；ViewSuite 任务成功率 68.5%，比 ViewAgent 高 15.9 个百分点，且计算与延迟更低——世界模型“记忆”机制的新架构。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00140">World Turing Machine: Learning Read-Write Memory for 3D Worlds</a>
+            <p class="keywords">关键词：世界模型（world models）、3D 建模（3D modeling）、读写记忆（read-write memory）、新视角合成（novel view synthesis）</p>
+          </li>
+          <li class="item">
+            <p>机构：杜伦大学、Hello TransTech、英伟达、纽卡斯尔大学<br>核心价值问题：语言模型靠“多花推理算力检查修改答案”能稳定变好，但这套测试时 scaling 在生成式 3D 重建里从未被系统研究过——重采样挑一挑就行，还是该把算力花在别处？<br>方法：系统比较重采样+挑选、噪声搜索、测试时对齐与 VLM 评判等用法；提出 Redraft：让 VLM 直接编辑生成器的稀疏结构，冻结的第二阶段解码每次编辑，VLM 再对照图像审核、保留或回滚。<br>为什么值得看：100 个 SAGE 物体、16 次生成调用下，5cm 全表面 F-score 从 60.8 升至 73.0，比最强无 VLM 方法高 5.6 分；30 个测试房间（含 6 个真实扫描）中唯一显著优于房间生成器的方法——生成式 3D 重建测试时 scaling 的系统性结论。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01457">Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction</a>
+            <p class="keywords">关键词：生成式 3D 重建（generative 3D reconstruction）、测试时计算（test-time compute）、VLM、3D 生成（3D generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：釜山国立大学<br>核心价值问题：现有 Mamba 扩散骨干主要靠序列传播，缺乏显式建模空间与多尺度表征的机制；而且去噪不同时刻需要的表征与计算差别很大，固定层级并不最优。<br>方法：提出 Mixture-of-Hierarchical Experts（MoH）：分层 Mamba 扫描跨多个空间分辨率，并把表征尺度、特征变换与 Mamba 传播深度组织成结构化专家空间，按去噪状态动态协调。<br>为什么值得看：同等规模下 CelebA-HQ 256×256 FID 从 14.27 降至 7.99，MS-COCO 从 41.80 降至 20.00，同时降低 GFLOPs 与推理延迟——Mamba 扩散骨干的大幅质量提升。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01271">Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion</a>
+            <p class="keywords">关键词：Mamba、扩散模型（diffusion models）、分层专家（hierarchical experts）、图像生成（image generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Meta Superintelligence Labs、罗彻斯特大学、南加州大学、马里兰大学、中佛罗里达大学、Meta<br>核心价值问题：物理 grounded 的视频生成能控外观与粗运动，却难以建模复杂物理交互及其因果依赖——隐式像素预测学不会多事件因果链。<br>方法：提出 DominoPlanner：把物理推理变成“可执行计划”——学习组合代码工具算出多事件因果链并用 PhyHarness 执行验证，再把数值/结构/外观控制路由进冻结视频生成器；自建 DominoPlanner-100K 验证代码工具轨迹数据集与 DominoChainBench 多阶段事件链基准。<br>为什么值得看：在 PhyGenBench、VideoPhy-2、VBench-2.0 物理套件上一致提升，DominoChainBench 上因果一致性大幅改善——物理视频生成从隐式像素预测转向可验证的代码执行。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02403">DominoPlanner: Making Physical Dynamics Programmable in Video Generation</a>
+            <p class="keywords">关键词：物理视频生成（physical video generation）、因果推理（causal reasoning）、世界模型（world models）、代码执行（code execution）</p>
+          </li>
+          <li class="item">
+            <p>机构：中东技术大学、比尔肯特大学、得州农工大学、麻省理工学院、哈佛大学、剑桥大学<br>核心价值问题：世界模型评测几乎只看“好不好看”（感知或一致性分数），但部署到手术、驾驶、机器人等高风险场景时，可信度（幻觉、误差传播、因果一致、公平性、隐私）才是关键——现有评测框架没有覆盖。<br>方法：提出 WM-TRUST 审计框架，覆盖外观保真、运动保真、鲁棒性、隐私、幻觉、误差传播、公平性、因果性 8 个维度，并给出两种改进策略（输入去噪、激活引导）。<br>为什么值得看：GridWorld 两步预测准确率 93%（干净与对抗输入下），非因果基线干净输入不到 30%、受攻击时低至 3.7%；输入去噪挽回编码器攻击去掉的 8.9 个物体召回点中的 5.8 个；激活引导使低运动视频占比由 14.7% 降至 0.7%——世界模型评测从“好看”转向“可信/因果一致”。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00270">WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency</a>
+            <p class="keywords">关键词：世界模型（world models）、可信度审计（trustworthiness auditing）、因果一致性（causal consistency）、评测框架（evaluation frameworks）</p>
+          </li>
+          <li class="item">
+            <p>机构：斯坦福大学<br>核心价值问题：LLM 预训练数据清洗一直靠廉价手段（启发式规则+分类器），但如果直接用 LLM 按自然语言规范做清洗与转换，数据量与质量能好多少？代价又如何控制到能上网规模？<br>方法：提出 GC-LLM：用 LLM 按规范把原始 HTML 转成训练文本或丢弃；再蒸馏成 FastText + 26M Transformer + 68M BERT 的快速级联（GC-Cascade），建成 17.1T token 的 Atlantic-CC 数据集。<br>为什么值得看：固定 Common Crawl 池上产出 token 数为 DCLM 的 13.5 倍、Nemotron-CC 的 1.3 倍；157M/1B/2.9B 模型 bpb 最多低 12.9%；级联与 LLM 策展人过滤决策一致率 94.6%——生成式方法改造 LLM 预训练数据管线，规模与收益数字都很硬。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02061">Generative Curation Yields Bigger and Better Data for Pretraining LLMs</a>
+            <p class="keywords">关键词：预训练数据（pretraining data）、数据清洗（data curation）、Common Crawl、LLM 训练（LLM training）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学、斯坦福大学<br>核心价值问题：“文本→黏土 3D 布局→视频渲染”的两阶段管线能缓解视频生成的 4D 几何偏差，但它失败时，现有基准无法追溯错误出在编码端（Text-to-Clay）还是渲染端（Clay-to-Video）。<br>方法：提出 ClayBench：用统一的三级检查清单分别给黏土视频与最终视频打分，把两阶段误差分开归因；覆盖四类真实镜头、三种黏土表示，评测 3 个编码 agent 与 3 个视频生成模型。<br>为什么值得看：视频生成模型在渲染阶段丢失黏土已满足检查项的 29–45%，黏土条件在各难度下均优于图生视频——定量诊断出“生成式渲染是当前瓶颈”，对视频生成路线有直接指导价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.40848">ClayBench: Evaluating Text-to-Clay-to-Video Generation</a>
+            <p class="keywords">关键词：视频生成（video generation）、4D 几何（4D geometry）、评测基准（evaluation benchmark）、黏土渲染（clay rendering）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学、腾讯<br>核心价值问题：代码世界模型沿相机路径探索场景时，几何代理（深度图、3D 框、粗网格）能管布局与相机运动，却定不了每个实例“长什么样”——探索到初始帧外的区域时，新物体的外观无从指定。<br>方法：提出 Ref-Renderer：把时变几何代理统一成几何流，配独立缓存的外观资产库；每个资产用单帧锚点认领其代理，在骨干原生 3D RoPE 空间中映射连续坐标，实现外观 token 与片段长度解耦。<br>为什么值得看：在 266 个真实片段上，以少 38 倍的外观 token 达到与逐帧稠密画布相当的参考保真度，且仅用粗几何即可实现准确相机控制——视频世界渲染中“外观与几何解耦”的关键效率突破。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41277">Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、外观建模（appearance modeling）、相机控制（camera control）、3D RoPE</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1201-2030-academic">
         <header class="round-header">
           <h2 id="round-1201-2030-academic">12 月 1 日 20:30 轮</h2>
@@ -4479,7 +4593,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-morning-academic">
+                        <details class="archive">
+        <summary>历史归档（11 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1129-morning-academic">
         <header class="round-header">
           <h2 id="round-1129-morning-academic">11 月 29 日早报</h2>
           <span class="count">1 条</span>
@@ -4492,8 +4608,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（11 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1128-2030-academic">
         <header class="round-header">
           <h2 id="round-1128-2030-academic">11 月 28 日 20:30 轮</h2>
@@ -7065,7 +7179,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 1 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 2 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
