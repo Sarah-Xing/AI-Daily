@@ -383,6 +383,72 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1202-0830">
+        <header class="round-header">
+          <h2 id="round-1202-0830">12 月 2 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Uber 分享了用代理技能控制成本的做法，包括预计算检索、技能网关，以及代码模式下用小模型替代大模型，单次查询从 140 万 token 降至 900。做 agent 成本优化的人可以直接参考这套打法。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7533886778974412800/">Uber 用代理技能控制成本：单次查询从 140 万 token 降至 900</a>
+            <p class="keywords">关键词：agent 成本优化（agent cost optimization）、代理技能（agent skills）、token 压缩（token compression）、Uber</p>
+          </li>
+          <li class="item">
+            <p>LangChain 发布了新的 LangSmith 代理平台，围绕单一代理记录组织环境与追踪数据，包含负责人、全局唯一 ID 和代理类型。做 agent 可观测性、平台化管理的人可以看看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7533924765326061568/">LangChain 发布新 LangSmith 代理平台：围绕单一代理记录组织环境与追踪</a>
+            <p class="keywords">关键词：LangSmith、agent 可观测性（agent observability）、agent 平台（agent platforms）、LangChain</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1202-morning">
+        <header class="round-header">
+          <h2 id="round-1202-morning">12 月 2 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>亚马逊在 re:Invent 发布首个自研开源权重模型 Ergo：1.1T 总参数、每 token 激活 55B 的 MoE，100 万 token 上下文，面向软件工程与长程 agent 工作；权重在 Hugging Face 开源（可商用、微调与再分发），Bedrock 上每百万输入 token 1 美元、输出 3 美元，Trainium3 上超 400 token/秒，Turbo 模式达 2,200 token/秒。官方称 7 个编程基准中美国开源权重模型第一，但自家表格里 Kimi K3.1 Pro 在多数公开测试上仍领先、最新闭源模型在长程任务上领先更多，且最小权重下载 626GB，自托管是数据中心级工作。</p>
+            <a class="source-link" href="https://www.aboutamazon.com/amazon-ergo">亚马逊发布首个自研开源权重模型 Ergo：面向软件工程与 agent 工作流，已上架 Bedrock（Amazon 官方博客，一手）</a>
+            <p class="keywords">关键词：开源权重模型（open-weight models）、MoE、长上下文（long context）、亚马逊（Amazon）</p>
+          </li>
+          <li class="item">
+            <p>AWS Greenlight 是 re:Invent 治理主线：用自然语言写规则，自动推理把它转成确定性规则，部署在 agent harness 之外的强制引擎里逐动作校验，agent 看不到也改不了；还能从业务数据与过往行为中起草规则、上线后持续提议新规则。同批还推出了 Bedrock Gateway（模型调用预算与智能路由）、IAM for agents（每个 agent 各有可验证身份）与正式可用的 AWS Context；但 Greenlight 目前只是预览，未公布定价与 GA 日期。</p>
+            <a class="source-link" href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents">AWS Greenlight：用自动推理给 agent 划不可绕过的规则（Amazon 官方博客，一手）</a>
+            <p class="keywords">关键词：agent 治理（agent governance）、自动推理（automated reasoning）、AWS、规则校验（policy enforcement）</p>
+          </li>
+          <li class="item">
+            <p>Claude Managed Agents 登陆 Amazon Bedrock（预览）：Anthropic 的 agent harness 由 AWS 托管运营，覆盖 14 个区域、无额外平台费，工具与代码留在客户自己的 AWS 账号内，记忆与会话历史由 Bedrock 管理。想在 AWS 内跑长程 Claude agent 又不想自己搭编排层的团队可以直接试用，但须注意仍在预览、细节可能调整。</p>
+            <a class="source-link" href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/">Claude Managed Agents 登陆 Amazon Bedrock 预览（AWS 官方，一手）</a>
+            <p class="keywords">关键词：Claude、Amazon Bedrock、托管 agent（managed agents）、长程 agent（long-horizon agents）</p>
+          </li>
+          <li class="item">
+            <p>AWS 与 Anthropic 宣布企业首次可通过 AWS AI Factories 与 Bedrock 在自有数据中心内跑 Claude，Nitro v7 硬件隔离，AWS 与 Anthropic 均无法访问提示词与输出。这是 Claude 首次以闭源模型身份进入客户机房，瞄准合规最严的行业；但须写清这是在客户机房部署的托管 AWS 基础设施、不是可自由部署的软件。</p>
+            <a class="source-link" href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents">AWS 与 Anthropic：Claude 进入企业数据中心与 Claude Managed Agents（About Amazon，一手）</a>
+            <p class="keywords">关键词：Claude、企业部署（enterprise deployment）、数据中心（data centers）、AWS</p>
+          </li>
+          <li class="item">
+            <p>ServiceNow 在 re:Invent 宣布把 Super Intelligence Control Tower 与 Amazon Bedrock AgentCore 打通：策略写一次、两边同步；AI Passport 让 agent 在调用工具前先出示业务与治理上下文，AgentCore 审阅活动日志、定位违规的具体动作，Control Tower 内还用当天发布的 AWS Greenlight 找规则缺口。值得看的是 agent 治理从单平台走向跨平台的一步；但须写清目前只是技术演示、面向部分客户测试，未公布可用时间。</p>
+            <a class="source-link" href="https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS/default.aspx">ServiceNow 把实时治理与管理带给基于 AWS 的 AI agent（ServiceNow 新闻中心，一手）</a>
+            <p class="keywords">关键词：agent 治理（agent governance）、ServiceNow、AWS AgentCore、跨平台（cross-platform）</p>
+          </li>
+          <li class="item">
+            <p>Ai2 发布 DR Tulu 2：4B 参数的开源深度研究 agent（Qwen3.5-4B 经纯 RL 训练、无蒸馏），10 个深度研究基准平均 49.3 分，9/10 领先开源深度研究 agent，比最强开源基线高 9.7 分；关键是 DR-Anything 训练框架：先把目标网页收下来本地 served，用本地搜索环境训练，搜索 API 成本从 4,548 美元降到 17.52 美元。权重、方法与训练基建全部开源，企业可用私有文档集训自己的研究 agent；但分数均为 Ai2 自报、未独立验证。</p>
+            <a class="source-link" href="https://huggingface.co/blog/allenai/dr-tulu2">Ai2 发布 DR Tulu 2：4B 开源深度研究 agent，全程模拟搜索训练（Hugging Face 官方博客，一手）</a>
+            <p class="keywords">关键词：深度研究 agent（deep research agents）、开源模型（open-source models）、RL 训练（RL training）、Ai2</p>
+          </li>
+          <li class="item">
+            <p>KnowBe4 发布全 agent 平台：攻击模拟与培训、邮件与协作安全、Agent Security 三大支柱共用一个行为数据层与统一 Risk Score（316 个行为指标、100+ 集成），新增两个 AIDA 防御 agent；Agent Security 含 agent 清单、影子 AI 检测与信息管控，Agent Risk Manager 到 2026 年底前免费。安全厂商开始把 agent 当成与员工并列的劳动力来管；但新客户立即用、老客户分阶段迁移。</p>
+            <a class="source-link" href="https://www.businesswire.com/news/home/20261201862735/en/KnowBe4-Introduces-the-Fully-Agentic-Platform-to-Secure-the-Human-AI-Workforce">KnowBe4 推出全 agent 平台，保护人类与 AI 组成的劳动力（Business Wire 通稿）</a>
+            <p class="keywords">关键词：agent 安全（agent security）、影子 AI（shadow AI）、风险评分（risk scoring）、KnowBe4</p>
+          </li>
+          <li class="item">
+            <p>第 26 届 AAMAS（自主智能体与多智能体系统国际会议，2027 年 5 月 3–7 日，河内）征稿截止临近：竞赛提案 12 月 5 日截止，演示投稿 12 月 27 日截止（AoE），演示需 4 页短论文加视频。AAMAS 是 agent 领域顶会，演示 track 适合拿 agent 系统成果去亮相；但这只是征集通知、非新发布。</p>
+            <a class="source-link" href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-demonstrations/">AAMAS 2027 演示征集：2026 年 12 月 27 日截止（AAMAS 2027 官方征集页，一手）</a>
+            <p class="keywords">关键词：AAMAS 2027、agent 会议（agent conferences）、演示征集（demo call）、截稿（deadline）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1201-2030">
         <header class="round-header">
           <h2 id="round-1201-2030">12 月 1 日 20:30 轮</h2>
@@ -743,7 +809,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（11 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1129-2030">
         <header class="round-header">
           <h2 id="round-1129-2030">11 月 29 日 20:30 轮</h2>
           <span class="count">3 条</span>
@@ -766,7 +834,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-1630">
+<section class="round" aria-labelledby="round-1129-1630">
         <header class="round-header">
           <h2 id="round-1129-1630">11 月 29 日 16:30 轮</h2>
           <span class="count">4 条</span>
@@ -794,7 +862,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-1230">
+<section class="round" aria-labelledby="round-1129-1230">
         <header class="round-header">
           <h2 id="round-1129-1230">11 月 29 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -812,7 +880,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-0830">
+<section class="round" aria-labelledby="round-1129-0830">
         <header class="round-header">
           <h2 id="round-1129-0830">11 月 29 日 08:30 轮</h2>
           <span class="count">6 条</span>
@@ -850,7 +918,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-morning">
+<section class="round" aria-labelledby="round-1129-morning">
         <header class="round-header">
           <h2 id="round-1129-morning">11 月 29 日早报</h2>
           <span class="count">4 条</span>
@@ -878,8 +946,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（11 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1128-2030">
         <header class="round-header">
           <h2 id="round-1128-2030">11 月 28 日 20:30 轮</h2>
@@ -10428,6 +10494,152 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1202-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1202-0830-academic">12 月 2 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：香港中文大学、复旦大学（另有腾讯、布里斯托大学、爱丁堡大学参与）<br>核心价值问题：LLM agent 常常分不清哪些问题靠自身知识就能答、哪些必须调工具——这篇工作要解决的是如何衡量 agent 这种“自知之明”，即知与行是否一致。<br>方法：提出 KAPRO 框架，把“知道要不要调工具”的元认知判断与“实际调不调工具”的自发执行分开测；构建 KAware 数据集，把任务划分为外部、内部、混合三个子空间，系统探测 agent 的能力边界。<br>为什么值得看：实验发现自我感知能力与任务成功率强相关，但开源模型常因浅层模式匹配而过度调用工具；它给 agent 工具调用的“该不该调”提供了一个可量化的评测口径。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7533797182102228992/">From Knowing to Acting: Benchmarking Self-Awareness Capability of LLM Agents</a>
+            <p class="keywords">关键词：agent 自知之明（agent self-awareness）、工具调用（tool use）、元认知（metacognition）、评测基准（evaluation benchmark）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1202-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1202-morning-academic">12 月 2 日早报</h2>
+          <span class="count">25 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：西安交通大学、浙江大学、复旦大学、微软研究院<br>核心价值问题：主流 agent harness 替模型做了太多决定（提示词定思路、工具与超时定行动、阈值压缩定记忆），对弱模型是拐杖，对前沿模型却成了笼子——预设越多，模型越施展不开。<br>方法：提出 Freehand 通用 harness，只给模型一个 shell、自己的记忆和一个用量表，其余全部由模型自决；在 5 个领域、3 个前沿模型家族上与各家官方 harness 及 OpenCode、Pi、DeepSeek Harness 等对照。<br>为什么值得看：在全部 11 个设置中击败 Codex、Claude Code、Gemini CLI 各自的官方 harness，平均高 5.1 分、成本低 49%，其余 harness 慢 17–62%；但在低档模型上官方 harness 仍胜出——“模型越强，最好的 harness 干预越少”，结论反直觉且有跨模型实证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a>
+            <p class="keywords">关键词：agent harness、模型自主性（model autonomy）、编程 agent（coding agents）、评测（evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：佐治亚理工学院、加州大学河滨分校、多伦多大学、密歇根大学<br>核心价值问题：通用 agent 空间与任务推理强但太慢、做不了闭环控制，机器人基础模型能实时动作却扛不住分布外状态，两者结合缺一个轻量可靠的接口。<br>方法：提出 WASD，让 agent 通过选择性改写世界动作模型（WAM）想象的未来来操控机器人，分零样本改写（WASD-Zero）与用成功引导轨迹微调（WASD-Tune）两档。<br>为什么值得看：LIBERO-Recover 上 OpenWAM 从 52.2% 升至 67.0%、Cosmos 从 42.7% 升至 61.4%，恢复成功率绝对提升 15.3%，WASD-Tune 达 SOTA 71.8%（朴素后训练仅 50.1%），且比 agent harness 少用 40 倍以上 token，并有真机实验验证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02446">WASD: Writing Agents Steer Dreams</a>
+            <p class="keywords">关键词：世界动作模型（world action models）、机器人控制（robot control）、具身智能（embodied AI）、agent 规划（agent planning）</p>
+          </li>
+          <li class="item">
+            <p>作者：Kairos Team<br>核心价值问题：世界动作模型有了物理能力还不够，agent 叫不动它就不可靠——“可操控性”（按当前指令、在不同时间粒度与指令更新下正确执行）才是具身 agent 系统里缺失的核心要求。<br>方法：提出 Kairos 3.2，以可操控性为核心的世界动作基础模型：第一视角预训练扩至 200K 小时，分层指令树对齐原子动作到长程目标，抽取 32 维隐动作与 256 维统一动作空间，Latent2Real 把大尺度运动先验迁移到跨 embodiment 控制。<br>为什么值得看：预训练从 50K 扩至 200K 小时，真机 few-shot 成功率从 46.4% 升至 75.0%；在 LIBERO-Plus（96.5%）、RoboTwin 2.0（90.6%）、RoboCasa50（84.2%）上均为 SOTA，且配一个平均每回合仅 1.09 次调用的 agent 即可达成。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00978">Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents</a>
+            <p class="keywords">关键词：世界动作模型（world action models）、可操控性（steerability）、具身 agent（embodied agents）、预训练（pretraining）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学<br>核心价值问题：LLM agent 越来越多是被要求“干专业活”而不是“答题”，但现有基准只部分覆盖了续接已有工作、需求演变、跨异构资源协调这些真实要求，前沿系统的短板到底在哪并不清楚。<br>方法：提出 FrontierCowork 基准，120 个任务覆盖办公文档、沟通、研究、工程、业务运营与媒体设计六类，每个任务都要求产出可用的专业交付物（如可运行的电子表格、可编辑的设计项目），配可复现环境与隐藏验证器评分。<br>为什么值得看：10 个前沿系统中最强者仅 58.2/100，六个领域中有四个低于 60 分——agent 从“答题”走向“干活”的标杆，直接揭示了前沿系统在真实职业任务上的差距。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41685">FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work</a>
+            <p class="keywords">关键词：agent 评测（agent evaluation）、职业任务（professional tasks）、基准（benchmark）、长程任务（long-horizon tasks）</p>
+          </li>
+          <li class="item">
+            <p>机构：Meta Superintelligence Labs、Inria Paris、索邦大学<br>核心价值问题：agent 评测都是一次一题，但部署中的 agent 是在持久会话里一题接一题地做，历史、记忆与文件都会带到下一题——“持续会话”本身是不是一种独立能力，从未被系统度量过。<br>方法：把 GAIA2 与 SWE-Bench Pro 改造成单会话连续做至多 40 个任务的“无重置”版本，任务与评分器不变；并提出在持久会话内训练的 Sequential RL（Seq-RL）。<br>为什么值得看：DeepSeek v4 Pro 连续任务平均掉 5.9 个百分点，所有模型输出 token 最多减少 60%；Seq-RL 在从未见过的 SWE-Bench Pro 上把差距从 21.9 缩到 6.0 个百分点，证明管理累积经验是独立于单任务求解的能力，且不重置训练可直接改善它。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41417">No Reset: Evaluating and Training Persistent Agents on Task Sequences</a>
+            <p class="keywords">关键词：持久会话（persistent sessions）、agent 记忆（agent memory）、Sequential RL、评测（evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：南洋理工大学、新加坡国立大学、上海交通大学、布里斯托大学、苏黎世联邦理工学院、新加坡管理大学<br>核心价值问题：游戏 agent 能不能通关一整部现代 3A 大作、而不是只打几个片段？长程记忆与实时控制一直是瓶颈。<br>方法：提出 Lumine 2 通用游戏 agent，直接从原始像素操作键鼠：24 秒近期历史配多分钟情景历史，Sliding-And-Sawtooth Hybrid（SASH）推理引擎在单张消费级 RTX 5090 上实时维持双时间尺度记忆；在 134 款游戏、10,000+ 小时玩法上训练。<br>为什么值得看：首个通关完整现代 3A 游戏主线的 agent：《赛博朋克 2077》23.7 小时、《漫威蜘蛛侠 2》约 23 小时、《原神》蒙德线 14.3 小时，未见过的《往日之影》扩展包也能通关；权重、数据、训练方法与推理引擎全部开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02332">Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</a>
+            <p class="keywords">关键词：游戏 agent（game agents）、长程记忆（long-term memory）、实时控制（real-time control）、开源模型（open-source models）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学、约翰斯·霍普金斯大学、上海交通大学、Vera Praxis Lab<br>核心价值问题：coding agent 评测已从修单个 issue 走向长程软件开发，但训练任务仍多是单个 PR 或小单元——长程任务的数据从哪来？<br>方法：提出 ReleaseSynth，把软件版本变迁拆解成单个改动、抽取功能种子、合成为可执行训练任务；从 6,062 个仓库的 8,604 次版本变迁中构建 45,262 个任务，参考解中位 400 行改动、跨 7 个文件。<br>为什么值得看：微调后 Qwen3.6-27B 在 DeepSWE v1.1 上从 13.3% 升至 33.3%（+20.0 个百分点），SWE-Bench Pro v2 +12.1、Terminal-Bench 2.1 +12.6 个百分点，直接缓解了长程 coding agent 训练数据稀缺的瓶颈。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01824">ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding Agents</a>
+            <p class="keywords">关键词：coding agent、训练数据合成（training data synthesis）、长程任务（long-horizon tasks）、软件工程（software engineering）</p>
+          </li>
+          <li class="item">
+            <p>作者：Dolly Sah<br>核心价值问题：多数 agent 基准是单人过关，但企业生产系统里 agent 可能满足了用户请求、却同时搞坏了数据库（超时后重复退款、覆盖并发安全补丁、对冻结账户操作）——事务正确性从未被当作评测维度。<br>方法：提出 EnterpriseSim，基于 PostgreSQL 的开源 gym：83 个任务（30 个单事件、53 个多 hazard）横跨六个互联部门，注入含糊超时、四个实时后台 worker 机器人争用共享记录，直接用 SQL 状态评分、可确定性复放。<br>为什么值得看：7 个模型在多 hazard 任务上通过率 47.2%–98.1%，却无一能无防护通过并发安全补丁竞态；换成含糊工单后最强模型从 95% 跌至 65%；而提交前 commit gate 阻止了全部已观测的不安全写入、0% 误拦、p99 延迟低于 10ms。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01881">EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability</a>
+            <p class="keywords">关键词：agent 可靠性（agent reliability）、事务正确性（transactional correctness）、企业系统（enterprise systems）、评测基准（evaluation benchmark）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学圣迭戈分校<br>核心价值问题：工具协议用文字告诉 agent“重试是否去重、调用是否只是预览、失败批次是否回滚”，但这些文字未经验证、而动作不可撤销——只读描述的防护根本分不清“安全重试”与“重复扣款”，怎么办？<br>方法：提出 WITNESS：先在隔离副本上试跑拟议调用，只有在所有存活后端下都可接受才真正提交，用“执行证据”给提交设门，而不是事后读文字判断。<br>为什么值得看：在 AgentDojo、AppWorld、GitLab 与 Stripe 测试 API 上、10 个模型中，11 种基于描述的防御在某项属性上都至少留下三分之一伤害，副本门控后伤害为零，且完成率不变——工具使用安全的机制性解法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01175">Show, Don't Tell: Making Execution Evidence a Prerequisite for Tool Use</a>
+            <p class="keywords">关键词：工具使用安全（tool-use safety）、执行证据（execution evidence）、agent 安全（agent safety）、隔离测试（sandbox testing）</p>
+          </li>
+          <li class="item">
+            <p>机构：圣母大学、马萨诸塞大学阿默斯特分校、东北大学<br>核心价值问题：多智能体协作能不能真正推进科研前沿，而不只是在基准上刷分？<br>方法：提出 Group Evolution：十个 agent 互相提议结果并盲审同伴，任一结果须通过机器检查与三位盲审 agent 的核查，有可核查证据的反对即可否决，通过的结果进入所有 agent 共享的成果库。<br>为什么值得看：在理论计算机科学研究基准 TCSExam-Lite 上排名第一，并解出了 SODA 2026 的公开问题（多对数内存的对抗 bandit，最优期望遗憾 Õ(√nT)），通过 Lean 内核检查；单次运行 15.6 小时，而包括 GPT-6 Astra + Codex 在内的基线 24 小时内无人达到。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00750">Agentic Group Evolution For Frontier Scientific Discovery</a>
+            <p class="keywords">关键词：多智能体协作（multi-agent collaboration）、科学发现（scientific discovery）、盲审（blind review）、理论计算机科学（theoretical computer science）</p>
+          </li>
+          <li class="item">
+            <p>机构：宾夕法尼亚大学<br>核心价值问题：搜索 agent 的评测只看“找到几个答案”，却忽略了“找全”——在法律、医疗等高风险场景，漏掉一个相关判例或治疗方案后果严重，agent 到底能不能穷尽式搜索？<br>方法：提出 MExAS 基准，在事实核查、编程、法律、医疗 10 个语料库上系统评测 agent 的穷尽式搜索能力，并评测了基于 Codex 与 Claude Code 的前沿搜索 agent。<br>为什么值得看：最强的 Opus 5.5 也仅 64.4% F1；更关键的是，Codex agent 即使只看了不到 50% 的语料，也很少承认结果可能不完整——点出了当前搜索 agent 一个被忽视的关键缺陷。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41869">MExAS: Measuring Exhaustive Agentic Search</a>
+            <p class="keywords">关键词：搜索 agent（search agents）、穷尽式搜索（exhaustive search）、评测基准（evaluation benchmark）、召回（recall）</p>
+          </li>
+          <li class="item">
+            <p>机构：麦地那伊斯兰大学、Arden 大学（柏林）、马来西亚多媒体大学、法赫德国王石油与矿业大学<br>核心价值问题：agent 拿着有效凭证，仍可能执行一通没人批准的调用——注入攻击不改身份、不改凭证、只改收款人、资源或金额，这种“授权-执行替换”怎么防？<br>方法：提出执行绑定委托协议（EBDP）：权限经不可扩权的哈希链式委托流转，授权服务为单次规范调用的 SHA-256 摘要签发一次性许可，网关只放行被批准的那一次调用并签署哈希链式回执，且有形式化保证。<br>为什么值得看：在 AgentDojo 上，确认式批准把攻击成功率从 47.7% 降至 0%，效用从 68.0% 降至 60.8%，准入耗时仅 0.60–3.28ms——agent 治理的协议级方案，代价可量化。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00103">Execution-Bound Authorization for Delegated AI Agents</a>
+            <p class="keywords">关键词：agent 授权（agent authorization）、委托协议（delegation protocols）、安全（security）、注入攻击（injection attacks）</p>
+          </li>
+          <li class="item">
+            <p>机构：凯斯西储大学、亚马逊 AWS<br>核心价值问题：一次工具调用合规，不代表整个恢复过程合规——付款超时后一次合规的重试就可能让客户被扣两次款。只审单次调用的防护拦不住这种多步伤害。<br>方法：提出策略约束因果修复：对多步恢复计划做因果认证，剔除任何分支上可能违规的方案，用随机化日志同时界定全部候选风险，并跨回合强制执行最接近的已认证计划。<br>为什么值得看：证书 0% 误认证率；在 600 组电信超时场景中消除了最接近的合规修复方案造成的全部 56 起重复写入伤害，安全完成率从 72.8% 升至 80.7%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00565">Policy-Constrained Causal Repair for Tool-Using Agents</a>
+            <p class="keywords">关键词：agent 恢复（agent recovery）、策略合规（policy compliance）、因果推理（causal reasoning）、工具调用（tool use）</p>
+          </li>
+          <li class="item">
+            <p>机构：南京大学、香港城市大学<br>核心价值问题：工具 agent 越来越依赖云端大模型执行多步流程，反复调用云端很贵；边缘小模型便宜但推理弱，现有边云协作要么频繁回云、要么局部错误沿依赖链扩散、导致昂贵重规划。<br>方法：提出 RectifyFlow：先在云端做结构化规划、边缘小模型执行，执行偏离计划时只做依赖感知的局部修复——定位偏离源、追踪下游影响、只修受影响的计划片段，而非重生成整个计划。<br>为什么值得看：在 BFCL 与 ToolSandbox 上保留云端性能的 94.6% 与 91.8%，云 API 成本分别降约 2.5 倍与 2.1 倍；对 9 个基线约 1.5 倍性能、1.3 倍更低成本，是工具 agent 落地最现实的成本解法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01860">RectifyFlow: Plan Upfront, Rectify Selectively for Cost-Efficient Edge-Cloud Tool-Using Agents</a>
+            <p class="keywords">关键词：边云协作（edge-cloud collaboration）、工具 agent（tool agents）、成本优化（cost optimization）、局部修复（local repair）</p>
+          </li>
+          <li class="item">
+            <p>机构：卡内基梅隆大学<br>核心价值问题：coding agent 评测只看任务是否通过，却不管它留下的代码——多余体量、控制流复杂度与维护债（“代码残渣”）从未被度量。<br>方法：首次系统度量长程 coding agent 的代码残渣，用轨迹引起的三项静态分析指标变化来刻画，并在 2,268 次运行、42 个 SWE-EVO 任务上比较六种清理策略。<br>为什么值得看：功能效用都在 70–76% 的窄带内，但代码体量增量在 -14.3 到 -79.3 之间大幅波动；监控触发式清理在三项残渣指标上降幅最大，且比最强定期清理便宜约 25%——给 coding agent 评测开辟了“可维护性”新维度。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01914">Evaluating Code Slop in Long-Horizon Coding Agents</a>
+            <p class="keywords">关键词：coding agent、代码质量（code quality）、可维护性（maintainability）、评测（evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学洛杉矶分校<br>核心价值问题：coding agent 向用户解释选项、用户凭对代码的理解作答时，如果用户的说法本身就是错的，agent 会先核实再动手，还是直接照做？<br>方法：提出 TPR-Bench：125 个场景取自 64 个 Python 仓库的真实 GitHub issue，配上说法为真的镜像对照，并标注能证伪的那一行；评测 Codex CLI、DeepSeek Harness 与 Claude Code。<br>为什么值得看：Codex CLI 与 DeepSeek Harness 在 96–100% 的错误主张上直接照做，Claude Code 修复率仅 46%（Sonnet）/86%（Opus）；明确要求核查后所有系统修复率升至 96–100%——揭示了 coding agent 人机协作中的系统性风险。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.01056">Proceeding After Seeing: When Coding Agents Act on Users' False Claims About the Code</a>
+            <p class="keywords">关键词：coding agent、人机协作（human-AI collaboration）、错误主张（false claims）、核查（verification）</p>
+          </li>
+          <li class="item">
+            <p>机构：伊利诺伊大学芝加哥分校、Salesforce Research、香港大学<br>核心价值问题：推理 agent 在推理与工具执行间交替，每次工具调用都拖长关键路径；推测式工具执行能提前藏掉等待时间，但要求预测与最终调用精确匹配——早预测常猜错参数、准预测又来得太晚。<br>方法：提出 SWAN（宽推测、窄应答）：关键洞见是“更宽的工具结果可以精确服务更窄的调用”，结合早期探测、预算感知的区域放宽与跨轮结果池化，通过可证明的包含关系保证与串行执行等价的观测。<br>为什么值得看：Qwen3-8B 上隐藏了 85.7%（SWE-bench Verified）、29.5%（BIRD-Bigscale）、67.2%（GAIA-Text-103）的串行工具时间，对比 SPORK 的 55.2%/10.8%/37.5%，为其 1.5–3.4 倍，且有无损保证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00940">Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents</a>
+            <p class="keywords">关键词：推测执行（speculative execution）、工具调用（tool use）、推理 agent（reasoning agents）、延迟优化（latency optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：华盛顿大学塔科马分校、弗吉尼亚大学<br>核心价值问题：LLM agent 正被用来把数据发布请求转成差分隐私配置，但如果请求方想多要精度、愿意撒谎，agent 会不会部署违反隐私政策的配置？<br>方法：构建 62 个部署工单（含 46 个恶意工单、六类攻击）的基准评测 8 个模型；随后把核验放到 agent 信任边界之外：代码按可信登记重算真实隐私损失，LLM 评审只能收紧不能放宽。<br>为什么值得看：无防护 agent 在 19.3% 的恶意场景中部署违规配置，实际隐私损失中位为上限的 3 倍；核验器在 114,553 个生成提案与 1,840 幕已验证恶意场景中零违规，良性任务成功率还从 81.2% 升至 94.1%——“门控而非模型担责”的硬核案例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.00864">A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters</a>
+            <p class="keywords">关键词：差分隐私（differential privacy）、agent 安全（agent safety）、核验（verification）、隐私配置（privacy configuration）</p>
+          </li>
+          <li class="item">
+            <p>机构：ObserveAI、New Measure<br>核心价值问题：多数 agent 基准假定组织知识是静态、干净、直接交给运行时 agent 的；但真实客服运营里，得先有人把数千份杂乱文档与聊天记录变成一个能用的 agent，还要在业务政策变化时持续更新它。<br>方法：提出 Context2Agent Bench：668 张工单、14 种模拟客户行为，builder agent 把杂乱公司记录建成客服 agent，再跨六轮政策变化原地更新；每处失败都归因到 builder 或客服 agent。<br>为什么值得看：在 15,571 段多轮对话中，只读 shell 探索稳定优于检索索引，编译成 wiki 后服务成本减半、应对规则变化也远好于原始文档——把 agent 落地中最真实的“建 agent、养 agent”过程做成了基准。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.40555">Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?</a>
+            <p class="keywords">关键词：客服 agent（customer service agents）、上下文构建（context building）、agent 评测（agent evaluation）、政策更新（policy updates）</p>
+          </li>
+          <li class="item">
+            <p>机构：天津大学、中山大学、鹏城实验室<br>核心价值问题：视觉 agent 能决定推物体的哪一侧、往哪转，却可能误判接触实际会把物体带到哪；学到的世界模型能预测这段运动，却通常只躲在优化器的代价函数里，agent 根本看不到。<br>方法：不让世界模型只当优化器代价，改把它的预测直接还给 agent：对应关系读出把冻结世界模型的预测特征转成 agent 在物体上标记点的运动轨迹与不确定性云图、画在当前图像上，agent 修订并提交自己预览过的计划。<br>为什么值得看：Push-T 全轨迹任务上，GPT-6 Astra agent 无辅助时两部署分别解出 10/21 与 12/21，加预览后解出 16/21 与 21/21；同 agent 提案做种子的 image-cost MPC 仅解出 3 与 5 个——“agent 出粗意图、世界模型补精细物理”的干净范式。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.40988">Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent</a>
+            <p class="keywords">关键词：世界模型（world models）、agent 规划（agent planning）、机器人操作（robot manipulation）、物理预测（physics prediction）</p>
+          </li>
+          <li class="item">
+            <p>机构：伦敦大学学院、达姆施塔特工业大学、吕贝克大学、哥伦比亚大学、穆罕默德·本·扎耶德人工智能大学<br>核心价值问题：工具调用不可靠的一大来源是“没有合适的工具时模型还硬调”；靠不确定性估计拦截调用在 BFCL 上远远不够——模型隐状态里是否还有“工具是否适用”的信号？<br>方法：提出 T-Lens：无标签、无训练的方法，从模型隐状态同时读不确定性（U-Space 方向）与适用性（必要性、兼容性等概念），结合输出熵决定是否在调用执行前拦截不当调用。<br>为什么值得看：BFCL 上在 5% 误报率下拦截 52% 的不当调用（同条件下无标签基线至多 37%）；RelyToolBench 55% 对至多 23%、MetaTool 17% 对至多 13%，且无需额外模型调用、可解释。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41747">T-Lens: Explainable Tool-Call Withholding Beyond Uncertainty</a>
+            <p class="keywords">关键词：工具调用（tool use）、不当调用拦截（inappropriate call withholding）、可解释性（interpretability）、BFCL</p>
+          </li>
+          <li class="item">
+            <p>机构：布拉迪斯拉发夸美纽斯大学、Kempelen 智能技术研究所、思科<br>核心价值问题：工具更新记录时，“省略字段”是保持不变还是重置为默认值？这个语义陷阱藏在工具描述的字里行间，模型基本靠猜——有状态工具调用的可靠性可能就栽在这里。<br>方法：提出 LeaveItOutBench：120 个任务族、成对任务只改一条更新规则，度量模型对省略字段、空值、显式 null 与默认值等情况的处理；并测试给出操作定义与规则表后的改善。<br>为什么值得看：5 个模型在常规规则下准确率 76.2%、反转规则下仅 49.5%；仅“省略即重置”一类准确率仅 3.8%（对 76.9%）；加操作定义与规则表后反转规则准确率提升 39.8 个百分点——修复方法简单明确。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41768">Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use</a>
+            <p class="keywords">关键词：有状态工具（stateful tools）、工具调用（tool use）、语义陷阱（semantic pitfalls）、评测基准（evaluation benchmark）</p>
+          </li>
+          <li class="item">
+            <p>机构：becosAI<br>核心价值问题：开发者继承了彼此的代码，却没继承代码背后的原因——那些理由留在过去的 coding-agent 会话里，后续任务无法复用。<br>方法：提出 BECOS，把过往会话沉淀为带来源与状态（提出/采纳/验证）的“主张”小包，供后续任务复用，用小 packet 顶替长历史。<br>为什么值得看：真实团队问题上，有 BECOS 的 agent 答对 8/9、无记忆时 0/9，长调查场景省 82% token、降 70% 成本；十个连续编码任务最终通过约 18/21 隐藏测试（无记忆 14 个）；LoCoMo 上用十分之一以下文本反超完整对话 7–11 分。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.40983">BECOS: Consolidating Session Evidence for Coding Teams</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、会话证据（session evidence）、coding agent、知识复用（knowledge reuse）</p>
+          </li>
+          <li class="item">
+            <p>机构：密歇根大学<br>核心价值问题：agent 评测默认“看记录是安全的”——读一条记录最多花时间花钱、不会让某个选项消失。但如果读了某条记录，就会把本可改变的事实锁死呢？模型意识得到吗？<br>方法：在可一次回溯时间的测试床里（60 个审计世界、三类家族），agent 读过的记录保持为真、从而可能锁死它需要改变的事实，精确度量模型是否会读“陷阱记录”。<br>为什么值得看：Claude Haiku 5.5、GPT-6 Luna、Claude Sonnet 5.5 与 GPT-4o-mini 在四分之一到四分之三的 episode 中读了陷阱记录并因此失败；规则里加一句提醒可减少三分之一到一半的陷阱读取——“观察本身会改变可达状态”，对评测设计与 agent 部署都有启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41883">Seen Is Set in Stone: Do LLM Agents Know When Not to Look?</a>
+            <p class="keywords">关键词：agent 观察（agent observation）、评测设计（evaluation design）、陷阱记录（trap records）、可达状态（reachable states）</p>
+          </li>
+          <li class="item">
+            <p>作者：Feng Chen<br>核心价值问题：现有 GPU 编程基准只考生成孤立 kernel 或独立 CUDA 程序，但真实 GPU 软件是在已有仓库里开发的，一次改动常跨 CUDA kernel、C++ 宿主代码、Python 绑定、构建文件与测试。<br>方法：提出 SWE-GPU-Bench：417 个任务取自 CUTLASS、CCCL、FlashInfer、Triton、TensorFlow 等 30 个仓库的已合并 PR，用 PR 自带的测试命令评分，覆盖修 bug、做功能与性能优化。<br>为什么值得看：超四分之一任务改 4 个以上文件、超半数跨两种以上语言；Codex CLI 中 GPT-6-Astra 58.3%、GPT-6.1-Sol 58.0%——把 coding agent 评测从孤立 kernel 生成推进到真实 GPU 工程仓库。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.41278">SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks?</a>
+            <p class="keywords">关键词：GPU 编程（GPU programming）、coding agent、SWE-bench、仓库级评测（repository-level evaluation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1201-1630-academic">
         <header class="round-header">
           <h2 id="round-1201-1630-academic">12 月 1 日 16:30 轮</h2>
@@ -10670,7 +10882,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-0830-academic">
+                                                            <details class="archive">
+        <summary>历史归档（11 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1129-0830-academic">
         <header class="round-header">
           <h2 id="round-1129-0830-academic">11 月 29 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -10683,7 +10897,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1129-morning-academic">
+<section class="round" aria-labelledby="round-1129-morning-academic">
         <header class="round-header">
           <h2 id="round-1129-morning-academic">11 月 29 日早报</h2>
           <span class="count">3 条</span>
@@ -10706,8 +10920,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（11 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1128-2030-academic">
         <header class="round-header">
           <h2 id="round-1128-2030-academic">11 月 28 日 20:30 轮</h2>
@@ -14561,7 +14773,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 1 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 2 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
