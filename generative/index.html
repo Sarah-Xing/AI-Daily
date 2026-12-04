@@ -383,6 +383,39 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1203-2030">
+        <header class="round-header">
+          <h2 id="round-1203-2030">12 月 3 日 20:30 轮</h2>
+          <span class="count">5 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>亚马逊发布了 1.1 万亿参数的开源权重模型 Ergo，专为编码与 agent 任务优化，参数量约为 GPT-5 的两倍。这是一次规模很大的开源发布，关心大模型开源进展的人可以看看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7534202361578418176/">亚马逊发布 Ergo：1.1 万亿参数开源权重 LLM</a>
+            <p class="keywords">关键词：开源大模型（open-source LLMs）、编码模型（coding models）、万亿参数（trillion parameters）、亚马逊（Amazon）</p>
+          </li>
+          <li class="item">
+            <p>Qwen4 已可在 Ollama 本地运行，支持 1M 上下文、混合推理与 agent 工具调用，消费级硬件可跑 8B 模型。想在本地试 Qwen4 的人可以直接用 Ollama 拉取。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7534458980279160832/">Qwen4-30B-A3B 与 Qwen4-35B-A3B 已上 Ollama</a>
+            <p class="keywords">关键词：Qwen4、本地部署（local deployment）、Ollama、百万上下文（million-token context）</p>
+          </li>
+          <li class="item">
+            <p>vLLM 在 Qwen4 发布首日即提供支持，涵盖 MoE、混合推理、GDN、工具调用及 RL 部署场景。部署 Qwen4 推理服务的人可以直接看 vLLM 的支持情况。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7534452878002921472/">Qwen4 发布首日即获 vLLM 支持</a>
+            <p class="keywords">关键词：vLLM、推理部署（inference deployment）、Qwen4、MoE</p>
+          </li>
+          <li class="item">
+            <p>阿里巴巴 Qwen 团队正式发布 Qwen4-35B-A3B：开源权重、256K 上下文、混合推理与 agent 能力，并提供全套开源生态。这是 Qwen4 系列的官方发布，关心开源大模型的人可以看看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7534438176011198464/">Qwen 正式发布 Qwen4-35B-A3B</a>
+            <p class="keywords">关键词：Qwen4、开源权重（open weights）、混合推理（hybrid reasoning）、agent 能力（agent capabilities）</p>
+          </li>
+          <li class="item">
+            <p>Aleksa Gordić 解读了 MiniMax-M4 技术报告：混合注意力架构，预训练算力达 6.36E25 FLOPs，其中 21% 用于 RL，含 28 个领域 RL 专家，开放权重且 MoE 稀疏化效果显著。关心大模型训练配比与开源进展的人可以看看这篇解读。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7534427938604269569/">MiniMax-M4 技术报告解读：混合架构与 28 个领域 RL 专家</a>
+            <p class="keywords">关键词：MiniMax-M4、混合注意力（hybrid attention）、强化学习（reinforcement learning）、开放权重（open weights）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1203-1630">
         <header class="round-header">
           <h2 id="round-1203-1630">12 月 3 日 16:30 轮</h2>
@@ -4429,6 +4462,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1203-2030-academic">
+        <header class="round-header">
+          <h2 id="round-1203-2030-academic">12 月 3 日 20:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Google DeepMind、加州理工学院<br>核心价值问题：视觉语言模型能否真正理解三维运动轨迹，还是只靠二维画面线索和外观走捷径——现有评测大多只看动作语义或单视角时间感知，测不出这种“运动-几何差距”。<br>方法：提出 MEANDER 流水线，用同步的多视角与第一/第三人称相机渲染同一条 3D 轨迹并逐项改变外观、视角等因素，建成 1.2 万题的 MEANDER-bench 与 12 万条标注视频的 MEANDER-data；评测 19 个开源与闭源 VLM，并提出 MapMaker 前端，用几何视觉工具加轻量探针把地面、图像平面与相机自运动重构成结构化文本图谱，零样本接入冻结的 VLM。<br>为什么值得看：前沿模型在外观变化上准确率超 97%，但视角一变就大幅下滑，开源模型甚至跌到随机水平以下；MapMaker 零样本在 MEANDER 上平均提升 6.8 个点、六个外部运动/导航/驾驶基准提升 5.8 个点，LoRA 微调再涨 6.8–12.7 个点，给 VLM 的 3D 运动理解提供了一个可直接复用的诊断基准与增强方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.02737">MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models</a>
+            <p class="keywords">关键词：视觉语言模型（vision-language models）、三维运动理解（3D motion understanding）、运动几何（motion geometry）、Google DeepMind</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1203-morning-academic">
         <header class="round-header">
           <h2 id="round-1203-morning-academic">12 月 3 日早报</h2>
