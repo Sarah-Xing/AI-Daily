@@ -383,6 +383,49 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1205-morning">
+        <header class="round-header">
+          <h2 id="round-1205-morning">12 月 5 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Kakao 12 月 4 日在 Hugging Face 开源了两款 Kanana-2 音频编码器 Medium Plus（约 6 亿参数）与 Tiny（约 1.2 亿参数），采用 Kanana Open License、允许商用。这是其多模态模型 Kanana-o 的语音理解组件，切块长度 80 毫秒至 30 秒可调，兼顾实时对话与长录音；自家韩语识别测试中平均字符错误率分别为 6.52% 和 7.69%，据称优于 NVIDIA Nemotron-3.5 与 Mistral Voxtral Mini，但成绩均为 Kakao 自测、尚无独立验证。（媒体消息）</p>
+            <a class="source-link" href="https://dataconomy.com/2026/12/04/kakao-open-sources-kanana-2-ai-audio-encoders/">Kakao 开源 Kanana-2 音频编码器，韩语识别错误率 6.52%</a>
+            <p class="keywords">关键词：音频编码器（audio encoders）、韩语识别（Korean speech recognition）、开源模型（open-source models）、语音理解（speech understanding）</p>
+          </li>
+          <li class="item">
+            <p>微软 12 月 3 日发布了多语言 ASR 模型 MAI-Transcribe-2.5 并进入公开预览，覆盖 65 种语言、支持 1 万个关键词偏置，在 FLEURS 64 种语言平均词错误率 4.5%，微软称排名第一；1 小时音频不到 6 秒转完，说话人区分错误率比上一代降 66%，价格维持每小时音频 0.10 美元。可通过 Microsoft Foundry、OpenRouter、Vercel 调用。以上均为微软自报数据，尚无第三方复现。（12 月 3 日发布，昨日漏查，今日补推）</p>
+            <a class="source-link" href="https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746">MAI-Transcribe-2.5：多语言准确率与速度第一，每小时音频 0.10 美元</a>
+            <p class="keywords">关键词：多语言 ASR（multilingual ASR）、语音转文字（speech-to-text）、说话人区分（speaker diarization）、公开预览（public preview）</p>
+          </li>
+          <li class="item">
+            <p>PolyAI 12 月 3 日宣布将其语音 agent 背后的 ASR 模型 Dialog-Owl-1 作为独立 API 开放，目前仅开放等候名单、接入即将开放。该模型在 Cekura 独立语音转文字榜上以 1049 Elo 居 27 个模型之首，特点是在真实客服通话而非干净脚本语音上评测，支持流式与批量两种模式。（12 月 3 日发布，昨日漏查，今日补推）</p>
+            <a class="source-link" href="https://poly.ai/blog/dialog-owl-1-api-join-the-waitlist">Dialog-Owl-1 开放 API：PolyAI 的语音识别模型即将独立提供</a>
+            <p class="keywords">关键词：语音识别 API（speech recognition API）、语音 agent（voice agents）、流式 ASR（streaming ASR）、客服通话（customer service calls）</p>
+          </li>
+          <li class="item">
+            <p>Olewave 分享了湾区语音 AI 聚会第一期关于"要不要自研语音转文字"的讨论，认为语音转文字不只是 ASR，还包括说话人日志、翻译、摘要与语种识别。给出的取舍框架是：当语音决定产品成败、现有厂商 API 在准确率、延迟、隐私或厂商风险上不够用时值得自研，并给出了数据规模背景——从 LibriSpeech 的 960 小时到 Whisper large-v3 的约 500 万小时、Qwen3-ASR 的约 4000 万小时。做语音产品选型的人可以看看这篇实操讨论。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7534907542519394305/">Olewave：自研语音转文字还是买现成服务？湾区语音 AI 聚会 takeaways</a>
+            <p class="keywords">关键词：自研语音转文字（in-house speech-to-text）、ASR 选型（ASR selection）、语音产品（voice products）、数据规模（data scale）</p>
+          </li>
+          <li class="item">
+            <p>Anyreach 的 Richard L. 认为用户讨厌的不是跟 AI 通话，而是向人工重复讲第二遍问题：多数 AI 转人工会丢掉 agent 已经了解到的上下文。他把转接比作接力赛的交接区，并预测团队很快会开始衡量"人工接起电话那一秒已经知道了多少"，而不只是统计 AI 转接了多少次。做语音 agent 转接体验与评测的人可以看看这个视角。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7531355584965619713/">Richard L.：AI 转人工不是交接，是接力赛</a>
+            <p class="keywords">关键词：AI 转人工（AI-to-human handoff）、语音 agent（voice agents）、上下文传递（context transfer）、客服体验（customer service experience）</p>
+          </li>
+          <li class="item">
+            <p>AionCX 的 Chris Crosby 在苹果新款 96GB Mac Studio 上实测了一批开源权重 ASR 模型，称"The Whisperer"在词错率与处理速度上平衡最好，GPU 上每小时时钟时间可处理 179 小时音频。据帖子称，这套本地方案可替代每小时音频 0.18 美元的 Zoom Scribe，单机每天约 773 美元转录量、约 10 天收回约 7000 美元的机器成本，且在真实客服通话上的准确率与说话人日志优于 Zoom。想算本地 ASR 经济账的人可以看看这篇实测。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7534997893326454784/">Chris Crosby：在 96GB Mac Studio 上跑开源 ASR，"The Whisperer" 性价比最高</a>
+            <p class="keywords">关键词：本地 ASR（on-device ASR）、开源权重模型（open-weight models）、成本测算（cost analysis）、Whisper</p>
+          </li>
+          <li class="item">
+            <p>美国声学学会介绍了一个免费的韵律分析工具 Contour Clustering：语调、节奏、停顿与强度传达的信息不亚于词本身，这个工具能从语音的基频轮廓中找出表达方式的模式。做韵律、语调与说话人意图分析的人可以直接试用，帖子还提到了 12 月 15–17 日在巴尔的摩举行的第 191 届美国声学学会年会。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7534980349521584129/">美国声学学会：免费韵律分析工具 Contour Clustering</a>
+            <p class="keywords">关键词：韵律分析（prosody analysis）、语调（intonation）、语音工具（speech tools）、声学学会年会（Acoustical Society of America annual meeting）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1204-1630">
         <header class="round-header">
           <h2 id="round-1204-1630">12 月 4 日 16:30 轮</h2>
@@ -625,7 +668,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1202-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 2 日及之前）</summary>
+<section class="round" aria-labelledby="round-1202-2030">
         <header class="round-header">
           <h2 id="round-1202-2030">12 月 2 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -638,7 +683,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1202-1630">
+<section class="round" aria-labelledby="round-1202-1630">
         <header class="round-header">
           <h2 id="round-1202-1630">12 月 2 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -656,7 +701,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1202-1230">
+<section class="round" aria-labelledby="round-1202-1230">
         <header class="round-header">
           <h2 id="round-1202-1230">12 月 2 日 12:30 轮</h2>
           <span class="count">9 条</span>
@@ -709,7 +754,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1202-0830">
+<section class="round" aria-labelledby="round-1202-0830">
         <header class="round-header">
           <h2 id="round-1202-0830">12 月 2 日 08:30 轮</h2>
           <span class="count">4 条</span>
@@ -737,7 +782,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1202-morning">
+<section class="round" aria-labelledby="round-1202-morning">
         <header class="round-header">
           <h2 id="round-1202-morning">12 月 2 日早报</h2>
           <span class="count">6 条</span>
@@ -775,8 +820,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 1 日及之前）</summary>
 <section class="round" aria-labelledby="round-1201-2030">
         <header class="round-header">
           <h2 id="round-1201-2030">12 月 1 日 20:30 轮</h2>
@@ -6528,6 +6571,29 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1205-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1205-morning-academic">12 月 5 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>提醒：Interspeech 2027 的投稿摘要截止是明天 12 月 6 日（industry track；主 track 投稿截止 2027 年 2 月 9 日，会议 2027 年 8 月 29 日–9 月 2 日在圣保罗举行）。准备投 industry track 的人注意时间。</p>
+            <a class="source-link" href="https://interspeech2027.org/calls/call_for_papers/">Interspeech 2027 Call for Papers</a>
+            <p class="keywords">关键词：Interspeech 2027、投稿截止（submission deadline）、征稿（call for papers）、语音会议（speech conference）</p>
+          </li>
+          <li class="item">
+            <p>机构：瑞典皇家理工学院（KTH，语音、音乐与听觉系）<br>核心价值问题：面对面交流同时用语音和手势，但从文本联合生成长时语音与 3D 手势、保持多模态连贯一直很难，怎么让长时生成不跑偏、不脱节？<br>方法：提出统一 flow-matching 框架 Mahjong，从文本直接联合生成长时语音与 3D 手势；用 Diffusion Forcing 启发的三层噪声调度实现稳定的分段自回归延续；支持音色与手势风格模仿。<br>为什么值得看：与 9 个语音驱动手势生成系统和 2 个文本条件联合生成系统对比，语音质量高、手势生成强于联合生成系统、与语音驱动系统相比手势质量与跨模态对齐有竞争力；长时合成中每段质量稳定、段间衔接连续。做长时 TTS 与虚拟人/具身交互的人可以看看。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.05689">Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing</a>
+            <p class="keywords">关键词：语音手势联合生成（joint speech-gesture synthesis）、长时生成（long-form generation）、flow matching、文本到语音（text-to-speech）</p>
+          </li>
+          <li class="item">
+            <p>机构：赫尔辛基大学<br>核心价值问题：自监督语音模型已经能分析语音变异，但它们隐空间里全球二语英语口音的结构长什么样、跟说话者的母语背景有什么关系，还没人系统研究过。<br>方法：用受控的朗读英语数据集，提取预训练与语言识别微调过的自监督语音模型各层表征，比较不同母语背景说话者的二语英语口音；再把口音距离与母语间的地理、人类遗传与词汇距离对照，并做音素级分析。<br>为什么值得看：中间层口音表征的距离与母语间的地理、遗传、词汇距离显著相关；口音聚类主要反映地域接触关系而非语言亲缘关系，且在英语制度化程度高的地区聚类更紧密；说明自监督语音表征捕捉到了口音的全球结构，为大规模语音口音研究提供了新路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.05214">Global Patterns of English: Accent Variation and Language Relationships in Self-Supervised Speech Representations</a>
+            <p class="keywords">关键词：口音变异（accent variation）、自监督语音模型（self-supervised speech models）、二语英语（second-language English）、语音表征（speech representations）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1204-1630-academic">
         <header class="round-header">
           <h2 id="round-1204-1630-academic">12 月 4 日 16:30 轮</h2>
@@ -6690,7 +6756,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1202-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 2 日及之前）</summary>
+<section class="round" aria-labelledby="round-1202-morning-academic">
         <header class="round-header">
           <h2 id="round-1202-morning-academic">12 月 2 日早报</h2>
           <span class="count">12 条</span>
@@ -6758,8 +6826,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 1 日及之前）</summary>
 <section class="round" aria-labelledby="round-1201-morning-academic">
         <header class="round-header">
           <h2 id="round-1201-morning-academic">12 月 1 日早报</h2>
@@ -10007,7 +10073,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 4 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 5 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
