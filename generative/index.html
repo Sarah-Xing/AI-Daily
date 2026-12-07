@@ -496,7 +496,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1204-1230">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 4 日及之前）</summary>
+<section class="round" aria-labelledby="round-1204-1230">
         <header class="round-header">
           <h2 id="round-1204-1230">12 月 4 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -514,7 +516,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1204-0830">
+<section class="round" aria-labelledby="round-1204-0830">
         <header class="round-header">
           <h2 id="round-1204-0830">12 月 4 日 08:30 轮</h2>
           <span class="count">3 条</span>
@@ -537,7 +539,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1204-morning">
+<section class="round" aria-labelledby="round-1204-morning">
         <header class="round-header">
           <h2 id="round-1204-morning">12 月 4 日早报</h2>
           <span class="count">3 条</span>
@@ -560,8 +562,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 3 日及之前）</summary>
 <section class="round" aria-labelledby="round-1203-2030">
         <header class="round-header">
           <h2 id="round-1203-2030">12 月 3 日 20:30 轮</h2>
@@ -4639,6 +4639,59 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1207-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1207-morning-academic">12 月 7 日早报</h2>
+          <span class="count">9 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：KAIST、POSTECH、纽约大学（NYU）<br>核心价值问题：随机世界模型的表征通常在像素空间或固定的重建导向 VAE 特征上学习，无法与动力学一起端到端优化，难以从真实观测中抽出高层结构。<br>方法：提出 Denoising Predictive Coding（DPC），把视频生成模型变成 JEPA 架构，用去噪损失本身作为预测编码误差来端到端学习高层表征；基于此训练的 DPC-WAM 仅用 4,500 小时机器人数据从头训练。<br>为什么值得看：为世界模型提供了端到端表征学习的新路线，DPC-WAM 以少得多的参数达到了与近期视觉-语言-动作和世界-动作模型相当的水平。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.07941">Denoising Predictive Coding: End-to-End Generative World Models</a>
+            <p class="keywords">关键词：世界模型（world models）、去噪预测编码（denoising predictive coding）、JEPA、机器人数据（robot data）</p>
+          </li>
+          <li class="item">
+            <p>机构：慕尼黑工业大学、微软、LG、慕尼黑机器学习中心（MCML）<br>核心价值问题：相机可控的视频世界模型实际生成的相机轨迹会大幅偏离指令轨迹，而常规轨迹对齐会掩盖这一漂移，在六个已发布模型上掩盖了 75%–95% 的位置误差。<br>方法：提出 Re-Aim，一个无需训练、即插即用的闭环控制器，每生成一段后从生成帧估计实际相机位姿，再把后续指令重新瞄准规划轨迹，并用在线运动响应增益补偿移动过度的生成器。<br>为什么值得看：在全部八个测试模型上都降低了位置误差，其中五个模型降低了 3–18 倍，且基本不损失视角一致性，是对冻结世界模型可控性的通用修复。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.07976">Re-Aim: Correcting Trajectory Drift in Frozen Video World Models</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、相机轨迹控制（camera trajectory control）、闭环控制（closed-loop control）、轨迹漂移（trajectory drift）</p>
+          </li>
+          <li class="item">
+            <p>机构：首尔大学<br>核心价值问题：视频世界模型在数小时游戏时长上的长程历史依赖会失效，数分钟甚至数小时前的选择决定了当前画面与剧情事件是否应发生，现有训练方法无法记住这些事实。<br>方法：构建 PokéLogic 基准（基于《宝可梦 绿宝石》程序状态标注的玩法，考查输入效应、持续性与历史依赖事件），并提出三阶段训练方法 PokéWorld：短片段预训练、有状态训练、配对 rollout 训练。<br>为什么值得看：首次把视频世界模型放到数小时级游戏逻辑上检验，闭环测试中搭档宝可梦回忆率从 31% 提升到 91%，历史得分从 1% 提升到 86%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.07628">PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、长程记忆（long-horizon memory）、宝可梦（Pokémon）、游戏逻辑（game logic）</p>
+          </li>
+          <li class="item">
+            <p>机构：腾讯在线视频 BU<br>核心价值问题：视频生成正从粗粒度合成转向精细导演控制，但现有模型难以满足复杂组合约束，尤其在细粒度意图对齐、准确富有表现力的运动和跨镜头场景状态一致性上。<br>方法：提出 CodeV，用代码驱动的时空代理（proxy）生成结合扩散式逼真视频合成：分层 agent 编排做约束理解、时空规划与代码生成，约束感知自适应精修做执行验证与迭代修正，并引入 CodeVid-Bench 基准。<br>为什么值得看：在约束满足、运动质量与场景状态一致性上大幅超过最先进开源视频生成模型，可比肩领先闭源模型，是 agent 式编码与视频扩散结合的有力范例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.07890">CodeV: Taming Video Generation via Agentic Coding</a>
+            <p class="keywords">关键词：视频生成（video generation）、代码驱动（code-driven generation）、导演控制（directorial control）、agent 编排（agent orchestration）</p>
+          </li>
+          <li class="item">
+            <p>机构：马里兰大学、亚马逊<br>核心价值问题：可导演视频生成需要为每个前景主体和背景分别提供未对齐的外观参考，同时精确控制场景与相机，现有方法靠中间关键帧预对齐参考，会丢失信息并累积误差。<br>方法：提出 OmniStage，单个视频扩散模型在三维场景与相机控制下联合学习外观路由与视频合成，实例身份把帧级几何控制与全局外观参考连接起来；用自动管线从普通视频中大规模导出几何控制与对应关系做监督。<br>为什么值得看：无需关键帧预对齐即可实现外观与几何的解耦控制，在相机、人体运动与物体控制上达到或超过最先进基线，视觉质量高。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.06925">OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry</a>
+            <p class="keywords">关键词：可导演视频生成（directable video generation）、外观路由（appearance routing）、三维场景控制（3D scene control）、视频扩散（video diffusion）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST、纽约大学、汉阳大学、宾夕法尼亚大学、卡内基梅隆大学<br>核心价值问题：统一多模态模型统一了模态却没有统一生成方式，文本用自回归、视觉用连续扩散，两种目标在联合训练中相互竞争。<br>方法：研究 Unified Continuous Diffusion，文本与图像都用连续扩散生成，在从头受控预训练下与自回归和离散扩散语言建模对照。<br>为什么值得看：统一生成目标确实缓解了联合优化、DPG-Bench 达 74.0（自回归基线 65.2）、视觉中心 VQA 高 13.2 分，长文本细节更丰富（256 token 时 4-gram 重复率 0.4% 对 47.0%），同时也如实揭示了扩散在语言生成、短描述与 OCR 上的短板。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.06732">Unified Continuous Diffusion for Multimodal Modeling</a>
+            <p class="keywords">关键词：统一多模态模型（unified multimodal models）、连续扩散（continuous diffusion）、文本图像统一生成（unified text-image generation）、DPG-Bench</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学尔湾分校<br>核心价值问题：扩散语言模型并行解码快但掉质量，通常解释是各位置独立采样无法协调，但这只是故事的一半。<br>方法：证明并行与逐词解码的差异可精确分解为两部分：协调缺口（独立采样）与条件缺口（每个位置都采样自其他位置填入前的陈旧预测），并在 CoDA 1.7B 与 LLaDA 8B 上做预注册实验验证。<br>为什么值得看：给出了扩散语言模型并行解码损失的精确诊断，仅条件缺口一项就让贪心并行解码在 HumanEval 上损失 22.5–27.5 分，直接指导解码策略设计。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.06600">Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、并行解码（parallel decoding）、解码策略（decoding strategy）、CoDA</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、华中科技大学、南开大学、北京大学、上海期智研究院<br>核心价值问题：可回滚扩散语言模型能纠正错误 token，但一次回滚会改变其他位置的隐状态，现有 KV 缓存无法直接复用，局部修正要全序列重算，推理成本大增。<br>方法：提出 Rider，只缓存连续重算中预测一致的位置的 KV 状态并复用，定期重算以保持可修正性，回滚后恢复局部计算，且仅在最大预测概率下降超过阈值时才回滚。<br>为什么值得看：相对原生解码最高加速 7.50 倍、解码步数减少 73.31%，任务分数最高提升 14.23 个百分点，长提示下加速达 7.72 倍，是可回滚扩散语言模型落地的关键加速方案。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.07680">Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、可回滚解码（rollback-capable decoding）、KV 缓存复用（KV cache reuse）、推理加速（inference acceleration）</p>
+          </li>
+          <li class="item">
+            <p>机构：斯坦福大学、加州大学戴维斯分校、麻省理工学院<br>核心价值问题：文生图模型即使不给风格提示也有可辨识的模型专属“默认长相”（如所谓 Midjourney 风格），但这种默认美学从未被明确刻画过，现有评测只测真实感、提示遵循或成对偏好。<br>方法：提出 LouvreSAE（CLIP 图像嵌入上的稀疏自编码器，约 800 个可解释美学概念）与 LatentAesthetic 评测方法，在内容受控、风格中性的提示下估计每个生成器的默认美学画像。<br>为什么值得看：首次系统刻画了 26 个四年间发布的生成器的默认美学，揭示每个模型画像稳定独特、都更接近生活方式与编辑摄影而非艺术史图像、且各模型家族正趋同；代码、权重与数据已公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.07254">Characterizing the Aesthetic Defaults of Generative Image Models</a>
+            <p class="keywords">关键词：文生图（text-to-image）、默认美学（default aesthetics）、稀疏自编码器（sparse autoencoder）、模型风格（model style）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1206-2030-academic">
         <header class="round-header">
           <h2 id="round-1206-2030-academic">12 月 6 日 20:30 轮</h2>
@@ -4701,7 +4754,9 @@
           </li>
         </ol>
       </section>
-            <section class="round" aria-labelledby="round-1204-2030-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 4 日及之前）</summary>
+<section class="round" aria-labelledby="round-1204-2030-academic">
         <header class="round-header">
           <h2 id="round-1204-2030-academic">12 月 4 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -4822,8 +4877,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 3 日及之前）</summary>
 <section class="round" aria-labelledby="round-1203-2030-academic">
         <header class="round-header">
           <h2 id="round-1203-2030-academic">12 月 3 日 20:30 轮</h2>
@@ -7814,7 +7867,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 6 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 7 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
