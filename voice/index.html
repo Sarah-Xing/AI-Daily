@@ -6651,6 +6651,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1206-1630-academic">
+        <header class="round-header">
+          <h2 id="round-1206-1630-academic">12 月 6 日 16:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：上海交通大学（听觉认知与计算声学实验室）、VUI Labs<br>核心价值问题：通用声音分离要处理任意声音混合，声学多样性大，模型需要在扩大容量和控制计算成本之间找平衡。<br>方法：把 TF-MoE 从语音分离扩展到通用声音分离，用时频轴负载均衡路由扩大模型容量、额外计算有限；引入事件监督的混合级路由，用源事件标签在训练时引导专家选择，给声学路由补上混合级语义信息；两种路由都用 top-1 专家选择，推理时不需要标签或提示词。2000 小时源音频训练。<br>为什么值得看：8.42 dB SDR，超过 SOTA 模型，同时 MACs 少 84.8%，容量与效率双赢；是 TF-MoE 从语音分离扩展到通用声音分离的成功案例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.39830">TF-MoE-USS: Time-Frequency Mixture-of-Experts for Universal Sound Separation</a>
+            <p class="keywords">关键词：通用声音分离（universal sound separation）、混合专家（mixture-of-experts）、时频建模（time-frequency modeling）、上海交通大学（Shanghai Jiao Tong University）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1206-morning-academic">
         <header class="round-header">
           <h2 id="round-1206-morning-academic">12 月 6 日早报</h2>
