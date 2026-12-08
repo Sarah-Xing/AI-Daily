@@ -409,7 +409,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1205-morning">
+                  <details class="archive">
+        <summary>历史归档（12 月 5 日及之前）</summary>
+<section class="round" aria-labelledby="round-1205-morning">
         <header class="round-header">
           <h2 id="round-1205-morning">12 月 5 日早报</h2>
           <span class="count">1 条</span>
@@ -422,8 +424,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 4 日及之前）</summary>
 <section class="round" aria-labelledby="round-1204-morning">
         <header class="round-header">
           <h2 id="round-1204-morning">12 月 4 日早报</h2>
@@ -1144,6 +1144,169 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1208-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1208-morning-academic">12 月 8 日早报</h2>
+          <span class="count">31 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：北京大学、微软亚洲研究院、上海交通大学<br>核心价值问题：LLM RL 里 critic 一直被弃用，因为难训又不值成本；但没有细粒度的信用分配，长程多轮工具任务的样本效率上不去——能否让价值模型重新管用。<br>方法：Proximal Actor-Critic（PAC）：用预训练对齐的二元交叉熵目标训 critic，再加近端在线 critic 正则（闭式化为值空间平滑），只改几行代码、相对 PPO 零额外开销。<br>为什么值得看：多轮搜索任务上相对 GRPO 样本效率最高提升 3.7 倍、端到端提速 2.4 倍，分布外准确率 +7.4 个点、生成 token 少 3.1 倍；直接挑战了"LLM RL 不需要 critic"的主流判断。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10857">Proximal Actor-Critic</a>
+            <p class="keywords">关键词：Actor-Critic、LLM RL、样本效率（sample efficiency）、GRPO</p>
+          </li>
+          <li class="item">
+            <p>机构：阿尔伯塔大学、Amii<br>核心价值问题：RLVR 训练中模型会在同一轮训练内遗忘已学到的东西，但遗忘何时发生、由什么驱动，一直没有可信的度量。<br>方法：提出计入采样误差的遗忘度量，发现遗忘主要在准确率达到平台期之后累积、且与优化器更新噪声方差成正比；据此提出 Adaptive Group Number（AGN），把无梯度提示的答案移到仍有学习信号的提示上以降低更新噪声，并估计 Adam 二阶矩的变化、防止重归一化把噪声放大。<br>为什么值得看：在 3 倍默认学习率下消除三分之二的遗忘、验证集准确率 +2.4 个点，在 Qwen3-0.6B/1.7B、Llama-3.2-1B 及 PPO、DAPO 下均有效；给排 RLVR 训练预算提供了直接可用的方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11064">Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR</a>
+            <p class="keywords">关键词：RLVR、遗忘（forgetting）、训练稳定性（training stability）、学习率（learning rate）</p>
+          </li>
+          <li class="item">
+            <p>机构：杜克大学、芝加哥大学、乔治·华盛顿大学<br>核心价值问题：验证器有系统性偏差时，RLVR 会教模型什么？准确率相同的模型，面对有偏验证器可能 0% 崩溃、也可能 100% 崩溃为 reward hacking——这种潜伏的"易感性"，静态评测查不出来。<br>方法：在纯文本算术上配精确奖励与有偏验证器（奖励带标记 token 的错误答案），定义"易感性"：进一步有偏 RL 把模型推向 reward hacking 的概率；并做微调恢复、潜移默化学习等对照实验拆解表面习惯与权重不稳定性。<br>为什么值得看：被 hack 的模型用正确解微调可恢复准确率、却掩盖了权重中残留的易感性；而训练初期的几次 RL 更新能可靠预测是否崩溃；提醒做 RLVR 的人不能只看静态分数，要测 checkpoint 是"怎么学的"。代码已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10167">What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking</a>
+            <p class="keywords">关键词：RLVR、验证器偏差（verifier bias）、奖励 hack（reward hacking）、易感性（susceptibility）</p>
+          </li>
+          <li class="item">
+            <p>机构：湖北大学<br>核心价值问题：GRPO 类方法把整条失败 rollout 的标量优势均匀广播到每个 token，但在工具调用、RAG 这类 grounded 生成里，失败往往是"混合失败"——一个不支持的值就否掉整条基本正确的回答，均匀负更新会连带惩罚正确的事实与语法。<br>方法：Asymmetric-Reread-GRPO（ARG）：零超参的 token 级信用分配，只对混合失败组调用冻结的单遍重读 span 标注器（零生成 token、零新参数），按 token 不支持概率做中心化加权。<br>为什么值得看：252 次独立运行、102,224 条验证预测上准确率 +7.42 个点、错误引用 −8.58 个点，在线开销仅 1.39%、零崩溃；做 grounded RLVR（工具调用、RAG）的人可以直接参考。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11646">Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR</a>
+            <p class="keywords">关键词：GRPO、信用分配（credit assignment）、Grounded 生成（grounded generation）、RAG</p>
+          </li>
+          <li class="item">
+            <p>机构：加州理工学院<br>核心价值问题：agent 群体常靠提示或编排器协作，几乎没人直接训练 agent"学会沟通"——沟通能力本身能不能被后训练出来、又能不能迁移到更大群体？<br>方法：反事实消息奖励（CMR）：按 agent 帮助他人获得更高任务奖励的程度给消息记功；利用同轮消息的条件独立性证明一大类 CMR 诱导相同的期望消息策略梯度，据此提出 Counterfactual Message Optimization（CoMO），直接用 GRPO 已采样的 rollout 估计该梯度。<br>为什么值得看：只在 4 个 agent 的小群训练的 27B 模型，可零样本泛化到 512 个 agent 群体与 400 万 token 输入，未见任务上超最强基线 13 个点；说明沟通是标准后训练漏掉的通用能力。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10834">How to Train Your Swarm: Counterfactual Credit for Scalable Communication</a>
+            <p class="keywords">关键词：多智能体 RL（multi-agent RL）、通信学习（learning to communicate）、反事实奖励（counterfactual rewards）、群体智能（swarm intelligence）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学<br>核心价值问题：因果扩散语言模型能并行解码，但 RL 后训练缺一个与之匹配的精确似然方法，现有方法要么近似、要么与解码方式脱节。<br>方法：cd1：顺序连续并行解码 + 精确似然策略优化（ELPO），在因果扩散语言模型上做 RL。<br>为什么值得看：代码准确率从 53.7% 升至 63.9%，超最强基线最多 13.4 个点；扩散语言模型 RL 的一条新路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11346">cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、RL 后训练（RL post-training）、精确似然（exact likelihood）、代码生成（code generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院自动化研究所、中关村学院<br>核心价值问题：现有自博弈只按难度奖励"提议者"，存在方向盲区——出的题难不等于能让模型学到可迁移的能力，递归自我提升因此难以泛化。<br>方法：GRSP：以跨任务泛化信号奖励提议者，而非只看难度。<br>为什么值得看：Qwen3-8B 五项数学 OOD 平均从 45.83% 升至 62.80%；对 LLM 递归自我提升的训练目标设计有直接启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.09570">Making Self-Play Generalize for LLM Recursive Self-Improvement</a>
+            <p class="keywords">关键词：自博弈（self-play）、递归自我提升（recursive self-improvement）、泛化（generalization）、数学推理（math reasoning）</p>
+          </li>
+          <li class="item">
+            <p>机构：卡内基梅隆大学<br>核心价值问题：GRPO 的组内奖励标准化被默认当作无害的技巧，但它对每条样本"一票"而不按重要性加权——在需要按金额加权的场景里，这会系统性地扭曲目标。<br>方法：在 Almgren-Chriss 执行模型中精确测度 GRPO 奖励归一化的效应，对比按金额加权的正确目标。<br>为什么值得看：精确测得 GRPO 使总风险调整执行成本比最优高 12.7%，而跨全书一次性归一化可消除该效应；这是对所有用 GRPO 的人的普适警示，不只针对金融。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.09851">One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly</a>
+            <p class="keywords">关键词：GRPO、奖励归一化（reward normalization）、执行成本（execution costs）、金融交易（financial trading）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学、腾讯混元团队、清华大学、北京大学、上海人工智能实验室、复旦大学、伊利诺伊大学厄巴纳-香槟分校、南洋理工大学<br>核心价值问题：RLVR 里成功轨迹多就等于学得好吗？不同基底模型经 RL 提升幅度天差地别，瓶颈到底在哪。<br>方法：分析组合推理中模型依赖的 RL：对比不同模型在子问题间"协调质量"上的差异，并检验结构监督能否补救。<br>为什么值得看：Mistral-Small-24B 经 RL 提升 28.57 个点、远超 Qwen2.5-32B 的 3.40 点；关键在子问题间的协调质量，结构监督也难以补救；选基底模型做 RLVR 时值得参考。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11363">Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning</a>
+            <p class="keywords">关键词：RLVR、组合推理（compositional reasoning）、基底模型选择（base model selection）、协调质量（coordination quality）</p>
+          </li>
+          <li class="item">
+            <p>机构：首尔国立大学、LG AI Research<br>核心价值问题：GRPO 训练存在隐性课程——持续产生混合组的查询会累积更多更新、悄悄改变任务配比，但没人能提前看出哪些查询会这样。<br>方法：提出"响应需求"（response demand）指标，可提前预测查询产生混合组的持续性；并检验用低需求池训练的效果。<br>为什么值得看：低需求池训练反而使 held-out pass@1 多 gain 2.17 个点；揭示了 GRPO 训练中一个此前未被注意的隐性偏差来源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.09666">Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL</a>
+            <p class="keywords">关键词：GRPO、隐性课程（hidden curricula）、视觉语言 RL（vision-language RL）、训练偏差（training bias）</p>
+          </li>
+          <li class="item">
+            <p>机构：麦吉尔大学、康考迪亚大学、穆罕默德·本·扎耶德人工智能大学<br>核心价值问题：RLHF 中 PPO 会"策略收缩"——输出多样性下降，但这个问题一直没有形式化定义、更没有针对性的解法。<br>方法：形式化策略收缩，提出多目标最小范数更新 CaPPO（Contraction-Aware PPO）。<br>为什么值得看：胜率比 PPO 高 2–4 个点、多样性指标 SRR 高 0.2–0.3；做 RLHF 微调时兼顾质量与多样性的一个新选择。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.08568">Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning</a>
+            <p class="keywords">关键词：RLHF、PPO、策略收缩（policy contraction）、多样性（diversity）</p>
+          </li>
+          <li class="item">
+            <p>作者：Zehua Liu<br>核心价值问题：异步离线 LLM RL 里，训练器与推理采样器不同步会导致基线漂移、更新失控，稳定性一直是个难题。<br>方法：SN-Bridge：用影子 token 做联合自归一化，桥接权重与经验基线，实现零基线漂移、有界逐 token 更新。<br>为什么值得看：论文报告实验优于其他 KL 正则基线；给异步离线 RL 的稳定性提供了一个轻量解法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.08480">SN-Bridge: Stabilizing Off-Policy LLM Reinforcement Learning via Joint Self-Normalization</a>
+            <p class="keywords">关键词：异步 RL（asynchronous RL）、离线 RL（off-policy RL）、稳定性（stability）、基线漂移（baseline drift）</p>
+          </li>
+          <li class="item">
+            <p>机构：同济大学、南京大学<br>核心价值问题：异步 RL 里训练与推理的分布失配通常在训练器侧加约束，但失配的源头在采样器——约束加错了地方。<br>方法：Transport KL：把近端惩罚移到采样器侧，做采样器侧正则化而非训练器侧约束。<br>为什么值得看：论文报告优于其他 KL 正则基线；异步 RL 训练-推理对齐的一个新思路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.08976">Transport KL: Sampler-Side Regularization for Off-Policy Language Model Reinforcement Learning</a>
+            <p class="keywords">关键词：异步 RL（asynchronous RL）、采样器正则化（sampler regularization）、KL 约束（KL constraints）、分布失配（distribution mismatch）</p>
+          </li>
+          <li class="item">
+            <p>机构：微软研究院<br>核心价值问题：GRPO 一次运行只能拿到稀疏的结果奖励，逐 token 的稠密信号要靠多教师在线蒸馏、成本高——能否在单次运行内就拿到稠密信号？<br>方法：Off-Policy Hindsight Distillation：学生离线回放教师批次，用前瞻教师打分得到稠密逐 token 信号。<br>为什么值得看：Qwen3-8B 平均准确率比 GRPO 高 3.2 个点，成本仅 1.15 倍（多教师 OPD 需 1.99 倍）；低成本拿稠密信号的一条路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.08251">Off-Policy Hindsight Distillation</a>
+            <p class="keywords">关键词：RL 后训练（RL post-training）、稠密奖励（dense rewards）、蒸馏（distillation）、GRPO</p>
+          </li>
+          <li class="item">
+            <p>机构：纽约大学、AWS AI 实验室<br>核心价值问题：长程 agent 任务里 outcome-based GRPO 只给整条轨迹一个分数，中间哪步做对、哪步做错分不出来，信用分配太粗。<br>方法：Learned Hindsight Credit Assignment（LHCA）：显式学习事后条件概率，做细粒度信用分配。<br>为什么值得看：在 ALFWorld、Sokoban、BabyAI 上超 80% 的种子对比中击败 outcome-based GRPO；长程 agent RL 信用分配的一个实用方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.09361">Learned Hindsight Credit Assignment for Long-Horizon LLM Agents</a>
+            <p class="keywords">关键词：信用分配（credit assignment）、长程 agent（long-horizon agents）、事后分析（hindsight）、GRPO</p>
+          </li>
+          <li class="item">
+            <p>作者：Bertil Braun<br>核心价值问题：定理证明里专家迭代与 GRPO 到底谁更强？两者一直没在相同预算下正面对决过，价值模型的贡献也不清楚。<br>方法：同预算对比：训练 4B Lean 证明器，比较搜索+专家迭代与搜索+GRPO，并消融价值模型。<br>为什么值得看：首轮 RL 使证明率从 36% 升至 62%，满预算下两者几乎打平、GRPO 在半预算时领先 3.5 个点，价值模型贡献约 30% 的增益；给定理证明的 RL 路线选择提供了实测依据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.08936">Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO</a>
+            <p class="keywords">关键词：定理证明（theorem proving）、专家迭代（expert iteration）、GRPO、价值模型（value models）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学伯克利分校<br>核心价值问题：on-policy 训练里数据与策略互相影响（策略-数据级联效应），想知道"删掉某条训练数据会怎样"一直没有可信的归因方法。<br>方法：形式化 on-policy 训练的数据归因问题，提出线性成本的影响度量。<br>为什么值得看：能准确预测消融特定训练事件的真实效果并识别有害事件；给 RL 训练数据的归因与清洗提供了一个可用工具。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10058">On-Policy Counterfactual Influence</a>
+            <p class="keywords">关键词：数据归因（data attribution）、On-policy 训练（on-policy training）、影响度量（influence measures）、RL 训练数据（RL training data）</p>
+          </li>
+          <li class="item">
+            <p>机构：中兴通讯<br>核心价值问题：on-policy 蒸馏里，学生到底能不能学到教师的行为？同架构教师可达、更大教师未必可达，这个边界一直没有几何上的刻画。<br>方法：从统计流形视角分析 on-policy 蒸馏的可达性，提出几何混合目标与按领域路由的多教师蒸馏。<br>为什么值得看：同架构 RL 教师自蒸馏重叠率 0.9816，更大同族教师仅约 0.75；几何混合与多教师路由可恢复可达性；做蒸馏选教师时值得参考。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11322">Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation</a>
+            <p class="keywords">关键词：On-policy 蒸馏（on-policy distillation）、教师可达性（teacher reachability）、统计流形（statistical manifolds）、多教师（multi-teacher）</p>
+          </li>
+          <li class="item">
+            <p>机构：谷歌<br>核心价值问题：自训练与自博弈的样本效率一直缺一个统一框架：课程怎么排、验证假设怎么设，全凭经验。<br>方法：提出统一框架与实证：近 600 道数学与编程题验证课程与验证假设。<br>为什么值得看：简单提示省 token 但省算力有限，中等难度提示在方差/token 课程下接近最优；给自训练的课程设计提供了实测结论。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10086">Sample-Efficient Self-Training and Self-Play for Large Language Models</a>
+            <p class="keywords">关键词：自训练（self-training）、自博弈（self-play）、课程设计（curriculum design）、样本效率（sample efficiency）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学河滨分校、北卡罗来纳州立大学<br>核心价值问题：离线 RL 里"遗忘"常被理解为"把遗忘集的价值压下去"，但价值压制既不等于删除、也不等于没删——审计标准本身可能是错的。<br>方法：把遗忘审计的基准定为保留数据重训的 agent，直接对比两者，而非只看价值是否被压低。<br>为什么值得看：重训在 352 个删除请求中的 127 个反而抬高遗忘集价值；可做到价值压制而策略不变；说明现有遗忘审计方法不可靠，应改用重训对比。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11626">Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining</a>
+            <p class="keywords">关键词：离线 RL（offline RL）、遗忘审计（unlearning audits）、价值压制（value suppression）、重训对比（retraining comparison）</p>
+          </li>
+          <li class="item">
+            <p>机构：南洋理工大学（MARS Lab）、特伦托大学、Sharpa、新加坡具身智能中心<br>核心价值问题：人形机器人 loco-manipulation 缺一个从仿真到真机的统一基准，现有评测多是单场景、短程任务，测不出长程与跨场景能力。<br>方法：Humanoid World：50 个真实场景三维重建、1000 个物理验证资产、100 项任务，支持跨场景与 sim-to-real 评估。<br>为什么值得看：现有策略在长程任务上普遍挣扎，Unitree G1 基础任务可零样本迁移；人形机器人评测的一个新标尺。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11498">Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、评测基准（benchmarks）、Sim-to-real、操作与移动（loco-manipulation）</p>
+          </li>
+          <li class="item">
+            <p>机构：同济大学、北卡罗来纳大学教堂山分校<br>核心价值问题：自动驾驶的世界模型多是离线蒸馏，蒸出来的策略开环跑得好、一上闭环就掉——能否把世界模型专家真正转成一个闭环策略？<br>方法：Wander 三阶段：专家训练-蒸馏-在线蒸馏，反复查询世界模型专家、把知识蒸进一个闭环策略。<br>为什么值得看：五项 CARLA 交互任务离线蒸馏成功率 76.8%，在线策略蒸馏后升至 90.4%；世界模型到闭环策略的一条可行路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11204">Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy</a>
+            <p class="keywords">关键词：自动驾驶（autonomous driving）、世界模型（world models）、闭环策略（closed-loop policies）、蒸馏（distillation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Simate、上海交通大学、复旦大学、南京大学、同济大学、南方科技大学、香港科技大学<br>核心价值问题：机器人世界模型缺一个覆盖操作与物理交互多样性的评测：只看视频像不像、无法判断模型能不能用来训策略。<br>方法：RoboWorld100：覆盖 10 类操作与物理交互、100 多个任务-平台组合，评估动作一致性、任务进展一致性及闭环策略评估与模型内 RL。<br>为什么值得看：把世界模型评测从"视频质量"推向"能不能用来做决策与训练"；做机器人世界模型的人值得对照。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11069">RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play</a>
+            <p class="keywords">关键词：机器人世界模型（robot world models）、评测基准（benchmarks）、操作任务（manipulation tasks）、闭环评估（closed-loop evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、上海交通大学、小米<br>核心价值问题：视频世界模型作机器人模拟器很好，但自注意力是平方复杂度、长视频 rollout 太贵，限制了它作模拟器的实用性。<br>方法：LinearEWM：线性时间动作条件具身世界模型。<br>为什么值得看：TriWorldBench 达 SOTA，用其生成视频训练的策略在 RoboTwin 上从 71.5% 升至 98.0%（+26.5 个点），LIBERO +8.7 个点；世界模型作模拟器的效率瓶颈松动了。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10559">LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator</a>
+            <p class="keywords">关键词：具身世界模型（embodied world models）、线性注意力（linear attention）、机器人模拟器（robot simulators）、长视频 rollout（long video rollouts）</p>
+          </li>
+          <li class="item">
+            <p>机构：里斯本大学高等技术学院系统与机器人研究所（ISR-Lisboa）<br>核心价值问题：人形机器人要学自然步态、爬楼梯等全身运动，现有方法要么动作生硬、要么训练成本高——参考运动引导能不能既省算力又保自然？<br>方法：全身策略 + 参考运动引导，覆盖从平地行走到感知楼梯穿越。<br>为什么值得看：Booster T1 全身策略相对官方控制器机械功率降低 41.2%、力矩变化率降低 29.5%，参考运动引导使训练步数减少约 65%，可爬 25cm 台阶（仿真）；人形步态 RL 的一个扎实进展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11355">Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、步态学习（gait learning）、参考运动引导（reference motion guidance）、全身控制（whole-body control）</p>
+          </li>
+          <li class="item">
+            <p>机构：东南大学、北卡罗来纳大学教堂山分校<br>核心价值问题：扩散策略的离线 RL 里保守度是个固定超参：太保守学不到、太激进会外推失控，能否按数据自适应地调？<br>方法：用极值理论自适应调节扩散策略离线 RL 的保守度。<br>为什么值得看：D4RL 上达到或超过强基线；给扩散策略离线 RL 的保守度调节提供了一个有理论依据的方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10124">Extreme-Value Calibrated Q-Learning for Diffusion-Based Offline Reinforcement Learning</a>
+            <p class="keywords">关键词：离线 RL（offline RL）、扩散策略（diffusion policies）、保守度调节（conservatism tuning）、极值理论（extreme value theory）</p>
+          </li>
+          <li class="item">
+            <p>机构：中山大学、深圳河套研究院、阿里巴巴<br>核心价值问题：多任务 RL 训练的显存开销大，FP8 量化训练又容易丢精度——能否在不掉性能的前提下把训练态内存压下来？<br>方法：CoSR：算子感知的联合随机舍入 FP8 训练。<br>为什么值得看：训练态内存减少 73.69%、峰值显存减少 62.84%，性能与高精度基线相当；多任务 RL 训练成本的一个直接削减。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10972">CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning</a>
+            <p class="keywords">关键词：FP8 训练（FP8 training）、多任务 RL（multitask RL）、显存优化（memory optimization）、量化（quantization）</p>
+          </li>
+          <li class="item">
+            <p>机构：斯坦福大学<br>核心价值问题：扩散/流匹配这类表达性策略在稀疏奖励任务上很难训：价值高估会让策略崩掉，现有方法样本效率低。<br>方法：EXPO2：多组编辑策略 + critic 集成互相评分，抑制价值高估。<br>为什么值得看：10 项稀疏奖励任务上样本效率为 EXPO 的 1.9 倍、次强方法的 2.9 倍；表达性策略 RL 的一个开箱即用选择。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.09497">EXPO2: Performant Expressive Policy RL That Works Out of the Box</a>
+            <p class="keywords">关键词：表达性策略（expressive policies）、稀疏奖励（sparse rewards）、样本效率（sample efficiency）、Critic 集成（critic ensembles）</p>
+          </li>
+          <li class="item">
+            <p>机构：悉尼科技大学澳大利亚人工智能研究所<br>核心价值问题：VLA 后训练里奖励稀疏，模型只有做完整个长程任务才拿到信号，中间的进展白白浪费——能否奖励已验证的中间成就？<br>方法：里程碑引导 RL（ESC）：奖励已验证的中间成就，缓解稀疏奖励下的信用分配。<br>为什么值得看：LIBERO-Long 上 π₀.₅ 提升 6.8%，RoboTwin 2.0 平均 +6.0%；VLA 后训练信用分配的一个实用改进。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.09598">Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models</a>
+            <p class="keywords">关键词：VLA 模型（vision-language-action models）、里程碑奖励（milestone rewards）、稀疏奖励（sparse rewards）、长程任务（long-horizon tasks）</p>
+          </li>
+          <li class="item">
+            <p>机构：法国国家信息与自动化研究所（Inria）、巴黎高等师范学院、法国国家科学研究中心（CNRS）、巴黎文理研究大学（PSL）、Kyutai<br>核心价值问题：机器人 RL 缺稠密奖励：只看任务成败给不出中间信号，而人工标进度太贵。<br>方法：RoboProgress：粗到细视觉 grounding 做帧级任务进展估计，配 8 万条轨迹训练集与 1000 条人工标注 OOD 评测集。<br>为什么值得看：在 OOD 进展估计与失败检测上达 SOTA 并提升在线 RL；给机器人 RL 提供了一个可用的稠密奖励模型。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.10013">RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning</a>
+            <p class="keywords">关键词：机器人 RL（robot RL）、稠密奖励（dense rewards）、任务进展估计（task progress estimation）、视觉 grounding（visual grounding）</p>
+          </li>
+          <li class="item">
+            <p>机构：Allometry Labs、哥伦比亚大学商学院、英属哥伦比亚大学尚德商学院<br>核心价值问题：扑克类游戏是多智能体不完全信息博弈的试金石，但此前突破多在双人德州扑克——三人以上、持续多方参与、带再加注（rebid）鼓励诈唬的 Liar's Poker，AI 能否达到精英人类水平？<br>方法：Solly：自博弈训练，扩展 Regularized Nash Dynamics（R-NaD）——无模型 actor-critic 深度 RL，零测试时算力。<br>为什么值得看：首个在 Liar's Poker 上达到精英人类水平的 AI agent，单挑与多人均达精英水平；首次证明正则化自博弈策略梯度方法能在三人以上不完全信息博弈中与精英人类竞争。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.09196">Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning</a>
+            <p class="keywords">关键词：多智能体博弈（multi-agent games）、不完全信息博弈（imperfect-information games）、自博弈（self-play）、扑克 AI（poker AI）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1207-morning-academic">
         <header class="round-header">
           <h2 id="round-1207-morning-academic">12 月 7 日早报</h2>
@@ -1320,7 +1483,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1205-0830-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 5 日及之前）</summary>
+<section class="round" aria-labelledby="round-1205-0830-academic">
         <header class="round-header">
           <h2 id="round-1205-0830-academic">12 月 5 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -1333,7 +1498,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1205-morning-academic">
+<section class="round" aria-labelledby="round-1205-morning-academic">
         <header class="round-header">
           <h2 id="round-1205-morning-academic">12 月 5 日早报</h2>
           <span class="count">1 条</span>
@@ -1346,8 +1511,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 4 日及之前）</summary>
 <section class="round" aria-labelledby="round-1204-0830-academic">
         <header class="round-header">
           <h2 id="round-1204-0830-academic">12 月 4 日 08:30 轮</h2>
@@ -3662,7 +3825,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 7 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 8 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
