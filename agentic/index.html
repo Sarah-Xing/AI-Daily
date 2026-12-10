@@ -11764,8 +11764,8 @@
         </header>
         <ol class="items">
           <li class="item">
-            <p>DAIR.AI 总结了论文《Where the Tokens Go》（arXiv:2612.11850）：通过优化 agent 框架与决策模型降低生产级编码 agent 的成本，在真实基准上比 Claude Code 快 65%，十二轮会话下比 Claude Opus 5 少用 51% 的 token。关心 agent 推理成本的人可以看看。</p>
-            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7536562087288803329/">Where the Tokens Go：生产级编码 Agent 的成本优化</a>
+            <p>机构：XON（土耳其）<br>核心价值问题：编码 agent 按 token 计费，但大部分 token 不是模型选的，而是 agent 外围的 harness（脚手架）决定的；这篇来自一线生产 agent 的经验报告想搞清楚，一个已上线 agent 的成本问题到底长什么样、token 都花到哪去了。<br>方法：作者在自家生产级终端编码 agent puq code 上做了 504 场多轮基准会话的实测，把 harness 的成本杠杆分成两类：固定规则的优化（如缓存布局、工具输出摘要）和由小型决策模型做的决策（选工具、选搜索结果、选 effort 档位、选模型）；并在固定模型与任务条件下做对照，量化每类杠杆的省钱效果，还与 Claude Code 等五个 agent 做了同模型对比。<br>为什么值得看：只靠 harness 优化，12 轮会话在 Claude Opus 5.5 上成本降低 51%、Sonnet 5.5 上降低 28%；决策模型选 Sonnet 时，真实基准上成本比 Claude Code on Opus 低 65% 且全部测试通过，而全部决策加起来不到会话成本的 0.1%。做编码 agent、关心推理成本的人值得读。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.11850">Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent</a>
             <p class="keywords">关键词：编码 agent（coding agents）、推理成本（inference cost）、token 优化（token optimization）、Claude Code</p>
           </li>
         </ol>
