@@ -414,7 +414,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1207-morning">
+                  <details class="archive">
+        <summary>历史归档（12 月 7 日及之前）</summary>
+<section class="round" aria-labelledby="round-1207-morning">
         <header class="round-header">
           <h2 id="round-1207-morning">12 月 7 日早报</h2>
           <span class="count">1 条</span>
@@ -427,8 +429,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 6 日及之前）</summary>
 <section class="round" aria-labelledby="round-1206-morning">
         <header class="round-header">
           <h2 id="round-1206-morning">12 月 6 日早报</h2>
@@ -1175,6 +1175,189 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1210-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1210-morning-academic">12 月 10 日早报</h2>
+          <span class="count">35 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>ICLR 2027 将于 12 月 16 日公布终审结果，会议 2027 年 4 月在旧金山举行，强化学习列在征稿主题内。投了 ICLR 的话这周可以留意结果。</p>
+            <a class="source-link" href="https://iclr.cc/Conferences/2027/CallForPapers">ICLR 2027 Call for Papers</a>
+            <p class="keywords">关键词：ICLR 2027、学术会议（conferences）、强化学习（reinforcement learning）、投稿（submissions）</p>
+          </li>
+          <li class="item">
+            <p>NeurIPS 2026 的持续学习 workshop 将于 12 月 12 日举办一场 panel“从持续学习到递归自我改进：Agent 能走多远？”，嘉宾包括 Kianté Brantley、Reza Haffari、Adam White 与 Liang Zheng，涉及 agent 强化学习与递归自我改进。NeurIPS 本周正在举行。</p>
+            <a class="source-link" href="https://neurips26-cl4fmagents.github.io">Continual Learning in the Era of Foundation Models and Embodied Agents — NeurIPS 2026 Workshop</a>
+            <p class="keywords">关键词：持续学习（continual learning）、递归自我改进（recursive self-improvement）、NeurIPS 2026</p>
+          </li>
+          <li class="item">
+            <p>机构：南安普顿大学、Luffy AI、Anyscale<br>核心价值问题：多策略深度 RL 在 Atari-57 上分数最高，但依赖分布式训练基础设施且代码不开源，难以普及。<br>方法：提出 Pot of Gold（PoG），用进化元控制器在多个策略间选择，结合多策略学习器。<br>为什么值得看：Atari-200M 人类归一化 IQM 达 11.7，超过 MEME（9.5）与 Dreamer-v3（8.9），单卡 11 小时训完且开源；把最强的多策略 RL 做到了单机可复现。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15047">Pot of Gold: Efficient and Performant Evolutionary Policy Mixtures for Deep Reinforcement Learning</a>
+            <p class="keywords">关键词：多策略 RL（multi-policy RL）、进化方法（evolutionary methods）、Atari、单机训练（single-GPU training）</p>
+          </li>
+          <li class="item">
+            <p>机构：Tiiny AI<br>核心价值问题：开源编码 agent 的 RL 训练往往依赖 SFT 或教师轨迹蒸馏，纯 RL 路线能否训出可用的 4B 编码 agent 尚不明确。<br>方法：从 Qwen3.5-4B 出发做三轮 RL，不加 SFT 与教师蒸馏；在线难度校准任务合成加异步部分 rollout 的 Binary-TV DPPO，共 370 个优化步。<br>为什么值得看：完整开源——三版检查点、794 个仓库锚定的 Python 任务、TaskPilot 任务合成管线及对 Molt-RL 的适配；小尺寸纯 RL 编码 agent 的可复现路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14924">OpenFrogNano: Training 4B Coding Agents via Loop RL</a>
+            <p class="keywords">关键词：编码 agent（coding agents）、纯 RL 训练（pure RL training）、开源（open source）</p>
+          </li>
+          <li class="item">
+            <p>机构：约翰斯·霍普金斯大学<br>核心价值问题：RLVR 里常用的奖励依赖采样（如 DAPO 的动态补充）到底在优化什么目标并不清楚，数据筛选技巧与梯度估计之间的关系缺乏理论刻画。<br>方法：提出“隐含目标演算”，把采样过程与梯度估计映射到其隐含的 prompt 级目标。<br>为什么值得看：在二值奖励与组均值中心化下证明 DAPO 式动态补充在整体缩放意义下保持了原估计量的 prompt 相对权重；给 RLVR 的常用数据技巧一个清晰的理论说法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14065">Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR</a>
+            <p class="keywords">关键词：RLVR、奖励依赖采样（reward-dependent sampling）、理论分析（theoretical analysis）、DAPO</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、Manifold AI、中关村学院、西安交通大学<br>核心价值问题：把通用 VLM 变成原生机器人 agent 的端到端 RL 管线成本极高——以往做法把全部历史帧与思考拼进一个不断增长的 transcript，在 LIBERO 上要 3.3 万 H100 小时、触及 256k 上下文上限。<br>方法：用在线 RL 直接训练，不依赖演示与专用动作头，并把每轮思考深度与跨轮记忆拆开处理，解决 transcript 无限增长的问题。<br>为什么值得看：把通用 VLM 转原生机器人使用的 RL 成本瓶颈讲清楚并给出更便宜的路线；机器人 VLA 后训练值得关注的进展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15470">Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use</a>
+            <p class="keywords">关键词：机器人 RL（robot RL）、VLM、端到端 RL（end-to-end RL）、具身智能（embodied AI）</p>
+          </li>
+          <li class="item">
+            <p>机构：密歇根大学、三星美国研究院<br>核心价值问题：预训练机器人策略（如 VLA）经 SFT 后换到新任务环境常失效，尤其接触丰富的任务；现有真实世界 RL 方法在目标环境还要额外采演示，SFT 策略本身很少成功时效率低甚至无法提升。<br>方法：在分布外目标环境中做真实世界 RL 后训练，不在目标环境采集额外演示，覆盖 SFT 策略很少成功的区间。<br>为什么值得看：针对“SFT 策略在目标环境很少成功”这一最难的区间，做了不依赖新演示的真实世界 RL；机器人策略落地的实用方向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15351">Efficient Real-World RL Post-Training in OOD Environments</a>
+            <p class="keywords">关键词：真实世界 RL（real-world RL）、机器人策略（robot policies）、后训练（post-training）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学<br>核心价值问题：PPO-Clip 是最常用的策略优化算法，但其随机版本的全局收敛性缺乏严格理论保证。<br>方法：在折扣有限 MDP、表格 softmax 策略与正则化目标下分析随机 PPO-Clip，刻画优化几何，证明前向 KL 正则化目标在合适的内部区域局部光滑。<br>为什么值得看：给出随机 PPO-Clip 的高概率全局收敛保证；最常用 RL 算法的罕见严格理论结果。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14570">High-Probability Global Convergence of Stochastic PPO-Clip with Regularized Policy Objectives</a>
+            <p class="keywords">关键词：PPO、收敛理论（convergence theory）、策略优化（policy optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：复旦大学、字节跳动<br>核心价值问题：GUI agent 的组式 RL 里，困难状态下整段采样得到的组内奖励差异太小，相对优势趋近于零，生成成本高却学不到东西。<br>方法：SG-GRPO 利用目标包围框作为短的可验证空间前缀，恢复有信息量的优势信号。<br>为什么值得看：针对 GUI agent 的 GRPO 优势消失问题给出空间引导的解法；GUI 操作 agent 训练的针对性改进。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14921">SG-GRPO: Spatially Guided Group-Relative Policy Optimization for GUI Agents</a>
+            <p class="keywords">关键词：GUI agent、GRPO、空间引导（spatial guidance）、优势信号（advantage signals）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院自动化研究所、腾讯混元、中国科学院大学<br>核心价值问题：同一 prompt 的所有 rollout 都失败且奖励相同时，GRPO 给每条轨迹的相对优势都是零，训练陷入死区。<br>方法：TRACE 让策略在选定轨迹上用自己的草稿在上下文中精修动作，不需要教师或参考答案。<br>为什么值得看：FrozenLake 上全失败 prompt 占比在 150 步附近从 GRPO 的约 40% 降到约 25%；不依赖教师的自举式改进思路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14890">One More Step Makes a Difference: Trajectory Shaping via In-Context Self-Guidance for LLM Reinforcement Learning</a>
+            <p class="keywords">关键词：GRPO、轨迹塑形（trajectory shaping）、自举改进（self-bootstrapping）、LLM RL</p>
+          </li>
+          <li class="item">
+            <p>机构：字节跳动、加州大学圣迭戈分校、新加坡国立大学<br>核心价值问题：VLM 复杂视觉推理的 RL 里 prompt 难度差异极大，DAPO、GSPO 对所有 prompt 用同一静态裁剪范围：难任务上截掉有价值的探索，易任务上又压不住噪声更新。<br>方法：按 prompt 难度自适应调整更新约束，替代静态裁剪。<br>为什么值得看：点出静态裁剪的“静态困境”并给出按难度自适应的解法；VLM 推理 RL 的针对性方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14253">Variance-Aware Sequence Policy Optimization</a>
+            <p class="keywords">关键词：VLM 推理（VLM reasoning）、策略优化（policy optimization）、自适应裁剪（adaptive clipping）</p>
+          </li>
+          <li class="item">
+            <p>机构：Futurewei<br>核心价值问题：找低秩矩阵乘法方案（Strassen 把 2×2×2 的秩从 8 降到 7）面临巨大的探索空间与大量对称性，搜索效率是瓶颈。<br>方法：先回顾并改进在（项重写）flip 图上的随机游走搜索，再借鉴 RL 思想建立模型，更高效地推断降秩方案。<br>为什么值得看：把 RL 搜索思想用到经典的矩阵乘法秩问题；ACML 2026 论文，方法论上有意思的交叉。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14593">Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs</a>
+            <p class="keywords">关键词：矩阵乘法（matrix multiplication）、RL 搜索（RL search）、组合优化（combinatorial optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：电子科技大学、新疆工业大学<br>核心价值问题：参数共享的多智能体 RL 里梯度冲突损害训练，但冲突在网络中如何分布并不清楚，全网统一处理掩盖了细粒度的干扰。<br>方法：分析发现梯度冲突集中在特定层与张量、且冲突区域随训练动态移动；提出结构感知的冲突缓解，只在冲突实际发生处干预。<br>为什么值得看：对参数共享 MARL 的梯度冲突做了定位分析而非笼统处理；多智能体训练的精细化改进。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15094">A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning</a>
+            <p class="keywords">关键词：多智能体 RL（multi-agent RL）、梯度冲突（gradient conflicts）、参数共享（parameter sharing）</p>
+          </li>
+          <li class="item">
+            <p>机构：山东大学、中国科学院自动化研究所、理想汽车、清华大学、国防科技大学<br>核心价值问题：合作多智能体 RL 的探索效率低，好的多步联合动作片段难以被复用。<br>方法：提出 Temporal Skill Reuse（TSR），从在线轨迹中动态提取高价值联合动作片段作为时序技能，引导探索；不引入单独的高层策略，保持去中心化执行。<br>为什么值得看：把轨迹中的高价值片段变成可复用的探索技能，且不增加层级结构；合作 MARL 探索的新思路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14873">From Trajectories to Skills: Temporal Skill Reuse for Efficient Exploration in Cooperative MARL</a>
+            <p class="keywords">关键词：合作多智能体 RL（cooperative MARL）、时序技能（temporal skills）、探索（exploration）</p>
+          </li>
+          <li class="item">
+            <p>机构：韩国科学技术院（KAIST）<br>核心价值问题：具身多智能体不仅要学会怎么动，还要学会看什么——现有 RL 把观测当成固定输入，忽略了智能体可以主动控制信息获取。<br>方法：形式化合作 MARL 中的主动感知，提出 SCOPE 框架：每个智能体同时选任务动作与感知动作，按局部情境与角色自适应调整感知决策。<br>为什么值得看：把“学看什么”纳入多智能体 RL 的正式框架；具身多智能体感知与决策的交叉方向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14359">Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning</a>
+            <p class="keywords">关键词：主动感知（active sensing）、多智能体 RL（multi-agent RL）、具身智能（embodied AI）</p>
+          </li>
+          <li class="item">
+            <p>机构：K. N. Toosi 工业大学（伊朗）<br>核心价值问题：稀疏奖励的多智能体环境里探索困难，MAPPO 难以发现有效策略。<br>方法：内层 PPO 训练带智能体身份嵌入的共享策略与局部/联合评论家，外层 CMA-ES 定期调整初始智能体状态分布（训练中 70% 默认、30% 课程）。<br>为什么值得看：进化策略与多智能体 PPO 的双层结合，针对稀疏奖励探索；已发表于 Swarm and Evolutionary Computation。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14101">CMA-MAPPO: Integrating Covariance Matrix Adaptation Evolution Strategy with Multi-Agent Proximal Policy Optimization for enhanced exploration in sparse-reward environments</a>
+            <p class="keywords">关键词：稀疏奖励（sparse rewards）、多智能体 RL（multi-agent RL）、进化策略（evolution strategies）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港具身智能实验室、QYRO、香港中文大学、北京航空航天大学<br>核心价值问题：多智能体机器人足球是长时程、强物理交互的混合合作竞争博弈，存在严重的非传递性；自博弈会陷入次优团队策略，而 Fictitious Cross-Play 在机器人足球上会停滞于过度保守打法，且种群扩大会推高评估成本。<br>方法：提出 FXP*：平衡种群进化（经验支配剪枝加采样下限）结合因果消息聚合，用分层策略结合高层团队配合与预训练低层技能。<br>为什么值得看：在轮式机器人足球直接对抗中优于全部对比方法，并在中型与小型人形 3v3 中展现传球、分工、无球跑动等涌现配合；机器人足球多智能体训练的扎实进展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14348">Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer</a>
+            <p class="keywords">关键词：机器人足球（robot soccer）、多智能体训练（multi-agent training）、自博弈（self-play）</p>
+          </li>
+          <li class="item">
+            <p>作者：Haobo Huang<br>核心价值问题：卡牌构筑游戏里智能体要在不知敌人与奖励的情况下提前选牌，搜索式方法成本高，无搜索的 RL 能否打好《杀戮尖塔 2》尚待验证。<br>方法：异步 RL 训练六个角色专用策略，在原始游戏引擎中贪心部署，不做搜索。<br>为什么值得看：六个公开检查点在 Ascension 10 难度 6000 局赢下 5510 局（约 91.8%，95% 区间 91.07–92.58%）；难游戏上的强无搜索 RL 结果。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14299">SpireNet: Search-Free Reinforcement Learning across Six Characters in Slay the Spire 2</a>
+            <p class="keywords">关键词：卡牌游戏（card games）、无搜索 RL（search-free RL）、游戏 AI（game AI）</p>
+          </li>
+          <li class="item">
+            <p>机构：纽约大学、纽约市立学院<br>核心价值问题：人形机器人骑自平衡独轮车要像人一样从手册里的模糊规则学起，还要在学新技能时不丢旧技能。<br>方法：把手册规则写成目标/失败谓词、安全集与符号规则；每个新技能都是带约束的问题（提升新技能的同时每个旧技能保持证书）；“Earned-Authority Apprenticeship”让残差策略逐级获得对手册先验更大的权限，只有新回合验证旧技能仍在才保留检查点。<br>为什么值得看：从模糊手册规则到像专业骑手一样骑独轮车，且技能可累积不遗忘；技能保持式 RL 的有趣案例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14151">From a Rider&#x27;s Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、技能保持（skill retention）、独轮车（unicycle）</p>
+          </li>
+          <li class="item">
+            <p>机构：滑铁卢大学、卡尔斯鲁厄理工学院<br>核心价值问题：人形机器人玩滑板要操纵一块有关节、无动力的滑板，靠单侧足部接触保持平衡并完成连续特技，动作链很长。<br>方法：先训无参考的专家 RL 特技策略，再蒸馏为本体感知通用策略，完成连续空中与地面特技序列。<br>为什么值得看：专家到通用的蒸馏路线做出连续滑板特技线；人形全身运动技能的前沿演示。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.13867">Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、全身运动（whole-body motion）、策略蒸馏（policy distillation）</p>
+          </li>
+          <li class="item">
+            <p>机构：华南理工大学、深圳大学<br>核心价值问题：四足机器人不同地形的接触动力学差异大，世界模型难学准，训练运动策略要大量物理仿真交互。<br>方法：多地形机器人世界模型，VAE 地形几何编码器加动作条件预测，处理多变接触动力学与触地瞬间关节速度突变。<br>为什么值得看：用世界模型大幅减少四足运动策略训练所需的仿真交互；机器人世界模型在运动控制上的落地。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14899">MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies</a>
+            <p class="keywords">关键词：四足机器人（quadruped robots）、世界模型（world models）、样本效率（sample efficiency）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学（广州）、香港中文大学<br>核心价值问题：模仿训练的 VLA 模型能复现演示动作，却不理解动作的物理后果。<br>方法：用隐式动作理解世界模型强化动作生成，迫使策略捕捉动作动力学与交互语义，而非只模仿演示。<br>为什么值得看：把世界模型从预测视频变成理解动作，补 VLA 的物理理解短板；VLA 后训练的新思路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.12818">RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model</a>
+            <p class="keywords">关键词：VLA、世界模型（world models）、动作理解（action understanding）、机器人（robotics）</p>
+          </li>
+          <li class="item">
+            <p>机构：Salesforce AI Research、加州大学圣巴巴拉分校<br>核心价值问题：给 LLM agent 的提示有没有用，取决于 agent 当前的策略，而策略在学习中不断变化，静态提示很快过时。<br>方法：联合训练 LLM agent 与一个专用的反思提示生成器：提示以 agent 自己的尝试为条件，用后续加提示尝试的奖励优化，并借助有效提示的持久记忆。<br>为什么值得看：把“提示”本身变成可学习、随策略进化的对象；agent harness 与 RL 结合的新方向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15347">EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator</a>
+            <p class="keywords">关键词：agent 提示（agent prompts）、可学习提示（learnable prompts）、RL 训练（RL training）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学、香港城市大学<br>核心价值问题：个性化 agent 的记忆管理是长时程 RL 问题，但轨迹级稀疏终点奖励在几十轮对话上的信用分配极难，且无法告诉模型该创建还是更新哪条记忆。<br>方法：OPSDM 用在策略自蒸馏加双视角监督，提供操作级的细粒度指导。<br>为什么值得看：把记忆管理从启发式规则变成有细粒度监督的 RL 问题；长程个性化 agent 的记忆方向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14993">OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision</a>
+            <p class="keywords">关键词：个性化 agent（personalized agents）、记忆管理（memory management）、长程对话（long-horizon dialogue）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学圣迭戈分校<br>核心价值问题：想让 VLM 批评并修正自己的答案，既缺带可验证标签的感知题目，也缺覆盖整个自我反思循环的 RL 配方。<br>方法：建 VeriPercept-9k（9000 道单图可验证感知题，9 类任务）加多轮 GRPO 配方，在 Qwen2.5-VL-7B 上训完整自我反思循环。<br>为什么值得看：数据与配方一起给出；SFT 混合阶段在被评估的基准中有 7 个与基座模型差距在 1.3 分以内，自我反思能力与通用能力兼顾的尝试。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14444">Double Take: Verifiable Perception Data and Multi-Turn GRPO for Visual Self-Reflection</a>
+            <p class="keywords">关键词：视觉自我反思（visual self-reflection）、VLM、GRPO、可验证数据（verifiable data）</p>
+          </li>
+          <li class="item">
+            <p>作者：Ruiying Peng<br>核心价值问题：搜索 agent 要在答案准确率与工具调用成本之间权衡；现有方法只在策略的自然 rollout 终点上优化，以为采样终点的前沿就是最优。<br>方法：发现金答案的置信度常在中间步骤达到峰值、随后随工具调用积累而下降；沿单条轨迹跟踪答案可靠性，用可靠性–效率奖励找到更优的早停点。<br>为什么值得看：指出很多自然终点都被同一路径上更早、更便宜、更可靠的停点支配；搜索 agent 准确率–效率前沿的新视角。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14034">ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts</a>
+            <p class="keywords">关键词：搜索 agent（search agents）、准确率效率权衡（accuracy-efficiency tradeoff）、早停（early stopping）</p>
+          </li>
+          <li class="item">
+            <p>作者：Maxwell Team<br>核心价值问题：开放网络研究需要持续、有证据支撑的 agentic 搜索，现有方法在长程证据性研究上能力不足。<br>方法：能力导向的中期训练加在可验证难题上的后训练（通过答案优先知识图谱构建与问题审计生成任务）；SFT 对齐工具使用轨迹，RL 提升任务解决率与效率。<br>为什么值得看：9B 受控 SFT 对比显示其数据优于原始与精炼的开源替代方案；agentic 搜索的系统性训练路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.12367">MaxSail: Navigating the Sea of Web Information with Agentic Search</a>
+            <p class="keywords">关键词：agentic 搜索（agentic search）、中期训练（mid-training）、后训练（post-training）</p>
+          </li>
+          <li class="item">
+            <p>机构：萨塞克斯大学<br>核心价值问题：基于 RL 的拥塞控制训练与部署管线各家自造，复现性差。<br>方法：模块化框架，把环境、状态表示、动作空间、奖励函数与学习器拆成可互换组件，支持单智能体与多智能体训练。<br>为什么值得看：面向可部署的 RL 拥塞控制框架发布，瞄准网络 RL 的复现性痛点；基础设施类工作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14711">Olympus: A Modular Framework for Training Deployment-Ready Reinforcement Learning-Based Congestion Control</a>
+            <p class="keywords">关键词：拥塞控制（congestion control）、RL 框架（RL framework）、可部署 RL（deployable RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：苏黎世联邦理工学院、马克斯·普朗克智能系统研究所、ELLIS 研究所（图宾根）、图宾根 AI 中心<br>核心价值问题：辅导 LLM 用 RL 对着模拟学生训，模拟学生永远热情、每轮都回应；遇到真实不配合的学生，辅导模型会过早泄露答案、留不住学生注意力。<br>方法：在学生不投入的条件下重新优化辅导模型，兼顾教学法与学生参与度。<br>为什么值得看：点出模拟学生与真实学生的分布差是辅导 RL 失效的关键；教育 agent 训练的务实修正。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14193">Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement</a>
+            <p class="keywords">关键词：辅导 LLM（tutor LLMs）、学生参与度（student engagement）、教育 agent（educational agents）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、Pharmolix Inc.<br>核心价值问题：结构药物设计里去噪生成模型的对齐方法各成一家，存在价值估计偏差、数据利用低效、离策略等问题，缺乏统一框架。<br>方法：提出 RL4SBDD，在理论上统一现有对齐方法并形式化其局限；RL4SBDD-M 变体用奖励条件策略，避免价值估计、充分利用数据。<br>为什么值得看：把药物设计生成模型的对齐收进一个 RL 框架；RL 方法论向科学应用的扩展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15018">Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design</a>
+            <p class="keywords">关键词：结构药物设计（structure-based drug design）、生成模型对齐（generative model alignment）、RL</p>
+          </li>
+          <li class="item">
+            <p>机构：科罗拉多大学博尔德分校、北达科他大学<br>核心价值问题：前沿云端语言模型进化学与分子研究有严格知识产权壁垒，10B 以下的紧凑化学模型又做不好多步定量推理，且推理常被截断。<br>方法：0.75B–8.95B 开源权重双语化学推理模型家族加校准验证器；四阶段全参数管线（337.98M token 化学继续预训练、18008 条双语混合思考 SFT、21 个确定性双语定量化学生成器上的难挖掘可验证 GRPO、事后温度校准验证），双语污染审计把关。<br>为什么值得看：推理轨迹压缩 4.3–4.7 倍至平均 324–352 token、截断率低于 0.5%，验证器温度校准后 ECE 0.0251、AUROC 0.9531；小尺寸化学推理模型加 GRPO 的完整发布。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14710">Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion</a>
+            <p class="keywords">关键词：化学推理（chemistry reasoning）、小模型（small models）、GRPO、双语模型（bilingual models）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学戴维斯分校、伊利诺伊大学厄巴纳-香槟分校<br>核心价值问题：可微仿真能让机器人学习、规划与系统辨识更高效，但接触梯度通常昂贵、与仿真接触模型不一致，或在接触发生前没有信息。<br>方法：面向 MuJoCo 凸软接触动力学的 GPU 物理引擎，对收敛的接触解做隐式微分，得到精确梯度。<br>为什么值得看：三点同时解决——精确、与接触模型一致、接触前也有信息；机器人可微仿真的基础设施。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14423">NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics</a>
+            <p class="keywords">关键词：可微仿真（differentiable simulation）、机器人（robotics）、GPU 物理引擎（GPU physics engine）</p>
+          </li>
+          <li class="item">
+            <p>机构：南洋理工大学、微软亚洲研究院、威斯康星大学麦迪逊分校<br>核心价值问题：长程操作里成败取决于当前输入已看不到的任务相关事件，VLA 策略是非马尔可夫的。<br>方法：语义引导的在线记忆，只记录引起任务相关变化的少数动作，并把“何时记录”与“保留的历史如何变成后续步骤的可用上下文”耦合起来。<br>为什么值得看：给长程 VLA 加了按需记录的语义记忆；长程操作记忆的新机制。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14388">RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies</a>
+            <p class="keywords">关键词：VLA、在线记忆（online memory）、长程操作（long-horizon manipulation）</p>
+          </li>
+          <li class="item">
+            <p>机构：高通 AI 研究院<br>核心价值问题：生成式驾驶模拟器里做策略后训练，传感器渲染与策略推理互相串行等待，rollout 吞吐成瓶颈。<br>方法：受推测解码启发的“推测渲染”框架，打破渲染与推理的依赖。<br>为什么值得看：解决生成式模拟器里 RL 训练的吞吐瓶颈；自动驾驶策略后训练的基础设施。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.13933">Scalable Rollout Generation for Generative Driving Simulators</a>
+            <p class="keywords">关键词：自动驾驶（autonomous driving）、生成式模拟器（generative simulators）、RL 训练吞吐（RL training throughput）</p>
+          </li>
+          <li class="item">
+            <p>机构：Lemurian Labs、俄亥俄州立大学<br>核心价值问题：RL 训练里训练引擎重打分的 rollout 对数概率与生成它的推理引擎不一致，不同厂商、代际的 GPU 输出也不同，复现与审计都成问题。<br>方法：Certunda 提供认证舍入，让独立实现算出比特一致的结果，审计者能区分篡改与 bug、而非数值噪声。<br>为什么值得看：RL 训练可复现性的底层问题——跨引擎、跨硬件比特一致推理；训练基础设施的务实工作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.12468">Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations</a>
+            <p class="keywords">关键词：比特一致推理（bit-identical inference）、RL 可复现性（RL reproducibility）、推理引擎（inference engines）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1209-1230-academic">
         <header class="round-header">
           <h2 id="round-1209-1230-academic">12 月 9 日 12:30 轮</h2>
@@ -1530,7 +1713,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1207-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 7 日及之前）</summary>
+<section class="round" aria-labelledby="round-1207-morning-academic">
         <header class="round-header">
           <h2 id="round-1207-morning-academic">12 月 7 日早报</h2>
           <span class="count">31 条</span>
@@ -1693,8 +1878,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 6 日及之前）</summary>
 <section class="round" aria-labelledby="round-1206-1230-academic">
         <header class="round-header">
           <h2 id="round-1206-1230-academic">12 月 6 日 12:30 轮</h2>
@@ -4048,7 +4231,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 9 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 10 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
