@@ -383,6 +383,49 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1211-morning">
+        <header class="round-header">
+          <h2 id="round-1211-morning">12 月 11 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Black Forest Labs 12 月 10 日宣布收购苏黎世全栈机器人学习公司 mimic robotics（ETH Zurich 2024 年孵化），金额为九位数、BFL 称是欧洲机器人初创公司最大一笔收购；mimic 60 多人团队将组成 Black Forest Labs Robotics，目标是用同一个统一世界模型同时驱动图像、视频生成与机器人控制。双方此前已合作 FLUX-mimic 并在 Audi 工厂测试部署，客户还包括 BMW Group 与 Arvato。值得看的是生成式媒体实验室第一次把“世界模型”变成硬件与工厂部署；但须写清具体金额与现金/股票结构未披露，工厂数字为公司自报、无独立验证。</p>
+            <a class="source-link" href="https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html">Black Forest Labs 以九位数金额收购 mimic robotics，成立机器人部门押注统一世界模型（Black Forest Labs 官方新闻稿，GlobeNewswire，一手）</a>
+            <p class="keywords">关键词：世界模型（world models）、机器人（robotics）、收购（acquisition）、Black Forest Labs</p>
+          </li>
+          <li class="item">
+            <p>Zyphra 12 月 10 日以 Apache 2.0 开源 ZAYA1.5-8B-Diffusion：8.8B 总参数、每 token 激活 1.3B 的 MoE 扩散语言模型，同一套权重先用一步掩码扩散起草一整块 token、再自回归验证，输出分布与普通自回归解码一致、速度最高约 2.1 倍；vLLM 首日支持。Zyphra 自报 SWE-bench Verified 61.1%、16 项编码/agent/推理评测平均 49.5%。值得看的是扩散语言模型第一次以“自推测解码”的形态进入可部署的开源权重；但须写清全部基准与速度均为 Zyphra 自报、技术报告尚未发布，扩散加速需 vLLM 专用镜像。</p>
+            <a class="source-link" href="https://www.zyphra.com/our-work?filter=models">Zyphra 开源 ZAYA1.5-8B-Diffusion：自推测扩散语言模型，8.8B 总参数、1.3B 激活（Zyphra 官方页面，一手）</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、自推测解码（self-speculative decoding）、开源（open source）</p>
+          </li>
+          <li class="item">
+            <p>商汤 SenseNova 团队 12 月 10 日公开 SenseNova-Realita V1.0 推理代码（权重此前已上 Hugging Face，FP8 与 GGUF 量化版同日可用）：基于 MiniMax-H3，一张角色图加文本或录音即可逐 chunk 同步生成语音与视频，17 帧一个 chunk，动作提示词可逐 chunk 切换；项目方称音频驱动可连续生成最长 24 小时且角色不漂移。值得看的是“实时交互数字人”第一次以开源权重+代码的形态出现；但须写清 24 小时与实时速度均为项目方自报，且权重受 MiniMax-H3 社区许可约束（不覆盖美国、欧盟、英国、韩国）。</p>
+            <a class="source-link" href="https://github.com/OpenSenseNova/SenseNova-Realita">商汤 SenseNova-Realita V1.0 推理代码公开：一张图实时流式生成说话数字人（OpenSenseNova 官方 GitHub，一手）</a>
+            <p class="keywords">关键词：数字人（digital humans）、实时流式生成（real-time streaming generation）、说话头像（talking avatars）、开源（open source）</p>
+          </li>
+          <li class="item">
+            <p>Epic Games 12 月 10 日发布 Unreal Engine 5.9，其中实验性的 Unreal Canvas 是编辑器内的生成式工作区：用文本提示、参考图或自有场景直接生成概念图、图像、3D 网格与视频，迭代时保持构图与相机视角，产物可直接进项目；同版还有 Unreal MCP 与 Unreal Assistant。值得看的是游戏引擎正在把生成式 AI 从“外部工具导素材”变成“编辑器内原生工作流”，且 Epic 选择了自带密钥（BYOK）路线；但须写清 Canvas、MCP 均为实验性功能，生成费用由开发者自付模型厂商。</p>
+            <a class="source-link" href="https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274">Epic 发布 Unreal Engine 5.9：Unreal Canvas 把生成式资产创作搬进编辑器（Epic 官方论坛发布帖，一手）</a>
+            <p class="keywords">关键词：Unreal Engine、生成式资产（generative assets）、游戏开发（game development）、编辑器集成（editor integration）</p>
+          </li>
+          <li class="item">
+            <p>旧金山初创 Perfect 12 月 8 日宣布 Intelligent Media 并完成由 Index Ventures 领投的 7000 万美元种子轮（Sequoia、OpenAI Fund 等参投）：把推荐算法与生成式视频模型融合，为每个观看者实时生成个性化视频流，而非从存量库里挑选；首个产品是已上线的生成式购物 beta。值得看的是这是“生成式视频进入消费级信息流”的第一次大额押注——推荐的终局可能从排序变成生成；但须写清公司未公布延迟、模型与输出规格，实时性仅有演示为据。</p>
+            <a class="source-link" href="https://www.indexventures.com/perspectives/perfect-inventing-intelligent-media/">Perfect 推出 Intelligent Media 并完成 7000 万美元种子轮：推荐系统不再挑视频、而是实时生成视频（Index Ventures 官方投资文章，一手）</a>
+            <p class="keywords">关键词：实时生成视频（real-time generated video）、推荐系统（recommendation systems）、智能媒体（intelligent media）、融资（funding）</p>
+          </li>
+          <li class="item">
+            <p>阿里巴巴 12 月 10 日晚（美西）在 Hugging Face 发布 SparkStreamer-H3-33B-158F-4Step-FP8 检查点：基于 MiniMax-H3 33B，文本+首帧+相机轨迹逐 chunk 生成最长 20 秒、768×1344、24fps 的带音频视频，采用 RoLA 稀疏注意力（90% 稀疏）、4 步蒸馏与 MXFP8 量化感知训练；发布方实测 20 秒片段在 4×H100/H200 上约 33 秒生成完。值得看的是流式音视频生成的加速研究落到了可下载的权重；但须写清仅发布七个训练阶段中的第 7 阶段权重、需另行获取 MiniMax-H3 基础权重且要多卡运行，速度为发布方自测。</p>
+            <a class="source-link" href="https://huggingface.co/alibabagroup/SparkStreamer-H3-33B-158F-4Step-FP8">阿里 SparkStreamer 权重上架 Hugging Face：33B 音视频流式生成的 4 步 FP8 检查点（Hugging Face 模型页，一手）</a>
+            <p class="keywords">关键词：音视频流式生成（audio-video streaming generation）、少步推理（few-step inference）、FP8、开源权重（open weights）</p>
+          </li>
+          <li class="item">
+            <p>动漫创作平台 PixAI 12 月 10 日上线视频模型 V4.2 与 V4.2 Lite：单次生成最长 30 秒视频、无需拼接，支持图片/视频/音频混合参考，并称角色、道具、声音与空间一致性及画面内文字数字渲染均有提升。值得看的是 30 秒单次生成正成为视频模型的标配门槛，连垂直动漫平台都在跟进；但须写清这是厂商自家博客的发布说明、无基准与第三方验证，模型细节未披露。</p>
+            <a class="source-link" href="https://blog.pixai.art/en/pixai-video-model-v4-2-30-second-videos/">PixAI 发布 V4.2 视频模型：单次生成 30 秒视频（PixAI 官方博客，一手）</a>
+            <p class="keywords">关键词：视频生成（video generation）、长视频（long-form video）、PixAI</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1210-2030">
         <header class="round-header">
           <h2 id="round-1210-2030">12 月 10 日 20:30 轮</h2>
@@ -499,7 +542,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1208-2030">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 8 日及之前）</summary>
+<section class="round" aria-labelledby="round-1208-2030">
         <header class="round-header">
           <h2 id="round-1208-2030">12 月 8 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -512,7 +557,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1208-1630">
+<section class="round" aria-labelledby="round-1208-1630">
         <header class="round-header">
           <h2 id="round-1208-1630">12 月 8 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -530,7 +575,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1208-morning">
+<section class="round" aria-labelledby="round-1208-morning">
         <header class="round-header">
           <h2 id="round-1208-morning">12 月 8 日早报</h2>
           <span class="count">3 条</span>
@@ -553,8 +598,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 7 日及之前）</summary>
 <section class="round" aria-labelledby="round-1207-2030">
         <header class="round-header">
           <h2 id="round-1207-2030">12 月 7 日 20:30 轮</h2>
@@ -4822,6 +4865,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1211-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1211-morning-academic">12 月 11 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：南加州大学 Physical Superintelligence Lab；布朗大学；莱斯大学；康奈尔大学；丰田研究院<br>核心价值问题：扩散模型画得好却管不住文字、数量与布局，提示词没法指定确切字形和坐标——精确控制到底该放在潜空间还是像素空间？<br>方法：提出 Code as Pixels，免训练框架：在扩散中间步把一步干净潜变量估计解码成像素，让编码 agent 检查并用程序改像素，再只对改动区域重新编码去噪。<br>为什么值得看：单轮文生图在 7 个基准中的 6 个拿下开源最优、整体超过 Qwen-Image 与 Nano-Banana-Pro；三轮内精修可让冻结模型做无漂移多轮编辑——“代码管精确、扩散管真实”的分工第一次拿出了全面证据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17346">Code as Pixels: Language Model Programs for Better Image Diffusion</a>
+            <p class="keywords">关键词：图像扩散（image diffusion）、语言模型程序（language model programs）、代码表示（code representation）</p>
+          </li>
+          <li class="item">
+            <p>机构：穆罕默德·本·扎耶德人工智能大学（MBZUAI）<br>核心价值问题：视频扩散模型画面逼真、物理却常穿帮——物理合理性能不能不靠外接的视频理解模型、从生成模型自己身上学？<br>方法：提出 SoPhy 自蒸馏：先把预训练视频扩散模型适配成关键帧插值教师，再对齐教师与无关键帧学生的中间特征成对关系，把插值的物理收益蒸馏回生成；教师由学生的 EMA 更新。<br>为什么值得看：物理合理性超过使用大型预训练模型的表征对齐基线——“模型教自己守物理”第一次证明比外接大模型更有效。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17344">SoPhy: Physically Plausible Video Generation via Self-Distillation</a>
+            <p class="keywords">关键词：物理合理视频生成（physically plausible video generation）、自蒸馏（self-distillation）、视频生成（video generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：雅盖隆大学；哥本哈根大学；Ardigen SA<br>核心价值问题：判断视频正放还是倒放是测视频/世界模型时间理解的经典题——但模型答对了，到底是真懂时间，还是在偷看视频编码留下的不对称压缩痕迹？<br>方法：提出 COCOCHAOS（测对编解码信息的敏感度）与 AoT Codec-Free（去掉编解码线索再测）两个互补评估，用探针与期望违背两种范式复查时间之箭评测。<br>为什么值得看：两种范式下时间之箭成绩都对编解码伪影敏感，说明此前归功于“语义时间理解”的部分成绩可能来自压缩捷径——世界模型评测的可信度第一次被系统性地打了问号，代码已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17284">Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead</a>
+            <p class="keywords">关键词：世界模型（world models）、时间箭头（arrow of time）、压缩伪影（compression artifacts）、视频理解（video understanding）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学；新加坡国立大学<br>核心价值问题：多人世界模型要给每个玩家生成一致的视角、还要记住每个动作的后果——物理状态该藏在视觉特征里，还是该显式生成出来？<br>方法：提出 DONK：共享状态扩散把每个实体表示为共享状态行里的一个 token，与多视角视频在同一个网络里一起去噪，状态可随时读出与编辑；再用流映射+在策略分布匹配蒸馏成单步生成。<br>为什么值得看：四人《火箭联盟》上达到最优，单步模型实时运行且视觉质量、控制、跨视角一致性全面超过所有对比方法，一分钟 rollout 最佳，并在《CS2》上验证了迁移——多人世界模型第一次把“显式世界状态”做成了生成的一部分。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17162">DONK: Multiplayer World Models with Generative World State</a>
+            <p class="keywords">关键词：多人世界模型（multiplayer world models）、生成式世界状态（generative world state）、游戏（games）</p>
+          </li>
+          <li class="item">
+            <p>机构：Samsung R&amp;D Institute UK；萨里大学<br>核心价值问题：相机可控的图生视频要靠外部深度估计器渲染首帧，但深度单位与相机轨迹对不上、每段都要估尺度——这个外部估计器能不能干脆不要？<br>方法：提出 VideoSRC：视频扩散 Transformer 的相机适配器本身已编码场景几何，用轻量头从适配器读出深度、沿轨迹渲染首帧，再经同一 DiT 的修复输入喂回；训练视频的已知相机固定了深度单位，推理无需估尺度。<br>为什么值得看：四个基准上旋转误差比 SCoPE-14B 降低 65% 以上，视觉质量与相机一致性均为最佳——视频模型第一次“自己预测深度来控制自己的相机”。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16863">Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera</a>
+            <p class="keywords">关键词：视频扩散（video diffusion）、深度预测（depth prediction）、相机控制（camera control）</p>
+          </li>
+          <li class="item">
+            <p>机构：麻省理工学院（MIT）；NVIDIA；南洋理工大学<br>核心价值问题：视频扩散的稀疏注意力只算一小部分块，其余要么丢掉要么粗估——没算的那部分能不能便宜地“重建”回来？<br>方法：提出 Frame Attention：发现每个头在单帧内的空间注意力分布有跨帧、跨输入复现的头特异模板，于是路由块做精确注意力、其余块用模板加估计的注意力质量低成本重建。<br>为什么值得看：在 Wan2.1-1.3B、LTX-Video 并扩展到 33B 的 MiniMax-H3 上，仅约 10% 精确注意力就生成与稠密注意力最接近的视频，比 FlashAttention 快 5.3 倍、端到端快 1.7 倍——视频扩散稀疏化第一次做到“几乎不掉分还大幅加速”，代码已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16349">Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion</a>
+            <p class="keywords">关键词：视频扩散（video diffusion）、稀疏注意力（sparse attention）、推理加速（inference acceleration）</p>
+          </li>
+          <li class="item">
+            <p>机构：纽约州立大学奥尔巴尼分校；阳明交通大学<br>核心价值问题：多轮图像编辑改着改着画面就崩了，钉住原图又改不动——稳定性与可塑性的两难能不能拆开分别解决？<br>方法：提出 ForceEdit：算子层用 Debiased Self-Forcing 在像素空间自 rollout 上减去教师对未编辑 token 的均匀偏差，训一个可合并的 rank-16 LoRA；状态层用 Progressive Anchor Blending 以单个常数内存锚点引导未编辑轨迹、经守卫掩码提交已验证的局部编辑。<br>为什么值得看：在 11 个开源编辑器上以恒定成本超过过滤、rollout 微调、KV 缓存与稀疏 token 基线，把保真型与连续主动编辑都扩展到 1000 轮，还零样本迁移到 3D 视频编辑 100 轮——多轮编辑第一次有了“千轮不崩”的方案。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16323">ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns</a>
+            <p class="keywords">关键词：多轮图像编辑（multi-turn image editing）、长程编辑（long-horizon editing）、图像生成（image generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：新加坡国立大学<br>核心价值问题：连续扩散语言模型要从头训、成本高——能不能把现成的自回归 LLM 低成本改造成扩散式生成？<br>方法：提出 SC-dLLM，首个把预训练自回归 LLM 低数据量转换为块式连续状态生成的方法：端点重建与内部去噪联合训练同一预测器处理 MASK、连续状态与干净 token，每块从离散掩码出发、经随机连续状态精修、把高置信预测提交为离散 token。<br>为什么值得看：7B 转换只用约 11 亿额外训练 token；1.5B 与 7B 在七个基准上总分 46.8 与 63.89，超过自回归初始化、微调对照与 Fast-dLLM v2——自回归转扩散第一次做到了“便宜且更好”，代码与模型已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16310">Into the Continuum: Efficient Semi-Continuous Diffusion LLMs</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion LLMs）、半连续扩散（semi-continuous diffusion）、推理效率（inference efficiency）</p>
+          </li>
+          <li class="item">
+            <p>机构：西湖大学<br>核心价值问题：扩散语言模型生成越长、退化越严重（提前结束或重复续写）——问题出在模型还是出在解码时提交 token 的节奏？<br>方法：定位到置信度解码的提交日程：全局解码太早提交远处 token 导致提前终止，块式解码又延迟终止导致重复；提出免训练的 Suppress-Release Decoding，早期抑制远处位置防过早提交、后期并行释放补全。<br>为什么值得看：在 LLaDA 与 Dream 两个掩码扩散语言模型家族、四个开放生成基准上，几乎所有设置退化最低、多数设置准确率最高，且生成越长改善越大——扩散语言模型的“长生成退化”第一次被定位并免训练修复。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16437">Lost in the Canvas: Suppress-Release Decoding Against Length-Induced Degeneration in Diffusion Language Models</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、解码退化（decoding degeneration）、长度泛化（length generalization）</p>
+          </li>
+          <li class="item">
+            <p>机构：印第安纳大学<br>核心价值问题：自回归图像生成的推测解码一遇到第一个被拒 token 就整轮作废——视觉 token 之间有相似性，能不能“差不多”就继续验证下去？<br>方法：提出 RRSD：从目标分布抽替换候选，提交第一个与被拒 token 在视觉码本中足够相似的，然后用同一轮的预测继续验证后续提议，放宽对目标分布的精确采样。<br>为什么值得看：MS-COCO 上自推测 RRSD 在 LlamaGen-XL 与 Lumina-mGPT 上分别加速 6.06 倍与 6.25 倍，LlamaGen-XL 上四项图像质量分数不降反升——图像推测解码第一次利用了视觉 token 的相似性。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16102">Don&#x27;t Waste Tokens: Relaxed Resampling Speculative Decoding (RRSD) for Autoregressive Image Generation</a>
+            <p class="keywords">关键词：自回归图像生成（autoregressive image generation）、推测解码（speculative decoding）、推理加速（inference acceleration）</p>
+          </li>
+          <li class="item">
+            <p>机构：休斯顿大学；莱斯大学；肯塔基大学；阿贡国家实验室<br>核心价值问题：自回归视频生成越长、KV 缓存越大，显存根本装不下——能不能把每个 KV 元素压到 1 bit 以下还不丢一致性？<br>方法：提出 SuBitKV，免训练的亚比特 KV 缓存压缩：用残差向量量化构造常驻的低内存基底近似，再在内存预算内给缓存分配额外比特提升重建保真；缓存增长时削减额外比特、保留基底。<br>为什么值得看：在三个视频生成与世界模型骨干上内存-质量权衡强劲，WorldPlay 的自回归蒸馏 Wan2.2-5B 上 21.42 倍压缩仍接近 BF16 的 VBench 分数、更紧预算下达 30.09 倍——长视频生成的显存瓶颈第一次被压到亚比特级，代码已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15740">SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation</a>
+            <p class="keywords">关键词：自回归视频生成（autoregressive video generation）、KV 缓存压缩（KV cache compression）、推理效率（inference efficiency）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1210-2030-academic">
         <header class="round-header">
           <h2 id="round-1210-2030-academic">12 月 10 日 20:30 轮</h2>
@@ -4966,7 +5072,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1208-2030-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 8 日及之前）</summary>
+<section class="round" aria-labelledby="round-1208-2030-academic">
         <header class="round-header">
           <h2 id="round-1208-2030-academic">12 月 8 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -4984,7 +5092,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1208-1630-academic">
+<section class="round" aria-labelledby="round-1208-1630-academic">
         <header class="round-header">
           <h2 id="round-1208-1630-academic">12 月 8 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -4997,7 +5105,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1208-morning-academic">
+<section class="round" aria-labelledby="round-1208-morning-academic">
         <header class="round-header">
           <h2 id="round-1208-morning-academic">12 月 8 日早报</h2>
           <span class="count">10 条</span>
@@ -5055,8 +5163,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 7 日及之前）</summary>
 <section class="round" aria-labelledby="round-1207-morning-academic">
         <header class="round-header">
           <h2 id="round-1207-morning-academic">12 月 7 日早报</h2>
@@ -8283,7 +8389,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 10 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 11 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
