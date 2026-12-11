@@ -383,6 +383,24 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1211-morning">
+        <header class="round-header">
+          <h2 id="round-1211-morning">12 月 11 日早报</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Skild AI 发布 FlowDPG，面向 flow-matching 策略的 RL 方法：用 learned critic 给出动作修正并蒸馏回策略，避免对多步动作细化全程反向传播。双臂 AirPods 组装成功率从行为克隆 64%、离线 RL 88% 提升到在线 RL 92%（每种方法 25 个盒子），一小时无人工干预跑完、无 DAgger 纠正数据；样本规模小、为公司自报结果，但“部署后靠真实尝试继续变好”值得看。</p>
+            <a class="source-link" href="https://www.skild.ai/blogs/self-improvement-physical-world">Self-Improvement in the Physical World</a>
+            <p class="keywords">关键词：机器人自我改进（robot self-improvement）、物理世界学习（physical world learning）、具身智能（embodied AI）</p>
+          </li>
+          <li class="item">
+            <p>NVIDIA NeMo RL 新增 Amazon Ergo 早期访问 GRPO 训练支持：ergo 分支采用 AutoModel 后端、64 个 GB200 节点，生成端可选同步 BF16 SGLang 或 vLLM 并带 router replay。这是主流开源 RL 后训练框架对新模型的跟进，适合关注 GRPO 训练栈的人。</p>
+            <a class="source-link" href="https://github.com/NVIDIA-NeMo/RL">NVIDIA-NeMo/RL</a>
+            <p class="keywords">关键词：RL 训练框架（RL training framework）、开源（open source）、NVIDIA NeMo、后训练（post-training）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1210-2030">
         <header class="round-header">
           <h2 id="round-1210-2030">12 月 10 日 20:30 轮</h2>
@@ -441,7 +459,7 @@
         </ol>
       </section>
                   <details class="archive">
-        <summary>历史归档（12 月 7 日及之前）</summary>
+        <summary>历史归档（12 月 8 日及之前）</summary>
 <section class="round" aria-labelledby="round-1207-morning">
         <header class="round-header">
           <h2 id="round-1207-morning">12 月 7 日早报</h2>
@@ -1201,6 +1219,124 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1211-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1211-morning-academic">12 月 11 日早报</h2>
+          <span class="count">22 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>ICML 2027 Call for Papers 已公布关键日期：2027 年 7 月 31 日–8 月 6 日在里约热内卢举行，主题含 reinforcement learning；投稿系统 2027 年 1 月 8 日开放，摘要截止 1 月 14 日、全文截止 1 月 22 日（11:59 PM AoE），官方建议 12 月 31 日前注册 OpenReview 账号。RL 方向投稿者现在就该排期。</p>
+            <a class="source-link" href="https://icml.cc/Conferences/2027/CallForPapers">ICML 2027 Call for Papers</a>
+            <p class="keywords">关键词：ICML 2027、学术会议（conferences）、强化学习（reinforcement learning）、投稿（submissions）</p>
+          </li>
+          <li class="item">
+            <p>NeurIPS 2026 Workshop「RL for Experimental Sciences」明日（12 月 12 日）举行，聚焦 RL 从模拟走向真实实验系统：自适应实验设计、自主实验室、sim-to-real gap，含粒子加速器 safe offline-to-online RL、临床试验 bandit/RL 等邀请报告，已公布 accepted contributions。</p>
+            <a class="source-link" href="https://rl-experimental-sciences-workshop.github.io/">RL for Experimental Sciences Workshop</a>
+            <p class="keywords">关键词：实验科学 RL（RL for experimental sciences）、workshop、强化学习（reinforcement learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Mannheim、Cohere、Princeton University<br>核心价值问题：On-policy self-distillation（OPSD）能以远短于 GRPO 的推理匹敌甚至超过 RLVR，但有时会把推理压缩到准确率骤降的“thinking collapse”，其成因与触发条件一直不清楚。<br>方法：用 usable information（𝒱-information）框架分析特权上下文的长度与相关性如何影响学生推理长度，并借认知神经科学的“受控 vs 自动”之分解释崩塌；系统改变特权上下文类型（标准答案、他人 rollout、自身 rollout）做对照实验。<br>为什么值得看：结论很反直觉——崩塌不是训练故障，而是“练习驱动的自动化”：特权上下文越像模型自己的 rollout，压缩越狠，且会外溢到训练域外、随难度加剧；学生还会继承教师对上下文的信任，更容易被恶意上下文带偏，直接关系到 OPSD 类后训练的安全性。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17319">On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models</a>
+            <p class="keywords">关键词：同策略自蒸馏（on-policy self-distillation）、推理模型（reasoning models）、思维坍塌（thinking collapse）</p>
+          </li>
+          <li class="item">
+            <p>机构：Texas Tech University、University of Hertfordshire<br>核心价值问题：可微仿真器做一阶 model-based RL 时，接触动力学是混合系统：策略参数的微小变化会移动接触发生的时刻，而标准自动微分把接触时刻固定，丢掉每个接触转换处的一阶梯度项。<br>方法：把混合系统理论的 saltation matrix 修正从开环轨迹推广到闭环策略，证明它等价于在每个转换处对反向传播做局部修改；所需量全部从 MuJoCo MJX 提取、只改反向不改前向物理，并对擦过/静止接触做正则化。<br>为什么值得看：Unitree Go1 四足与 G1 人形上 SHAC 平均回报比标准梯度高约 20%，G1 上标准梯度四分之一的运行失败、修正后零失败；达到同等回报的样本量比 PPO 少 21–64 倍、比 SAC 少 3–8 倍。这是“梯度本身算错了”层面的修正，原则上适用于一切穿过仿真器求导的方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17195">Model-Based Reinforcement Learning Through Hybrid Transitions</a>
+            <p class="keywords">关键词：基于模型的 RL（model-based RL）、混合转移（hybrid transitions）、强化学习（reinforcement learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：NJU、SIMATE、Caltech、FDU、SUSTech、SJTU、HKUST<br>核心价值问题：机器人奖励模型用粗粒度时间/终止标签训练，中间的物理交互无人监督，纯 RGB 估计器会把“手臂动了多久”误当任务进展，漏掉低运动量的接触里程碑。<br>方法：构建 384 万条操作记录、150 万条事件索引记录与 530 万个多模态预训练窗口，用光学触觉变化（或夹爪状态跃变）抽取交互关键帧；Tactile Bridge Encoder 做视觉/触觉/夹爪的模态子集预训练，4B 多模态骨干联合预测任务进展、交互关键帧与下一事件倒计时。<br>为什么值得看：纯 RGB 推理下 RBM-EVAL 分布外 VOC-last 达 0.95、Kendall τ 0.74，语言-视频匹配 Top-1 90.77%；触觉线索带来 3.0–3.8 倍的低运动抓取增益，LIBERO 与 UniVTAC 上离线/在线策略改进一致，模型代码数据将开源。奖励模型从“看进度条”转向“认物理事件”，是机器人 RL 奖励设计的一个实质转向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17163">TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events</a>
+            <p class="keywords">关键词：机器人奖励模型（robotic reward models）、物理交互（physical interaction）、具身智能（embodied AI）</p>
+          </li>
+          <li class="item">
+            <p>机构：SnT, University of Luxembourg<br>核心价值问题：Safe RL 的 primal-dual 方法是反应式的——乘子只在约束被违反之后才更新，导致振荡和差的安全-回报权衡。<br>方法：从变分不等式（VI）视角指出病根是 primal-dual 算子 Jacobian 对称部分的乘子块退化为零、双方向无曲率；提出 Predictive Dual Ascent（PDA），用下三角预条件给乘子方向注入曲率，可证保持约束问题解集不变、局部稳定，系数由 primal 步长决定、无需调参，乘子按“更新后约束值的一阶预测”上升。<br>为什么值得看：8 个 Safety Gymnasium 基准上 6 个拿到最高可行回报，累积 cost regret 相对 Lagrangian 基线平均降 34.3%，下一步约束值预测误差降 13.4%。一个无额外超参、带理论保证的改动，适合直接塞进现有 safe RL 实现。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17100">Predictive Dual Ascent for Safe Reinforcement Learning</a>
+            <p class="keywords">关键词：安全强化学习（safe reinforcement learning）、对偶上升（dual ascent）、约束优化（constrained optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：Beihang University<br>核心价值问题：VLA 模型的安全运行时过滤器只做几何约束、最小化偏离名义动作的程度，当名义动作被挡住时没有“如何继续推进任务”的指导，安全与完成率难以兼得。<br>方法：两阶段框架——先构造任务引导的安全教师：把阶段相关的几何目标写进 control barrier function 的二次规划，用 RL 策略自适应调节引导强度；再用事件感知的 flow matching 把教师在成功无碰撞轨迹上的动作蒸馏进 VLA 学生，推理时无需特权几何信息或在线安全优化。<br>为什么值得看：SafeLIBERO 上自适应教师安全成功率 64.25%，事件感知采样蒸馏出的学生达 66.94% 安全成功率、81.00% 任务成功率，优于均匀采样的 64.50%。“安全教师先优化、再蒸馏回学生”避免了推理期挂过滤器的延迟与僵硬。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17024">DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models</a>
+            <p class="keywords">关键词：VLA、安全策略蒸馏（safety policy distillation）、机器人（robotics）</p>
+          </li>
+          <li class="item">
+            <p>机构：The University of Sydney<br>核心价值问题：Coding agent 写的机器人操作程序依赖精确物体位姿，抓取打滑或物体被碰动就无法恢复；但程序本身又包含大量任务结构知识，丢掉可惜。<br>方法：CodeScaff 把 agent 程序当 RL 的临时脚手架：教师从成功程序执行的中间状态出发，仅当 critic 预测模仿程序动作的回报高于教师自身动作时才模仿；再在学生实际访问的状态上用教师示范与纠正动作训练视觉运动学生。<br>为什么值得看：10 个物理随机化仿真任务上教师平均成功率 95.9%，原程序仅 21.9%；学生零样本部署到移动双臂机器人完成拔销、挂环、插销、翻箱等 6 个任务，教师纠正在全部任务上优于纯行为克隆。“程序当脚手架、RL 学恢复”是 coding agent 与机器人 RL 结合的一个干净范式。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16912">CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies</a>
+            <p class="keywords">关键词：双臂操作策略（bimanual manipulation policies）、agent 写程序（agent-written programs）、零样本（zero-shot）</p>
+          </li>
+          <li class="item">
+            <p>机构：MiniMax、Tsinghua University、University of Chinese Academy of Sciences<br>核心价值问题：Agent RL 的多轮轨迹常从共享交互历史分叉而非线性延长，训练更新要反复重算公共前缀；把前缀组织成树又破坏了上下文并行与块稀疏注意力核假设的连续因果结构。<br>方法：Tree-MSA 为 MiniMax Sparse Attention 做前缀共享训练系统：把块对齐的前缀树打包成自包含的定容输入、低前缀复制，单次前向/反向恢复逐调用损失与数学等价梯度；分支可见性掩码预先生成，indexer 扫描跨 GPU 均衡、共享历史跨节点分层交换、与稀疏块选择重叠通信。<br>为什么值得看：代表性 agent RL 负载上前缀共享减少 25–83% 训练 token；192K 上下文 MiniMax-M3.1 训练加速 1.31 倍（单步最高 1.77 倍）且奖励曲线与基线一致，最高 1M 上下文的 MiniMax-M4 大规模后训练单步加速 1.4–2.5 倍。长上下文 agent RL 的系统瓶颈正在从 rollout 转向这类前缀重算，值得做训练系统的人看。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16864">Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention</a>
+            <p class="keywords">关键词：agent RL、稀疏注意力（sparse attention）、前缀复用（prefix reuse）、训练效率（training efficiency）</p>
+          </li>
+          <li class="item">
+            <p>机构：Cohere、University of Groningen、University of Milan-Bicocca<br>核心价值问题：RL 训练 coding agent 时常用 judge 按 rubric 打分以超越单元测试的“对不对”，但 rubric 写多细、由谁写，对学到的行为及分布外泛化的影响一直没有系统结论。<br>方法：系统比较从“每个质量维度写一次的通用 rubric”、强参考 agent 的成对比较、到 agent 生成任务专属 rubric 的不同投入程度，覆盖 patch 奖励与轨迹奖励两种打分对象，并在分布内/外 agentic 基准上测泛化。<br>为什么值得看：方法保住 pass@1 的同时显著提升 patch 与轨迹质量，如 SWE-bench Verified 上残留 scratch 文件从 29.5% 降到 5.4%、patch 大小与 gold 相当；关键结论是打分对象决定 rubric 投入的回报——评最终提交时越细的 rubric 越能把行为带到分布外，评轨迹时通用 rubric 就够了。给 RLHF/RLVR 奖励设计提供了一条可操作的投入分配原则。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16829">What Makes a Good Rubric Reward? Reinforcement Learning for Coding Agents Beyond Correctness</a>
+            <p class="keywords">关键词：编码 agent（coding agents）、rubric 奖励（rubric rewards）、RL 训练（RL training）</p>
+          </li>
+          <li class="item">
+            <p>机构：IBM<br>核心价值问题：维护、补货这类“一个动作重置单元”的运营问题里，标准深度 RL 会掉进陷阱：探索时过早重置，agent 几乎见不到临近失效的单元，而“避免一次失效”的收益稀有且延迟，重置时机系统性学坏。<br>方法：提出 co-optimised action masking——剩余寿命预测器在预测健康时禁止重置、预测失效迫近时强制重置，两阈值按整段 episode 成本调优，中间时机交给 agent 学；证明掩码界定了所有允许策略的成本，失效成本只经预测器漏检率进入、且该漏检率训练前可测。<br>为什么值得看：陷阱在 4 个领域（3 个来自公开数据集）都出现，且 reward shaping、定向探索、等预算调参都救不回来；掩码 agent 在 16 单元机队上 4 个领域全部最便宜，2.5 万步就 beat 调好的 PPO 100 万步成本，预测器漏检 40% 失效时仍比无掩码 PPO 便宜。对一切“重置型”序贯决策都是个警示加解法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16776">The Reset Trap in Reinforcement Learning for Predictive Maintenance</a>
+            <p class="keywords">关键词：预测性维护（predictive maintenance）、RL 重置陷阱（reset trap）、强化学习（reinforcement learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：Shanghai Jiao Tong University、Xiaohongshu<br>核心价值问题：小标签空间任务里 outcome-only GRPO 会钻词汇捷径、编造“听起来合理但无跨模态证据链”的关联；过程奖励模型（PRM）原则上能治，但需要昂贵的步级标注且对分布外轨迹打分不可靠。<br>方法：WISE-GRPO 用“证据可恢复性”做免标注过程奖励：每一步遮住策略预先给出的答案，让独立的弱模型委员会从推理前缀续写，只有前缀中的证据足以让委员会恢复真实标签时才给奖励；answer-first 策略与 think-first 评估器防答案泄漏，渐进权重强调任务模板末端的整合决策。<br>为什么值得看：4 个电商基准 × 2 个多模态骨干共 8 个设置全部最优，相对 outcome-only GRPO 提升 1.5–4.8 个准确率点，且奖励确实跟踪证据而非表面特征。“让弱模型来验推理是否真有证据”是 PRM 标注成本问题的一个巧妙绕法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16666">Let the Weak Judge: Annotation-Free Process Rewards for Multimodal E-commerce Relevance</a>
+            <p class="keywords">关键词：过程奖励（process rewards）、无标注（annotation-free）、多模态相关性（multimodal relevance）</p>
+          </li>
+          <li class="item">
+            <p>机构：Tsinghua University、Huawei Technologies Co., Ltd.<br>核心价值问题：只有一台物理机器人时，用在线交互改进已有能力的策略很难：仿真可并行 rollout，真机采集慢且被重置与操作员反馈打断，PPO 式微调同时需要真机 grounding 与新鲜 on-policy 数据，两头受制。<br>方法：Asynchronous Sim-Real Co-training（ASRC）三段流水线——异步采集让仿真与真机 rollout 与优化解耦、互不等待；可用性感知采样在规定界内自适应真机数据比例并以 latest-first 淘汰保新鲜；解耦 PPO 优化处理异步更新的策略滞后，适用于直接策略学习与冻结 π0.5 的残差适配。<br>为什么值得看：3 个物理操作任务、各种策略设置下都达到高最终成功率，显著优于 real-only、静态与 off-policy 基线，执行更快更稳、墙钟改进加速。单真机在线 RL 的工程范式，硬件受限的实验室可以直接借鉴。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16584">Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware</a>
+            <p class="keywords">关键词：仿真-真实协同训练（sim-real co-training）、机器人学习（robot learning）、同策略（on-policy）</p>
+          </li>
+          <li class="item">
+            <p>机构：The Chinese University of Hong Kong<br>核心价值问题：LLM 的 RL 训练容易过早收敛到狭窄的模式/解法集合，探索不足限制了进一步涨点。<br>方法：Context-Aware Intrinsic Reward（CaIR）用辅助 LLM 按上下文/任务把训练 rollout 自适应聚成不同模式组，按组大小分配内在奖励，鼓励发现新颖多样的行为。<br>为什么值得看：数学、代码、专业 QA 多领域验证，Codeforces 上 Pass@16 提升 15.0%。与按 token 熵或 n-gram 多样性加奖励不同，它在“解法模式”层面做探索激励，对 RLVR 训练后期的多样性塌缩是个对症的工具。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16560">Context-Aware Intrinsic Reward for LLM Exploration</a>
+            <p class="keywords">关键词：内在奖励（intrinsic rewards）、LLM 探索（LLM exploration）、上下文感知（context-aware）</p>
+          </li>
+          <li class="item">
+            <p>机构：EPFL、NVIDIA、Stanford University、KE:SAI<br>核心价值问题：Flow 模型常用不可微奖励做后训练，现有方法要么独立给样本加权、要么让一组样本沿单一平均方向移动，都忽略样本间的关系结构。<br>方法：FlowRDM 把 flow 模型后训练表述为表征分布匹配：在特征空间把样本匹配到其奖励加权分布，高奖励样本引导更新而无需奖励梯度；具身控制中比较同一访问状态下采样的动作。<br>为什么值得看：SD3.5-Medium 与 FLUX.1-dev 总奖励相对基座分别提升 59.7% 与 14.1%，超过 DiffusionART 与 DiffusionNFT，且在两个未参与训练的奖励模型上也赢；闭环驾驶中每次 at-fault 事件的行驶距离提升 45.5%，人形运动跟踪以少 33% 环境步数在全部 7 个动作上超过 FPO++ 与 Gaussian PPO。一个框架横跨视觉生成与具身控制，值得关注其统一性。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16508">Flow Model Post-Training as Representation Distribution Matching</a>
+            <p class="keywords">关键词：流模型后训练（flow model post-training）、分布匹配（distribution matching）、生成模型对齐（generative alignment）</p>
+          </li>
+          <li class="item">
+            <p>机构：Harbin Institute of Technology, Shenzhen<br>核心价值问题：异步 RL 后训练中，新策略版本到达时旧版本的长尾轨迹还在缩小的 batch 里解码；服务引擎把每个 rollout 实例绑一个策略版本，新请求填不进空闲槽位，只能中断轨迹重建 KV cache 或按版本隔离实例。<br>方法：CoRoll 指出一致性要求是逐轨迹而非逐实例的，于是同实例混批多版本轨迹、每条绑自己的策略；利用相邻 RL 策略 BF16 权重字节差异小于 1%，以最老活跃策略为稠密锚点、链式稀疏更新精确重构新版本，阶段感知核在 prefill 原地打补丁、decode 时把稀疏重构融合进 GEMM，版本感知调度器合并长尾并热迁移 KV cache。<br>为什么值得看：2B–8B 模型、8–64 GPU 的数学与代码负载上，吞吐最高为 Laminar 的 2.90 倍、PSRL 的 2.53 倍，以少 24% 墙钟时间达到 partial rollout 的峰值奖励且无轨迹中途策略切换。异步 RL 系统的又一关键拼图。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16393">CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training</a>
+            <p class="keywords">关键词：异步 RL 后训练（asynchronous RL post-training）、rollout 效率（rollout efficiency）、显存优化（memory optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：Seoul National University、Hanyang University<br>核心价值问题：标量奖励模型把正确性与风格等线索压成一个分数，两者冲突时风格会压过正确性——写得漂亮的错答案排在对答案前面，直接污染 RLHF/DPO 的偏好信号。<br>方法：不用原偏好数据与训练管线的事后修正：权重空间编辑用 task arithmetic 重塑骨干、推理时保留原奖励头；分数空间修正把基础奖励与在冻结隐藏表征上训练的风格正则化线性探针结合；用可验证的正确性监督强化正确性而不显式定位偏置特征。<br>为什么值得看：4 个奖励模型上冲突排序改善且大体保住整体性能，收益延伸到 Best-of-N 选择与 DPO；对比之下长度修正冲突增益更大但伤保全、神经元抑制效果有限。两种修正的权衡可由隐藏表征部分预测。对任何在用现成奖励模型的人，这是可直接套用的补丁。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16238">When Style Overrides Correctness: Post-Hoc Correctness Strengthening in Reward Models</a>
+            <p class="keywords">关键词：奖励模型（reward models）、风格与正确性（style vs correctness）、RLHF</p>
+          </li>
+          <li class="item">
+            <p>机构：Stanford University<br>核心价值问题：为新操作任务学一个可靠策略仍需数小时到数天墙钟时间；已有工作优化样本效率而非时间效率，靠离线示范加在线人类干预慢慢改进。<br>方法：Live Imitation 的核心是“尽快更新”——梯度步与干预采集并发执行，每次策略查询（甚至 episode 中途）都部署最新权重；从随机初始化出发，跳过离线示范采集与预训练；人类纠正难以精确提供时，采集数据还能种子化残差 RL，同样无需离线数据。<br>为什么值得看：9 个真实双臂任务中 7 个在开机后 17–40 分钟达 88–100% 成功率，最难 2 个一小时内 63–69%；同等在线时间下比此前 human-in-the-loop 模仿与 RL 方法高 12–25 个百分点，且对方还用了大量离线数据。把“时间效率”而非样本效率作为机器人学习的主指标，结论很有冲击力。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16126">Live Imitation: Robot Learning in Minutes</a>
+            <p class="keywords">关键词：机器人模仿学习（robot imitation learning）、快速学习（fast learning）、具身智能（embodied AI）</p>
+          </li>
+          <li class="item">
+            <p>机构：The Chinese University of Hong Kong、The University of Texas at Austin<br>核心价值问题：视频问答模型常答对却说不清答案在视频何处得到支持，难以验证；时序 grounding 训练又依赖昂贵、噪声大、难扩展的时序标注。<br>方法：Video-CER 只用问答标签学 grounding：GRPO 训练中策略在给出答案的同时引用时序片段，冻结的证据打分器用两种反事实奖励评估——充分性奖励偏好“单独就能支撑答案”的片段，必要性奖励偏好“去掉后支撑变弱”的片段。<br>为什么值得看：零时序监督下，grounded answer accuracy 在 NExT-GQA 提升 7.6 点、ReXTime 提升 7.2 点，时序 grounding 与通用 VideoQA 基准同步改善。反事实证据奖励是把“答对且有据”写进 RL 目标的一个通用模板，可迁移到文档/音频等模态。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16076">Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards</a>
+            <p class="keywords">关键词：视频理解（video understanding）、反事实证据奖励（counterfactual evidence rewards）、无标注（annotation-free）</p>
+          </li>
+          <li class="item">
+            <p>作者：Minzhe Guo、Yubei Chen、Junshan Zhang<br>核心价值问题：动作分块（action chunking）在机器人学习中很流行，但何时分块才更有效一直不清楚，实践中 chunk size 靠试。<br>方法：跨 Diffusion Policy、ACT 与图像策略的系统实证发现“人类-RL 鸿沟”：人类示范训练的策略在中等 chunk 下表现好，RL 生成数据训练的策略随 chunk 增大普遍退化；提出 activity sparsity（动作维度不活跃的程度）作为关键指标——人类数据更稀疏，越稀疏分块越有效，并给出开环误差累积的机理解释。<br>为什么值得看：给了一个训练前就能测的诊断量来预测 chunk size 的收益方向，也提醒用 RL 数据蒸馏/训练分块策略时不能照搬人类数据的超参。简单、实证扎实、对机器人学习实践直接有用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15903">Human Demonstrations and RL Data Yield Different Chunking Effectiveness: Activity Sparsity as a Key Indicator</a>
+            <p class="keywords">关键词：人类演示（human demonstrations）、动作分块（action chunking）、机器人学习（robot learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：Northwestern University<br>核心价值问题：解析策略梯度（analytic policy gradients）被普遍认为不适用于接触丰富的操控：接触不连续带来偏差，刚性/混沌动力学使长时域梯度高方差甚至爆炸。<br>方法：在多达 2,420 个驱动弹簧的软体机器人上端到端用一阶梯度穿过仿真与控制训练，单张消费级 GPU、100 个梯度步（不到一分钟）学会定位、追逐、运球并射门；多智能体中合作“传球”仅由任务损失涌现，防守方把对手进球率压低最高 60%；梯度分析显示持续接触使梯度能量膨胀两个数量级，逐层重缩放后 SGD 几乎追平 Adam。<br>为什么值得看：直接挑战“接触丰富就不能用解析梯度”的共识，且放出可微仿真器与任务环境作为可扩展基础。样本效率与 PPO 类方法完全不在一个量级，值得 RL 理论与机器人两边都看。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15864">Analytic Policy Gradients for Contact-Rich Loco-Manipulation in Soft Robots</a>
+            <p class="keywords">关键词：解析策略梯度（analytic policy gradients）、接触丰富操作（contact-rich manipulation）、软体机器人（soft robots）</p>
+          </li>
+          <li class="item">
+            <p>机构：Technische Universität Braunschweig<br>核心价值问题：端侧学习要让信息物理系统在部署后适应物理环境变化，但要在学习信息受限的同时把适配状态与计算量压到极小。<br>方法：Sparrow 是资源感知的算法-系统协同设计：用应用定义的类别分布表征物理行为，把期望的概率质量再分配经局部灵敏度映射为控制器参数更新；限制更新范围与间歇更新降低开销。<br>为什么值得看：仿真驾驶基准上与奖励式 RL 基线的平均成功率差距在 4.14 个百分点内，而基线需要的适配状态内存是其 78.6 倍；在 STM32L476RG 微控制器上完整跑 actor 推理与适配计算，成功率从 57.1% 升到 81.5%。RL 落到微控制器量级的少见实证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.14958">Sparrow: Resource-Efficient On-Device Learning from Limited Outcome Information</a>
+            <p class="keywords">关键词：端侧学习（on-device learning）、资源效率（resource efficiency）、有限结果信息（limited outcome information）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1210-1230-academic">
         <header class="round-header">
           <h2 id="round-1210-1230-academic">12 月 10 日 12:30 轮</h2>
@@ -1576,7 +1712,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1208-1230-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 8 日及之前）</summary>
+<section class="round" aria-labelledby="round-1208-1230-academic">
         <header class="round-header">
           <h2 id="round-1208-1230-academic">12 月 8 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -1589,7 +1727,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1208-morning-academic">
+<section class="round" aria-labelledby="round-1208-morning-academic">
         <header class="round-header">
           <h2 id="round-1208-morning-academic">12 月 8 日早报</h2>
           <span class="count">31 条</span>
@@ -1752,8 +1890,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 7 日及之前）</summary>
 <section class="round" aria-labelledby="round-1207-morning-academic">
         <header class="round-header">
           <h2 id="round-1207-morning-academic">12 月 7 日早报</h2>
@@ -4270,7 +4406,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 10 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 11 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
