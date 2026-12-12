@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1211-1630">
+        <header class="round-header">
+          <h2 id="round-1211-1630">12 月 11 日 16:30 轮</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Nancy Chauhan 分享了在 AICamp SF 讲的 agent 自我改进闭环：把生产环境失败的 trace 交给 Arize Signal 定位问题，把失败案例转成数据集并配上对应 eval，再由 Signal 直接开 PR 提交修复。同场 Dynatrace 与 Vespa.ai 的演讲者还讲了如何确定性地定位根因；这是 agent 可观测性往自动修复走的一步。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7537295924050452480/">Arize Signal 的 agent 自我改进闭环</a>
+            <p class="keywords">关键词：agent 自我改进（agent self-improvement）、可观测性（observability）、自动修复（auto-fix）、eval</p>
+          </li>
+          <li class="item">
+            <p>AMD 的 MOAT 项目自 5 月底起用 AI 编程 agent 筛选、规划、编写并审查开源 CUDA 项目到 ROCm 的移植，已完成 127 个移植、38 个合并进上游。帖子强调最值得注意的是维护者开始自己采用这套做法（如 k2 团队）；这是 coding agent 在大规模代码迁移上的实测成绩单。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7537295052293750785/">MOAT：AI 编程 agent 把 100+ CUDA 项目移植到 ROCm</a>
+            <p class="keywords">关键词：编程 agent（coding agent）、代码移植（code porting）、CUDA、ROCm</p>
+          </li>
+          <li class="item">
+            <p>Khaled O. 做了一个把 AI agent 接入保险敏感业务数据的 MCP server 原型（法语群组帖）：stdio server 暴露 get_policy_status 与 search_coverage_rules 两个工具，敏感数据（电话、邮箱、IBAN）在服务端先脱敏再返回给 LLM。原型还带 7 个用 Promptfoo 自动评测的场景和架构/合规文档，作者明确说这是受控模拟；做 agent 数据合规接入的人可以看看这个脱敏思路。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:groupPost:6773411-7537302880089894912/">保险敏感数据 MCP server 原型</a>
+            <p class="keywords">关键词：MCP server、数据脱敏（data masking）、保险数据（insurance data）、合规接入（compliant access）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1211-1230">
         <header class="round-header">
           <h2 id="round-1211-1230">12 月 11 日 12:30 轮</h2>
