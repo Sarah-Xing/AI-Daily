@@ -383,6 +383,67 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1212-0830">
+        <header class="round-header">
+          <h2 id="round-1212-0830">12 月 12 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>VoiceBrew 编辑 James Flippin 汇总了两条语音硬件动态：Tacit 脱离隐形模式、融资 9350 万美元，做把无声口型转成语音/输入的耳机；Google 与三星合作的 Gemini 眼镜本周在美国开售，主打无屏幕。他判断语音会成为人们使用 AI 的主要方式之一——默念输入与无屏眼镜都在押注“不开口、不看屏”的交互，这类形态能否走出小众值得看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7537538511583813632">Tacit 9350 万美元做口型转语音耳机、Gemini 眼镜美国开售：VoiceBrew 语音硬件动态</a>
+            <p class="keywords">关键词：语音硬件（voice hardware）、无声口型输入（silent speech input）、Gemini 眼镜（Gemini glasses）、无屏交互（screenless interaction）</p>
+          </li>
+          <li class="item">
+            <p>Krisp 联合创始人兼 CEO Davit Baghdasaryan 讲了个真实翻车：他在特斯拉里和 Grok 对话，妻子孩子一加入，AI 就分不清三个人谁在说话。他认为语音层远未解决——STT 仍会听错、人会互相打断、说话人分离依然很难；即便 Krisp 已做多年，他估计行业还需约两年才能把语音 AI 真正做好。对做实时语音的人，这是一个来自一线厂商的清醒判断。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7535254081678766080">Davit Baghdasaryan：车载 Grok 分不清三个人说话，语音层还需约两年</a>
+            <p class="keywords">关键词：实时语音（real-time voice）、说话人分离（speaker diarization）、STT、车载语音（in-car voice）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1212-morning">
+        <header class="round-header">
+          <h2 id="round-1212-morning">12 月 12 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>OpenAI 12 月 11 日发布 GPT-6.3 Astra，Astra 系列首次原生理解音频与视频。声音直接以 token 形式处理而非先转写，能捕捉说话人语气变化与背景声等转写会丢失的信息；原生音频/视频理解经 Responses API 与 Agents API 提供，模型已在 ChatGPT/Codex 向 Plus、Pro、Business、Edu、Enterprise 推送，API 名 gpt-6.3-astra、价格与 GPT-6.2 Astra 相同。这是大厂旗舰模型把音频理解做成原生模态的一步，对语音 agent 是否还需要独立 ASR 环节有直接影响。</p>
+            <a class="source-link" href="https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732">OpenAI 发布 GPT-6.3 Astra：首次原生理解音频与视频，Responses API 与 Agents API 可用</a>
+            <p class="keywords">关键词：原生音频理解（native audio understanding）、persistent mode、长时自主运行（long-horizon autonomy）、GPT-6.3 Astra</p>
+          </li>
+          <li class="item">
+            <p>TestMu AI（原 LambdaTest）12 月 11 日发布自研 TTS 模型 Venus，专门给语音 agent 测试当&quot;模拟来电者&quot;。Venus 为 300M 参数语音语言模型加 60M 神经音频编解码器（24kHz），一次请求可设定声音（Amy、Jane、Jack 三个命名音色）、20 种口音、情绪及句中呼吸/笑声，生成音频默认带水印；官方自测 NISQA 4.64，在其对比的十个模型中排第二。需注意它目前只是内部使用的研究模型、尚未公开访问，也还没用于真实测试通话，开放计划称在未来几周公布——语音 agent 评测侧开始自研可控 TTS 来造难例，这个方向值得留意。</p>
+            <a class="source-link" href="https://www.testmuai.com/blog/introducing-testmu-ai-venus/">TestMu AI 发布自研 TTS 模型 Venus：为语音 agent 测试模拟带口音与情绪的来电者</a>
+            <p class="keywords">关键词：TTS、语音 agent 测试（voice agent testing）、模拟来电者（simulated caller）、口音与情绪（accent and emotion）</p>
+          </li>
+          <li class="item">
+            <p>Aleks Smechov 报告在生产环境跑 Cohere Transcribe 2（帖中称 12 月 7 日发布）与 450M 的 Transcribe 2 Nano，称两者在他真实的客服通话音频上都胜过更大的模型。他特别强调 Nano 的速度与成本表现；帖子还提到其他近期 ASR 帖引用了约 5.77% WER 等数字。厂商发布之外，这种生产音频实测对评估新 ASR 更有参考价值。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/aleksandr-smechov_cohere-put-out-transcribe-2-on-december-7-ugcPost-7537403545604624384-gNVJ/">Aleks Smechov 生产实测 Cohere Transcribe 2 与 450M Nano：真实通话音频上胜过更大模型</a>
+            <p class="keywords">关键词：ASR、Cohere Transcribe 2、生产实测（production evaluation）、客服通话（customer calls）</p>
+          </li>
+          <li class="item">
+            <p>Deepesh Bansal 发布 cohere-redux，一个 167 MiB 的蒸馏量化端侧 ASR，源自 Cohere 模型，称在 Apple M2 上约 27 倍实时。FLEURS WER 为 6.49，完整模型为 3.48——精度换体积的取舍写得很直白。想在端侧跑离线转写的人可以看这个压缩点是否够用。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/deepesh-bansal-641646198_asr-edgeai-cohere-ugcPost-7537490126919274496-twP1/">Deepesh Bansal 发布 cohere-redux：167 MiB 端侧 ASR，Apple M2 上约 27 倍实时</a>
+            <p class="keywords">关键词：端侧 ASR（on-device ASR）、模型蒸馏量化（distillation and quantization）、离线转写（offline transcription）</p>
+          </li>
+          <li class="item">
+            <p>Lin Terry 实测了 VoxCPM2 的 TTS 与语音克隆并附演示音频。这是从业者对近期开源语音克隆/TTS 模型的上手评测，不是厂商公告，听感判断可作选型参考。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/terrylinooo_ai-tts-voicecloning-share-7537490528188186624-RwsJ/">Lin Terry 实测 VoxCPM2 TTS 与语音克隆并附演示音频</a>
+            <p class="keywords">关键词：TTS、语音克隆（voice cloning）、VoxCPM2、开源语音模型（open-source speech models）</p>
+          </li>
+          <li class="item">
+            <p>AudioShake 称其 Diarizer 在 Voice Arena 说话人分离榜单排第 2；同窗口 Voice Arena 的帖子给出 15.94% DER、样本为 15000 多通电话。做会议/通话转写管线的人可以留意这个分离质量信号。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/audioshake-diarizer-four-firsts-on-voice-ugcPost-7537203596317167616-9Xaa/">AudioShake Diarizer 在 Voice Arena 说话人分离榜排第 2</a>
+            <p class="keywords">关键词：说话人分离（speaker diarization）、DER、Voice Arena、通话转写（call transcription）</p>
+          </li>
+          <li class="item">
+            <p>AWS 的 Brendan Sysun 介绍 Amazon Polly 在 re:Invent 展示的新语音克隆功能：克隆了 Jeff Barr 的声音（含西班牙语版），演示还经 Barr 的妻子测试。据帖子说法，Polly 正进入跨数十种语言的定制克隆声音。云厂商 TTS 补齐克隆能力，企业语音应用的选型面又宽了一点。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/brendansysun_if-your-business-could-get-value-from-using-ugcPost-7537203952119922688-Muwy/">Amazon Polly 展示语音克隆：克隆 Jeff Barr 声音含西班牙语版</a>
+            <p class="keywords">关键词：语音克隆（voice cloning）、Amazon Polly、TTS、多语言（multilingual）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1211-1630">
         <header class="round-header">
           <h2 id="round-1211-1630">12 月 11 日 16:30 轮</h2>
@@ -605,7 +666,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 9 日及之前）</summary>
+<section class="round" aria-labelledby="round-1209-2030">
         <header class="round-header">
           <h2 id="round-1209-2030">12 月 9 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -618,7 +681,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-1230">
+<section class="round" aria-labelledby="round-1209-1230">
         <header class="round-header">
           <h2 id="round-1209-1230">12 月 9 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -631,7 +694,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-0830">
+<section class="round" aria-labelledby="round-1209-0830">
         <header class="round-header">
           <h2 id="round-1209-0830">12 月 9 日 08:30 轮</h2>
           <span class="count">3 条</span>
@@ -654,7 +717,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-morning">
+<section class="round" aria-labelledby="round-1209-morning">
         <header class="round-header">
           <h2 id="round-1209-morning">12 月 9 日早报</h2>
           <span class="count">11 条</span>
@@ -717,8 +780,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 8 日及之前）</summary>
 <section class="round" aria-labelledby="round-1208-2030">
         <header class="round-header">
           <h2 id="round-1208-2030">12 月 8 日 20:30 轮</h2>
@@ -7228,6 +7289,24 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1212-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>IEEE SLT 2026（Spoken Language Technology Workshop）将于 12 月 13–16 日在意大利巴勒莫举行，完整日程已发布。主题为&quot;数字隐私时代的社会福祉口语语言技术&quot;，keynote 包括 Abeer Alwan（UCLA）、Simon King（爱丁堡大学）、Michael Auli（Meta FAIR）、Dilek Hakkani-Tür（UIUC），tutorial 有 Voice Agents with Nemotron 与 ESPnet3，另有 BeTraC、MISP、REAL-TSE 等 challenge 与 demo；本届约收到 750 篇投稿、为历届最多，也是 2027 年 IEEE ASLI 会议启动前最后一届独立 SLT。接下来几天实时对话、语音 agent 与目标说话人提取等方向的论文动态大概率出自这里。</p>
+            <a class="source-link" href="https://attend.ieee.org/slt-2026/program/">IEEE SLT 2026 完整日程：12 月 13–16 日巴勒莫举行，含 Voice Agents with Nemotron 与 ESPnet3 tutorial</a>
+            <p class="keywords">关键词：IEEE SLT 2026、口语语言技术（spoken language technology）、语音 agent（voice agents）、ESPnet3</p>
+          </li>
+          <li class="item">
+            <p>Yen Meng 在 IEEE SLT 2026 展示 encoder-decoder ASR 的 in-context adaptation 工作，海报时段为 12 月 13 日 10:30–12:00，并随工作开源了六个模型。导师包括 Hao Tang 与 Sharon Goldwater。上下文适配 ASR 加开源模型，值得做 ASR 适配的人跟进。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/yen-meng-205003209_in-context-adaptation-of-encoder-decoder-share-7537534925453918209-00nY/">Yen Meng IEEE SLT 2026 海报：encoder-decoder ASR 的 in-context adaptation 并开源六个模型</a>
+            <p class="keywords">关键词：ASR、上下文适配（in-context adaptation）、encoder-decoder、开源模型（open-source models）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1211-morning-academic">
         <header class="round-header">
           <h2 id="round-1211-morning-academic">12 月 11 日早报</h2>
@@ -7372,7 +7451,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-0830-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 9 日及之前）</summary>
+<section class="round" aria-labelledby="round-1209-0830-academic">
         <header class="round-header">
           <h2 id="round-1209-0830-academic">12 月 9 日 08:30 轮</h2>
           <span class="count">2 条</span>
@@ -7390,7 +7471,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-morning-academic">
+<section class="round" aria-labelledby="round-1209-morning-academic">
         <header class="round-header">
           <h2 id="round-1209-morning-academic">12 月 9 日早报</h2>
           <span class="count">13 条</span>
@@ -7463,8 +7544,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 8 日及之前）</summary>
 <section class="round" aria-labelledby="round-1208-1630-academic">
         <header class="round-header">
           <h2 id="round-1208-1630-academic">12 月 8 日 16:30 轮</h2>
@@ -11176,7 +11255,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 11 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 12 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

@@ -427,7 +427,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-2030">
+                  <details class="archive">
+        <summary>历史归档（12 月 9 日及之前）</summary>
+<section class="round" aria-labelledby="round-1209-2030">
         <header class="round-header">
           <h2 id="round-1209-2030">12 月 9 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -445,7 +447,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-morning">
+<section class="round" aria-labelledby="round-1209-morning">
         <header class="round-header">
           <h2 id="round-1209-morning">12 月 9 日早报</h2>
           <span class="count">1 条</span>
@@ -458,8 +460,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 8 日及之前）</summary>
 <section class="round" aria-labelledby="round-1207-morning">
         <header class="round-header">
           <h2 id="round-1207-morning">12 月 7 日早报</h2>
@@ -1219,6 +1219,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1212-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>AAMAS 2027（2027 年 5 月 3–7 日，河内）主赛道与 AAAI Fast Track 均已截稿（Fast Track 12 月 11 日截止），主赛道录用通知 12 月 21 日；仍开放的是 Demonstrations（12 月 27 日截止）与 Doctoral Consortium（摘要 12 月 31 日、全文 2027 年 1 月 8 日截止）。做多智能体/RL 的作者若有演示或博士课题可留意这两个窗口。</p>
+            <a class="source-link" href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/">AAMAS 2027</a>
+            <p class="keywords">关键词：AAMAS 2027、多智能体（multi-agent systems）、强化学习（reinforcement learning）、学术会议（conferences）</p>
+          </li>
+          <li class="item">
+            <p>机构：Barcelona Supercomputing Center (BSC)、Universitat Politècnica de Catalunya (UPC)<br>核心价值问题：LLM 做 SystemVerilog testbench 时以往只优化激励覆盖率，功能检查（区分正确/错误行为）几乎没人训，因为需要大量故障设计变体作监督。<br>方法：CheckmateRTL 程序化生成隐藏的网表级变异种群，用教师蒸馏 + RLVR（语法、激励、检查三目标共六个可验证奖励）做端到端后训练，全程开源工具链，并把商业 EDA 基准移植到开源工具后公开数据与模型。<br>为什么值得看：27B 模型在 CVDP 非 agent 任务上超过 GLM-5.2-FP8（753B）与 Kimi-K2.5（1T），功能检查 pass@1 达 36.2%、领先前沿与 RTL 专用基线 12.8 个百分点，还能迁移到 CVDP Heavy Agentic；是 RLVR 用可验证变异监督补齐检查能力的完整开源配方。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17179">From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking</a>
+            <p class="keywords">关键词：RLVR、SystemVerilog、功能检查（functional checking）、后训练（post-training）</p>
+          </li>
+          <li class="item">
+            <p>机构：Independent Researcher、PetroChina Southwest Oil &amp; Gasfield Company<br>核心价值问题：工业后训练里评测分数直接决定是否采数据、改配方、上线 checkpoint，但分数变化可能只是&quot;尺子&quot;变了而非模型变好。<br>方法：复盘生产多文档审计 agent 后训练栈中四类测量失效——评分准则松紧、标签归因、观察窗口、参考标签不稳定——并做准则传导进权重的受控因果实验。<br>为什么值得看：准则从 L0 放宽到 L3 就让基础模型命中数 +32.3% 并重排 checkpoint 名次；340 步 GRPO 的奖励趋势只看前 200 步 t=+2.91、看全程 t=+0.15；改 rubric 让 46.8% 配对投票翻转。对任何跑 RL 后训练、用分数做决策的团队都是必读的测量审计清单。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16742">When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation</a>
+            <p class="keywords">关键词：后训练评测（post-training evaluation）、测量敏感性（measurement sensitivity）、GRPO、rubric</p>
+          </li>
+          <li class="item">
+            <p>机构：Georgia Tech<br>核心价值问题：在线 RL 能解锁文生图模型的组合生成能力，但大家只卷策略目标，评测、奖励、提示语料与 rollout 采样这些环节没人系统研究。<br>方法：Imago 先审计基准与美学指标建长度分层评测套件，发现偏好训练的奖励会引发 reward hacking，改用紧凑多模态 LLM 的零样本概率加权评分 ProbScore；把提示语料当 RL 环境做场景图受控的两阶段短到长课程；rollout 用前缀共享树采样加训练无关的特征调制提升效率与多样性。<br>为什么值得看：它把&quot;RL 后训练效果差&quot;拆解到奖励信号、语料课程、采样三处并给出可复用的在线 RL 配方，结论（偏好奖励不如零样本概率评分）对所有做生成模型 RL 对齐的人都有直接参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16496">Unlocking Compositional Visual Generation via Reinforcement Learning</a>
+            <p class="keywords">关键词：在线 RL（online RL）、文生图（text-to-image）、组合生成（compositional generation）、reward hacking</p>
+          </li>
+          <li class="item">
+            <p>机构：Seoul National University、MPI-SWS、KAIST、Adobe Research、SK hynix Inc.<br>核心价值问题：把检索到的技能直接塞进上下文（常规 RAG 式）会让 agent 跟随不必要或不可行的流程，技能用得不可靠。<br>方法：B-MEM 维护自然语言信念状态（环境与任务进度），据此评估每个检索技能的适用性与效用、把有用部分改写成执行指导；该框架既作推理框架，也用于 RL 训练 agent。<br>为什么值得看：推理时在 ALFWorld 与 WebShop 取得最高成功率且平均环境步数最少；RL 训练后 ALFWorld 平均成功率 98.8%、WebShop 90.3 分达 SOTA，并能接入生产级 CLI agent 提升 SkillsBench 表现——信念接地是技能复用从&quot;塞上下文&quot;走向可靠执行的关键一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16400">B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents</a>
+            <p class="keywords">关键词：信念状态（belief state）、技能复用（skill reuse）、agent RL、程序性知识（procedural knowledge）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Pennsylvania、Australian National University<br>核心价值问题：机器人动作生成模型（扩散/流匹配）难以精确计算动作块的似然，RL 微调时策略比率不好算，语言计划与连续动作也难以统一。<br>方法：STARFlow Policy 用自回归归一化流（可逆 Transformer 块、正反时间序交替）建模未来数步连续动作的联合分布，一次前向精确算 log-likelihood，推理时求逆采样；同一自回归序列里先用语言说出子任务再条件采样动作；RL 时用计划概率与动作块条件密度构造联合策略比率。<br>为什么值得看：双臂积木交接上二值奖励微调（带/不带计划）都提升测试成功率，同一形式还能控制真实机械臂做抽屉操作；精确似然让流模型天然适配 GRPO 式 RL，是机器人策略生成模型的一个新范式选项。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16334">STARFlow Policy: Learning Robot Actions with Normalizing Flows</a>
+            <p class="keywords">关键词：机器人策略（robot policies）、归一化流（normalizing flows）、精确似然（exact likelihood）、RL 微调（RL fine-tuning）</p>
+          </li>
+          <li class="item">
+            <p>机构：RWTH Aachen University（Institute for Automation of Complex Power Systems）<br>核心价值问题：配电网电压控制的多智能体 RL 策略在每个新电网都要重训，图策略虽能零样本&quot;跑&quot;在任何电网上，却不等于能&quot;控&quot;住电压。<br>方法：ZeMAG 用归纳式图策略，只观察每个控制区相对自身参考量的状态、在训练动作范围内行动，并加模型无关的自校准动作增益，用在线电压反馈缩放过量指令；受控实验定位迁移失败源于观测/动作/负载的尺度差异而非网络结构。<br>为什么值得看：在 33/141/322 母线电网（6–38 个 agent）上训练网内匹配或超过 SOTA MARL、六个方向全部零样本迁移成功；&quot;尺度不对齐而非结构差异&quot;这一诊断对所有 MARL 跨环境迁移都有启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16236">Zero-Shot Multi-Agent Graph Reinforcement Learning for Distributed Active Voltage Control</a>
+            <p class="keywords">关键词：多智能体 RL（multi-agent RL）、零样本迁移（zero-shot transfer）、图策略（graph policies）、电压控制（voltage control）</p>
+          </li>
+          <li class="item">
+            <p>机构：Georgia Institute of Technology<br>核心价值问题：用语言模型按目标性质编辑晶体材料，缺一个能把结构化提案连到真实计算反馈、并产出可训练奖励的环境与数据。<br>方法：CreSTAL 把组成检查、学习力场弛豫与性质预测串成 in silico RL 环境，记录结果构造标量奖励，公开 261 万条计算编辑评测数据集；研究 SFT + 单步编辑 RL 在四个开源语言模型上的效果。<br>为什么值得看：1,000 个留出材料、1.4±0.05 eV 带隙目标下 Qwen3-4B 命中数从 111 提升到 148，两种奖励变体达 156/157、超过 CDVAE 潜空间优化的 143；环境+数据开放，是 RL for science 可复现基础设施的一个扎实样本。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16035">CreSTAL: An In Silico Reinforcement Learning Environment for Targeted Materials Editing</a>
+            <p class="keywords">关键词：RL for science、材料编辑（materials editing）、in silico 环境（in silico environment）、语言模型（language models）</p>
+          </li>
+          <li class="item">
+            <p>机构：Fondazione Bruno Kessler, Trento, Italy<br>核心价值问题：用 RL 学时序规划启发式时，训练 MDP 模拟的是单条路径的爬山过程，部署时却要在 GBFS 的整个搜索前沿上排序任意状态，训练与部署不一致。<br>方法：把 MDP 状态定义为搜索前沿（任意大小、不同深度的状态集合），学的是前沿上的策略分布而非价值函数；证明最优策略按最优距离启发式的顺序扩展状态，参数化后可直接抽出排序函数用于标准 GBFS。<br>为什么值得看：在多个时序表达规划域上、无符号启发式时学得更快且引导更好；&quot;让训练 MDP 镜像搜索算法本身&quot;的思路对规划与搜索类 RL 都有方法论价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17213">Encoding Best-First Search for Temporal Planning into Reinforcement Learning (Extended Version)</a>
+            <p class="keywords">关键词：时序规划（temporal planning）、最佳优先搜索（best-first search）、启发式学习（heuristic learning）、RL</p>
+          </li>
+          <li class="item">
+            <p>机构：Weekends Lab、TUM、UniPD、UTokyo<br>核心价值问题：2 bit 以下的蒸馏模型保得住知识却丢长链推理，而强循环模型又要从头按循环结构预训练。<br>方法：LoopBit 把稠密 checkpoint 蒸馏成低比特循环模型：共享三元核心多遍复用、每遍加自己的 16-bit 低秩修正（由上一遍量化误差初始化）；因遍专属参数全是 16-bit，可只用 RL 训循环部分、冻结三元核心与文件大小，rollout 用 LoopCD 外推循环对隐状态的改变。<br>为什么值得看：1.42 GB 的 Qwen3.5-4B 版（比 bf16 小 5.9 倍）已胜同数据训练的非循环三元模型，loop-only RL 再全面抬升（AIME 2025/26 +6.5、agentic 与推理 +7.0）且单遍模型不变——&quot;只训循环&quot;的 RL 后训练给极端压缩模型保推理提供了一条新路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15928">LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine</a>
+            <p class="keywords">关键词：低比特循环模型（low-bit looped models）、模型蒸馏（model distillation）、loop-only RL、长链推理（long-chain reasoning）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1211-morning-academic">
         <header class="round-header">
           <h2 id="round-1211-morning-academic">12 月 11 日早报</h2>
@@ -1533,7 +1591,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-1230-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 9 日及之前）</summary>
+<section class="round" aria-labelledby="round-1209-1230-academic">
         <header class="round-header">
           <h2 id="round-1209-1230-academic">12 月 9 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -1546,7 +1606,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-0830-academic">
+<section class="round" aria-labelledby="round-1209-0830-academic">
         <header class="round-header">
           <h2 id="round-1209-0830-academic">12 月 9 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -1559,7 +1619,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-morning-academic">
+<section class="round" aria-labelledby="round-1209-morning-academic">
         <header class="round-header">
           <h2 id="round-1209-morning-academic">12 月 9 日早报</h2>
           <span class="count">29 条</span>
@@ -1712,8 +1772,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 8 日及之前）</summary>
 <section class="round" aria-labelledby="round-1208-1230-academic">
         <header class="round-header">
           <h2 id="round-1208-1230-academic">12 月 8 日 12:30 轮</h2>
@@ -4406,7 +4464,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 11 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 12 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
