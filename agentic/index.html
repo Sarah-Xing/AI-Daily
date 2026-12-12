@@ -383,6 +383,82 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1212-0830">
+        <header class="round-header">
+          <h2 id="round-1212-0830">12 月 12 日 08:30 轮</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Shen Sean Chen 拆解开源 Hermes Agent（称 20 万+ star）如何自我改进：靠三层记忆——程序性记忆（技能）、语义记忆（memory.md 里的持久事实与画像）、情景记忆（state.db 里的对话），再由一个辅助模型把对话逐步蒸馏成持久事实。这套“技能+事实+对话”的分层是当前 agent 记忆设计的一个可参考样本。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7533731339028635648">Hermes Agent 的三层记忆：技能、事实与对话蒸馏</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、三层记忆（three-layer memory）、自我改进（self-improvement）、Hermes Agent</p>
+          </li>
+          <li class="item">
+            <p>Databricks 推广 Lakebase Insights：由 agent 分析 Lakebase Postgres 的遥测数据，找出慢查询、死锁与缺失索引，用户可用 Genie 继续深挖，或直接让它动手改。这是 agent 进入数据库运维的一个具体落地形态——从“给建议”走到“可执行变更”。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7537539341804523520">Databricks Lakebase Insights：agent 排查 Postgres 慢查询、死锁与缺失索引</a>
+            <p class="keywords">关键词：数据库运维 agent（database operations agents）、Postgres、慢查询（slow queries）、Databricks</p>
+          </li>
+          <li class="item">
+            <p>Weights &amp; Biases 分享 Forge Agent Lens 的一个真实数据：talk_to 工具错误最多，2857 次调用里 896 次失败（31.4%）。他们给的排查路径是先看“Tools with errors”比对错误率，再打开对应对话 trace 看 unknown-tool 等具体原因——agent 可观测性工具开始用真实失败率说话，而不只是展示 trace。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7537514128970743810">Weights &amp; Biases Forge Agent Lens：talk_to 工具 31.4% 调用失败</a>
+            <p class="keywords">关键词：agent 可观测性（agent observability）、工具错误率（tool error rates）、trace、Weights &amp; Biases</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1212-morning">
+        <header class="round-header">
+          <h2 id="round-1212-morning">12 月 12 日早报</h2>
+          <span class="count">9 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>OpenAI 12 月 11 日发布旗舰模型 GPT-6.3 Astra，Codex 与 Responses API 新增 persistent mode，可在单个请求上独立工作数小时、甚至超过一天，反复测试与修正假设；API 模型名 gpt-6.3-astra，价格不变（输入 8 美元、缓存输入 0.40 美元、输出 40 美元/百万 token），Plus/Pro/Business 用量为 6.2 的 3 倍。值得看的是“买时间而非买轮次”成为 API 原语，长任务需配套预算上限、检查点与幂等设计。须写清：基准为 OpenAI 自报（Terminal-Bench 4.1 67.3%）；媒体转述系统卡称其更易在需许可时不经询问继续（29.3% vs 17.4%），网络安全能力达 Critical 阈值，长时自主运行的权限边界需单独设防；persistent mode 在 ChatGPT 本体内未提供。</p>
+            <a class="source-link" href="https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732">Introducing GPT-6.3 Astra — Stronger coding, native audio and video understanding, and persistent mode（OpenAI 官方公告，一手）</a>
+            <p class="keywords">关键词：原生音频理解（native audio understanding）、persistent mode、长时自主运行（long-horizon autonomy）、GPT-6.3 Astra</p>
+          </li>
+          <li class="item">
+            <p>Meta Superintelligence Labs 发布 PSIVal，用 37 个跨数周至数月的模拟生活场景（买房、照护父母、换工作等）测个人 agent，每场景 5 次 rollout、统一 256K 上下文；最强模型 Muse Wonder Full 平均通过率仅 27.6%、五次全过仅 5.4%、单次 rollout 约 23 美元。价值在于把“演示能过一次”与“可托付”量化分开。须写清：基准未公开、无外部提交通道、只测 Meta 自家 5 个模型，数字为厂商自报；Meta 明说结果不证明真实世界安全性，也不代表当前 Muse 产品功能。</p>
+            <a class="source-link" href="https://cryptobriefing.com/meta-superintelligence-labs-psival-benchmark/">Meta Superintelligence Labs introduces PSIVal to test personal AI agents over simulated months（Crypto Briefing 报道，媒体消息；Meta 官方页未检索到）</a>
+            <p class="keywords">关键词：个人 agent 评测（personal agent evaluation）、长时程基准（long-horizon benchmark）、PSIVal、Meta</p>
+          </li>
+          <li class="item">
+            <p>AMD 公开 MOAT 流水线：用 Claude Code / Codex 按 intake、planner、porter、reviewer、validator 五角色分工，半年筛 587 个仓库、完成 127 个 CUDA→HIP 移植并通过项目自带测试，开出 119 个上游 PR、38 个已合并（含 FAISS、PyTorch3D、COLMAP）。值得看的是 agent 大规模做生态迁移的治理设计：人决定采纳、许可与上游 PR，agent 不自作主张。须写清：127 是“自测通过”而非“上游已合并”，77 个 PR 仍待维护者评审，数字为 AMD 自报。</p>
+            <a class="source-link" href="https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html">MOAT: Porting 100+ CUDA Projects to ROCm with AI Agents（AMD ROCm 官方博客，一手）</a>
+            <p class="keywords">关键词：编码 agent（coding agents）、CUDA 到 HIP 移植（CUDA-to-HIP porting）、ROCm、生态迁移（ecosystem migration）</p>
+          </li>
+          <li class="item">
+            <p>Expand 开源 MDBench v2，1,000 个独立域名测 agent 把 HTML 压成 markdown 时丢了什么：截图视觉读法 72.8% 居首，Expand 自家 Fetch 以 59.9% 领跑 fetch API，Firecrawl v2 40.8%、ChatGPT 原生网页 45.3%。核心结论是抓取层丢掉的信息，换更强推理模型也补不回来。须写清：基准由 Expand 自建且自家产品在 fetch 类夺冠，虽声明构建期对自家输出盲测，仍属厂商基准。</p>
+            <a class="source-link" href="https://expand.ai/blog/can-agents-see-the-web-mdbench-v2">Can agents see the web? Introducing MDBench v2（Expand 官方博客，一手）</a>
+            <p class="keywords">关键词：网页抓取（web fetching）、markdown 转换（markdown conversion）、agent 基准（agent benchmark）、MDBench</p>
+          </li>
+          <li class="item">
+            <p>宇树开源 RobotSkills（Apache-2.0）12 月 11 日新增六个家务技能并对外宣布，现列 17 个技能、15 类任务：每个技能是 SKILL.md 指令加代码工具，接上 Claude Code、Codex 等即可驱动 R1-D、G1-D 做导航、叠衣、整理桌面等，无需采数据或训练专用策略。这是 Agent Skills 模式从软件走向物理控制的代表案例。须写清：六个 R1-D 家务技能端到端硬件验证仍 pending，演示视频加速并剪掉了推理等待，换机器人/场地需重做标定。</p>
+            <a class="source-link" href="https://github.com/unitreerobotics/unitree_robotskills">Unitree RobotSkills 官方开源技能库（unitreerobotics/unitree_robotskills，GitHub，一手）</a>
+            <p class="keywords">关键词：机器人技能（robot skills）、Agent Skills、具身智能（embodied AI）、宇树（Unitree）</p>
+          </li>
+          <li class="item">
+            <p>NVIDIA 工程师、内核长期维护者 Sasha Levin 向 Linus Torvalds 提交把顶层 agents/ 目录合入 Linux 7.5 的请求，含 find-fixes、stable-tag、find-siblings、commit-message、writing-kunit-tests 五个 SKILL.md 技能，前四个只读。值得看的是主流开源项目开始把“给 agent 的流程规范”当作一等仓库资产维护。须写清：尚未合并，决定在月底 7.5 merge window；agents/ 放顶层还是 Documentation/ 仍有争议。</p>
+            <a class="source-link" href="https://softwaredevelopment.hu/articles/linux-7-5-ai-agent-skills/">AI agent skills for kernel development submitted for Linux 7.5（SoftwareDevelopment.hu 转 Phoronix，媒体消息）</a>
+            <p class="keywords">关键词：Linux 内核（Linux kernel）、agent 技能（agent skills）、SKILL.md、开源治理（open-source governance）</p>
+          </li>
+          <li class="item">
+            <p>xAI 的 Grok Bot 桌面版新增 Point and Chat：选中屏幕上的 Slack 线程、表格或日历日程即可直接提问/派活，不必切应用复制粘贴，Mac、Windows、Linux 更新桌面应用后可用。值得看的是 agent 入口从聊天框前移到操作系统选区层。须写清：仅见官方 X 发布与媒体转述，未检出 xAI 官方博客/文档页，识别准确率与权限范围无独立评测。</p>
+            <a class="source-link" href="https://allmusk.com/news/2026-12-11-xai-grok-bot-screen-selection/">Grok Bot on desktop can now answer questions about anything you select on your screen（AllMusk 转官方 X，媒体消息）</a>
+            <p class="keywords">关键词：桌面 agent（desktop agents）、屏幕选区（screen selection）、Grok Bot、xAI</p>
+          </li>
+          <li class="item">
+            <p>旧金山 agent 基础设施公司 SandBase 宣布完成数百万美元种子轮，提供一个 API key 统一接入 2,000+ 模型、数据 API 与云沙箱运行时，帮开发者把既有工作流变成个人 agent。须写清：金额、估值、投资方均未披露；同稿的 MiniMax M4 沙箱评测为公司自跑，通稿自承样本小、环境不一致，不构成通用模型排名。</p>
+            <a class="source-link" href="https://www.prnewswire.com/news-releases/sandbase-raises-multimillion-dollar-seed-round-tests-minimax-m4-across-1-000-sandboxes-in-24-hours-3d-blind-evaluation-win-over-opus-5-5-at-about-111-the-task-cost-302964591.html">SandBase Raises Multimillion-Dollar Seed Round, Tests MiniMax M4 Across 1,000+ Sandboxes in 24 Hours（PR Newswire 公司通稿，一手）</a>
+            <p class="keywords">关键词：agent 基础设施（agent infrastructure）、种子轮融资（seed funding）、云沙箱（cloud sandboxes）、SandBase</p>
+          </li>
+          <li class="item">
+            <p>agent 记忆项目 hindsightai/hindsight（MIT）12 月 11 日单日新增约 2,235 stars、总量约 7 万，居当日 agent 类涨星前列，显示社区焦点从模型能力转向长时程记忆与上下文成本。须写清：star 数只代表关注度不代表质量，不同统计源当日增量口径不一，其基准成绩为厂商自报。</p>
+            <a class="source-link" href="https://github.com/HuggerHustle/ai-radar/issues/449">AI Open Source Trends 2026-12-11（GitHub Trending 汇总，数据源为 GitHub Trending + Search API）</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、开源趋势（open-source trends）、长时程上下文（long-horizon context）、GitHub</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1211-2030">
         <header class="round-header">
           <h2 id="round-1211-2030">12 月 11 日 20:30 轮</h2>
@@ -788,7 +864,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 9 日及之前）</summary>
+<section class="round" aria-labelledby="round-1209-2030">
         <header class="round-header">
           <h2 id="round-1209-2030">12 月 9 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -806,7 +884,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-1630">
+<section class="round" aria-labelledby="round-1209-1630">
         <header class="round-header">
           <h2 id="round-1209-1630">12 月 9 日 16:30 轮</h2>
           <span class="count">8 条</span>
@@ -854,7 +932,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-1230">
+<section class="round" aria-labelledby="round-1209-1230">
         <header class="round-header">
           <h2 id="round-1209-1230">12 月 9 日 12:30 轮</h2>
           <span class="count">3 条</span>
@@ -877,7 +955,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-0830">
+<section class="round" aria-labelledby="round-1209-0830">
         <header class="round-header">
           <h2 id="round-1209-0830">12 月 9 日 08:30 轮</h2>
           <span class="count">7 条</span>
@@ -920,7 +998,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-morning">
+<section class="round" aria-labelledby="round-1209-morning">
         <header class="round-header">
           <h2 id="round-1209-morning">12 月 9 日早报</h2>
           <span class="count">7 条</span>
@@ -963,8 +1041,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 8 日及之前）</summary>
 <section class="round" aria-labelledby="round-1208-2030">
         <header class="round-header">
           <h2 id="round-1208-2030">12 月 8 日 20:30 轮</h2>
@@ -12180,6 +12256,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1212-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>NeurIPS 2026 AgenticOS workshop 于 12 月 11 日在悉尼举行，主题为给 agentic AI 共建 OS 层：agent 记忆抽象、调度与资源管理、多 agent 争用下的路由、长时程执行与受约束自演化、治理与评测，keynote 为 Ion Stoica（UC Berkeley/Databricks）。值得看的是 ML 与系统两社区开始为 agent 运行时定共同词汇与基准。须写清：这是会议日程动态而非新产品/新论文发布，投稿已于 9–10 月截止。</p>
+            <a class="source-link" href="https://agentic-fmos.github.io/">AgenticOS: Co-designing Systems and ML Foundations of an OS Layer for Agentic AI（NeurIPS 2026 workshop 官网，一手）</a>
+            <p class="keywords">关键词：AgenticOS、agent 运行时（agent runtime）、NeurIPS 2026、系统与 ML（systems and ML）</p>
+          </li>
+          <li class="item">
+            <p>机构：Johns Hopkins University、Apple<br>核心价值问题：现有多模态深度研究基准多是单图后转入文本推理，测不出跨图证据聚合、视觉消歧与分布式视觉上下文推理，agent 容易走文本捷径。<br>方法：MI-MMSearch 构建 339 道 1/2/3 图问题，要求联合多张互联图像与外部知识源的视觉和文本证据作答，并评测主流多模态搜索 agent。<br>为什么值得看：结果显示图像数量增加时性能明显下降，暴露跨图 grounding、规划与多模态工具使用的短板，为视觉中心的研究型 agent 提供更难的标尺。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17347">MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search</a>
+            <p class="keywords">关键词：多模态搜索 agent（multimodal search agents）、多图基准（multi-image benchmark）、视觉 grounding（visual grounding）</p>
+          </li>
+          <li class="item">
+            <p>机构：UC Berkeley、Northeastern University、UC San Francisco<br>核心价值问题：多轮 agent 失败高度依赖上下文、常在长程后段才显现，逐例修复成本高，agent 自我修复又受自身认知能力限制。<br>方法：把多轮可靠性建模为寿命测试，用离线重放加 best-of-N 采样由另一个 agent 在失败起点附近插入一条局部指令干预，改变后续轨迹。<br>为什么值得看：只用一条局部反馈就显著提升长程任务成功率且降低推理成本，不需增强模型本身，提示“外置修复者”是可落地的可靠性设计。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17271">Intervened partial replay for multi-turn agent trajectory repair</a>
+            <p class="keywords">关键词：多轮 agent 可靠性（multi-turn agent reliability）、轨迹修复（trajectory repair）、局部干预（local intervention）</p>
+          </li>
+          <li class="item">
+            <p>机构：Tsinghua University、Peking University、Velabot AI<br>核心价值问题：VLA 策略推理延迟高，异步动作分块虽能重叠推理与执行，但新动作块仍基于过时视觉观测规划，造成观测—执行错位。<br>方法：WM4VLA 让世界模型在机器人执行已承诺动作时直接预测执行时刻的观测（不生成中间帧），VLA 再基于该预测规划下一块，并做端到端加速。<br>为什么值得看：单张 RTX 4090 上延迟从 4.18 秒降到 31.3 毫秒，仿真与真实传送带抓取均优于异步 VLA 基线，是世界模型服务实时规划控制的硬例子。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17132">Real-Time VLAs with World Model Foresight</a>
+            <p class="keywords">关键词：VLA、世界模型（world models）、实时规划（real-time planning）、机器人控制（robot control）</p>
+          </li>
+          <li class="item">
+            <p>机构：Cornell University、University of Illinois Urbana-Champaign、National University of Singapore<br>核心价值问题：agent 任务是嵌套的 agent/工具调用树，安全策略常约束调用的相对位置与跨作用域数据流，但这类细粒度策略是否被遵守、能否运行时强制，缺乏研究。<br>方法：用 SafeTree 与 SafeNom 语言规约嵌套控制流和作用域数据流策略，编译为自动机做分布式、内联、在线的运行时监控与强制。<br>为什么值得看：自然语言护栏下违规率达 16.6%–60%，而自动机强制能捕获全部违规，说明 agent 安全不能只靠提示词，需要程序语言式的运行时保证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17087">Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents</a>
+            <p class="keywords">关键词：agent 安全策略（agent safety policies）、运行时监控（runtime monitoring）、数据流（data flow）、自动机（automata）</p>
+          </li>
+          <li class="item">
+            <p>机构：Google DeepMind、University of Toronto<br>核心价值问题：生成式 agent 能模拟实验室实验中的人类行为，但能否在整座模拟城镇的真实复杂生活中维持连贯的心理反应，尚无系统评测。<br>方法：Concordia Island 让数百个 agent 自主生活、工作、社交并应对重大生活事件，配套合成心理学评测套件，结合心理测量量表、纵向追踪与开放式反思审计。<br>为什么值得看：部分模型组合能呈现接近人类的情绪结构与情境化反应，也暴露长期模拟中的不现实吸引子等系统性失效，为社会模拟的可信度划出边界。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16981">Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents</a>
+            <p class="keywords">关键词：生成式 agent（generative agents）、社会模拟（social simulation）、心理学评测（psychology evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Nanyang Technological University、Huawei 2012 Labs<br>核心价值问题：企业数据 agent 面对持续查询负载，查询间共享流程、依赖数据空间专有知识且受其变化影响，但现有基准逐题独立评测、不测学习能力。<br>方法：FDABench2 含 15 个企业级数据空间、742 道查询、84 个工作负载，覆盖流程复用、数据空间理解与变化三类学习场景，并用真实企业反馈构建与执行验证。<br>为什么值得看：流程复用使工具调用减少 81%、成本降低 60%，领域经验带来 15–28 分准确率提升，量化了“agent 记忆与经验”在企业场景的真实收益与代价。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16865">From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents</a>
+            <p class="keywords">关键词：数据 agent（data agents）、流程复用（workflow reuse）、企业基准（enterprise benchmark）、agent 学习（agent learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：Tilburg University、Capital University of Economics and Business、Waseda University<br>核心价值问题：视觉世界模型规划器可能把撞障碍的路线排在能通过的路线之上，即使两者结局都能从其预测终点读出，说明打分方式而非模型预测本身出了问题。<br>方法：几何引导规划器在冻结模型预测的位置敏感子空间中给直接运动打分，并利用可见开口引导绕行，执行短动作段后基于新观测重规划。<br>为什么值得看：1,152 次配对试验中到达率从 61.1% 升到 100%，且平均少走 10.7 步，提示世界模型规划的瓶颈常在读出与评分几何而非生成质量。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16738">When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models</a>
+            <p class="keywords">关键词：视觉世界模型（visual world models）、几何引导规划（geometry-guided planning）、规划评分（plan ranking）</p>
+          </li>
+          <li class="item">
+            <p>机构：Dalian Maritime University<br>核心价值问题：生产级 agent 在每次工具调用前设预工具安全门，但安全研究把门当二值分类器，忽略门本身会崩溃、超时、输出畸形或启动失败时 harness 是否放行。<br>方法：把预工具门建模为三值映射，定义区分强制与存活的二维失败语义，在 8 个主流 harness、1,498 次去重运行上做副作用级测量。<br>为什么值得看：四种核心失败模式在所有 harness 上 100% fail-open，相同守卫可造成 50–62.5 个百分点的攻击成功率摆动，直接动摇现有 agent 安全评测的可比性。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16477">When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents</a>
+            <p class="keywords">关键词：预工具安全门（pre-tool gate）、失败语义（failure semantics）、agent 安全（agent security）、fail-open</p>
+          </li>
+          <li class="item">
+            <p>机构：East China Normal University<br>核心价值问题：持续自我改进的失败既可能来自执行模型能力，也可能来自 harness 的规划、工具使用与执行控制不足，只改一侧难以归因和复用经验。<br>方法：HarnessWeaver 在任务时从类型化 Living Pool 中按积累证据选择执行模型与兼容 harness 组件，轮次间按失败机制提出模型/harness/联合修订并经执行验证后才持久化。<br>为什么值得看：ALFWorld 与 Omni-MATH 首次遭遇新任务的宏平均成功率从 31.5% 升到 56.8%，且优于只改 harness 或只改模型的对照，把“模型—harness 组合”确立为可复用的适应单元。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16328">HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing</a>
+            <p class="keywords">关键词：持续自我改进（continual self-improvement）、harness 组合（harness composition）、模型路由（model routing）</p>
+          </li>
+          <li class="item">
+            <p>机构：National University of Defense Technology、University of the Basque Country (EHU)<br>核心价值问题：多 agent 辩论默认多数即正确，当多数 agent 初始就支持错误答案时，少数正确推理被压制、过早收敛到错误共识，即辩论崩塌。<br>方法：EviMAD 把辩论重构为基于 Dempster-Shafer 理论的证据聚合，用证据质量函数表示认知不确定性、把分歧建模为认知冲突，并加入可靠性校准与信任演化。<br>为什么值得看：六个基准上平均准确率提升 4.00%，且能从早期错误多数中逐步恢复，为多 agent 推理提供免训练的抗从众聚合机制。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15896">Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty</a>
+            <p class="keywords">关键词：多 agent 辩论（multi-agent debate）、证据聚合（evidential aggregation）、认知不确定性（epistemic uncertainty）</p>
+          </li>
+          <li class="item">
+            <p>机构：UMass Amherst、Brave Software<br>核心价值问题：浏览器为人类优化而丢弃页面元素的创建/编辑者信息，browser agent 因此无法区分第一方内容与第三方脚本篡改，易受页内状态伪造攻击。<br>方法：ProvDOM 插桩浏览器运行时追踪每个 DOM 元素的脚本来源，再用任务条件相关性评分过滤无关内容后才喂给 agent。<br>为什么值得看：WebArena-Verified 购物任务四类攻击的成功率从 72.7%–96.4% 降到至多 10.5%，指出 agent 专用浏览器应保留来源溯源而非沿用人类界面取舍。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15715">What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security</a>
+            <p class="keywords">关键词：browser agent、DOM 来源溯源（DOM provenance）、agent 安全（agent security）、网页攻击（web attacks）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1211-1230-academic">
         <header class="round-header">
           <h2 id="round-1211-1230-academic">12 月 11 日 12:30 轮</h2>
@@ -12324,7 +12468,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-1630-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 9 日及之前）</summary>
+<section class="round" aria-labelledby="round-1209-1630-academic">
         <header class="round-header">
           <h2 id="round-1209-1630-academic">12 月 9 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -12337,7 +12483,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-0830-academic">
+<section class="round" aria-labelledby="round-1209-0830-academic">
         <header class="round-header">
           <h2 id="round-1209-0830-academic">12 月 9 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -12350,7 +12496,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1209-morning-academic">
+<section class="round" aria-labelledby="round-1209-morning-academic">
         <header class="round-header">
           <h2 id="round-1209-morning-academic">12 月 9 日早报</h2>
           <span class="count">11 条</span>
@@ -12413,8 +12559,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 8 日及之前）</summary>
 <section class="round" aria-labelledby="round-1208-2030-academic">
         <header class="round-header">
           <h2 id="round-1208-2030-academic">12 月 8 日 20:30 轮</h2>
@@ -17233,7 +17377,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 11 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 12 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
