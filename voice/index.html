@@ -383,6 +383,59 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1213-morning">
+        <header class="round-header">
+          <h2 id="round-1213-morning">12 月 13 日早报</h2>
+          <span class="count">9 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Nous Research 的开源 agent Hermes Agent 发布 v1.0.3（12 月 12 日），语音侧新增 ElevenLabs Realtime 与 Grok Voice 两个实时语音引擎、GPT-Live 可用 ChatGPT 订阅登录，并把 Gemini Transcribe 1 接为内置语音转文字选项，Voice Chat 还能播报进度、语音回答审批。值得看的是多家实时语音引擎正被聚合进同一个开源 agent 客户端，语音从演示功能变成可切换的接口层（链接为 changelog 页，非 GitHub 官方 release 页本身）。</p>
+            <a class="source-link" href="https://hermes-agent-lab.com/releases/v1-0-3/">Hermes Agent v1.0.3 发布说明：新增 Grok 与 ElevenLabs 实时语音引擎</a>
+            <p class="keywords">关键词：实时语音引擎（real-time voice engines）、Hermes Agent、语音转文字（speech-to-text）、ElevenLabs Realtime</p>
+          </li>
+          <li class="item">
+            <p>Google Cloud 官方博客发布实时多模态 agent 参考架构（12 月 12 日），把系统拆成实时媒体网关（WebRTC/WebSockets、回声消除、打断时快速冲刷播放）、有状态会话编排器（后台子 agent、输入输出并行筛查、记忆查询）和异步遥测层（时间对齐的音视频/转录/工具轨迹与模拟通话评测）。这是大厂给生产级语音 agent 的工程蓝图，核心约束是媒体包每约 20–40 ms 到达、近零抖动，原型式级联管线难以直接上生产。</p>
+            <a class="source-link" href="https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents">Google Cloud 官方博客：实时多模态 Agent 参考架构</a>
+            <p class="keywords">关键词：实时多模态 agent（live multimodal agents）、WebRTC、参考架构（reference architecture）、Google Cloud</p>
+          </li>
+          <li class="item">
+            <p>VoXtream3 权重上架 Hugging Face（12 月 12 日）：零样本全流式 TTS，宣称支持 80 种语言、用任意语言的短提示音色说话，模型卡给出 WER 1.14%、说话人相似度 0.718、UTMOS 3.96（作者自报、未经独立验证），对应论文为 arXiv:2612.07804。流式多语种零样本 TTS 的开源权重值得跟进，尤其看其低延迟流式设计。</p>
+            <a class="source-link" href="https://huggingface.co/herimor/voxtream3">VoXtream3：高效流式多语种 TTS 模型（Hugging Face 模型卡）</a>
+            <p class="keywords">关键词：流式 TTS（streaming TTS）、零样本（zero-shot）、多语种（multilingual）、VoXtream3</p>
+          </li>
+          <li class="item">
+            <p>Rush-2B v0.2.0 上架 Hugging Face（12 月 12 日）：2.0B 原生全双工语音语言模型，面向消费级 GPU 与 Apple Silicon MLX，在冻结的 Qwen3.5-2B 骨干上加可训练语音连接器与隔离的 LoRA 语音通路，发布的是约 89 MB 的 adapter 包（需另备骨干与 Qwen3-ASR 编码器）。模型卡自报 VoiceBench Core-3 60.54% 等指标（未经独立验证），小尺寸全双工开源路线值得观察。</p>
+            <a class="source-link" href="https://huggingface.co/swmt/Rush-2B">Rush-2B v0.2.0：2B 原生全双工语音语言模型（Hugging Face 模型卡）</a>
+            <p class="keywords">关键词：全双工语音模型（full-duplex speech models）、小模型（small models）、MLX、Rush-2B</p>
+          </li>
+          <li class="item">
+            <p>Mani 今早发帖谈语音 agent 评测，引用 Cekura 一类评测工具与真正影响语音 agent 质量的指标。观点是评测应是生产级语音 agent 的核心工程环节，而不是事后补的检查项。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537907069501407232/">Mani 谈语音 agent 评测：Cekura 类工具与关键质量指标</a>
+            <p class="keywords">关键词：语音 agent 评测（voice agent evaluation）、Cekura、生产指标（production metrics）</p>
+          </li>
+          <li class="item">
+            <p>Saleh Ibrahim 指出阿拉伯语语音数据不是单一同质资源，方言与语域差异必须显式处理，并提到 Annotvia 与双说话人立体声录音在构建可用阿拉伯语语音数据集中的作用。对做多语种 ASR/TTS 数据的人是个提醒：语言标签之下藏着方言分布问题。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537860248318038016/">Saleh Ibrahim：阿拉伯语语音数据须显式处理方言与语域差异</a>
+            <p class="keywords">关键词：阿拉伯语语音数据（Arabic speech data）、方言差异（dialect variation）、ASR 数据集（ASR datasets）</p>
+          </li>
+          <li class="item">
+            <p>Mateus Andrade 讨论 ASR 模型质量与参数量的关系：更大的语音识别模型并不自动更好。帖子聚焦实际生产中真正决定识别表现的因素，适合对照自家选型直觉。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537838972501151744/">Mateus Andrade：ASR 质量不只看参数量</a>
+            <p class="keywords">关键词：ASR、模型规模（model size）、生产选型（production selection）</p>
+          </li>
+          <li class="item">
+            <p>Graham Hayes 评论 Google 新的语音 AI / 语音翻译能力及其对实时翻译对话的意义。他认为实时语音翻译正从演示功能走向实用的产品面。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537796260779479040/">Graham Hayes 评论 Google 语音翻译：从演示走向实用产品面</a>
+            <p class="keywords">关键词：语音翻译（speech translation）、实时对话（real-time conversation）、Google</p>
+          </li>
+          <li class="item">
+            <p>Vidit Parashar 分享语音 agent 实战教训：沉默不等于用户说完了，人会在句中停顿回忆电话号码或订单号。按上下文调 end-of-turn 等待时长比换模型更有效，而这类问题在延迟仪表盘上看不见，只能靠听真实通话发现。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537743701918375937/">Vidit Parashar：沉默不等于说完，end-of-turn 等待要按上下文调</a>
+            <p class="keywords">关键词：语音 agent（voice agents）、end-of-turn、沉默检测（silence detection）、真实通话（real calls）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1212-1230">
         <header class="round-header">
           <h2 id="round-1212-1230">12 月 12 日 12:30 轮</h2>
@@ -549,7 +602,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 10 日及之前）</summary>
+<section class="round" aria-labelledby="round-1210-2030">
         <header class="round-header">
           <h2 id="round-1210-2030">12 月 10 日 20:30 轮</h2>
           <span class="count">3 条</span>
@@ -572,7 +627,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-1630">
+<section class="round" aria-labelledby="round-1210-1630">
         <header class="round-header">
           <h2 id="round-1210-1630">12 月 10 日 16:30 轮</h2>
           <span class="count">3 条</span>
@@ -595,7 +650,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-1230">
+<section class="round" aria-labelledby="round-1210-1230">
         <header class="round-header">
           <h2 id="round-1210-1230">12 月 10 日 12:30 轮</h2>
           <span class="count">5 条</span>
@@ -628,7 +683,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-0830">
+<section class="round" aria-labelledby="round-1210-0830">
         <header class="round-header">
           <h2 id="round-1210-0830">12 月 10 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -641,7 +696,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-morning">
+<section class="round" aria-labelledby="round-1210-morning">
         <header class="round-header">
           <h2 id="round-1210-morning">12 月 10 日早报</h2>
           <span class="count">7 条</span>
@@ -684,8 +739,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 9 日及之前）</summary>
 <section class="round" aria-labelledby="round-1209-2030">
         <header class="round-header">
           <h2 id="round-1209-2030">12 月 9 日 20:30 轮</h2>
@@ -7307,6 +7360,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1213-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1213-0830-academic">12 月 13 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Pablo Zuluaga 发帖称，其论文《The Limits of Reference-Free Speech Quality Metrics as Evaluators and Rewards on Mod…》（标题在信息流卡片中被截断，配图显示与现代 TTS 相关）入围 IEEE SLT 2026 最佳论文短名单。无参考语音质量指标既当评估器又当奖励信号是否可靠，正是语音生成评测的痛点，这篇值得留意完整信息。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537915150280966144/">Pablo Zuluaga 论文入围 IEEE SLT 2026 最佳论文短名单：无参考语音质量指标的局限</a>
+            <p class="keywords">关键词：语音质量指标（speech quality metrics）、无参考评测（reference-free evaluation）、IEEE SLT 2026、TTS</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
@@ -7383,7 +7449,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-1230-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 10 日及之前）</summary>
+<section class="round" aria-labelledby="round-1210-1230-academic">
         <header class="round-header">
           <h2 id="round-1210-1230-academic">12 月 10 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -7401,7 +7469,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-morning-academic">
+<section class="round" aria-labelledby="round-1210-morning-academic">
         <header class="round-header">
           <h2 id="round-1210-morning-academic">12 月 10 日早报</h2>
           <span class="count">12 条</span>
@@ -7469,8 +7537,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 9 日及之前）</summary>
 <section class="round" aria-labelledby="round-1209-0830-academic">
         <header class="round-header">
           <h2 id="round-1209-0830-academic">12 月 9 日 08:30 轮</h2>
@@ -11273,7 +11339,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 12 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 13 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

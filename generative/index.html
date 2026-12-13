@@ -383,6 +383,67 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1213-0830">
+        <header class="round-header">
+          <h2 id="round-1213-0830">12 月 13 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Simon Taylor 称 Astra 6.3 凭一句提示词做出了完整可玩、号称 AAA 品质的 FPS 游戏（画面、物理、操作、敌人 AI 俱全），并将其视为提示词生成游戏的一步。此为发帖者单方说法、无外部链接与独立验证，看看即可。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537905023772549120/">Simon Taylor 称 Astra 6.3 一句提示词生成完整可玩 FPS 游戏</a>
+            <p class="keywords">关键词：提示词生成游戏（prompt-generated games）、FPS、Astra 6.3、游戏生成（game generation）</p>
+          </li>
+          <li class="item">
+            <p>Sebastian Raschka 发了一张 2026 年 Hugging Face 上最受欢迎开放权重 LLM 的图表，DeepSeek 与 Qwen 仍居前列。开放权重生态的实际使用格局，一图看清。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537899778918518784/">Sebastian Raschka：2026 年 Hugging Face 最受欢迎开放权重 LLM</a>
+            <p class="keywords">关键词：开放权重 LLM（open-weight LLMs）、Hugging Face、DeepSeek、Qwen</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1213-morning">
+        <header class="round-header">
+          <h2 id="round-1213-morning">12 月 13 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Direct3D-V3 1.1 把 512/1024/1536 三个阶段的权重全部重训，用粗网格加一张参考图生成表面细节更细的 3D 网格；ComfyUI 12 月 12 日的 nightly 起原生识别 1.1 checkpoint，不再需要第三方节点包，官方 bf16/int8 repack 已上 Hugging Face。值得看的是图像到 3D 从研究代码变成 ComfyUI 标准工作流的一步。须写清：完整流程仍需粗种子网格与法线图，显存需求约 22GB（第三方估计），原模型 MIT 许可、打包的 DINOv3 编码器另有 Meta 许可。</p>
+            <a class="source-link" href="https://comfyui-wiki.com/en/news/2026-12-12-direct3d-v3-1-1">Direct3D-V3 1.1 Refines Meshes in ComfyUI With Built-In Nodes（ComfyUI Wiki，生态一手汇总）</a>
+            <p class="keywords">关键词：图生 3D（image-to-3D）、网格生成（mesh generation）、ComfyUI、Direct3D-V3</p>
+          </li>
+          <li class="item">
+            <p>NVIDIA 12 月 12 日在 Hugging Face 发布 diffusiongemma-26B-A4B-it-NVFP4-SoloSpec：一个约 3.68 亿参数的 LoRA 适配器，让 Google DeepMind 的 DiffusionGemma（25.2B 总参、3.8B 激活）先以双向注意力并行草拟多个 token、再用同一组权重自回归验证，Apache 2.0 开放。值得看的是扩散生成与投机解码的合流——扩散头不再单独成模，而是给自回归模型当草稿器。须写清：加速数字（GB300 上 2.52 倍）为 NVIDIA 自报且含未随卡发布的 LiteTree 打分器；适配器只在文本上评测，未测图像/视频输入；NVIDIA 未发博客公告，属静默上架。</p>
+            <a class="source-link" href="https://huggingface.co/nvidia/diffusiongemma-26B-A4B-it-NVFP4-SoloSpec">DiffusionGemma-26B-A4B-it-NVFP4-SoloSpec（NVIDIA Hugging Face 官方模型卡，一手）</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、投机解码（speculative decoding）、LoRA、DiffusionGemma</p>
+          </li>
+          <li class="item">
+            <p>社区作者 hyper88 发布 Parallax-1.3B-preview：一个 1200 万参数的适配器，冻结 LingBot-World v2 1.3B 世界模型不变，按相机路径找回先前看过同一场景的帧再复用，解决镜头转回来时房间被重画成另一个样子的问题。35 条 DL3DV 相机路径往返重放中，重访 PSNR 平均提升 8.22 dB（13.45→21.67）。须写清：这是个人研究预览、非官方发布，PSNR 测的是两次生成视图彼此多像而非与真实场景多像；相机权重为 CC BY-NC-SA 4.0 非商用许可。</p>
+            <a class="source-link" href="https://huggingface.co/hyper88/Parallax-1.3B-preview">hyper88/Parallax-1.3B-preview（Hugging Face 模型卡，一手）</a>
+            <p class="keywords">关键词：世界模型（world models）、相机路径（camera paths）、场景一致性（scene consistency）、Parallax</p>
+          </li>
+          <li class="item">
+            <p>vLLM 团队 12 月 12 日在 X 演示开源 MiniMax H3 的推理加速：FastVideo 把去噪步数从 49 步压到 4 步，vLLM-Omni 把模型拆到 8 张 NVIDIA B300 上，1344×768、24fps 的 10 秒带同步声音视频预热后约 8.7 秒生成完，快于视频本身时长。值得看的是开源视频模型开始摸到实时生成门槛。须写清：这是 8 张昂贵服务器卡的配置、非消费级硬件可复现；数字来自 vLLM 项目自报、无独立基准；H3 本体非新发布，本条是推理生态进展。</p>
+            <a class="source-link" href="https://news.hamidun.com/en/news/19531/open-h3-video-model-generates-a-10-second-clip-with-sound-in">Open H3 video model generates a 10-second clip with sound in 8.7 seconds on 8 B300 GPUs（媒体转述 vLLM 官方 X，媒体消息）</a>
+            <p class="keywords">关键词：开源视频模型（open video models）、推理加速（inference acceleration）、实时生成（real-time generation）、MiniMax H3</p>
+          </li>
+          <li class="item">
+            <p>HeyGen 开源的 HyperFrames（Apache 2.0）把带 GSAP 动画的 HTML 页面用无头 Chrome 逐帧渲染成 MP4，同一 HTML 每次产出完全一致的视频，与扩散模型改一行要整段重抽形成对照；OpenAI GPT-6.3 Astra 的发布视频主要由单个 Codex 线程用它制作，12 月 12 日前后在 GitHub 涨星居创意类仓库前列（7 天约 +3,886 stars，总量约 9.7 万）。须写清：star 数为第三方趋势统计、只代表关注度；发布视频制作细节来自 OpenAI 员工自述与媒体转述，未找到 OpenAI 官方博客原文。</p>
+            <a class="source-link" href="https://huuush.com/en/blog/development-automation/hyperframes-openai-launch-video-html-to-mp4">How OpenAI made the GPT-6.3 Astra launch video — with HyperFrames, the open-source tool that turns HTML into MP4（媒体报道，媒体消息）</a>
+            <p class="keywords">关键词：HTML 转视频（HTML-to-video）、确定性渲染（deterministic rendering）、HyperFrames、开源工具（open-source tools）</p>
+          </li>
+          <li class="item">
+            <p>生成平台 LucidDreamz.ai 12 月 12 日宣布上架 HappyWan（及 Prime 档）、MAGI-2、FLUX 3.1 Video（及 Fast 档）与 Google Nano Banana 3，把本周各家新模型收进同一订阅。值得看的是新模型发布后数天内即被聚合平台收编、按订阅而非按秒计价的渠道竞争。须写清：各模型本体均为此前数日发布（HappyWan 12 月 7–8 日、MAGI-2 11 月 24 日、FLUX 3.1 Video 12 月 9 日、Nano Banana 3 12 月 8 日），本条新意仅在生态分发；规格数字为平台自述。</p>
+            <a class="source-link" href="https://luciddreamz.ai/blog/new-models-december-2026">New on Lucid Dreamz: HappyWan, MAGI-2, FLUX 3.1 Video and Nano Banana 3（Lucid Dreamz 官方博客，一手）</a>
+            <p class="keywords">关键词：生成平台（generation platforms）、模型聚合（model aggregation）、订阅分发（subscription distribution）、LucidDreamz</p>
+          </li>
+          <li class="item">
+            <p>导演 Olivier Hero Dressen 12 月 12 日发布 AI Render Pro Studio：浏览器内聚合 190+ 视频/图像/音频生成模型（含 Nano Banana 3、HappyWan、Seedance 2.5、Kling 4.0、Veo），订阅 19 美元/月、生成按各供应商原价透传计费，主打不赚模型差价。值得看的是聚合平台从加价转售转向成本价加订阅费的定价实验。须写清：这是厂商新闻稿（EIN Presswire），模型数与定价未经独立验证；运营方为爱沙尼亚 Studio Supreme OÜ。</p>
+            <a class="source-link" href="https://www.wcia.com/business/press-releases/ein-presswire/962129092/film-director-olivier-hero-dressen-launches-ai-render-pro-studio-where-creators-pay-ai-providers-at-cost/">Film Director Olivier Hero Dressen Launches AI Render Pro Studio, Where Creators Pay AI Providers at Cost（EIN Presswire 厂商新闻稿，一手）</a>
+            <p class="keywords">关键词：生成平台（generation platforms）、成本价计费（at-cost pricing）、模型聚合（model aggregation）、AI Render Pro</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1212-2030">
         <header class="round-header">
           <h2 id="round-1212-2030">12 月 12 日 20:30 轮</h2>
@@ -595,7 +656,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-2030">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 10 日及之前）</summary>
+<section class="round" aria-labelledby="round-1210-2030">
         <header class="round-header">
           <h2 id="round-1210-2030">12 月 10 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -608,7 +671,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-1630">
+<section class="round" aria-labelledby="round-1210-1630">
         <header class="round-header">
           <h2 id="round-1210-1630">12 月 10 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -626,7 +689,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-morning">
+<section class="round" aria-labelledby="round-1210-morning">
         <header class="round-header">
           <h2 id="round-1210-morning">12 月 10 日早报</h2>
           <span class="count">3 条</span>
@@ -649,8 +712,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 9 日及之前）</summary>
 <section class="round" aria-labelledby="round-1209-2030">
         <header class="round-header">
           <h2 id="round-1209-2030">12 月 9 日 20:30 轮</h2>
@@ -5034,6 +5095,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1213-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1213-morning-academic">12 月 13 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Microsoft Research AI for Science<br>核心价值问题：生成模型有望加速材料发现，但多数模型难以生成超过 20 个原子的稳定对称结构，限制了可搜索空间。<br>方法：MatterGen2 是可生成至多 100 原子高对称结构的扩散模型，可经迭代微调适配逆向设计；训练结构数是 MatterGen 的 3.8 倍、参数量十倍，生成速度却快近 70 倍。<br>为什么值得看：其生成的 20 原子以上结构平均 20% 满足稳定性、唯一性与新颖性标准，是扩散生成在科学发现方向的规模化进展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17224">MatterGen2: Inverse design of inorganic materials with up to 100 atoms</a>
+            <p class="keywords">关键词：扩散模型（diffusion models）、材料发现（materials discovery）、逆向设计（inverse design）、MatterGen2</p>
+          </li>
+          <li class="item">
+            <p>机构：巴黎综合理工学院 CMAP、帕多瓦大学、MBZUAI 基础模型研究所、EPITA<br>核心价值问题：离散扩散模型在语言到生物序列上成功，但用结合亲和力、分子性质等细粒度黑盒奖励微调它们仍然困难。<br>方法：只依赖黑盒奖励评估的迭代算法，交替从当前模型样本学习软价值函数、用价值估计更新生成模型，逐步把分布推向高奖励区，无需奖励梯度或预收集的奖励标注数据。<br>为什么值得看：在 DNA 序列设计、蛋白质逆折叠与情感可控文本生成上验证，是离散扩散对齐黑盒奖励的通用配方。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17203">Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models</a>
+            <p class="keywords">关键词：离散扩散（discrete diffusion）、黑盒奖励（black-box rewards）、价值引导（value guidance）、序列设计（sequence design）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学<br>核心价值问题：薛定谔桥为分布间随机传输提供原则性框架，但推广到黎曼流形时布朗转移核与条件桥分布一般无闭式，免仿真学习难以成立。<br>方法：SSR-FM 用小噪声热核展开构造几何感知的端点传输代价近似、经 Sinkhorn 得到熵耦合，再围绕最小测地线构造高斯条件概率路径，得到无需仿真扩散路径即可训练的 flow 与 score 目标。<br>为什么值得看：把生成式传输的理论工具推进到流形数据（如方向、形状类数据），并给出重构 SDE 的理论保证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17103">Simulation-Free Schrödinger Bridges on Riemannian Manifolds</a>
+            <p class="keywords">关键词：薛定谔桥（Schrödinger bridges）、黎曼流形（Riemannian manifolds）、免仿真学习（simulation-free learning）、SSR-FM</p>
+          </li>
+          <li class="item">
+            <p>机构：北京交通大学信息科学研究所、视觉智能+X 教育部国际合作联合实验室<br>核心价值问题：用预训练扩散模型做分布外（OOD）检测无需标签与 OOD 数据，但如何提取可靠信号仍是开放问题；现有方法都把 score 当作梯度场，而这一性质只在分布内数据覆盖充分处成立。<br>方法：CurlScore 是免训练 OOD 分数，取 score 雅可比反对称部分的最大奇异值，以无矩阵幂迭代估计，刻画 score 场的非保守（旋度）几何。<br>为什么值得看：在多个 OOD 基准上达到作者报告的最优性能，把“扩散模型在哪里不可靠”转化成可测量的几何量。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17065">CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models</a>
+            <p class="keywords">关键词：OOD 检测（OOD detection）、扩散模型（diffusion models）、score 几何（score geometry）、CurlScore</p>
+          </li>
+          <li class="item">
+            <p>机构：哈佛大学<br>核心价值问题：世界-动作模型靠迭代去噪预测未来观测并生成机器人动作，蒸馏可加速，但减少步数损失的性能有多少能在不额外训练下挽回？<br>方法：跨四个 WAM 诊断步数削减的失效机制——视频到动作条件失配、单步 classifier-free guidance 过强、纯噪声端点速度标定错误，并给出免训练修正。<br>为什么值得看：RoboTwin 2.0 上两步去噪平均成功率至多降 2.9 个百分点，免训练修正可挽回至多 96% 的损失，修正后 LingBot-VA 在随机场景达 88.6% 成功率；先诊断再蒸馏的结论对世界模型部署很实用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17052">Diagnose Before You Distill: Few-Step World-Action Models Without Training</a>
+            <p class="keywords">关键词：世界-动作模型（world-action models）、少步蒸馏（few-step distillation）、免训练修正（training-free correction）、机器人（robotics）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST AI、延世大学、KAIST 城市研究所<br>核心价值问题：从俯视布局生成逼真 3D 城市场景时，现有方法难以在忠实保留布局的同时产出细节几何，且新几何缺乏语义引导来生成逼真外观。<br>方法：Planopolis 从语义图与高度图直接生成细节语义城市网格，在预训练 3D 生成模型上提出级联语义条件——高度感知语义分布提升引导稀疏结构生成，预测的体素语义引导形状生成与面语义解码，产出的语义网格还可为视频扩散提供空间对齐的深度与语义条件。<br>为什么值得看：把“布局到世界”做成带语义的完整生成链，是世界生成与城市数字孪生方向的实质进展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16851">Planopolis: From a Single Layout to a Realistic 3D Urban World</a>
+            <p class="keywords">关键词：3D 城市场景（3D urban scenes）、布局生成（layout-to-world）、语义网格（semantic meshes）、Planopolis</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学圣迭戈分校、Meta Reality Labs<br>核心价值问题：从图像重建完整 3D 场景要同时恢复可见部分与推断不可见部分；前馈重建器留洞，图生 3D 生成器多只针对单图单物体。<br>方法：Grog3D 把 3D 生成器锚定在前馈重建器预测的点上，将一张或多张无位姿图像变成完整带纹理的场景网格；点到体素编码器以与体素数线性的成本聚合细节，并以重建器对齐的数据准备纠正生成器的物体中心偏置。<br>为什么值得看：仅用合成数据训练即可生成完整场景，是重建与生成两条路线融合的代表。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16782">Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views</a>
+            <p class="keywords">关键词：3D 场景重建（3D scene reconstruction）、完整场景生成（complete scene generation）、稀疏视角（sparse views）、Grog3D</p>
+          </li>
+          <li class="item">
+            <p>机构：首尔大学<br>核心价值问题：图生视频模型能从单图生成 agent 与物体交互，但仅凭文本难以锁定特定目标实例；目标感知方法靠昂贵微调且常完不成提示动作。<br>方法：免训练框架在推理时引导冻结的预训练图生视频模型——Attention-Mass Guidance 优化早期视频潜变量以定位目标物体，频率选择性引导进一步约束动作完成。<br>为什么值得看：不重训模型就补上“指哪打哪”的目标 grounding，对交互视频生成的可控性是低成本增益。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16660">Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance</a>
+            <p class="keywords">关键词：图生视频（image-to-video）、目标 grounding（target grounding）、免训练引导（training-free guidance）、交互生成（interaction generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：华南理工大学、巴塞罗那大学、计算机视觉中心、Google<br>核心价值问题：判断一件衣服要看它穿在移动的人身上各个角度；视频试穿绑死拍摄机位，多视角试穿静止不动，串联两者会让第一阶段误差扩散到所有视角。<br>方法：TesserOn 用单一统一网络从单目视频、服装图与视角专属身体条件生成同步多视角试穿视频——把同一时刻各视角拼贴成画布、沿时间堆叠，使观测视角换装与未观测视角合成成为单个由预训练图像 DiT 解决的修复问题，无需新增视角或时序层；NCS-PosMap 以不变解剖颜色加视角相关法线着色做身体条件。<br>为什么值得看：把多视角与时序两个维度统一进一个生成问题，设计简洁且可迁移到其他多视角视频生成任务。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16588">TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video</a>
+            <p class="keywords">关键词：视频试穿（video virtual try-on）、多视角生成（multi-view generation）、时序同步（temporal synchronization）、TesserOn</p>
+          </li>
+          <li class="item">
+            <p>机构：IMT Nord Europe（里尔大学、法国国立高等矿业电信学校联盟）<br>核心价值问题：从自然语言合成富有表现力且解剖合理的手部动作很难，手部数据稀缺且生成模型缺解剖先验。<br>方法：发布 HandsInMotion 数据集（30 名受试者、6,610 段 120 Hz 序列、84 种日常手势，含全身上下文与逐帧手指标注），并提出解剖引导扩散框架，把父子关节关系、关节角限位与骨长一致性经时步相关解剖投影直接注入噪声训练状态，避免事后修正。<br>为什么值得看：数据集与方法配套，把解剖约束从事后清理前移到扩散过程内部，对具身生成与虚拟人动作都有价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16585">HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis</a>
+            <p class="keywords">关键词：手部动作合成（hand motion synthesis）、解剖引导扩散（anatomy-guided diffusion）、数据集（datasets）、HandsInMotion</p>
+          </li>
+          <li class="item">
+            <p>机构：华盛顿大学、国立阳明交通大学<br>核心价值问题：从随手拍的第三人称录像生成第一人称视频要呈现截然不同的视角，拍摄相机移动时尤其困难。<br>方法：Casual Exo2Ego 结合重建的场景几何、人体运动与相机线索引导预训练视频生成器，并在静态与移动相机两类真实加合成数据上训练。<br>为什么值得看：在 Ego-Exo4D 与 Nymeria 上提升视觉保真与视频质量，并在 DAVIS 野外录像上定性有效，是视角转换生成向真实随手拍场景的推进。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16424">Casual Exo2Ego: From Third-Person Recordings to First-Person Videos</a>
+            <p class="keywords">关键词：视角转换（viewpoint conversion）、第一人称视频（egocentric video）、视频生成（video generation）、Casual Exo2Ego</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
@@ -5165,7 +5289,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-2030-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 10 日及之前）</summary>
+<section class="round" aria-labelledby="round-1210-2030-academic">
         <header class="round-header">
           <h2 id="round-1210-2030-academic">12 月 10 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -5178,7 +5304,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-morning-academic">
+<section class="round" aria-labelledby="round-1210-morning-academic">
         <header class="round-header">
           <h2 id="round-1210-morning-academic">12 月 10 日早报</h2>
           <span class="count">11 条</span>
@@ -5241,8 +5367,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 9 日及之前）</summary>
 <section class="round" aria-labelledby="round-1209-morning-academic">
         <header class="round-header">
           <h2 id="round-1209-morning-academic">12 月 9 日早报</h2>
@@ -8626,7 +8750,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 12 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 13 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
