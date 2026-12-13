@@ -383,6 +383,72 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1213-0830">
+        <header class="round-header">
+          <h2 id="round-1213-0830">12 月 13 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Savidu Amarakoon 认为 MCP 还没为生产环境做好准备：工具发现会把上下文窗口塞满，工具目录越大选择越差，且工具的描述与其实际行为之间没有信任边界。批评点都很具体，做 agent 工具层的人值得扫一眼。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537913486236925952/">MCP Is Not Ready for Agentic AI (And Nobody Wants to Say It)</a>
+            <p class="keywords">关键词：MCP、工具发现（tool discovery）、上下文窗口（context windows）、生产环境（production）</p>
+          </li>
+          <li class="item">
+            <p>Shen Sean Chen 谈 Agent Skills / Claude Skills：把可复用的 agent 能力打包成 skill.md 文件，而不是反复把工具塞进上下文，并对比了 skills 与 MCP 工具、子 agent 的取舍，涉及渐进式披露与在 Claude Code、Codex 等框架间的可移植性。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537909236119506944/">Agent Skills：用 skill.md 打包可复用 agent 能力</a>
+            <p class="keywords">关键词：Agent Skills、skill.md、渐进式披露（progressive disclosure）、可移植性（portability）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1213-morning">
+        <header class="round-header">
+          <h2 id="round-1213-morning">12 月 13 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>开源个人 agent Hermes Agent 发布 v1.0.3，把 v1.0.2 以来约 372 个合并 PR、1,660 个非合并提交一次性推到桌面应用、Microsoft Store、CLI、Docker 与 Hermes Cloud 全部渠道，并修复 Windows 版内更新因后台 gateway 占用而失败的问题。值得看的是头部开源 agent 已进入高频稳定版节奏，发布工程与更新通道本身成为产品竞争力。须写清：这是 patch 版，完整精选更新说明要等 v1.1.0，且发布时有一项 Linux 桌面端到端测试失败被豁免。</p>
+            <a class="source-link" href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent 开源 agent 仓库（GitHub，一手；v1.0.3 发布于 12 月 12 日）</a>
+            <p class="keywords">关键词：开源个人 agent（open-source personal agents）、Hermes Agent、发布工程（release engineering）、桌面应用（desktop apps）</p>
+          </li>
+          <li class="item">
+            <p>开源个人 agent OpenClaw 发布 2026.12.10，修复 ChatGPT 订阅下 GPT-6.3 Astra 的可用性与上下文显示（自动 272K、可选 1M），并新增 /think persistent 单次 24 小时截止的长时推理选项。值得看的是 Astra 发布次日，主流开源 agent 已完成订阅通道与 persistent mode 的适配，长任务原语扩散速度很快。须写清：这是小 patch 版，persistent 效果与成本无独立评测。</p>
+            <a class="source-link" href="https://github.com/openclaw/openclaw">openclaw/openclaw 开源个人 agent 仓库（GitHub，一手；2026.12.10 发布于 12 月 12 日）</a>
+            <p class="keywords">关键词：开源个人 agent（open-source personal agents）、OpenClaw、长时推理（long-horizon reasoning）、persistent mode</p>
+          </li>
+          <li class="item">
+            <p>LangChain 发布 langgraph 1.3.3（同日 SDK 0.4.17）：弃用 v3 event streaming，修复同一 TranscriptChannel 线程双 run 并发完成、异步 run 在保存失败后仍继续等问题，run.messages 只投影已定稿的 AI 消息。值得看的是流式事件格式是 agent 可观测性的地基，弃用意味着下游 UI/日志管线要提前规划迁移。须写清：release notes 未给出替代 API 的迁移指南，JS 版移除时间点为 RemoteGraph 1.9.0 / 进程内 2.0。</p>
+            <a class="source-link" href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.3">langgraph 1.3.3 release notes（langchain-ai/langgraph，GitHub，一手）</a>
+            <p class="keywords">关键词：LangGraph、流式事件（event streaming）、agent 可观测性（agent observability）、弃用迁移（deprecation migration）</p>
+          </li>
+          <li class="item">
+            <p>本地插件 mksglu/context-mode 登上 12 月 12 日 GitHub trending：把工具输出沙箱化并用 SQLite FTS5 检索，宣称进入上下文的字节减少 99%，兼容 Claude Code、Codex、Gemini CLI 等多个 agent 且零遥测。值得看的是上下文成本已成为 coding agent 的核心痛点，社区在用插件层而非换模型来解。须写清：99% 为项目自报、未独立验证，star 数只代表关注度。</p>
+            <a class="source-link" href="https://github.com/mksglu/context-mode">mksglu/context-mode：把工具输出挡在 coding agent 上下文之外的本地插件（GitHub，一手）</a>
+            <p class="keywords">关键词：上下文成本（context cost）、工具输出沙箱（tool-output sandboxing）、coding agent、SQLite FTS5</p>
+          </li>
+          <li class="item">
+            <p>多 agent 框架 CrewAI 发布 1.15.52：conversational agents 与 agent projects 从实验状态毕业，JevDecisionTool 支持原生 async 执行与置信度感知路由，Flow 持久化状态可列出、只读查看并确定性 diff。值得看的是框架竞争点正转向生产可调试性与异步决策路由。须写清：这是 patch 版号的大更新，独立评测指其安装体积与导入延迟明显高于 LangGraph 等轻量库。</p>
+            <a class="source-link" href="https://docs.crewai.com/edge/en/changelog">CrewAI Changelog（docs.crewai.com 官方文档，一手）</a>
+            <p class="keywords">关键词：多 agent 框架（multi-agent frameworks）、CrewAI、异步决策路由（async decision routing）、Flow 状态（Flow state）</p>
+          </li>
+          <li class="item">
+            <p>Grafana Labs 以 Apache 2.0 放出两组模型：O11y-1 Flash（Qwen3.8-27B 微调，BF16/FP8，HF 可下）帮可观测 agent 建仪表盘、写查询、查故障；Gavel-1 决策模型家族读 agent 对话判断是否完成了用户要求，其中 Flash 5B 与 Nano 2B 开放权重、最大版在 Grafana Cloud 私有预览。值得看的是垂直领域厂商开始自研小模型替代通用大模型做 agent 底座与评判。须写清：o11y-bench 81.3% 等数字均为 Grafana 自建基准自测，未独立验证。</p>
+            <a class="source-link" href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/">Introducing Grafana O11y-1 Flash: an open weight model for OSS observability（Grafana 官方博客，一手）</a>
+            <p class="keywords">关键词：可观测 agent（observability agents）、开放权重（open weights）、决策模型（decision models）、Grafana</p>
+          </li>
+          <li class="item">
+            <p>Zoomlogi 宣布走出隐身、完成种子加 A 轮合计 2,800 万美元（Flare Capital 与 General Catalyst 领投），用 agent 做关键货物（药品、临床材料）的物流调度、承运商沟通与发票审计。值得看的是垂直行业 agent 开始拿到成规模融资并进入真实供应链。须写清：两轮金额拆分与估值未披露，运营数字为公司自报、客户未具名。</p>
+            <a class="source-link" href="https://www.zoomlogi.com/writing/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments">Zoomlogi Emerges from Stealth with $28M and the AI Operating System for Critical Shipments（Zoomlogi 官方，一手）</a>
+            <p class="keywords">关键词：垂直行业 agent（vertical agents）、物流调度（logistics orchestration）、融资（funding）、Zoomlogi</p>
+          </li>
+          <li class="item">
+            <p>Cisco 宣布收购成立约半年的 AI 安全初创 Crimson Ray，团队加入 Splunk：其 harness 把跨工具安全上下文汇成统一分析工作区，完成的调查可沉淀为可复跑、可审计的 agent。值得看的是这是 Cisco 2026 年第四笔 AI/agent 相关收购，安全运营成为 agent 落地的主战场之一。须写清：金额未披露，无公开客户与产品整合时间表。</p>
+            <a class="source-link" href="https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/acquisitions-list-years/index.html">Cisco Acquisitions by Year：Crimson Ray Inc.（Cisco 官方收购页，一手）</a>
+            <p class="keywords">关键词：AI 安全（AI security）、安全运营（security operations）、收购（acquisition）、Cisco Splunk</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1212-2030">
         <header class="round-header">
           <h2 id="round-1212-2030">12 月 12 日 20:30 轮</h2>
@@ -683,7 +749,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 10 日及之前）</summary>
+<section class="round" aria-labelledby="round-1210-2030">
         <header class="round-header">
           <h2 id="round-1210-2030">12 月 10 日 20:30 轮</h2>
           <span class="count">5 条</span>
@@ -716,7 +784,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-1630">
+<section class="round" aria-labelledby="round-1210-1630">
         <header class="round-header">
           <h2 id="round-1210-1630">12 月 10 日 16:30 轮</h2>
           <span class="count">3 条</span>
@@ -739,7 +807,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-1230">
+<section class="round" aria-labelledby="round-1210-1230">
         <header class="round-header">
           <h2 id="round-1210-1230">12 月 10 日 12:30 轮</h2>
           <span class="count">13 条</span>
@@ -812,7 +880,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-0830">
+<section class="round" aria-labelledby="round-1210-0830">
         <header class="round-header">
           <h2 id="round-1210-0830">12 月 10 日 08:30 轮</h2>
           <span class="count">8 条</span>
@@ -860,7 +928,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-morning">
+<section class="round" aria-labelledby="round-1210-morning">
         <header class="round-header">
           <h2 id="round-1210-morning">12 月 10 日早报</h2>
           <span class="count">14 条</span>
@@ -938,8 +1006,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 9 日及之前）</summary>
 <section class="round" aria-labelledby="round-1209-2030">
         <header class="round-header">
           <h2 id="round-1209-2030">12 月 9 日 20:30 轮</h2>
@@ -12330,6 +12396,87 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1213-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1213-0830-academic">12 月 13 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Javier Medel 介绍 AGP，一个面向编码 agent 的上下文管理层：把上下文当作版本化依赖图，剪掉过期的工具输出、搜索结果与文件。帖子称在 SWE-Gym/SWE-smith 上省 token 且质量不降，代码已公开；数字为作者自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537912978830966788/">AGP：把编码 agent 上下文当版本化依赖图管理</a>
+            <p class="keywords">关键词：上下文管理（context management）、编码 agent（coding agents）、版本化依赖图（versioned dependency graphs）、AGP</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1213-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1213-morning-academic">12 月 13 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>NeurIPS 2026 workshop「Who Verifies the Agents?」12 月 12 日在悉尼举行，聚焦 agent 验证的安全性、环境 grounding 模拟器与可验证信号；「CoDA」同于 12 月 12–13 日在悉尼/巴黎/亚特兰大举行，讨论 agent 运行时与服务、硬件基础设施协同设计。值得看的是 agent 议题已从模型能力扩到验证与系统层，相关论文与报告下周可跟进。须写清：这是会议举行动态而非新 CFP，投稿均已于 8 月截止；Who Verifies 曾在 12 月 10 日早报的 NeurIPS 预告中提及名称。</p>
+            <a class="source-link" href="https://verify-agents-workshop.github.io/">Who Verifies the Agents? Toward Reliable Agent Development（NeurIPS 2026 workshop 官网，一手）</a>
+            <p class="keywords">关键词：agent 验证（agent verification）、NeurIPS 2026 workshop、agent 运行时（agent runtimes）、系统协同设计（systems co-design）</p>
+          </li>
+          <li class="item">
+            <p>机构：国立阳明交通大学、滑铁卢大学、Adobe Research、马里兰大学帕克分校<br>核心价值问题：视频编辑要改的是“发生了什么”（传球传给谁、球瓶是否全倒）而非外观，指令式编辑器与视频生成模型难以只改动作与事件、同时保住其余画面。<br>方法：编码 agent 用视觉工具把源视频运动测成点轨迹，写代码把源轨迹改成目标轨迹，再由轨迹条件化的 video-to-video 模型生成；未改轨迹保住场景，最后由新的 agent 会话复查并按用户意见修订轨迹。<br>为什么值得看：把 agent 的职责从“理解文本提示”变成“显式操纵运动轨迹”，在动作、交互与物理事件编辑上同时提升编辑准确率与画面保真，是 agent 操控生成模型的清晰范式。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17336">Agentic Video Motion Editing with Point Tracks</a>
+            <p class="keywords">关键词：视频运动编辑（video motion editing）、点轨迹（point tracks）、编码 agent（coding agents）、video-to-video</p>
+          </li>
+          <li class="item">
+            <p>机构：斯坦福大学、约翰斯·霍普金斯大学、麻省理工学院<br>核心价值问题：物理操作指南只写“冲洗试管”，不写水只能在水龙头正下方进入、倾斜会洒等机器人必须亲身试出的细节，且物理流程没有像代码测试那样的自动检验。<br>方法：编码 agent 从指南写出仿真场景、带安全约束的子目标与物理交互规则，依仿真诊断反复修订，直到通过物理 fail-to-pass 检验（静止时目标必须不达成、闭环专家在每个采样场景都须达成），无需人工检查。<br>为什么值得看：产出 500 个环境的 PhysHow-Studio，物理有效率超过 90%，而前沿 agentic 策略成功率至多 28.9%，把“程序性知识落地为可练习的物理经验”做成了可扩展流水线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17324">PhysHow: Grounding Procedural Knowledge into Physical Experience</a>
+            <p class="keywords">关键词：物理经验（physical experience）、程序性知识（procedural knowledge）、仿真环境（simulation environments）、机器人（robotics）</p>
+          </li>
+          <li class="item">
+            <p>机构：纽约大学、华南理工大学、哥伦比亚大学、上海财经大学、康奈尔大学<br>核心价值问题：为 LLM 工作流每个角色选模型要比较完整配置的质量与部署成本，角色与候选模型一多，穷举评估就贵得不可行。<br>方法：框架无关的 AgentOpt 记录用量、成本与延迟，v0.2 新增质量—成本 Pareto 推荐，核心算法 CC-Gittins 利用评估成本与部署成本的耦合决定下一步评估哪个配置，并提供交互界面供开发者按预算挑选。<br>为什么值得看：在 8 个基准、至多 1,681 个候选配置的离线回放中，仅用穷举评估成本的 30% 就达到 82%–100% 的平均精确率，是 agent 系统降本选型的实用工具。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17228">AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems</a>
+            <p class="keywords">关键词：模型选型（model selection）、质量成本优化（quality-cost optimization）、Pareto 推荐（Pareto recommendation）、AgentOpt</p>
+          </li>
+          <li class="item">
+            <p>机构：KRAFTON<br>核心价值问题：多轮交互中 agent 的回复会塑造后续对话——重复不安全言论、接受有问题的关系角色、作出日后在游戏中重新浮现的承诺，单轮安全评估测不到这类风险。<br>方法：审计一款已部署在商业多人游戏中的语音 AI 队友的韩语与英语真实交互，修订安全规范，再用重构的生产历史评估模型能否在既往失败之后继续安全地接话。<br>为什么值得看：这是少见的真实部署 agent 安全实证，指出缺口不在有害内容类别而在“参与方式”，对长程陪伴/游戏 agent 的安全规范设计有直接借鉴。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17122">When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate</a>
+            <p class="keywords">关键词：agent 安全（agent safety）、多轮交互（multi-turn interaction）、语音 AI 队友（voice AI teammates）、真实部署（real deployment）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学圣迭戈分校、浙江大学、密歇根大学、多伦多大学、罗格斯大学<br>核心价值问题：用 agent 迭代解释 SAE 稀疏特征时，假设精炼在收益已边际化后仍继续跑，烧掉大量 token。<br>方法：CAFE 引入停滞感知交接规则终止无产出的精炼，并以 TokenChange 作为输出侧的补充证据做终局验证，在多个模型家族的 SAE 上多轮评估。<br>为什么值得看：把“何时停止 agent 迭代”本身做成可测量的成本控制问题，对一切迭代式 agent 流水线的预算管理都有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17119">CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping</a>
+            <p class="keywords">关键词：SAE 特征解释（SAE feature explanation）、停滞感知（stagnation awareness）、token 成本（token cost）、CAFE</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、北京邮电大学、四川大学、密歇根大学、NVIDIA<br>核心价值问题：可控视频生成能合成高保真驾驶视角，但交通事件与参与者行为仍靠外部给定的布局与轨迹编码，世界演化时不能自主生成。<br>方法：DriveVerse 以共享 harness 集成 VLM 子 agent、交通执行层与可控多视角视频生成器，内环耦合事件编排、在线 actor 控制、状态更新与多视角合成，外环用参考锚定的可解性评估与经验记忆指导安全关键场景构造，支持与驾驶策略闭环交互。<br>为什么值得看：把驾驶世界模型从“生成画面”推进到“自主构造场景并闭环评测策略”，是世界模型用于规划决策与评测闭环的代表工作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17071">DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation</a>
+            <p class="keywords">关键词：驾驶世界模型（driving world models）、场景构造（scenario construction）、闭环评测（closed-loop evaluation）、DriveVerse</p>
+          </li>
+          <li class="item">
+            <p>机构：美团 LongCat 团队、浙江大学、Allen Institute for AI<br>核心价值问题：端到端优化线上分布式 AI 系统远难于合成独立 kernel——共享基础设施漂移、单次基准噪声大、更快的补丁可能悄悄违反数值或服务契约。<br>方法：StackEvolve 让并行编码 agent 在隔离 worktree 中异步协作（文件级 claim 租约、子系统地图、有界微探针、profile 引导转向），冻结的四道门控制接受：静态检查、同节点交错 AB/BA 基准加小样本序贯门控、纯证据评审、整步回滚。<br>为什么值得看：在三个 8-GPU 栈上原样部署的验证优先框架，展示了编码 agent 从“写代码”升级为“在生产约束下自主优化系统”所需的工程纪律。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16914">StackEvolve: Autonomous Optimization of AI Systems with Coding Agents</a>
+            <p class="keywords">关键词：编码 agent（coding agents）、系统优化（systems optimization）、验证优先（verification-first）、StackEvolve</p>
+          </li>
+          <li class="item">
+            <p>机构：威斯康星大学麦迪逊分校、Deterministic Machines<br>核心价值问题：agent 运行不可信命令的隔离环境需要轻量、可分支、可复现，但现有栈状态庞大分散使分支昂贵、非确定性使历史状态难以重现。<br>方法：PicoVMs 将客体内核与虚拟机监控器围绕三原则协同设计：无设备接口以 hypercall 取代虚拟硬件、全部状态自包含于客体内存使分支无需序列化、确定性执行使紧凑的外部事件日志即可重建任意历史状态，并实现支持未修改 Linux 容器镜像的 Picobox。<br>为什么值得看：为 agent 沙箱提供了“可分支、可回放”的系统层地基，对 agent 评测复现与轨迹回溯有基础设施级意义。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16603">PicoVMs: Agent Environments as Deterministic State Machines</a>
+            <p class="keywords">关键词：agent 沙箱（agent sandboxing）、确定性虚拟机（deterministic VMs）、可分支状态（branchable state）、PicoVMs</p>
+          </li>
+          <li class="item">
+            <p>机构：布里斯托大学、牛津大学、瓦伦西亚大学<br>核心价值问题：把单目视频转成物理仿真要估计相互依赖的几何、位姿、相机参数与潜在物理属性；手写流水线数值精确但不泛化，agent 灵活但直接设数值不准。<br>方法：PhysCoder 把 video-to-simulation 表述为现成编码 agent 对重建算法的迭代精炼，agent 搜索与组合算法而非直接猜场景参数，兼顾跨场景适配与数值精度。<br>为什么值得看：“搜索算法而非搜索参数”是 agentic 系统设计的一个有力转向，为物理 AI 规模化造仿真环境提供了新路径。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16566">PhysCoder: Monocular Video-to-Simulation via Agentic Algorithm Discovery</a>
+            <p class="keywords">关键词：video-to-simulation、算法搜索（algorithm search）、物理仿真（physical simulation）、PhysCoder</p>
+          </li>
+          <li class="item">
+            <p>机构：深圳大数据研究院、华为<br>核心价值问题：agentic LLM 负载是长多轮提示加短输出，复用重复前缀的 KV cache 是降首 token 延迟的关键，但多实例与共享主机内存池之间重复副本多、互不可见、淘汰策略粗糙。<br>方法：将多实例 KV 缓存建模为全局内存预算下最大化可达前缀复用；CoRE 把每个 KV 块管成全局共享逻辑对象并优先回收重复副本，APP 优先淘汰已被上下文改写变得不可用的后缀并测量交错请求的重访间隔。<br>为什么值得看：直击 agent serving 的成本与延迟瓶颈，把缓存管理从单实例视角提升到全局协调视角。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16206">Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving</a>
+            <p class="keywords">关键词：KV cache、agent serving、前缀复用（prefix reuse）、全局缓存协调（global cache coordination）</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学、西北工业大学、西安工业大学、深圳大学<br>核心价值问题：有限候选预算下的视觉规划既需要可执行的控制计划，也需要能导向好结果的目标条件提案，冻结的动作条件世界模型本身不提供这两者。<br>方法：ExFlow 两阶段训练——先学紧凑可执行计划的轨迹识别器与历史感知解码器，再用完整候选 rollout 训练目标条件 Flow（软 best-of-N 优化加 Flow Matching 与配对教师正则）；推理时并行生成候选、评估预测后果、执行最低成本计划并以观测反馈修正。<br>为什么值得看：在 PushT 上接口锚定使留出递归轨迹与终点误差分别降低 59.8% 与 74.7%，是世界模型用于前瞻规划的扎实样本。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.16079">ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models</a>
+            <p class="keywords">关键词：视觉规划（visual planning）、世界模型（world models）、可执行计划（executable plans）、ExFlow</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1212-1630-academic">
         <header class="round-header">
           <h2 id="round-1212-1630-academic">12 月 12 日 16:30 轮</h2>
@@ -12487,7 +12634,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-morning-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 10 日及之前）</summary>
+<section class="round" aria-labelledby="round-1210-morning-academic">
         <header class="round-header">
           <h2 id="round-1210-morning-academic">12 月 10 日早报</h2>
           <span class="count">12 条</span>
@@ -12555,8 +12704,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 9 日及之前）</summary>
 <section class="round" aria-labelledby="round-1209-1630-academic">
         <header class="round-header">
           <h2 id="round-1209-1630-academic">12 月 9 日 16:30 轮</h2>
@@ -17464,7 +17611,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 12 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 13 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

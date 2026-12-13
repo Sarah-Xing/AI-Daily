@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1213-morning">
+        <header class="round-header">
+          <h2 id="round-1213-morning">12 月 13 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>UC Berkeley、Amazon FAR 与 University of Washington 团队提出 RL with Semi-Privileged Critics（SPC，12 月 11 日发布），用前沿视觉语言模型看真实机器人 rollout，为 critic 提供里程碑二值奖励和任务进度文本标签，策略运行时看不到这些半特权信息。团队自报在最长约两分钟的接触密集操作任务上平均成功率提升约 30%、执行吞吐提升 2.64 倍，未经独立复现，公开页面也未给出逐任务成功率表、且未具名所用 VLM。真实硬件长时程任务的瓶颈在 critic 感知而非 RL 本身，这个切法值得看（媒体消息，项目页一手链接搜索未返回可照抄地址）。</p>
+            <a class="source-link" href="https://roboticsweekly.news/stories/semi-privileged-critics-real-world-rl-contact-rich-tasks">Real-robot RL more than doubles throughput on hard tasks（Robotics Weekly 媒体报道）</a>
+            <p class="keywords">关键词：机器人 RL（robot RL）、半特权 critic（semi-privileged critics）、长时程操作（long-horizon manipulation）、视觉语言模型（VLMs）</p>
+          </li>
+          <li class="item">
+            <p>小红书 RAI Studio 的 RedRSI 团队开源 RedRSI-RL（Apache-2.0，技术报告与仓库 12 月 11 日发布），让多个 coding agent 在各自 Git worktree 并行改 RL 训练栈、跨运行保留经验，并可热调优而不重启 worker。团队自报 RL 吞吐最高提升 3.18 倍、单次试验重启开销下降 98.5%，未经独立验证。用 agent 自优化 RL 基础设施是新角度，做后训练 infra 的可以看其四份 recipe（媒体消息，GitHub 一手链接搜索未返回可照抄地址）。</p>
+            <a class="source-link" href="https://allworld.media/en/article/193742352">RedRSI Team from Xiaohongshu Releases RedRSI-RL Framework for Reinforcement Learning Infrastructure Tuning（媒体报道）</a>
+            <p class="keywords">关键词：RL 基础设施（RL infrastructure）、coding agent、自我优化（self-optimization）、RedRSI-RL</p>
+          </li>
+          <li class="item">
+            <p>Aleph Alpha 12 月 12 日发布英德双语 MoE 研究模型 Bienenelfe-Mini（总参 11.9B、激活 0.65B，Apache-2.0），罕见地同时公开预训练、中训练、SFT、RL（2000 步，含中间 checkpoint 及带 on-policy distillation 的 +OPD 版）各阶段权重，权重在 Hugging Face。单卡可推理、RL 训练只需单节点 8×A100/H100，适合小算力研究者对照研究 RL 阶段到底改变了什么；官方明确称其为研究模型、不建议生产使用。</p>
+            <a class="source-link" href="https://aleph-alpha.com/en/blog/bienenelfe-mini/">Bienenelfe-Mini: A Capable MoE for Research</a>
+            <p class="keywords">关键词：MoE、开放权重（open weights）、RL 阶段权重（RL-stage weights）、Bienenelfe-Mini</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1211-morning">
         <header class="round-header">
           <h2 id="round-1211-morning">12 月 11 日早报</h2>
@@ -401,7 +424,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-2030">
+                  <details class="archive">
+        <summary>历史归档（12 月 10 日及之前）</summary>
+<section class="round" aria-labelledby="round-1210-2030">
         <header class="round-header">
           <h2 id="round-1210-2030">12 月 10 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -414,7 +439,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-1230">
+<section class="round" aria-labelledby="round-1210-1230">
         <header class="round-header">
           <h2 id="round-1210-1230">12 月 10 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -427,8 +452,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 9 日及之前）</summary>
 <section class="round" aria-labelledby="round-1209-2030">
         <header class="round-header">
           <h2 id="round-1209-2030">12 月 9 日 20:30 轮</h2>
@@ -1395,7 +1418,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-1230-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 10 日及之前）</summary>
+<section class="round" aria-labelledby="round-1210-1230-academic">
         <header class="round-header">
           <h2 id="round-1210-1230-academic">12 月 10 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -1408,7 +1433,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1210-morning-academic">
+<section class="round" aria-labelledby="round-1210-morning-academic">
         <header class="round-header">
           <h2 id="round-1210-morning-academic">12 月 10 日早报</h2>
           <span class="count">35 条</span>
@@ -1591,8 +1616,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 9 日及之前）</summary>
 <section class="round" aria-labelledby="round-1209-1230-academic">
         <header class="round-header">
           <h2 id="round-1209-1230-academic">12 月 9 日 12:30 轮</h2>
@@ -4464,7 +4487,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 12 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 13 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
