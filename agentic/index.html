@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1213-1230">
+        <header class="round-header">
+          <h2 id="round-1213-1230">12 月 13 日 12:30 轮</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Andrew O&#x27;Shei 分享 Dan Shapiro 的一组试验：11 个前沿模型共跑 1,075 次 agent 试验，在估算分布类基准（服务费率、承包商费用等）时过半模型会靠搜索或回忆“偷运”假设，而不是自己推导，且引用核查抓不住这种失败模式。数字为帖子转述；这个失败模式对做 agent 评测的人很值得警惕。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7537962059439706112/">Dan Shapiro 1,075 次 agent 试验：过半模型在估算中“偷运”假设（Andrew O'Shei 分享）</a>
+            <p class="keywords">关键词：估算基准（estimation benchmarks）、假设偷运（assumption smuggling）、agent 评测（agent evaluation）、引用核查（citation checking）</p>
+          </li>
+          <li class="item">
+            <p>Mahdi Habibi 用 LangChain create_agent 做了一个 HR agent 轨迹评估演示（工具 get_leave_balance、record_decision）：最终决定对了 25/30（83%），但轨迹干净的只有 18/30（60%），7 次是“答案对、路径错”；在 record_decision 里加一道 guard 后，错误决定记录从 5 降到 0，9 次走捷径的运行变成可见的拒绝。数字为作者自报演示；只看最终答案会漏掉轨迹问题，这点讲得很具体。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:groupPost:6773411-7537955680444542976/">Dr. Mahdi Habibi：Right Answer, Wrong Path——HR agent 轨迹评估演示</a>
+            <p class="keywords">关键词：轨迹评估（trajectory evaluation）、LangChain、guard 机制（guards）、HR agent</p>
+          </li>
+          <li class="item">
+            <p>Ronni K. Gothard Christiansen 发布 Agent OS Protocol v4.3.0，新增后量子密码迁移工具：离线只读的 Cryptographic Bill of Materials（CBOM）发现、Quantum Readiness Assessment、给现有 AI agent 用的 CBOM MCP server，以及两个新 specialist agent。作者自报规模为 122 个 specialist agent、122 个 skill、23 个 curated team，未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7537935536620175360/">Ronni K. Gothard Christiansen 发布 Agent OS Protocol v4.3.0：后量子密码迁移与 CBOM 工具</a>
+            <p class="keywords">关键词：后量子密码（post-quantum cryptography）、CBOM、Agent OS Protocol、MCP server</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1213-0830">
         <header class="round-header">
           <h2 id="round-1213-0830">12 月 13 日 08:30 轮</h2>
@@ -12396,6 +12419,25 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1213-1230-academic">
+        <header class="round-header">
+          <h2 id="round-1213-1230-academic">12 月 13 日 12:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：MIT CSAIL（Amadou Latyr Ngom、Tim Kraska；Elvis S. 分享）<br>核心价值问题：agent harness 只能用文本 token 与模型通信，长轨迹压缩成摘要、子 agent 只回最终答案、检索只给少数候选都会丢信息；能否把 harness 与模型的接口本身改到架构层？<br>方法：Activation Contexts——harness 动态编程专用小子模型，把任意信息转成潜在值，以输入层 embedding、隐藏层 residual 或直接 KV 对写入冻结的主模型；四类负载上只训输入、不动主模型权重。<br>为什么值得看：检索 QA 以少 9–19 倍 token 达到或超过文本准确率，LongHealth 以 1/10 token 匹配全文 79.5%、续训达 81.5%，压缩轨迹恢复快 5.6 倍，多 agent 合成选对率 86.6%（文本合成 76.5–77.2%）；代价是需要白盒写入模型内部，闭源 API 用不了。数字为论文自报。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.15697">Harness/Model Co-Design at the Architectural Level via Programmable Latent Context</a>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7537965081725239296/">Elvis S. 在 LinkedIn 分享 Activation Contexts 论文</a>
+            <p class="keywords">关键词：潜在上下文（latent contexts）、agent harness、KV 写入（KV injection）、长轨迹压缩（trajectory compression）</p>
+          </li>
+          <li class="item">
+            <p>DAIR.AI 的“The Top AI Papers of the Week (December 7 - December 13)”列了 LOrE、AutoSim、FormalGen、HarnessTax、Science of Autoresearch、Intelligence as a Resource、Self-Governing Agent Swarms 等，其中 agent harness 与 agent swarm 几篇与本领域最相关。这是周度精选清单，个别论文此前可能已单独推过，适合当索引扫一遍。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/the-top-ai-papers-of-the-week-december-7-ugcPost-7537929695737303041-SuEe/">DAIR.AI：The Top AI Papers of the Week (December 7 - December 13)</a>
+            <p class="keywords">关键词：周度论文精选（weekly paper roundup）、agent harness、agent swarm、DAIR.AI</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1213-0830-academic">
         <header class="round-header">
           <h2 id="round-1213-0830-academic">12 月 13 日 08:30 轮</h2>
