@@ -419,7 +419,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1211-morning">
+                  <details class="archive">
+        <summary>历史归档（12 月 11 日及之前）</summary>
+<section class="round" aria-labelledby="round-1211-morning">
         <header class="round-header">
           <h2 id="round-1211-morning">12 月 11 日早报</h2>
           <span class="count">2 条</span>
@@ -437,8 +439,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 10 日及之前）</summary>
 <section class="round" aria-labelledby="round-1210-2030">
         <header class="round-header">
           <h2 id="round-1210-2030">12 月 10 日 20:30 轮</h2>
@@ -1255,6 +1255,84 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1214-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1214-morning-academic">12 月 14 日早报</h2>
+          <span class="count">14 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>AAMAS 2027 的 Adaptive and Learning Agents workshop（ALA 2027）已于 12 月 7 日在 OpenReview 开放投稿，主题含多智能体 RL、RL 与监督学习结合、RL 安全；截稿 2027 年 1 月 24 日 23:59 AoE，workshop 于 2027 年 5 月 3–4 日与 AAMAS 同期在河内举行。</p>
+            <a class="source-link" href="https://ala2027.github.io/">ALA 2027 — Adaptive and Learning Agents Workshop</a>
+            <p class="keywords">关键词：AAMAS 2027、多智能体 RL（multi-agent RL）、workshop 征稿（workshop call for papers）、RL 安全（RL safety）</p>
+          </li>
+          <li class="item">
+            <p>第四届 Reinforcement Learning Conference（RLC 2027）公布改制：2027 年双地点举办——Brown University（Providence，7 月底/8 月初）与丹麦 Nyborg（8 月 22–25 日，与 EWRL 联办）；不再单独征稿，改走 Reinforcement Learning Journal 滚动投稿，2027 年 5 月 1 日前被 RLJ 接收即可到会报告。RL 顶会的投稿模式变化，做 RL 的人需要知道（官网未标注公布日期）。</p>
+            <a class="source-link" href="https://rl-conference.cc/2027/index.html">RLC 2027 — Reinforcement Learning Conference</a>
+            <p class="keywords">关键词：RLC 2027、Reinforcement Learning Journal、滚动投稿（rolling submissions）、会议改制（conference reform）</p>
+          </li>
+          <li class="item">
+            <p>机构：EPFL、Apple<br>核心价值问题：RL 训练 prompt 不公开，如何判断评测题是否被 RL 训练见过、评测是否被污染。<br>方法：SCAR 定义 15 个 RL 暴露信号（自锐化、坍缩、答案饱和、rollout 锐化四轴），无标签多轴聚合，不依赖单一信号。<br>为什么值得看：把成员推断从 loss regime 搬到生成输出，平均 ROC-AUC 0.764（最强单信号基线 0.673），是查 benchmark 污染的新工具。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.18954">The Scar of RL: Membership Inference Attack for Reasoning Models</a>
+            <p class="keywords">关键词：RL 污染检测（RL contamination detection）、成员推断（membership inference）、SCAR、推理模型（reasoning models）</p>
+          </li>
+          <li class="item">
+            <p>机构：InstaDeep、Stellenbosch University、AIMS South Africa<br>核心价值问题：多智能体 RL 推理时搜索中，所有 agent 共享一个 latent 向量限制了可达联合策略空间。<br>方法：ATLAS 让每个 agent 条件于各自的 latent 向量、仍优化联合目标，零额外训练、近零额外计算。<br>为什么值得看：14 个场景三环境新 SOTA，扩展到 200 个 agent（远超训练规模），大规模时性能增益最高 45%（作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.18577">Coordinating RL Agents through Scalable Inference-Time Search</a>
+            <p class="keywords">关键词：多智能体 RL（multi-agent RL）、推理时搜索（inference-time search）、ATLAS、latent 协调（latent coordination）</p>
+          </li>
+          <li class="item">
+            <p>机构：École normale supérieure de Lyon、École normale supérieure, Paris<br>核心价值问题：分布式 RL 的分布表示在 Bellman 算子下不封闭、每步要投影，误差界多一个 1/(1−γ) 因子。<br>方法：用 Bellman 封闭的矩传播回报分布、无中间投影，最大熵重构恢复分布，并给出 minimax 有限样本保证。<br>为什么值得看：W₁ 误差界比现有方法好 1/(1−γ) 倍，DeepMind Control Suite 六任务仅用 4 个矩即匹配标准分布式基线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.18265">Distributional Reinforcement Learning via Bellman-Closed Statistics</a>
+            <p class="keywords">关键词：分布式 RL（distributional RL）、Bellman 封闭（Bellman closure）、矩传播（moment propagation）、最大熵重构（maximum entropy reconstruction）</p>
+          </li>
+          <li class="item">
+            <p>机构：Ant Group<br>核心价值问题：图像编辑 RL 中成功编辑与局部瑕疵共存，细粒度空间信用分配难，专用空间奖励模型标注成本高。<br>方法：C2C 把 VLM 评判的文本批评经注意力图 grounding 成缺陷热图，对差样本把负信用重分配到缺陷区域，无需真值 mask 或定位模型。<br>为什么值得看：在 Qwen-Image-Edit-2511 与 FLUX.2-klein-9B 上优于标准 Flow-GRPO（GEdit-Bench/ImgEdit-Bench），是&quot;评判者自带定位信号&quot;的新用法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.18134">From Critique to Credit: Grounding VLM Feedback for Image Editing</a>
+            <p class="keywords">关键词：图像编辑 RL（image editing RL）、空间信用分配（spatial credit assignment）、VLM 批评（VLM critique）、C2C</p>
+          </li>
+          <li class="item">
+            <p>机构：University of California, Merced、University of Southern California、Ulsan National Institute of Science and Technology、Micron Technology、POSTECH<br>核心价值问题：LLM RL 后训练每步要把 trainer 权重同步给 rollout worker，现有传输搬了大量不需要的字节。<br>方法：把权重同步改成权重共享——CXL 内存池中只存一份权重，兼作 offload 层与共享层，worker 只读自己的 shard 或变化元素。<br>为什么值得看：真实 CXL 内存池多节点实测，全量同步快最高 4.0–5.2 倍、稀疏同步最高 7.8–109 倍（作者自报），RL infra 的新切法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.18092">Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool</a>
+            <p class="keywords">关键词：RL 后训练（RL post-training）、权重同步（weight synchronization）、CXL 内存池（CXL memory pools）、Unison</p>
+          </li>
+          <li class="item">
+            <p>机构：Microsoft<br>核心价值问题：RLVR 只优化 pass@1，但部署时每题采样次数不一，GRPO 提升 pass@1 的同时会损失大预算下的覆盖。<br>方法：按测试时采样预算分布训练期望成功率，策略梯度按成功概率重加权、预算越大越偏向难题；统一了期望奖励 RL、pass@k 与 MaxRL。<br>为什么值得看：Qwen3-4B BeyondAIME 上 GRPO 把 pass@4096 从 65% 降到 55%，BDRL-K8 保持相近 pass@1 的同时把 pass@4096 提到 83%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.18022">Budget-Distribution Reinforcement Learning (BDRL)</a>
+            <p class="keywords">关键词：RLVR、pass@k、采样预算（sampling budgets）、BDRL</p>
+          </li>
+          <li class="item">
+            <p>机构：Carnegie Mellon University、Tufa Labs<br>核心价值问题：多目标 RL 用线性加权奖励时，模型会忽视落后目标、对偏好权重变化不响应。<br>方法：证明凹幂效用在可分目标类中唯一诱导稳定、尺度不变的平衡，PowerRL 只改 advantage 计算自适应强调落后目标，单次训练学多偏好。<br>为什么值得看：推理成本控制、代码调试、agentic search 共七个基准上 Pareto hypervolume 全面优于通用与专用方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17821">Learning Controllable Trade-offs in Language Models</a>
+            <p class="keywords">关键词：多目标 RL（multi-objective RL）、PowerRL、偏好权衡（preference trade-offs）、Pareto 前沿（Pareto frontier）</p>
+          </li>
+          <li class="item">
+            <p>机构：Inria、École normale supérieure、CNRS、PSL Research University<br>核心价值问题：扩散机器人策略在线 RL 的探索空间跨去噪步、动作 chunk 与 episode，高维且难发现有用变化。<br>方法：PACE-GRPO 三维结构化探索——输出空间扰动（去噪保持确定性）、时间相干扰动、episode 内窗口化探索。<br>为什么值得看：RoboCasa、LIBERO-Plus、DexSuite 三仿真基准与真机均超现有方法，覆盖夹爪与灵巧手。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17766">Rethinking Exploration in Online RL with Diffusion-Based Robot Policies</a>
+            <p class="keywords">关键词：扩散机器人策略（diffusion robot policies）、在线 RL（online RL）、结构化探索（structured exploration）、PACE-GRPO</p>
+          </li>
+          <li class="item">
+            <p>机构：Duke University、George Washington University<br>核心价值问题：一条谱系学到的 RLVR/OPD 更新，搬到另一条仍在前进的谱系上时如何组合。<br>方法：在 Qwen3 0.6B–8B 上把固定更新经合并或蒸馏移植到仅随机种子不同的同伴谱系逐个 checkpoint，分解 teacher-only 与 recipient-only 题目层。<br>为什么值得看：同一更新帮早期 checkpoint、伤成熟 checkpoint；直接相加转有害后，零成本权重平均反超同尺寸蒸馏最高 7.9 分——后训练更新是状态依赖算子。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17722">The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient</a>
+            <p class="keywords">关键词：LLM 后训练（LLM post-training）、模型合并（model merging）、蒸馏（distillation）、更新移植（update transplantation）</p>
+          </li>
+          <li class="item">
+            <p>机构：ETH Zurich、University of Oxford<br>核心价值问题：偏好数据投毒不必碰目标比较本身——奖励模型按行为的平均胜场排名，加入无关比较即可翻转偏好。<br>方法：把偏好学习看作行为锦标赛（奖励模型≈Borda 计数），在安全、谄媚、回复语言九个设置验证，并构造标签翻转攻击。<br>为什么值得看：翻转 HH-RLHF 5% 标签（无一在拒答与不安全回答之间），RLHF 后不安全回复占比 16%→28%、拒答 61%→42%；审计偏好数据须看全局胜场。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17720">Poisoning Preference Learning through Indirect Behavioral Comparisons</a>
+            <p class="keywords">关键词：偏好学习（preference learning）、数据投毒（data poisoning）、RLHF、Borda 计数（Borda count）</p>
+          </li>
+          <li class="item">
+            <p>机构：Aalto University、Electronic Arts<br>核心价值问题：仿真可靠的机器人策略到真机失败时，常规路径是改仿真重训或真机微调，工程重且可能不安全。<br>方法：只用少量训练/部署 rollout，让 LLM 推断动力学变化并直接编辑策略权重（无梯度更新），编辑位置同时定位失效通路。<br>为什么值得看：16 个仿真操作 shift 设置均优于同预算微调，Boston Dynamics Spot 真机成功率最高提升 79%（作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.17806">Sim-to-Real Policy Repair using Weight-Space Programming</a>
+            <p class="keywords">关键词：sim-to-real、策略修复（policy repair）、权重编辑（weight editing）、机器人（robotics）</p>
+          </li>
+          <li class="item">
+            <p>机构：The Chinese University of Hong Kong, Shenzhen、Dexforce、Shanghai Jiao Tong University、Southern University of Science and Technology<br>核心价值问题：多阶段操作需要高效学习与精确反应式运动，模仿规划数据贵、model-free RL 样本贵且难达严格容差。<br>方法：NMG 只用机器人运动学模型、反向生成可解目标序列（零动作标签），用全程解析策略梯度训 active-goal Transformer。<br>为什么值得看：同预算 PPO 成功率 &lt;1%，NMG 未见请求零样本到达率 &gt;98%、0.30ms/控制步（作者自报，自建 NMG-Bench）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.18506">Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations</a>
+            <p class="keywords">关键词：多目标操作（multi-goal manipulation）、运动生成（motion generation）、NMG、无演示学习（demonstration-free learning）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
@@ -1313,7 +1391,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1211-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 11 日及之前）</summary>
+<section class="round" aria-labelledby="round-1211-morning-academic">
         <header class="round-header">
           <h2 id="round-1211-morning-academic">12 月 11 日早报</h2>
           <span class="count">22 条</span>
@@ -1431,8 +1511,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 10 日及之前）</summary>
 <section class="round" aria-labelledby="round-1210-1230-academic">
         <header class="round-header">
           <h2 id="round-1210-1230-academic">12 月 10 日 12:30 轮</h2>
@@ -4500,7 +4578,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 13 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 14 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
