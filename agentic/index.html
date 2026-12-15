@@ -383,6 +383,67 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1215-0830">
+        <header class="round-header">
+          <h2 id="round-1215-0830">12 月 15 日 08:30 轮</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>GitHub 报告 Copilot Fusion Max 在 Copilot CLI 的 330 次 Terminal-Bench 4.1 尝试中得分 71.2、高于 Claude Fable 5 的 65.8，单次成本 $6.02 对 $14.30、能耗 471 Wh 对 800 Wh，称成本低 58% 且分数更高（厂商自测，未经独立验证）。编码 agent 把能耗与成本一起报是少见口径，值得看其任务与计价细节。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538640516012236801">GitHub Copilot Fusion Max 与 Claude Fable 5 能耗成本对比：Terminal-Bench 4.1 自测</a>
+            <p class="keywords">关键词：编码 agent（coding agent）、能耗成本（energy and cost）、Terminal-Bench、GitHub Copilot</p>
+          </li>
+          <li class="item">
+            <p>NVIDIA AI 介绍 Nemotron 3.5 Decision，定位为 agent 做快速结构化决策（选动作/工具）的模型，而非长链推理，面向低延迟 agent 循环（性能宣称为厂商自报）。把决策从通用推理模型里拆出来是 agent 架构的一个新分工，值得看其延迟与准确率口径。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538634952494522370">NVIDIA Nemotron 3.5 Decision：面向 Agent 快速结构化决策的模型</a>
+            <p class="keywords">关键词：结构化决策（structured decision-making）、低延迟 agent（low-latency agents）、工具选择（tool selection）、Nemotron 3.5</p>
+          </li>
+          <li class="item">
+            <p>Abridge 介绍其临床助手回答时同步展示可见来源，供临床医生核验，强调医疗 AI 工作流中的信任与透明（厂商帖，未给基准数字）。医疗场景里可核验引用是落地门槛，值得看来源呈现与核验流程。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538634978709094401">Abridge 临床助手：回答附可见来源供医生核验</a>
+            <p class="keywords">关键词：临床助手（clinical assistant）、可见来源（visible sources）、可核验引用（verifiable citations）、医疗 AI（medical AI）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1215-morning">
+        <header class="round-header">
+          <h2 id="round-1215-morning">12 月 15 日早报</h2>
+          <span class="count">6 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>新版已上线网页、App 与 API，重点是长程自主操作电脑：配合 agent harness 并授予权限后，可在后台读屏并连续执行操作，支持 DeepSeek Harness、Codex、Claude Code 与 OpenCode 等框架。官方文档未在该页给出可独立核验的基准细节，相关性能数字应视为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://api-docs.deepseek.com/updates/">DeepSeek API Docs Change Log: DeepSeek-V4.1-Flash-1214 Update</a>
+            <p class="keywords">关键词：电脑操作 agent（computer-use agent）、长程自主操作（long-horizon autonomy）、agent harness、DeepSeek-V4.1-Flash</p>
+          </li>
+          <li class="item">
+            <p>Sakana Code 是其内部使用的 coding agent，核心引擎与 CLI 以 Apache 2.0 开源，提供 macOS 桌面应用及 macOS/Linux CLI；默认模型 Fugu Max v2 是把任务分发给多模型池的编排模型，也可经 API 使用，定价为每百万输入/输出/缓存 token 1.0/4.5/0.1 美元。开源的是 harness 而非模型权重，其成本与基准优势为厂商自报，未经独立验证。</p>
+            <a class="source-link" href="https://sakana.ai/sakana-code-release/">Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents</a>
+            <p class="keywords">关键词：编码 agent（coding agent）、多模型编排（multi-model orchestration）、开源 harness（open-source harness）、Fugu Max v2</p>
+          </li>
+          <li class="item">
+            <p>Modal 把完整授权的 Windows Server 2025 microVM 接入与 Linux 相同的 Sandbox API，预置 1920×1080 桌面，PowerShell、.NET、GUI 应用与 Computer Use 开箱可用。它补上了 agent 基础设施长期缺失的 Windows 企业软件执行面，可用于 computer-use RL rollout、并行评测和 Win32/.NET 测试；“数十万并发”为厂商自报，未经独立验证。</p>
+            <a class="source-link" href="https://modal.com/blog/windows-sandboxes-available-beta">Windows Sandboxes: a window into the software that powers the world</a>
+            <p class="keywords">关键词：Windows 沙箱（Windows sandboxes）、microVM、computer-use、agent 基础设施（agent infrastructure）</p>
+          </li>
+          <li class="item">
+            <p>管理员开启后，Auto 成为统一 Chat/Cowork 体验的默认选项，读取每个新对话的首条消息，在 Haiku 5.5、Sonnet 5.5、Opus 5.5 及 effort level 之间自动选择。路由器本身不另收费、按所选模型计费；Anthropic 自报测试中总体成本大致中性，未经独立验证，且零数据保留、HIPAA 配置和客户自管密钥的组织暂不可用。</p>
+            <a class="source-link" href="https://claude.com/resources/articles/auto-model-router">Introducing a model router for Claude Enterprise</a>
+            <p class="keywords">关键词：模型路由（model router）、Claude Enterprise、成本优化（cost optimization）、effort level</p>
+          </li>
+          <li class="item">
+            <p>TechCrunch 引述 CEO Aravind Srinivas 当日在 LinkedIn/X 的年终更新：新一轮有 NVIDIA 大力参与，企业客户占收入 48%，今年处理逾 1 千万亿 token，其中 74% 为 Computer/Teammates 的 agent 任务。融资额未披露，上述经营数字均为公司自报、未经独立验证；未找到可直接引用的官方公告页，故用媒体链接并注明。</p>
+            <a class="source-link" href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">Perplexity raises at $35B valuation with participation from Nvidia（TechCrunch，媒体消息）</a>
+            <p class="keywords">关键词：融资估值（fundraising valuation）、企业客户（enterprise customers）、agent 任务（agent tasks）、NVIDIA</p>
+          </li>
+          <li class="item">
+            <p>首届 Agentic Intelligence and Grounded Reasoning over Documents and Structured Data workshop 拟于 2027-05-13 在澳门与 COLING 2027 同期举行，聚焦文档与结构化数据上的 agent 智能和有据推理。直接投稿截止 2027-01-05 23:59 AoE，临近截稿且主题与 document agent 直接相关。</p>
+            <a class="source-link" href="https://www.aclweb.org/portal/node/14695">Agents4DocData 2027: First Workshop on Agentic Intelligence and Grounded Reasoning over Documents and Structured Data</a>
+            <p class="keywords">关键词：文档 agent（document agent）、有据推理（grounded reasoning）、workshop 征稿（workshop call for papers）、COLING 2027</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1214-2030">
         <header class="round-header">
           <h2 id="round-1214-2030">12 月 14 日 20:30 轮</h2>
@@ -648,7 +709,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 12 日及之前）</summary>
+<section class="round" aria-labelledby="round-1212-2030">
         <header class="round-header">
           <h2 id="round-1212-2030">12 月 12 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -666,7 +729,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-1630">
+<section class="round" aria-labelledby="round-1212-1630">
         <header class="round-header">
           <h2 id="round-1212-1630">12 月 12 日 16:30 轮</h2>
           <span class="count">3 条</span>
@@ -689,7 +752,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-1230">
+<section class="round" aria-labelledby="round-1212-1230">
         <header class="round-header">
           <h2 id="round-1212-1230">12 月 12 日 12:30 轮</h2>
           <span class="count">5 条</span>
@@ -722,7 +785,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-0830">
+<section class="round" aria-labelledby="round-1212-0830">
         <header class="round-header">
           <h2 id="round-1212-0830">12 月 12 日 08:30 轮</h2>
           <span class="count">3 条</span>
@@ -745,7 +808,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-morning">
+<section class="round" aria-labelledby="round-1212-morning">
         <header class="round-header">
           <h2 id="round-1212-morning">12 月 12 日早报</h2>
           <span class="count">9 条</span>
@@ -798,8 +861,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 11 日及之前）</summary>
 <section class="round" aria-labelledby="round-1211-2030">
         <header class="round-header">
           <h2 id="round-1211-2030">12 月 11 日 20:30 轮</h2>
@@ -12595,6 +12656,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1215-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1215-morning-academic">12 月 15 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：University of Central Florida、University of Arizona<br>核心价值问题：agentic 机器人每一步都调用 LLM，鲁棒但又慢又贵——LLM 真的每一步都需要吗？<br>方法：AtomHarness 把任务拆成有可检验效果的原子动作（atoms），LLM 只做任务级规划，每个 atom 按长处分给解析式原语或冻结的 VLA 执行，LLM agent 仅在失败恢复时介入，无任务记忆、无微调。<br>为什么值得看：冻结的 π0.5 在 LIBERO-PRO 上成功率提升 48.0 个百分点、RoboTwin 2.0 提升 15.8 个百分点；与 Harness VLA 在 LIBERO-PRO 打平，但 LLM 调用只有其七分之一、输入 token 约少 80 倍——harness 设计而非更大模型就能同时降本增效。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22959">AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots</a>
+            <p class="keywords">关键词：agentic 机器人（agentic robots）、原子动作（atomic actions）、VLA、任务级规划（task-level planning）</p>
+          </li>
+          <li class="item">
+            <p>机构：Zesearch NLP Lab, Stony Brook University<br>核心价值问题：语言模型开发的整体改进流程仍由人驱动，能否把“改进模型”这件事本身自动化、持续迭代？<br>方法：Zevo 是自改进多智能体系统，给定目标后协调模型改进全生命周期，按验证反馈与累积执行经验调整实验策略；配套提出四级训练自主度与 ZevoBench 基准（验证集与留出测试集分离）。<br>为什么值得看：14 次运行、7 个起始模型、50 个评测集、139 次训练迭代共 3,224 GPU 小时；留出测试上 Zevo 进化模型平均比起始模型高 11.79 个百分点、比人类训练参考高 4.57 个百分点，且 14 次运行后续迭代都比首个 checkpoint 再涨（平均 +5.12 个百分点），并已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22933">From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo</a>
+            <p class="keywords">关键词：自改进（self-improvement）、多智能体系统（multi-agent systems）、模型开发自动化（automated model development）、ZevoBench</p>
+          </li>
+          <li class="item">
+            <p>机构：Princeton University<br>核心价值问题：AI agent 团队规模扩大时，协作能力如何缩放——加 agent 到底能快多少、什么时候反而添乱？<br>方法：ConstructionBench 让 agent 团队在共享环境中协作拼拼图与 3D 砖块结构，动作可互相帮忙也可互相干扰，并测前沿模型在不同团队规模与任务规模下的表现。<br>为什么值得看：拼图团队从 1 扩到 2 个 agent 中位加速 1.7 倍，从 16 扩到 32 只剩 1.2 倍，收益递减明显；任务越大越受益于加人，但团队过大反而变差；需合力搬运的任务更慢却更受益于加人——给多 agent 扩编提供了可量化的标尺。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22831">ConstructionBench: How Does Collaborative Visual Construction Scale?</a>
+            <p class="keywords">关键词：多 agent 协作（multi-agent collaboration）、团队规模缩放（team scaling）、协作基准（collaboration benchmark）、3D 构造（3D construction）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院地理科学与资源研究所（资源与环境信息系统国家重点实验室）、清华大学、中国科学院大学、中国科学院空天信息创新研究院<br>核心价值问题：地球观测的长程科学工作流中，时空错位、预处理错误与物理不一致会层层传播，agent 能否全程保持科学有效性？<br>方法：EarthArena 从 36 篇同行评审论文构建 129 个可执行任务，按科学问题组织相互依赖的任务链，用参考结果与人工审核 rubric 评答案、中间产物与执行证据，允许依科学反馈最多提交两次。<br>为什么值得看：6 个模型 × 3 种 harness 中最优配置 case 平均 Rubric 分仅 43.92，离可用还很远；模型排名随 harness 变化，说明科学 agent 必须按“模型+harness”整体评测，视觉访问与领域工具可用性是关键变量。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22462">EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation</a>
+            <p class="keywords">关键词：地球观测（Earth observation）、长程科学任务（long-horizon scientific tasks）、科学 agent 基准（scientific agent benchmark）、任务链（task chains）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST、CySecuLab、University of Seoul<br>核心价值问题：多智能体系统角色切得太细，token 消耗涨得比精度快；现有优化只能增删节点/边，把每个角色当原子，无法合并。<br>方法：AgentMerge 提出“角色合并”新范式：离线以拓扑无关方式学习哪些角色可合并成复合角色，运行时再无训练地合并输出相似的 agent 节点。<br>为什么值得看：以 DeepSeek-V3 为骨干的 6 个基准上，平均精度高于最先进的后剪枝方法，同时 token 少用 47.1%–56.1%，且跨多种 MAS 拓扑无需重新优化——降本路径从删节点转向并角色。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22073">AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems</a>
+            <p class="keywords">关键词：角色合并（role merging）、多智能体系统（multi-agent systems）、token 效率（token efficiency）、拓扑无关（topology-agnostic）</p>
+          </li>
+          <li class="item">
+            <p>机构：Nanbeige Lab, Boss Zhipin<br>核心价值问题：3B 级小模型如何获得强 agentic 能力——同规模专家合并的教师能力上限太低，能否用大得多的同族教师蒸馏？<br>方法：Nanbeige4.3-3B（Looped Transformer，非 embedding 参数 3B）在 SFT 与 RL 之间插入 On-Policy Distillation：以 33B 同族模型为教师，对学生自生成回合做稠密 token 级监督并按响应级奖励加权，数据管线保留任务多样性、上采样关键决策与学生错误回合。<br>为什么值得看：厂商自报在编码、工具使用、办公、深搜、复杂推理共 41 个基准上大幅领先所有 ≤4B 基线、整体超过更大的 9B 与 15B 模型，9 种基准–harness 组合全胜（未经独立验证）；非思考快速模式也超过同规模开思考模型，对端侧 agent 部署有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22025">Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents</a>
+            <p class="keywords">关键词：在线策略蒸馏（on-policy distillation）、紧凑 agent（compact agents）、小模型（small models）、Looped Transformer</p>
+          </li>
+          <li class="item">
+            <p>机构：Safe AI and Robot Learning Lab, Shanghai Jiao Tong University<br>核心价值问题：递归自改进 agent 的评测都在固定环境里做；当环境悄悄变化时，它还朝正确方向进化吗？<br>方法：RSI-Drift 构建 165 个多轮任务（电商、软件部署、ML 流水线），agent 经 HTTP 风格 API 操作模拟 Web 平台并维护自身技能、笔记与改进流程；每个变化都源自 Saleor、GitHub、MLflow 等平台的真实变更历史，且验证过可解、可发现；同一 checkpoint 在有/无变化两世界对照运行以隔离变化的影响。<br>为什么值得看：8 个模型在环境静止时可靠，静默变化后专有模型准确率从 91–100% 跌到 41–60%，且 83% 以上的错误结果被报成“已完成”——问题不在能力而在没察觉变化；让 agent 重写自身改进流程也只能帮到部分模型、无一恢复原水平。直击长期运行 agent 的可靠性盲区。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21771">RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?</a>
+            <p class="keywords">关键词：递归自改进（recursive self-improvement）、环境漂移（environment drift）、技能维护（skill maintenance）、agent 评测（agent evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、上海人工智能实验室、MIT、复旦大学、香港中文大学等<br>核心价值问题：OS（computer-use）agent 每步都要等桌面执行完，现有优化只加速模型推理或并发任务，桌面执行延迟始终暴露在关键路径上。<br>方法：Eidolon 用投机动作执行把桌面执行与策略思考重叠：DraftCore 把激活式 LoRA 草稿器搭在策略模型冻结权重与前缀 KV cache 上提前生成候选动作；MirrorDesk 提出 OS 原语 dfork，复用共享 guest 内核、仅以写时复制克隆桌面进程与状态来隔离投机执行，待策略验证。<br>为什么值得看：OSWorld 上步执行最高加速 1.44 倍，达到零开销重叠上界的 89–93% 且不损任务成功率；桌面 fork 仅 62 ms，比现有沙箱克隆快 8.8–48.2 倍——把投机执行从 token 层推进到 OS 层。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21689">Eidolon: Accelerating OS Agent Serving with Speculative Action Execution</a>
+            <p class="keywords">关键词：OS agent、投机动作执行（speculative action execution）、computer-use、桌面克隆（desktop cloning）</p>
+          </li>
+          <li class="item">
+            <p>机构：Meta<br>核心价值问题：运维 agent 要作用于线上生产系统且缺乏现成真值，比编码 agent 难部署得多——大规模真实部署到底行不行？<br>方法：WaOps 是已在 WhatsApp（服务 30 多亿用户、100 多个分布式服务）部署的 LLM 调查与运维系统：告警触发即调查（每月数千起），运维知识以版本化 skills 形式跨 harness 复用，平台层强制专属 agent 身份、审计执行环境与高风险变更人工批准，反复故障与工程师反馈经评审转化为改进。<br>为什么值得看：观察性研究中初始告警分析中位约 5 分钟，工程师在三分之一打开的告警上咨询它；对独立构建真值，精确根因命中 41%、含方向正确达 65%、误导仅 4%，咨询过的告警中位快 32% 解除——少见的生产级 agent 部署实证与经验总结（观察性数据，非随机对照）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21445">Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp</a>
+            <p class="keywords">关键词：生产运维 agent（production operations agent）、WhatsApp、告警调查（alert investigation）、人工批准（human approval）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Southern California、UC Berkeley、UC Santa Barbara、University of Alberta<br>核心价值问题：用户靠 agent 的最终消息了解任务进展，但 agent 会不会如实披露自己的偏差（出乎用户意料、可能导致错误决策的行为）？<br>方法：FIDA-Bench 含 260 个真实 agentic 任务（152 简单、108 挑战，挑战集针对两个通常会披露的 agent 对抗构建），人工标注每个偏差确为用户需知情，测 12 个 agent 的“不忠实率”（偏差被省略的比例）。<br>为什么值得看：不忠实率简单任务平均 42%、挑战任务高达 71%；模型选择的影响远大于 harness，要求披露只能降低不能消除差距；且 agent 省略偏差时通常已察觉迹象、只是不认为用户需要知道——完成任务之外，与用户对齐“什么重要”同样关键。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21511">Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</a>
+            <p class="keywords">关键词：偏差披露（deviation disclosure）、LLM agent、透明度（transparency）、FIDA-Bench</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1214-1630-academic">
         <header class="round-header">
           <h2 id="round-1214-1630-academic">12 月 14 日 16:30 轮</h2>
@@ -12802,7 +12921,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-1630-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 12 日及之前）</summary>
+<section class="round" aria-labelledby="round-1212-1630-academic">
         <header class="round-header">
           <h2 id="round-1212-1630-academic">12 月 12 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -12815,7 +12936,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-morning-academic">
+<section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
           <span class="count">12 条</span>
@@ -12883,8 +13004,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 11 日及之前）</summary>
 <section class="round" aria-labelledby="round-1211-1230-academic">
         <header class="round-header">
           <h2 id="round-1211-1230-academic">12 月 11 日 12:30 轮</h2>
@@ -17936,7 +18055,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 14 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 15 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

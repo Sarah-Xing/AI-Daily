@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1215-morning">
+        <header class="round-header">
+          <h2 id="round-1215-morning">12 月 15 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Thinking Machines Lab 宣布后训练平台 Tinker 对多数支持模型默认开启 KL0：相同权重与输入下 trainer 与 sampler 逐比特一致、每 token logprob 相同，不额外收费。官方称借此抓到了 SGLang 调度器竞态、FlashAttention 滑动窗口 off-by-one 等隐藏 bug；train–inference mismatch 是 RL 后训练稳定性的核心工程问题，数字为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://thinkingmachines.ai/news/zero-train-inference-mismatch/">Zero Train-Inference Mismatch on Tinker</a>
+            <p class="keywords">关键词：训练-推理不一致（train-inference mismatch）、RL 后训练（RL post-training）、逐比特一致（bitwise consistency）、Tinker</p>
+          </li>
+          <li class="item">
+            <p>MLPerf Training v6.1 新增 Qwen3.5 397B GRPO 基准，NVIDIA 称以 TensorRT LLM 作 rollout 引擎的 Vera Rubin 提交在 56、64、1,024 GPU 三档均为最快（56 卡 28.47 分钟），并公开复现 recipe。MLPerf 首次把 RL 后训练纳入基准、rollout 成为决定项，是 RL 基础设施的重要信号；成绩为 NVIDIA 自报，基准结果取自 11 月 23 日 MLCommons。</p>
+            <a class="source-link" href="https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/">NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin</a>
+            <p class="keywords">关键词：RL 训练基准（RL training benchmark）、GRPO、rollout 引擎（rollout engine）、MLPerf</p>
+          </li>
+          <li class="item">
+            <p>Kreflux 在 Hugging Face 开源 Apache 2.0 的 7.94B 标量奖励模型（基于 Qwen3.5-9B 去视觉塔），单次前向给 (prompt, response) 打分，称单张 A100 上 26.66 answers/s、RewardBench 2 总分 75.21，仅用 7,023 对偏好数据训练。小数据训出可用 reward model 对 RLHF/DPO 流水线有参考，但厂商不知名、分数为本地自测未经独立验证。</p>
+            <a class="source-link" href="https://huggingface.co/blog/Kreflux/kreflux-reward-9b">Kreflux-Reward-9B: A Fast Single-Pass Scalar Reward Model on Qwen3.5-9B</a>
+            <p class="keywords">关键词：奖励模型（reward model）、RLHF、RewardBench、标量打分（scalar scoring）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1213-1230">
         <header class="round-header">
           <h2 id="round-1213-1230">12 月 13 日 12:30 轮</h2>
@@ -420,7 +443,7 @@
         </ol>
       </section>
                   <details class="archive">
-        <summary>历史归档（12 月 11 日及之前）</summary>
+        <summary>历史归档（12 月 12 日及之前）</summary>
 <section class="round" aria-labelledby="round-1211-morning">
         <header class="round-header">
           <h2 id="round-1211-morning">12 月 11 日早报</h2>
@@ -1255,6 +1278,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1215-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1215-morning-academic">12 月 15 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Scalable Worlds、University of Colorado Boulder、KAIST、University College London、NVIDIA<br>核心价值问题：LLM 生成 benchmark 与 RL 环境的速度已超过人工验证，环境里的&quot;不公平测试&quot;（正确解也被判零分）会污染评估信号与 RL 奖励，递归自改进前必须先能审计环境本身。<br>方法：构建 40 个长程软件工程环境，每个不公平测试标签都由可执行验证的合法解背书，agent 需输出全部不公平测试集合；在 26 个前沿 LLM + harness 组合上评测。<br>为什么值得看：作者自报最强 Claude Fable 5.2 Pass@1 仅 57.5%（单次审计成本 $111），15 个模型只有 10.8%–22.5%，直接量化了&quot;环境审计&quot;这一 RSI 瓶颈，附博客与 GitHub 开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22670">RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement</a>
+            <p class="keywords">关键词：RL 环境审计（RL environment auditing）、递归自改进（recursive self-improvement）、不公平测试（unfair tests）、benchmark 验证（benchmark validation）</p>
+          </li>
+          <li class="item">
+            <p>机构：UC Berkeley、Meta Superintelligence Labs、Princeton University<br>核心价值问题：长程 agentic RL 中固定任务随策略变强而两极分化——太易的全对、太难的全错，都不产生学习信号，训练 plateau。<br>方法：任务无信号时由 coding agent 在线重写任务的指令、环境、参考解与 verifier，含 trace 引导重写、两级任务记忆、盲写 verifier 的解耦验证与异步刷新。<br>为什么值得看：作者自报仅 1,235 个种子任务、纯 RL 无 SFT，Qwen3.5-9B 在 Terminal-Bench 2.1 从 22.2% 升到 40.2%（固定任务 RL 仅 31.0%），任务自适应是 agentic RL 的新杠杆。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21970">ArtRL: Adaptively Rewriting Tasks Online for Agentic RL</a>
+            <p class="keywords">关键词：agentic RL、任务重写（task rewriting）、在线课程（online curriculum）、verifier</p>
+          </li>
+          <li class="item">
+            <p>机构：北京邮电大学（State Key Laboratory of Networking and Switching Technology）<br>核心价值问题：软件工程 agent 的 rollout 每次沙盒执行要数分钟，60%–80% 在二值奖励下失败，GRPO 下全失败组梯度为零，大量算力不产生信号。<br>方法：RESCUE 把失败 rollout 回收为正样本，但须经执行认证——独立实现能复现其行为改变、测试不是原 diff 的复述，再反向生成合成 issue 与 fail-to-pass 测试，训练独立 hindsight 通道，不改 on-policy GRPO。<br>为什么值得看：作者自报同等 rollout 预算下 Qwen2.5-Coder-7B 在 SWE-bench Verified 子集从 14.1% 升到 18.2%（最强基线 16.9%），直击 agentic RL 最贵的浪费。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22000">Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling</a>
+            <p class="keywords">关键词：零梯度组（zero-gradient groups）、GRPO、失败 rollout 回收（failed rollout recycling）、执行认证（execution certification）</p>
+          </li>
+          <li class="item">
+            <p>机构：阿里巴巴 Qwen Business Unit（兼 Carnegie Mellon University、浙江大学）<br>核心价值问题：agentic RL rollout 中上下文越长、并发收益越低而状态重建越贵，混合架构（KV cache + 固定大小 recurrent state）让&quot;保状态还是保并发&quot;成为调度难题。<br>方法：QwenKeep 两阶段 working-set 调度器，先 favor decode 并发，待预估 prefill 节省超过降并发代价时切到 cache-first 准入，双预算界定受保护工作集并为上下文增长预留。<br>为什么值得看：作者自报在 SGLang 上、Qwen3.5-397B 混合模型四个 benchmark 相对 SGLang Model Gateway 加速 1.08×–3.71×（SWE-bench 3.71×），大模型 agentic RL 的系统侧收益。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22039">When to Remember: Working-Set Scheduling for Agentic RL Rollouts</a>
+            <p class="keywords">关键词：agentic RL、rollout 调度（rollout scheduling）、KV cache、工作集（working set）</p>
+          </li>
+          <li class="item">
+            <p>机构：UC Berkeley、Paper Instruments<br>核心价值问题：异步 RL 中 score centering（SC）+ 截断重要性采样（TIS）有的工作说稳、有的说崩，结论互相矛盾，不知何时够用。<br>方法：提出&quot;distance&quot;（trainer 与 sampler 的 KL）概念，区分噪声部分与信号部分，在 Qwen3.5-0.8B/4B 上系统改变陈旧度、batch、学习率。<br>为什么值得看：给出可操作判据——无 SC 必崩；有 SC 但小 batch + 陈旧数据仍崩，TIS/MIS 救不了，KL 惩罚不如直接降学习率。异步 RL 训练的实用指南，附 GitHub。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21267">Drift and Distance: When Is Score Centering Enough in Asynchronous RL?</a>
+            <p class="keywords">关键词：异步 RL（asynchronous RL）、score centering、重要性采样（importance sampling）、陈旧度（staleness）</p>
+          </li>
+          <li class="item">
+            <p>机构：National University of Singapore、University of Minnesota, Twin Cities<br>核心价值问题：RLVR 中策略会学到 verifier 接受但实际错误的答案、奖励照涨；不逐条标注时，如何知道奖励还可不可信。<br>方法：指出 hacking 由&quot;verifier 误接受率 vs 策略解题率&quot;的相对关系决定；提出训练前静态筛查与 accept-weighted error（AWE，用少量标注训 probe 在线监测）。<br>为什么值得看：同一套代码单测在策略能解的题上抗 hacking、在解不了的题上被 hack；AWE 能在 LLM judge 场景 hacking 过半前报警，RLVR 安全的低成本监测方案。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20932">Predicting and Detecting RLVR Reward Hacking from the Verifier–Truth Gap</a>
+            <p class="keywords">关键词：RLVR、奖励作弊（reward hacking）、verifier 差距（verifier-truth gap）、在线监测（online monitoring）</p>
+          </li>
+          <li class="item">
+            <p>机构：Johns Hopkins University、UC Davis、University of Pennsylvania、California State University Long Beach 等<br>核心价值问题：去中心化 RL 后训练中，不可信 worker 只要能选择提交哪些&quot;真实&quot;rollout，就可能悄悄操纵策略，而现有 seed 绑定验证查不出来。<br>方法：定义 feature exposure（与 GRPO advantage 的关联度量）并推导固定奖励计数下的最大值，构造保持每组奖励计数与平均长度的隐蔽选择攻击。<br>为什么值得看：作者自报 4 个 worker 中 1 个作恶、零额外拒绝，Qwen2.5-0.5B 上目标写作模式在留出答案中出现率达 94%–100%，去中心化训练协议的一个真实盲区。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20458">Who Selects? Covert Policy Steering through Rollout Selection in Decentralized GRPO</a>
+            <p class="keywords">关键词：去中心化 GRPO（decentralized GRPO）、rollout 选择（rollout selection）、策略操纵（policy steering）、feature exposure</p>
+          </li>
+          <li class="item">
+            <p>机构：University of California, Davis（计算机系与电气计算机工程系）<br>核心价值问题：GRPO 对奖励操纵攻击是否鲁棒——攻击者只需改动少量标准答案即可改变 verifier 奖励。<br>方法：在 log-linear 策略、二值奖励、未裁剪 GRPO 下刻画驻点条件，把攻击设计转化为分组离散向量选择，提出凸松弛 + 随机/条件期望舍入，给出精确误差分解与近似界。<br>为什么值得看：与上一篇同属 GRPO 安全面，但从数据投毒角度给出理论化的高效攻击构造，提醒 RLVR 数据管线的完整性防护。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21403">Efficient Reward Manipulation Attacks against GRPO under RLVR</a>
+            <p class="keywords">关键词：GRPO、奖励操纵攻击（reward manipulation attacks）、RLVR、数据投毒（data poisoning）</p>
+          </li>
+          <li class="item">
+            <p>机构：东南大学计算机科学与工程学院<br>核心价值问题：长尾多域 RLVR 中，按域大小比例或等概率采样都忽略了各域学习潜力的差异——有的域少量 prompt 就饱和，有的域需要更多多样性与持续优化。<br>方法：RLRS 按在线估计的域学习潜力分配训练资源，域内按平均绝对 rollout advantage 估计 prompt 效用并优先采样高效用 prompt。<br>为什么值得看：作者自报在视觉问答长尾多域训练上稳定优于强课程学习基线；多模态 RLVR 的资源分配是实际训练中的真问题，方法简单可落地。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22677">Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR</a>
+            <p class="keywords">关键词：RLVR、长尾多域（long-tailed multi-domain）、资源分配（resource allocation）、prompt 采样（prompt sampling）</p>
+          </li>
+          <li class="item">
+            <p>机构：首尔大学（Seoul National University，人工智能跨学科项目与计算机科学与工程系）<br>核心价值问题：持续 RL 中遗忘到底发生在 actor、critic 还是共享编码器？现有方法预先决定保护对象，很少验证是否与实际遗忘部位匹配。<br>方法：全程探针 actor/critic/编码器，发现 critic 价值误差先升、策略散度随后、表征在性能崩塌后仍保留旧任务信息；但同等预算下保护 actor 最保性能、保护 critic 最差。据此提出 COMPASS 动态分配函数空间保护预算。<br>为什么值得看：诊断结论反直觉且有指导意义，COMPASS 在三类偏移下达到最佳手工保护的保旧性能、学新任务速度接近无保护，持续 RL 的机制性工作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22921">Where Does Forgetting Live in Actor–Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning</a>
+            <p class="keywords">关键词：持续 RL（continual RL）、遗忘诊断（forgetting diagnosis）、actor-critic、函数空间保护（function-space protection）</p>
+          </li>
+          <li class="item">
+            <p>机构：UC Irvine、EPFL、UCLA、UCSD<br>核心价值问题：on-policy 蒸馏（OPD）每步都要新采样 rollout 并让教师逐 token 打分、用一次就扔，采样与教师打分占了大部分训练时间。<br>方法：Encore 把每批 rollout 复用多遍，用类似 PPO 的重要性比率裁剪约束学生偏离采样策略的程度，可直接替换现有 OPD 及其变体。<br>为什么值得看：作者自报两个 1.7B 学生模型上复用 2–8 遍训练快至 4.4× 且精度与单遍相当，即插即用的加速很实用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20324">Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse</a>
+            <p class="keywords">关键词：在线策略蒸馏（on-policy distillation）、rollout 复用（rollout reuse）、重要性裁剪（importance clipping）、训练加速（training acceleration）</p>
+          </li>
+          <li class="item">
+            <p>作者：Zhihui Chen<br>核心价值问题：语言 agent 从失败轨迹中途重试并自带提示时，成功分不清是提示的功劳还是本就能恢复，奖励&quot;带提示成功&quot;会把策略推向本来就擅长的状态。<br>方法：把自指导建模为反事实信用分配：guidance tree 选干预状态并生成提示，execution tree 用同状态无提示续跑作对照；无提示回报同时进入状态选择目标并作提示生成的基线。<br>为什么值得看：给&quot;自指导/反思重试&quot;这类热门 agent RL 范式补上严格的信用分配理论，避免自欺式奖励；单作者工作、尚无大规模实验，定位为分析性贡献。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21469">HintTrees: Counterfactual Credit Assignment for Self-Guided Agent Reinforcement Learning</a>
+            <p class="keywords">关键词：反事实信用分配（counterfactual credit assignment）、自指导 agent（self-guided agents）、语言 agent RL（language agent RL）、提示干预（hint intervention）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1214-morning-academic">
         <header class="round-header">
           <h2 id="round-1214-morning-academic">12 月 14 日早报</h2>
@@ -1333,7 +1424,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 12 日及之前）</summary>
+<section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
           <span class="count">10 条</span>
@@ -1391,8 +1484,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 11 日及之前）</summary>
 <section class="round" aria-labelledby="round-1211-morning-academic">
         <header class="round-header">
           <h2 id="round-1211-morning-academic">12 月 11 日早报</h2>
@@ -4578,7 +4669,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 14 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 15 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

@@ -383,6 +383,74 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1215-morning">
+        <header class="round-header">
+          <h2 id="round-1215-morning">12 月 15 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>ElevenLabs 于 12 月 15 日发布 Eleven Dubbing v2.5，称其为首个能唱歌的配音模型：可把含人声与伴奏的完整混音直接本地化到 90+ 语言、无需先做 stem separation，保留原说话人的声音、情绪与演唱的节奏音高，已在 ElevenCreative、ElevenAPI 与 ElevenMusic 上线，Vimeo、monday.com、eToro 为首发伙伴。相对 v2 的改进数字（WER 降 60% 等）为 ElevenLabs 内部评测自报，未经独立验证。</p>
+            <a class="source-link" href="https://elevenlabs.io/blog/eleven-dubbing-v2-5">The world&#x27;s first dubbing model that can sing（ElevenLabs 官方博客）</a>
+            <p class="keywords">关键词：AI 配音（AI dubbing）、歌唱配音（singing dubbing）、声音克隆（voice cloning）、多语言本地化（multilingual localization）</p>
+          </li>
+          <li class="item">
+            <p>Google 于 12 月 14 日 17:00 UTC（太平洋时间 09:00）宣布 Gemini Live 升级：由 Gemini 4 Live 驱动，在 Android/iOS 上 70+ 语言免费推出新的 agentic 能力，可边聊边并行处理 Gmail、Calendar、Drive 等应用里的多项任务、看摄像头/屏幕画面办事，挂断后任务继续在后台完成。与昨日已推的 Gemini 个人购物 agent 为同日发布的另一部分，Live 的语音 agent 化值得单独看。</p>
+            <a class="source-link" href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/">Gemini Live becomes a proactive personal agent（Google 官方博客）</a>
+            <p class="keywords">关键词：语音 agent（voice agent）、主动式个人 agent（proactive personal agent）、多模态交互（multimodal interaction）、后台任务（background tasks）</p>
+          </li>
+          <li class="item">
+            <p>腾讯 12 月 14 日在 HF 开源 LIVoice-Simul-4B 端到端流式同声传译模型：中英日韩 10 个方向，边听边自行决定何时开口，同步输出译文与保留原说话人音色的 24kHz 语音，架构为 Voxtral 音频编码器 + Qwen3.5-4B Thinker + 0.6B Talker + CosyVoice3 vocoder，权重 gated、Apache 2.0 但注明不 intended for EU 使用。FLEURS 对比数字为腾讯自报（质量低于 Qwen3.8-LiveTranslate、高于 GPT-Realtime-Translate），且其首音频延迟为本地测量、与云服务的端到端口径不可直接比。</p>
+            <a class="source-link" href="https://huggingface.co/tencent/LIVoice-Simul-4B">tencent/LIVoice-Simul-4B - Hugging Face Model</a>
+            <p class="keywords">关键词：流式同声传译（streaming simultaneous interpretation）、语音到语音翻译（speech-to-speech translation）、音色保留（voice preservation）、开源模型（open-source model）</p>
+          </li>
+          <li class="item">
+            <p>Gradium 12 月 15 日在 HF 博客开源三款更小的端侧 TTS 模型 Phonon 4.5M/6.8M/13M（英文，含 codec 的 q8 下载量 11.5–22.1 MB），6.8M/13M 支持自定义克隆/设计音色，codec 解码器从 10.3M 缩到 2.7M 参数。Gradium 自报 13M 在其 hard sentences 上 WER 1.83%、优于 10 月的 31M 版（2.08%），盲听 Elo 1563 vs 1512；三款均为 CC BY-NC 4.0，仅限非商用。</p>
+            <a class="source-link" href="https://huggingface.co/blog/phonon-small">Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</a>
+            <p class="keywords">关键词：端侧 TTS（on-device TTS）、小模型（small models）、音色克隆（voice cloning）、开源 TTS（open-source TTS）</p>
+          </li>
+          <li class="item">
+            <p>Simple AI 称其为 Renewal by Andersen 部署的语音销售 agent 本周销售额突破 500 万美元（从非工作时间来电起步），并称已预约 614 个上门量房、另有 1,180 万美元管线。企业语音 agent 的 ROI 一直缺公开数字，这组数据虽为厂商自报，仍值得看其口径。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538635740142948352/">Simple AI 语音销售 Agent 为 Renewal by Andersen 带来超 500 万美元销售额（厂商自报）</a>
+            <p class="keywords">关键词：语音销售 agent（voice sales agent）、ROI、企业语音 agent（enterprise voice agent）、电话预约（phone booking）</p>
+          </li>
+          <li class="item">
+            <p>Taylor H.（Woodstitch）公布 TTS 音色盲测榜：Cartesia 的 Katie 音色在客服应答与有声书朗读两个榜单都进入榜首统计并列组，基于付费美国听众对 50+ 预置音色、25 家厂商的成对盲比。作者明确不宣称唯一第一，这种独立盲测对选 TTS 音色比厂商自报榜单更有参考价值。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538630260129550338/">Woodstitch TTS 音色盲测榜：Cartesia Katie 进入客服与有声书双榜榜首并列组</a>
+            <p class="keywords">关键词：TTS 音色盲测（TTS voice blind test）、客服语音（customer-service voice）、有声书（audiobooks）、Cartesia</p>
+          </li>
+          <li class="item">
+            <p>Adithya S Kolavi 发布 FineEnvs：30+ 环境、2,500 万+ 可验证 RL 任务，其中语音环境含来自 FLEURS 的 115 万任务、覆盖 102 种语言。语音模型的 RL 训练与评测一直缺大规模可验证任务集，这套数据的任务构造方式值得看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7538625930974486528/">FineEnvs 发布：2,500 万+ 可验证 RL 任务，含 102 种语言的语音环境</a>
+            <p class="keywords">关键词：可验证 RL 任务（verifiable RL tasks）、语音环境（speech environments）、多语言（multilingual）、FLEURS</p>
+          </li>
+          <li class="item">
+            <p>LiveKit 宣布推出实时 AI 活动系列，首站 2027 年 2 月 11 日在旧金山，LiveKit、OpenAI、ElevenLabs 做分享、工作坊与演示，主题覆盖语音 agent、多模态 avatar 与物理 AI。实时语音生态的线下议程定调，值得记入日历关注后续材料。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538622158235742209/">LiveKit 推出实时 AI 活动系列，首站 2027 年 2 月 11 日旧金山</a>
+            <p class="keywords">关键词：实时 AI（real-time AI）、语音 agent（voice agent）、多模态 avatar（multimodal avatar）、线下活动（in-person event）</p>
+          </li>
+          <li class="item">
+            <p>Krisp CEO Davit Baghdasaryan 发布本周 Speech AI 汇总，条目含 Cohere Transcribe2、GPT-6.3 Astra 音频、Bland Oatmeal-1、AssemblyAI TTS-1.1、LiveKit Agent Evals、Qwen-Audio-3.1 等。信息密度高，适合查漏本周未覆盖的发布，具体宣称需回源头核实。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538501213588324352/">Davit Baghdasaryan 本周 Speech AI 汇总：Cohere Transcribe2、Qwen-Audio-3.1 等</a>
+            <p class="keywords">关键词：Speech AI 汇总（speech AI roundup）、语音转录（speech transcription）、语音 agent 评测（voice agent evaluation）、音频模型（audio models）</p>
+          </li>
+          <li class="item">
+            <p>Krisp 发布口音转换基准：印度口音英语经转换后 WER 从 13.5% 降到 9.4%（相对约 30%），78% 听众偏好转换后音频，基于 70 位说话人、350 条录音、60 位评分者（公司自报）。口音转换的评测方法（WER + 偏好双指标）对客服 ASR 前端有参考价值。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538588771521392640/">Krisp 口音转换基准：印度口音英语 WER 从 13.5% 降至 9.4%（公司自报）</a>
+            <p class="keywords">关键词：口音转换（accent conversion）、WER、客服 ASR（customer-service ASR）、听众偏好（listener preference）</p>
+          </li>
+          <li class="item">
+            <p>Gladia 的 Jean-Louis Quéguiner 称团队对自家语音转文字平台做了 3,500+ 路并发通话的压力测试，目的是看系统在真实负载下的行为。ASR 基础设施的并发可靠性很少有厂商公开谈，值得看其测试方法与结论。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7538572028107304961/">Gladia 对语音转文字平台做 3,500+ 路并发通话压力测试</a>
+            <p class="keywords">关键词：语音转文字（speech-to-text）、并发压力测试（concurrency stress test）、ASR 基础设施（ASR infrastructure）、实时转录（real-time transcription）</p>
+          </li>
+          <li class="item">
+            <p>Soniox 的 Klemen Simonic 发布 Omnio：一个统一语音模型同时做转录、翻译与 TTS，面向语音 agent，并展示了 Python API。转录+翻译+合成三合一的统一模型是语音 agent 栈简化管线的一条路线，值得看其延迟与语言覆盖。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7538582729534255104/">Soniox Omnio 统一语音模型：转录、翻译与 TTS 三合一</a>
+            <p class="keywords">关键词：统一语音模型（unified speech model）、转录翻译 TTS（transcription translation TTS）、语音 agent（voice agent）、Python API</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1214-2030">
         <header class="round-header">
           <h2 id="round-1214-2030">12 月 14 日 20:30 轮</h2>
@@ -594,7 +662,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-1230">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 12 日及之前）</summary>
+<section class="round" aria-labelledby="round-1212-1230">
         <header class="round-header">
           <h2 id="round-1212-1230">12 月 12 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -612,7 +682,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-0830">
+<section class="round" aria-labelledby="round-1212-0830">
         <header class="round-header">
           <h2 id="round-1212-0830">12 月 12 日 08:30 轮</h2>
           <span class="count">2 条</span>
@@ -630,7 +700,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-morning">
+<section class="round" aria-labelledby="round-1212-morning">
         <header class="round-header">
           <h2 id="round-1212-morning">12 月 12 日早报</h2>
           <span class="count">7 条</span>
@@ -673,8 +743,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 11 日及之前）</summary>
 <section class="round" aria-labelledby="round-1211-1630">
         <header class="round-header">
           <h2 id="round-1211-1630">12 月 11 日 16:30 轮</h2>
@@ -7518,6 +7586,99 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1215-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1215-morning-academic">12 月 15 日早报</h2>
+          <span class="count">17 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>IWSLT 宣布 2027 年会议于 5 月 17–18 日在哥斯达黎加圣何塞举行，shared tasks 含同声语音翻译、低资源/方言语音翻译与语音到语音翻译。语音翻译方向的任务设置提前公布，做同传/方言方向的可以早做准备。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538539714073759744/">IWSLT 2027 宣布：5 月 17–18 日哥斯达黎加圣何塞，含同传与方言语音翻译 Shared Tasks</a>
+            <p class="keywords">关键词：语音翻译（speech translation）、同声传译（simultaneous interpretation）、shared tasks、IWSLT 2027</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学<br>核心价值问题：纯文本 LLM 到底能不能直接“读”和“写”声音，还是只有声学知识、落不了地？<br>方法：提出 AudioGram 基准（618 个案例、12 个任务，覆盖语音/通用音频/音乐），统一纯文本接口——读频谱图理解、写可执行程序合成声音，无需额外训练或专用音频模型；评测 23 个前沿 LLM，理解用人工核验标注，生成用专家音频评测器加 rubric 判分，分别看感知质量与指令遵循。<br>为什么值得看：发现明显的领域不对称——多数模型语音合成强于语音转录、音乐则相反，说明 LLM 有声学建模潜力却难恢复语义内容；专用渲染器提升音质却可能损害内容保真，高分辨率频谱图反而不如数值频谱图。对“文本模型能否兼做音频模型”给出了可量化的体检结果。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22854">Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models</a>
+            <p class="keywords">关键词：文本 LLM（text LLMs）、音频理解生成（audio understanding and generation）、频谱图（spectrograms）、AudioGram</p>
+          </li>
+          <li class="item">
+            <p>机构：ETH Zurich<br>核心价值问题：电影混音里对白、音乐、音效的源分离缺真实训练/评测数据——现有合成数据是线性叠加，没有真实制作中的 sidechain ducking（对白出现时压低音乐音效），原 stems 加起来不等于成片混音。<br>方法：提出 CineAudioGen，一条 Director-Critic 架构的 agentic 流水线生成四轨电影训练数据，并发布 CineAudioDB——独立电影人提供的带 ground-truth stems 的真实电影音频数据集；在其数据上微调 Bandit v2、MRX、HTDemucs。<br>为什么值得看：微调后电影内容分离效果明显优于基线；这是通用声音分离在影视对白场景的扎实落地，数据生成思路（把制作工艺建模进合成）对配音、无障碍字幕、广播 ASR 的前端分离都有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22588">Cinematic Source Separation with Dialogue-Driven Sidechain Ducking</a>
+            <p class="keywords">关键词：电影源分离（cinematic source separation）、对白闪避（dialogue ducking）、源分离数据（source separation data）、电影混音（film mixing）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京理工大学、福州大学<br>核心价值问题：空间音频语言模型在多声源移动、重叠的动态双耳场景里，难以把语言 grounding 到声源级的空间结构上，现有数据也缺带轨迹标注的双耳推理样本。<br>方法：发布 BinaSpace——33.3 万条渲染双耳片段、十种运动模式、声源级方位/俯仰/距离轨迹标注，61 万问答对；提出 SpaceSlot，用竞争式 temporal slots 建立声源对应，同时给语言模型对齐的隐空间证据与显式声源预测。<br>为什么值得看：单/双声源 DoA 误差 9.88°/28.55°，BinaSpace-QA 准确率 82.25%，在 STAR-Bench 上有竞争力迁移、真实录音小样本校准后也有提升；是空间音频理解从“听个大概”走向声源级推理的一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22501">SpaceSlot: Source-Aware Perception and Language Reasoning for Dynamic Binaural Scenes</a>
+            <p class="keywords">关键词：双耳空间音频（binaural spatial audio）、声源定位（source localization）、空间推理（spatial reasoning）、语言 grounding（language grounding）</p>
+          </li>
+          <li class="item">
+            <p>机构：Fish Audio<br>核心价值问题：语音 agent 要自然对话，先得知道何时该说、何时等、何时让话——要结合语义、韵律和对话上下文判断轮次，还要区分“嗯哼”附和与真打断。<br>方法：发布开源权重多语言流式轮次检测器 ATD，可直接插入模块化语音 agent 流水线：因果音频编码器加 4B 混合语言模型骨干，以 320ms 分块流式输入用户音频加助手状态 token，单次前向逐块预测 turn token；语义完整时触发可撤销的推测式回复起草，句中短停顿则等待，播放时过滤第三方人声与背景声。<br>为什么值得看：单张 H200 上单会话每块中位延迟 7.5ms、640 并发实时会话 p99 延迟 53.3ms，权重已上 Hugging Face；轮次检测是全双工体验的地基，开源可用的流式方案不多，这份技术报告把延迟与并发数据都给了。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21921">Fish Audio Automatic Turn Detection Technical Report</a>
+            <p class="keywords">关键词：轮次检测（turn detection）、语音 agent（voice agent）、流式检测（streaming detection）、打断处理（interruption handling）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学深圳国际研究生院、蚂蚁集团<br>核心价值问题：扩散/flow matching TTS 音质好但迭代采样慢，平均速度建模能加速，可现有方法依赖瞬时速度学习和静态时间采样策略。<br>方法：提出 BED 框架统一改进平均速度建模：边界条件驱动的目标重构（用边界条件显式重构短区间目标）加动态时间尺度扩张策略（由局部到全局的课程学习），绕开显式瞬时速度学习；在 F5-TTS 与 DiTAR 式 flow matching 模型上验证。<br>为什么值得看：仅 3 步采样即可高保真合成，持续优于 SplitMeanFlow 且大幅降低 RTF；对流式/实时 TTS 的延迟预算很友好，方法可迁移到其他 flow matching 语音生成模型。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21896">BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation</a>
+            <p class="keywords">关键词：TTS 加速（TTS acceleration）、flow matching、平均速度建模（mean velocity modeling）、少步采样（few-step sampling）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学 X-LANCE Lab<br>核心价值问题：自回归 TTS 用于全双工对话有两个难题——难句/长回复合成不可靠，系统也不知道被打断前到底说到了哪；重训或微调成本高。<br>方法：提出 AFTER，挖掘预训练 TTS 注意力里已编码的文本-语音对应关系，模型保持冻结：给每个注意力头拟合高斯混合 HMM 推断对齐状态，Attention-Constrained Inference 2 用这些状态生成软掩码（在融合注意力核内高效施加）约束解码，轻量校准器复用同一状态估计文本-语音对齐。<br>为什么值得看：四个自回归 TTS 家族上，挑战性输入的识别错误相对降低英文最高 25.7%、中文 45.2%，同时保住说话人相似度与预测音质；对齐校准还能离线/在线恢复词边界，精度 comparable 于专用强制对齐器——冻结模型直接变“可打断、知进度”的全双工骨干，工程价值高。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21839">AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech</a>
+            <p class="keywords">关键词：自回归 TTS（autoregressive TTS）、对齐反馈（alignment feedback）、全双工对话（full-duplex dialogue）、注意力对齐（attention alignment）</p>
+          </li>
+          <li class="item">
+            <p>机构：澳门大学 NLPCT Lab、华中师范大学、贵州民族大学<br>核心价值问题：大音频语言模型到底有没有用上语音里细微的情绪线索，还是只认粗粒度表演式情绪？<br>方法：受控扰动实验、细粒度情绪 elicitation 任务加表征几何分析，系统探查多个 LALM 对细微语音情绪变化的敏感度。<br>为什么值得看：结论是“编码了但用不好”——发声方式变化确实系统影响模型行为与隐表征，细微情绪结构部分保留在隐状态里，但情绪含糊、语义相近的细粒度情绪下利用很不一致。对做情感语音交互的人，这是个清醒的提醒：瓶颈在下游利用，不在感知。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21820">Encoded but Not Express: Probing Subtle Speech-Conditioned Emotion in Large Audio Language Models</a>
+            <p class="keywords">关键词：音频大模型（large audio language models）、细微情绪（subtle emotion）、表征探查（representation probing）、情感语音（emotional speech）</p>
+          </li>
+          <li class="item">
+            <p>机构：澳门大学 NLPCT Lab、华中师范大学、贵州民族大学<br>核心价值问题：大音频语言模型在口语对话里判断“回得共不共情”与人类判断对齐得怎么样，一直缺多维度的评测框架。<br>方法：提出 BAEmpEval，5436 对对话（来自三个语音来源），让模型在六个细粒度维度上评判倾听者回复——声音温暖、感知真诚、韵律调谐等发声感知维度，加探索、诠释、情绪反应等对话策略维度，并发布标注与评测代码。<br>为什么值得看：多个近期 LALM 在各共情维度与语音条件下与人类关系判断的对齐参差不齐，说明共情判断仍是难的多维感知任务；对语音 agent 的“情商”评测补了一块可复现的基准。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21810">BAEmpEval: A Framework for Probing Large Audio Language Models on Multidimensional Empathetic Response Assessment</a>
+            <p class="keywords">关键词：共情评测（empathy evaluation）、音频大模型（large audio language models）、韵律（prosody）、多维评测（multidimensional evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Fish Audio<br>核心价值问题：全双工实时语音 agent 需要一个能边听边想、还能调工具的语音入文本出推理模型，且音频不能反复重编码。<br>方法：Realtime1-Mini 把预训练非因果音频编码器改造成因果流式编码器（音频到即可编码、永不重编码），对齐到冻结的 35B-A3B 混合线性注意力 MoE 语言模型 Thinker 后全程冻结编码器；Thinker 经音频-文本中训练、推理与语音 agent 行为 SFT、三阶段 RL 训练，最后一阶段在带打断的模拟嘈杂电话上用单一结果奖励同时训“听、想、做”，每轮思考长度缩短约五分之一；模型已开源。<br>为什么值得看：Artificial Analysis Speech-to-Speech 榜指数 84.9、23 个系统排第五，在其对比的大厂旗舰实时系统中指数第三、Big Bench Audio（99.7）与 τ-Voice 2.0（80.7）第一（厂商自报、未经独立验证）；35B 总参只激活 3B 就打到这个位置，架构与训练配方对实时语音 agent 很有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21664">Fish Audio Realtime1-Mini Technical Report</a>
+            <p class="keywords">关键词：全双工语音 agent（full-duplex voice agent）、流式音频编码（streaming audio encoding）、工具调用（tool calling）、实时推理（real-time reasoning）</p>
+          </li>
+          <li class="item">
+            <p>机构：云南大学、京东探索研究院<br>核心价值问题：想给预训练神经声码器加语音水印，又不想改动原模型；现有方法多是波形后处理或绑定特定生成架构，没利用内部声学表征。<br>方法：提出 EchoSeal，轻量消息条件生成式水印框架：即插即用适配接口把二进制消息编码成连续水印 token，通过门控交叉注意力把消息条件残差注入声码器中间特征，骨干冻结；在 GAN 与扩散两类声码器上都可工作。<br>为什么值得看：BigVGAN/DiffWave/HiFi-GAN 直接生成水印语音的比特准确率达 100%/99.95%/99.68%，最佳实现复合攻击下平均仍有 97.78%，PESQ 下降不超过 0.1010，最轻配置仅 1.22M 可训练参数；给 TTS 加可溯源水印又不伤音质，是内容真实性方向的实用方案。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.21367">EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders</a>
+            <p class="keywords">关键词：语音水印（speech watermarking）、神经声码器（neural vocoder）、生成式水印（generative watermarking）、冻结骨干（frozen backbone）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港理工大学、中国传媒大学、北京理工大学<br>核心价值问题：语音助手执行敏感请求前要核验说话人身份，又不能打断对话；音频大模型能不能直接检出伪造语音，尤其容易被忽略的重放攻击（真人语音也能被录下来重放）？<br>方法：提出 ReplayBench，三级音频问答基准同时测深度伪造检测与重放攻击检测：分别评来源、呈现方式、真实性，再测联合识别与跨问题一致性；评测五个音频大模型及 SFT 后的版本。<br>为什么值得看：SFT 把 EchoFake Open 上的联合 macro-F1 从 13.52% 拉到 69.33%，跨语料联合识别上多数微调后的音频大模型超过最强的自监督传统检测器；提醒做语音身份核验的人：只检合成痕迹会漏掉重放，基准设计把这层拆得很清楚。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20888">ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?</a>
+            <p class="keywords">关键词：语音深度伪造检测（speech deepfake detection）、重放攻击（replay attacks）、音频大模型（large audio language models）、说话人核验（speaker verification）</p>
+          </li>
+          <li class="item">
+            <p>机构：HojoAI<br>核心价值问题：轻量流式零样本 TTS 要在约 100M 参数下保住可懂度、说话人相似度和低延迟，离散语音 token 的量化损失是个坎。<br>方法：Hojo-TTS-Light V2 基于自回归扩散框架，直接用帧级连续 VAE 特征做自回归骨干的建模单元，扩散生成头建模连续语音潜变量补细节；SFT 后加 Stop-Aware RL 后训练提升稳定性；CFG 少步蒸馏把扩散采样压到 1~4 次函数评估。<br>为什么值得看：Seed-ZH CER 1.19%、Seed-EN WER 1.85%，是约 100M 参数档的新水平，说话人相似度与大得多的模型可比；RTX 4090 上蒸馏版平均首音延迟 11.9ms、RTF 0.03，端侧部署潜力明确（厂商自报数据）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20795">Hojo-TTS-Light V2 Technical Report</a>
+            <p class="keywords">关键词：流式零样本 TTS（streaming zero-shot TTS）、轻量 TTS（lightweight TTS）、连续 VAE 特征（continuous VAE features）、低延迟（low latency）</p>
+          </li>
+          <li class="item">
+            <p>机构：三菱电机研究实验室、布尔诺理工大学、三菱电机<br>核心价值问题：远场会话录音的目标说话人提取（TSE），拼架构调参之外，数据与训练课程能带来多少增益？<br>方法：Real-TSE 挑战赛参赛方案，主攻课程训练与数据预处理：从全重叠合成混合起步，逐步适配到模拟会话、由真实单人片段构造的模拟远场混合，最后用同步增强的近讲伪目标做真实远场混合；并分析评测指标的鲁棒性。<br>为什么值得看：拿下 Track 2 第一名，证明“数据课程”比架构微调更关键；更值得警惕的是其指标分析——四个评测指标里两个可被对抗优化大幅刷高而其余几乎不变，给 TSE 评测敲了警钟。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20747">Better Data Is the Key to Winning the Real-TSE Challenge</a>
+            <p class="keywords">关键词：目标说话人提取（target speech extraction）、远场会话（far-field conversation）、数据课程（data curriculum）、评测指标（evaluation metrics）</p>
+          </li>
+          <li class="item">
+            <p>作者：Hanif Rahman<br>核心价值问题：普什图语 ASR 已发表结果多来自朗读/广播新闻，单个 WER 把多种错误来源混在一起，排名到底可不可信？<br>方法：在 FLEURS 朗读集与 Omnilingual ASR Corpus 9.3 小时、31 位说话人、三种变体的非脚本普什图语上评测 11 个系统（4 个多语言模型、7 个普什图微调），按来源拆解错误，带说话人级置信区间与 Holm 校正检验，并做母语者盲审；假设、标注、代码全发布。<br>为什么值得看：朗读排名在非脚本语音上直接反转（SeamlessM4T 在 FLEURS 落后最佳微调系统 8.7~9.0 个点、非脚本反而领先 5.5~6.2 个点）；最强系统 18~33% 的替换错误只差普什图语五个 yeh 字母之一，其中相当部分是参考转写本身不规范。这是对低资源 ASR 评测方法论的一次扎实拆解，结论可迁移到其他正字法复杂的语言。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20675">Where Pashto ASR errors come from: read versus unscripted speech, variety, orthography and script</a>
+            <p class="keywords">关键词：普什图语 ASR（Pashto ASR）、低资源语言（low-resource languages）、非脚本语音（unscripted speech）、错误分析（error analysis）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、腾讯、中科院自动化所<br>核心价值问题：TTS 评测卡在瓶颈——WER 与说话人相似度已平台化，韵律、情绪、自然度等高阶表现力没法规模化评；MOS 预测器只给不可解释的标量，专用语音奖励模型又多是逐点/成对、候选数僵硬、还有位置偏见。<br>方法：提出 LISTEN，列表式语音质量奖励模型：输入文本提示加任意数量候选，输出可解释分析、逐句细粒度分数与全局排名；靠列表式联合判断注入全局排名信息、变长候选统一逐点/成对/列表三种模式，测试时位置去偏（TPD）对输入排列求平均消掉位置偏见，无需训练。<br>为什么值得看：与人类判断的一致性距人类评分者间一致性（Oracle）仅差 0.025，排名 Spearman 相关比 Gemini-3-Pro 高 46%；还能选出更高质量样本、作为 GRPO 奖励提升 TTS 质量。TTS 后训练的奖励信号一直缺好工具，这篇补得对症。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20609">LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing</a>
+            <p class="keywords">关键词：语音奖励模型（speech reward model）、TTS 评测（TTS evaluation）、列表式排名（listwise ranking）、位置去偏（position debiasing）</p>
+          </li>
+          <li class="item">
+            <p>机构：南京大学、地平线机器人<br>核心价值问题：语音增强的伪影会拖累下游 ASR，常规增强目标与识别性能不对齐；现有表征匹配损失只有干净参考监督，没给增强表征建先验。<br>方法：提出 RepMAP，在冻结编码器的表征空间里定义最大后验训练目标：高斯假设下把干净参考似然与以部分带噪参考表征为中心的条件下先验组合起来。<br>为什么值得看：相比干净参考表征匹配与信号域目标，WER 进一步降低，伪影减少（代价是残留噪声略增）；增益跨增强架构与噪声条件成立，在训练未用过的 ASR 后端上尤其明显——说明学到的是对识别友好的表征而非过拟合某个后端，对 ASR 前端增强很有启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20486">RepMAP: Representation-Space MAP Training for ASR-Oriented Speech Enhancement</a>
+            <p class="keywords">关键词：语音增强（speech enhancement）、ASR 导向（ASR-oriented）、表征空间（representation space）、最大后验（maximum a posteriori）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1214-morning-academic">
         <header class="round-header">
           <h2 id="round-1214-morning-academic">12 月 14 日早报</h2>
@@ -7592,7 +7753,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1212-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 12 日及之前）</summary>
+<section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
           <span class="count">2 条</span>
@@ -7610,8 +7773,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 11 日及之前）</summary>
 <section class="round" aria-labelledby="round-1211-morning-academic">
         <header class="round-header">
           <h2 id="round-1211-morning-academic">12 月 11 日早报</h2>
@@ -11558,7 +11719,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 14 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 15 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
