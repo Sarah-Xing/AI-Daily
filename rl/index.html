@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1216-morning">
+        <header class="round-header">
+          <h2 id="round-1216-morning">12 月 16 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>comma.ai 发布 openpilot 1.0，转向与油门/刹车由同一端到端驾驶模型控制，autospeed 不再是 beta、默认开启。新模型 Springbok 与蒸馏版 Scarab 先在标注驾驶视频上预训练，再在由驾驶数据训练的共享世界模型中做 RL 后训练；这是 RL 后训练进入量产驾驶系统的典型案例，闭环性能数字为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://blog.comma.ai/1.0release/">openpilot 1.0: Release Notes</a>
+            <p class="keywords">关键词：端到端驾驶（end-to-end driving）、世界模型（world model）、RL 后训练（RL post-training）、openpilot 1.0</p>
+          </li>
+          <li class="item">
+            <p>智元机器人（AgiBot）今天开源 mc-rl，为灵犀 X2（29 自由度人形）提供端到端运动 RL 管线：Isaac Lab 中 PPO 训练、MuJoCo Sim2Sim 跨引擎验证、ROS 2 真机部署，并附带已在真机全速度范围验证的 policy.onnx（厂商自报）。它改自宇树 unitree_rl_lab 并迁移到 rsl_rl 5.0，是人形机器人 locomotion 开源生态的实质增量；仓库同时明确提示控制增益为仿真值、真机使用需自行安全验收。</p>
+            <a class="source-link" href="https://github.com/AgibotTech/mc-rl">AgibotTech/mc-rl: End-to-end reinforcement learning pipeline for Lingxi X2 locomotion</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、运动控制（locomotion）、PPO、Sim2Sim</p>
+          </li>
+          <li class="item">
+            <p>AgenticRoboRL 发布 v0.2（12 月发布，仓库 12 月 16 日更新），把机器人 planner 的后训练统一到 verl 训练栈，整合 AgenticRoboRL 与 Robo-MOPD，支持 SFT、多轮 RL 与多教师 on-policy 蒸馏，且可对接任意 robot harness。对做 agentic robotics 后训练的人，这是把 coding-agent 式后训练管线落到机器人 planner 的可用开源框架。</p>
+            <a class="source-link" href="https://github.com/xinxinliu-ai/AgenticRoboRL">xinxinliu-ai/AgenticRoboRL: A Unified Post-Training Framework for Any Robot Harness</a>
+            <p class="keywords">关键词：机器人 planner（robot planner）、后训练（post-training）、多教师蒸馏（multi-teacher distillation）、AgenticRoboRL</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1215-1630">
         <header class="round-header">
           <h2 id="round-1215-1630">12 月 15 日 16:30 轮</h2>
@@ -419,7 +442,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-1230">
+                  <details class="archive">
+        <summary>历史归档（12 月 13 日及之前）</summary>
+<section class="round" aria-labelledby="round-1213-1230">
         <header class="round-header">
           <h2 id="round-1213-1230">12 月 13 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -432,7 +457,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-morning">
+<section class="round" aria-labelledby="round-1213-morning">
         <header class="round-header">
           <h2 id="round-1213-morning">12 月 13 日早报</h2>
           <span class="count">3 条</span>
@@ -455,8 +480,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 12 日及之前）</summary>
 <section class="round" aria-labelledby="round-1211-morning">
         <header class="round-header">
           <h2 id="round-1211-morning">12 月 11 日早报</h2>
@@ -1291,6 +1314,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1216-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1216-morning-academic">12 月 16 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>按 ICLR 2027 官方日程，今天（12 月 16 日）是最终决定（final decisions）公布日，RL 是其明确征稿方向之一。有投稿的可以今天查结果；截至本轮检索未见官方另行公告，这里只作日程提醒、不声称结果已发布。</p>
+            <a class="source-link" href="https://iclr.cc/Conferences/2027/CallForPapers">ICLR 2027 Call for Papers</a>
+            <p class="keywords">关键词：ICLR 2027、最终决定（final decisions）、会议日程（conference schedule）、强化学习（reinforcement learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学（深圳）数据科学学院<br>核心价值问题：监督式 in-context RL（AD/DPT/RAD）每一步控制都要调用序列模型，即使任务信息早已确定；能否让上下文模型直接产出一个可执行的策略、而非单个动作，并搞清它能独立运行多久？<br>方法：Weight-Space ICRL 用冻结的经验编码器把交互历史 (s,a,r) 映射为轻量 MLP 策略的参数，统一 Folded Concat、Foldable FiLM 与残差全权重线性超网络，无 critic、无教师权重，仅靠离线轨迹行为监督训练，策略周期性刷新、其间零 Transformer 开销独立执行。<br>为什么值得看：135 个未见连续控制任务上 Periodic FiLM 胜过匹配的 Action-DPT 且串行控制快 47–60 倍，Meta-World ML1 reach 成功率 53.0% vs RAD 37.7%、DPT 32.3%；生成的策略还能零蒸馏直接初始化在线 PPO。把&quot;适应频率&quot;与&quot;控制频率&quot;解耦，是 meta-RL 部署形态的一个新选项。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24990">Weight-Space In-Context Reinforcement Learning</a>
+            <p class="keywords">关键词：in-context RL、权重空间（weight space）、超网络（hypernetwork）、meta-RL</p>
+          </li>
+          <li class="item">
+            <p>机构：华为巴黎研究中心<br>核心价值问题：把多个独立 RL 训练的专家权重直接相加合并，便宜但后果不清：技能保留如何、通用行为被改变多少（drift）？<br>方法：区分技能保留与 drift（相对基座模型的 KL）两个维度，在多个模型家族与专家域（数学/代码/电信等）上分析合并，并提出选择性回滚：把 drift 集中于的少量基座敏感坐标恢复为基座值、其余专家更新全强度保留。<br>为什么值得看：发现技能基本可加、但 drift 超可加（合并 drift 为各专家之和的 1.21–1.97 倍，即使更新近正交）；选择性回滚可降 drift 60–80% 且大体保留技能，优于等位移的均匀缩放。对&quot;多专家 RL 后合并&quot;这条前沿模型流水线是直接可用的诊断与修复。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24751">Merging RL Experts: Skills Add, Drifts Compound</a>
+            <p class="keywords">关键词：专家合并（expert merging）、技能保留（skill retention）、模型漂移（model drift）、RL 专家（RL experts）</p>
+          </li>
+          <li class="item">
+            <p>机构：NVIDIA、华盛顿大学、卡内基梅隆大学、斯坦福大学<br>核心价值问题：静态视觉数据集把每张图绑死一道题，RLVR 中题目很快饱和（全对/全错组 advantage 为零），学习信号随模型变强而消失。<br>方法：VisualReasoningGym 把数据集表示为生成过程：对每张图的原子视觉子题采样，再用参数化推理程序（代数式、递推、组合计数）组合成可验证的复合题，难度由 rollout 反馈动态调节到策略的学习前沿；同时作为组合推理基准 VisualGym-Ladder。<br>为什么值得看：Qwen3-VL-8B 继续 RLVR 后留出准确率 +17.9 个点、pass@5 组合熟练度 4.68→6.07/8，迁移到 14 个外部基准中的 11 个；7 个前沿模型中最好的也只在 71.4% 的图上完成全部 8 级。把&quot;数据即生成器&quot;落到多模态 RLVR，思路可迁移到其他可验证领域。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24740">VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images</a>
+            <p class="keywords">关键词：RLVR、视觉推理（visual reasoning）、可验证数据（verifiable data）、VisualReasoningGym</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、微软亚洲研究院<br>核心价值问题：LLM agent 的 RL 训练几乎都固定一种编排（如 ReAct），但编排本身编码了不同的分解与工具使用归纳偏置，单一编排限制了跨任务泛化。<br>方法：MORL 在结构多样的编排池上联合训练共享策略，每种编排独立成 GRPO 组；D-MORL 进一步用 Discounted-UCB 按各编排训练价值的漂移动态分配 rollout 预算，保留暂时弱势编排的可恢复性。<br>为什么值得看：7 个 Search QA 基准平均胜 rollout 匹配的单编排基线 5.3 EM 点，OOD 多跳集 Bamboogle +7.8、MuSiQue +5.7，ALFWorld/WebShop 亦一致提升；且揭示&quot;早期赢家陷阱&quot;——编排价值随策略能力漂移、静态选择会封顶。把编排从隐藏超参变成训练对象。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24687">Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL</a>
+            <p class="keywords">关键词：多编排 RL（multi-orchestration RL）、LLM agent、GRPO、泛化（generalization）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京航空航天大学、北京中关村学院、DeepCybo、中国科学技术大学、华中科技大学、哈尔滨工业大学、香港科技大学（广州）、中关村人工智能研究院<br>核心价值问题：真实机器人 RL 常用学习型进度（LP）奖励做稠密引导，但 LP 可能漏掉完成关键谓词，优化会放大这种代理—完成错位，得到高奖励低成功的策略；奖励权重该加多大才可靠？<br>方法：把 LP shaping 权重形式化为&quot;奖励压力&quot;，在 3 个结构不同的真实操作任务上做在线受控 RL 压力扫描，结合静态代理诊断、固定数据离线 RL 筛选与特权诊断奖励对照，刻画压力—可靠性响应。<br>为什么值得看：可接受压力上限随完成谓词模糊度增大而下降；离线筛选回顾性可减少约 38.1% 的在线机器人验证量。结论是学习奖励的可靠性不是模型固有属性，而是代理不完整性×压力×任务完成结构的涌现行为——对真机 RL 的奖励设计与调参流程有直接指导。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24602">Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning</a>
+            <p class="keywords">关键词：学习型奖励（learned rewards）、真机 RL（real-world RL）、奖励压力（reward pressure）、机器人操作（robot manipulation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Alomana（意大利 Grottaglie）<br>核心价值问题：推理模型/agent 的 RL 越来越用细粒度信用分配，默认稠密反馈学得更快；但价值估计器要多准，细粒度信用才真的帮忙而非帮倒忙？<br>方法：在受控 MDP 中连续退化转移价值保真度 ρ_ΔV，用 GAE 的 λ 作为信用分辨率旋钮系统扫描，并区分误差的持续性（冻结 vs 重采样）与结构性（跨状态共享）两种形态；再在数学推理上实测一个学习型 critic 的保真度。<br>为什么值得看：ρ_ΔV=0.05 时细粒度信用在 8/8 环境显著差于无 critic 的结果级训练；结构化误差把&quot;回本&quot;所需保真度从约 0.39 推高到 0.77；实测 critic 状态价值相关 0.52、转移价值相关却只有 0.106。给&quot;步级信用&quot;热潮加了一条可证伪的前提：分辨率不得超过估计器在该分辨率上的保真度，且看相关系数不够、要看误差形态。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24328">The Fidelity-Resolution Principle: When Fine-Grained Credit Helps or Hurts Reinforcement Learning</a>
+            <p class="keywords">关键词：细粒度信用分配（fine-grained credit assignment）、critic 保真度（critic fidelity）、GAE、推理 RL（reasoning RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：苏黎世联邦理工学院、马克斯·普朗克智能系统研究所<br>核心价值问题：RLVR 用不完美验证器（如 LLM judge）时可能 reward hacking；能否在训练前就预测某个验证器会不会把模型带偏，避免浪费算力？<br>方法：先证明系统性误差下混淆矩阵统计量（如 Youden 指数）原则上不足以预测（同混淆矩阵可导致准确率 1 与 0 两种结局），再提出梯度几何模拟：用采样生成的切线核近似线性化 RLVR 动力学，同一核可廉价模拟许多验证器并在真值标签上评估。<br>为什么值得看：315 次 RLVR 运行、5 个模型—任务对（1.5B–8B）上，梯度模拟在多数设置下排序相关优于混淆矩阵基线。把验证器筛选从&quot;看静态准确率&quot;推进到&quot;看误差落在哪些补全上、梯度如何传导&quot;，是 RLVR 扩到不可验证领域前的实用工具。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24033">Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry</a>
+            <p class="keywords">关键词：RLVR、reward hacking、验证器（verifier）、梯度几何（gradient geometry）</p>
+          </li>
+          <li class="item">
+            <p>机构：Amazon FAR、斯坦福大学、佐治亚理工学院、加州大学伯克利分校<br>核心价值问题：视觉 sim-to-real 靠逐任务域随机化（DR）训练编码器+策略，每个新任务都要重学视觉不变性且随策略一起丢弃；能否把不变性一次学好、跨任务复用？<br>方法：INVAR 把 DR 改作表征学习的视图生成：同一仿真状态渲染干净版与随机化版配对，用自蒸馏把随机化视图嵌入拉向干净视图，在约 630 万渲染对、三种仿真本体上预训练任务无关的冻结编码器；下游策略只在名义仿真数据上训练、无需视觉 DR、无需真实图像。<br>为什么值得看：零样本真机迁移成功率近乎翻倍——灵巧手操作 0.61 vs 0.30、平行夹爪 0.65 vs 0.32（对比标准 DR 的最强预训练编码器基线），且策略学习更快。把随机化成本从&quot;每策略一次&quot;摊薄为&quot;编码器一次&quot;，是 sim-to-real 规模化的一条清晰路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23888">INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real</a>
+            <p class="keywords">关键词：sim-to-real、域随机化（domain randomization）、视觉表征（visual representations）、INVAR</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学伯克利分校、Amazon FAR、华盛顿大学<br>核心价值问题：真实世界 off-policy RL 缺仿真里现成的中间奖励与特权状态，critic 要从原始像素靠 TD 目标自学任务进展特征，长时程接触丰富任务上既慢又脆。<br>方法：SPC 用前沿 VLM 离线标注真实 rollout，提取两类&quot;半特权&quot;信号只喂 critic：子任务完成时的二值中间奖励、以及文本形式的高层状态属性（非对称 critic 条件）；部署的 actor 只看自身观测，VLM 不进实时控制回路；配合 flow-native RL 微调。<br>为什么值得看：装盘子、抽信用卡、装手机壳、拧瓶盖等长时程接触任务上成功率提升、执行吞吐平均提高 2.64 倍。用 VLM 把仿真的结构性优势&quot;搬&quot;到真机、且只作用于训练侧，是真机 RL 后训练很值得跟进的范式。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23433">Semi-Privileged Critics for Real-World RL</a>
+            <p class="keywords">关键词：真机 RL（real-world RL）、VLM 标注（VLM labeling）、半特权 critic（semi-privileged critic）、长时程任务（long-horizon tasks）</p>
+          </li>
+          <li class="item">
+            <p>机构：蚂蚁集团、东南大学<br>核心价值问题：RLVR 的步级信用越来越多地从模型自身提取（token 熵、on-policy 自蒸馏、答案信念探针），但这些自导出信号真的在做准确的信用分配吗，还是收益来自别的机制？<br>方法：CA-VAL 基准双轴评估 10 种自导出信用信号：一轴与 Monte Carlo rollout 估计的 oracle 步级 advantage 对齐程度，另一轴识别数学错误步的能力；覆盖约 200 道双语数学题、约 3000 个候选步、两个模型。<br>为什么值得看：OLMo-3-7B 上最优信号与 MC advantage 的前缀内相关仅 0.246、方向平衡准确率至多 54.5%，查错不优于普通似然。直接挑战一类流行方法的机制叙事，提醒&quot;训练涨点≠信用分配正确&quot;，与同日 Fidelity-Resolution 一篇互为印证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23691">CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?</a>
+            <p class="keywords">关键词：步级信用分配（step-level credit assignment）、自导出信号（self-derived signals）、RLVR、CA-VAL</p>
+          </li>
+          <li class="item">
+            <p>机构：威斯康星大学麦迪逊分校<br>核心价值问题：函数逼近下离线 RL 的样本复杂度对有效时域 H 的依赖从 H 到 H⁴ 众说纷纭（MSBO 为 H²、FQI 为 H⁴、下界仅 H），这些差距是根本壁垒还是分析假象？<br>方法：在可实现、Bellman 完备、concentrability 假设下，分别证明生成式数据访问下线性 H 足够、纯离线数据下 Ω(H²) 下界（即使函数类只有两个函数），并构造采样噪声维持 FQI 不收敛循环的实例证明其末迭代策略 Ω(H⁴) 下界紧。<br>为什么值得看：把 H 差距逐项归因——一个 H 是离线数据访问的信息论代价，另外 H² 来自 FQI 末迭代输出（换非平稳逆序策略即可回到 H²）。离线 RL 理论里一个长期悬置的时域问题被基本关闭，对算法选择（别迷信末迭代）也有实际含义。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.22753">Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation</a>
+            <p class="keywords">关键词：离线 RL（offline RL）、样本复杂度（sample complexity）、时域差距（horizon gaps）、函数逼近（function approximation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1215-morning-academic">
         <header class="round-header">
           <h2 id="round-1215-morning-academic">12 月 15 日早报</h2>
@@ -1438,7 +1529,7 @@
         </ol>
       </section>
                               <details class="archive">
-        <summary>历史归档（12 月 12 日及之前）</summary>
+        <summary>历史归档（12 月 13 日及之前）</summary>
 <section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
@@ -4682,7 +4773,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 15 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 16 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
