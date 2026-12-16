@@ -383,6 +383,49 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1216-morning">
+        <header class="round-header">
+          <h2 id="round-1216-morning">12 月 16 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>字节在火山引擎 FORCE 原动力大会发布新一代视频生成模型 Seedance 2.6，含旗舰版与 Flash 版、计划本周上线，API 近期上线，并预告 Seedance 3.0 明年年初登场。相比 2.5 重点提升高动态画面、长镜头一致性、提示词遵循、参考素材理解、视频编辑与延长；火山引擎总裁谭待称其为“覆盖能力最全面、表现最均衡的全球 SOTA 视频生成模型”，属厂商自报定位，未经独立验证，具体时长/分辨率/API 限制待官方文档。未找到可引用的火山引擎官方发布页，以下为媒体链接。</p>
+            <a class="source-link" href="https://www.ifanr.com/1701883">刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上（爱范儿，媒体消息）</a>
+            <p class="keywords">关键词：视频生成（video generation）、Seedance 2.6、高动态画面（high-motion scenes）、长镜头一致性（long-shot consistency）</p>
+          </li>
+          <li class="item">
+            <p>Seed-World 1.0 Preview 是生成式实时交互世界模型：输入文本（中文最多 500 字）或一张首帧图，实时生成可走入、可操作的动态世界，支持第一/第三人称，单次交互最长 60 秒，结束后导出 720p、16:9、24fps MP4 与 JSONL 交互记录，目前邀测阶段。现场媒体实测称有 1-2 秒体感延迟、场景基本限于单画面；官方“高真实感、音画同步”等说法为厂商口径，未经独立验证。未找到可引用的火山引擎官方文档直链，以下为媒体链接。</p>
+            <a class="source-link" href="https://www.leikeji.com/article/81197">首发体验Seed-World：用AI创造一个新世界，字节集齐了所有（雷科技，媒体消息）</a>
+            <p class="keywords">关键词：世界模型（world model）、实时交互（real-time interaction）、生成式世界（generative worlds）、Seed-World</p>
+          </li>
+          <li class="item">
+            <p>Lyria 4 先写带时间戳的歌曲计划（段落、BPM、乐器、歌词）再生成，可围绕用户自己的录音/哼唱构建，并只改单个段落或分轨而不重做全曲；官方称可生成 45 秒至 5 分钟、48kHz 音频。已在 Google Flow Music、Gemini API、Google AI Studio 推出，Gemini app 先向符合条件的 Google AI Ultra 订阅用户早期预览；音质与编辑效果为厂商自报，未经独立验证。</p>
+            <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Lyria 4: AI music generation and co-production</a>
+            <p class="keywords">关键词：AI 音乐生成（AI music generation）、歌曲计划（song planning）、分轨编辑（stem editing）、Lyria 4</p>
+          </li>
+          <li class="item">
+            <p>改版后的 Flow agent 可在一条持续对话里规划、生成、配乐并剪辑最长 60 秒的多镜头视频，提供 Standard 与 Deep Thinking 两种模式，可做分镜表、旁白、配乐与局部修正。先向符合条件的 Google AI Ultra 订阅用户在桌面网页早期开放，计划 2027 年初更广泛推出；实际生成质量与 credit 消耗官方未公布，能力说法为厂商自报，未经独立验证。</p>
+            <a class="source-link" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/">A more helpful creative agent in Google Flow</a>
+            <p class="keywords">关键词：创意 agent（creative agent）、多镜头视频（multi-shot video）、分镜（storyboarding）、Google Flow</p>
+          </li>
+          <li class="item">
+            <p>Diffusers.js 是开源 JavaScript 库（Apache-2.0，npm preview 版），用 WebGPU 在访客自己的 GPU 上本地运行图像、视频与音乐扩散模型，无服务器、无 API key。首发支持 8 个模型家族：Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6 等图像模型、Wan 2.1 视频、ACE-Step 1.5 音乐；官方称在 M4 Max 上单步耗时与 PyTorch 相当或更快，属厂商自测，未经独立验证，且首次下载达数 GB、API 仍可能变更。</p>
+            <a class="source-link" href="https://huggingface.co/blog/diffusersjs">Introducing Diffusers.js: local image, video and music generation in your browser</a>
+            <p class="keywords">关键词：扩散模型（diffusion models）、WebGPU、本地推理（local inference）、Diffusers.js</p>
+          </li>
+          <li class="item">
+            <p>Dream Lab 从图像生成工具升级为完整制作工作室，内置 15+ 个 Canva 自研与第三方模型：图像含 Canva Craft 1、GPT Image 2.6、Seedream 5 等，视频含 Seedance 2.5/2.0、Kling 4.0 Flash、MiniMax H3 Max，音频含 Eleven Music 等，可同一提示词多模型对比后直接进 Canva 编辑器。已向 Free、Pro、Business 用户开放；模型数各媒体口径不一（15+ 与 22），以 Canva 官方“15+”为准，未找到可引用的 Canva Newsroom 直链，以下为媒体链接。</p>
+            <a class="source-link" href="https://gettoolrank.com/news/canva-dream-lab-video-generation/">Canva&#x27;s rebuilt Dream Lab adds video and audio, with 15+ AI models in one picker（媒体消息）</a>
+            <p class="keywords">关键词：多模型创作（multi-model creation）、图像视频生成（image and video generation）、Dream Lab、Canva</p>
+          </li>
+          <li class="item">
+            <p>实时推理云 uRun 把 LTX 开源权重视频模型 LTX-2.5 接入平台公开预览：Sessions 模式持续流式生成 540p、最高 24fps 带音频视频，生成途中发新提示词即可转向；Requests 模式发一条提示词（可带起始图）返回成片。厂商称 LTX 模型累计下载超 5000 万次，未经独立验证；延迟与定价新闻稿未公布。</p>
+            <a class="source-link" href="https://www.prnewswire.com/news-releases/urun-and-ltx-launch-steerable-real-time-video-generation-302968125.html">uRun and LTX Launch Steerable Real-Time Video Generation</a>
+            <p class="keywords">关键词：实时视频生成（real-time video generation）、流式生成（streaming generation）、可转向生成（steerable generation）、LTX-2.5</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1215-1630">
         <header class="round-header">
           <h2 id="round-1215-1630">12 月 15 日 16:30 轮</h2>
@@ -565,7 +608,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-1230">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 13 日及之前）</summary>
+<section class="round" aria-labelledby="round-1213-1230">
         <header class="round-header">
           <h2 id="round-1213-1230">12 月 13 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -583,7 +628,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-0830">
+<section class="round" aria-labelledby="round-1213-0830">
         <header class="round-header">
           <h2 id="round-1213-0830">12 月 13 日 08:30 轮</h2>
           <span class="count">2 条</span>
@@ -601,7 +646,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-morning">
+<section class="round" aria-labelledby="round-1213-morning">
         <header class="round-header">
           <h2 id="round-1213-morning">12 月 13 日早报</h2>
           <span class="count">7 条</span>
@@ -644,8 +689,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 12 日及之前）</summary>
 <section class="round" aria-labelledby="round-1212-2030">
         <header class="round-header">
           <h2 id="round-1212-2030">12 月 12 日 20:30 轮</h2>
@@ -5295,6 +5338,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1216-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1216-morning-academic">12 月 16 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：约翰斯·霍普金斯大学、Qualcomm AI Research<br>核心价值问题：统一多模态模型同时做理解与图像生成时，安全对齐常顾此失彼——直接用安全奖励优化能提升理解安全性却改善不了图像安全，零样本改写提示能提升图像安全却损害正常提示的生成质量。<br>方法：SafeUMM 让模型先用自身的理解能力把有害生成请求改写为更安全的替代、正常请求保持不变，再用兼顾安全性、有用性、正常意图保留与图像忠实度的效用感知奖励，通过 GRPO 联合优化理解、改写与生成三个分支（各用独立优势）。<br>为什么值得看：在 Janus-Pro 与 BAGEL 上同时提升理解与生成两端的安全性且基本保住通用能力，给统一多模态模型的安全对齐提供了一条不靠&quot;拒绝一切&quot;的路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25141">SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards</a>
+            <p class="keywords">关键词：统一多模态模型（unified multimodal models）、安全对齐（safety alignment）、图像生成安全（image safety）、SafeUMM</p>
+          </li>
+          <li class="item">
+            <p>机构：阿姆斯特丹大学、TNO<br>核心价值问题：扩散 Transformer 每步采样都要跑大网络，剪枝降本的现有方法要么为每个目标稀疏度单独修正权重，要么训练网络本身去适配多个稀疏度，部署时不够灵活。<br>方法：BanDiT 冻结预训练 DiT 权重，按每个 MLP 神经元与注意力头被移除时对最终生成样本的影响（端点显著性）统一排序，任意预算都从同一排序删最低单元；再训练一个仅占 0.9% 参数、按当前稀疏度条件化的适配器弥补质量损失，预算甚至可逐步切换。<br>为什么值得看：在 ImageNet 256×256 上单个冻结 DiT-XL/2 砍掉 40% 计算仍接近稠密模型质量，且优于为每个稀疏度单独修正权重的剪枝方法，弹性部署的实用性很强。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25139">BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget</a>
+            <p class="keywords">关键词：扩散 Transformer（diffusion transformers）、模型剪枝（pruning）、弹性部署（elastic deployment）、BanDiT</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、南洋理工大学、南京大学、香港理工大学、香港科技大学<br>核心价值问题：纯视频世界模型记不住画面之外的状态——镜头外发生的动作可能决定玩家下一步该做什么，但生成模型无从知道，世界一致性随之崩塌。<br>方法：CSVR 把分工拆开：用代码维护持久的 3D 模拟作为世界状态，再把状态投影成带阴影的粗 RGB 引导视频，训练因果 LTX-2.5 渲染器实时渲染；去噪早期优先注入引导，并把生成与解码流水线重叠。<br>为什么值得看：六个世界中运动终点误差降到 0.70 像素，视角切换后仅看显示帧的控制器在八种设置中七种能正确响应镜头外动作的后果；单张 H800 达 24.01 FPS，代码模拟加视频渲染是可交互世界模型的一条清晰路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25010">CSVR: Code as a World Simulator, Video Models as Real-Time Renderers</a>
+            <p class="keywords">关键词：世界模型（world models）、3D 模拟（3D simulation）、视频渲染（video rendering）、CSVR</p>
+          </li>
+          <li class="item">
+            <p>作者：Carmen Wang、Xin Gao<br>核心价值问题：JEPA 类潜空间世界模型的稠密预测器与各向同性正则会吸收任意旋转，物理因子因此纠缠在一起，无法做到一个坐标对应一个因子。<br>方法：提出闭式各向异性预测器 AP-JEPA，不加参数、不提高线性预测风险，其损失可分解为选子空间的旋转不变项与按不同时间尺度对齐坐标的串扰项；再以 PairSIGReg 联合正则连续嵌入，抑制非线性编码器塞入的伪特征。<br>为什么值得看：六个动力学与图像基准上平均 MCC 从 0.636 提升到 0.778，冻结的 I-JEPA 与 V-JEPA 上单坐标 R² 从约 0.10 升到 0.81，说明世界模型表征的可解释性可以靠结构设计而非堆参数获得。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24874">Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors</a>
+            <p class="keywords">关键词：JEPA、世界模型（world models）、表征解耦（representation disentanglement）、可解释性（interpretability）</p>
+          </li>
+          <li class="item">
+            <p>机构：电子科技大学、新加坡国立大学、南洋理工大学、华为、海南大学、中南大学<br>核心价值问题：文生图后训练的奖励信号贵且稀疏，全局奖励假设瑕疵均匀分布，但现代模型的失败多是局部的；现有区域偏好构造又默认所有区域偏好都指向同一张目标图。<br>方法：RePair 利用生成本身的随机性：相关采样得到全局结构对齐、局部有差异的候选图，视觉定位直接挖掘经验证的区域偏好，再用带符号的区域归一化目标独立优化每个区域关系，一对图像可同时提供多个方向相反的偏好信号。<br>为什么值得看：把&quot;不完美的成对生成&quot;从噪声变成免费的区域级监督来源，不依赖人工构造对比，为文生图偏好后训练打开了更便宜的数据通路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24868">RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs</a>
+            <p class="keywords">关键词：文生图（text-to-image）、区域偏好（regional preferences）、偏好后训练（preference post-training）、RePair</p>
+          </li>
+          <li class="item">
+            <p>机构：华中科技大学、莫纳什大学、上海大学、复旦大学、康奈尔大学、中国科学技术大学、阿里巴巴 HappyWan 团队<br>核心价值问题：小说转电影的现有方法靠文字描述与参考图逐镜头协调，没有显式共享的世界，镜头切换时场景状态是重新拼凑而非继承，一致性难以维持。<br>方法：Film World Model 把任务重构为世界执行加相机观测：从小说构建实体状态与关系演化的动态世界图，编译成全局视觉设计与场景级执行-观测调度，3D 世界模拟器沿统一时间线执行事件并渲染各机位代理观测，约束几何、运动与状态结果；同时构建 SceneWorldBench 从六个维度诊断跨镜头世界持久性。<br>为什么值得看：从单场景到整部小说改编都显著优于现有方法的时空一致性，&quot;先执行世界、再观测成片&quot;的范式对长叙事视频生成很有启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24488">Film World Model: Films as Observations of Executable Worlds</a>
+            <p class="keywords">关键词：小说转电影（novel-to-film）、世界模型（world model）、跨镜头一致性（cross-shot consistency）、Film World Model</p>
+          </li>
+          <li class="item">
+            <p>机构：阿卜杜拉国王科技大学（KAUST）、哈马德·本·哈利法大学<br>核心价值问题：文生图扩散模型的文字渲染在英文上进步明显，但阿拉伯语等低资源文字仍渲染不好，哪怕文本编码器懂阿拉伯语——语言理解与视觉渲染之间存在鸿沟，且真实图文数据稀缺。<br>方法：HARF 两阶段训练且只用合成数据：先用字形条件微调教模型阿拉伯字母形态，并混入基座模型自生成的英文风格图以保住风格多样性与英文能力；再把字形条件模型蒸馏成只靠文本提示的学生，推理时无需字形。另提出覆盖 12 个轴的 HARFBENCH 评测协议。<br>为什么值得看：精确匹配准确率达 51.2%，为低资源文字的图像内渲染提供了一条纯合成数据的可行路径，评测协议本身也可迁移到其他文字。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24234">Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models</a>
+            <p class="keywords">关键词：阿拉伯语文字渲染（Arabic text rendering）、文生图（text-to-image）、合成数据（synthetic data）、HARF</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、北京大学、中国人民大学、中国科学院计算技术研究所、香港科技大学<br>核心价值问题：电影化多镜头视频生成既要整体控制镜头语言，又要支持多样的创作模式，现有方法依赖文本提示或条件专用模块，难以传达复杂的导演意图，也难以灵活融入部分已有 footage。<br>方法：CineMuse 用 Mixture-of-Transformers 架构做上下文学习，参考与目标视频流通过上下文注意力交互，推断参考片的摄影与叙事节奏并迁移到目标剧本；逐帧流时间步条件独立管理每帧噪声水平，可在任意时间位置融入目标观测。<br>为什么值得看：在摄影遵循、叙事节奏对齐与视觉质量上均优于现有方法，把&quot;照着参考片的镜头语言拍新片&quot;做成统一框架，对多镜头创作工具很实用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23824">CineMuse: Learning Cinematic Language from References for Multi-Shot Video Creation</a>
+            <p class="keywords">关键词：多镜头视频（multi-shot video）、电影化生成（cinematic generation）、上下文学习（in-context learning）、CineMuse</p>
+          </li>
+          <li class="item">
+            <p>机构：CSU、NUS、USTC<br>核心价值问题：自回归长视频生成靠历史帧保持场景连贯，但固定内存预算下存全分辨率历史只能留很少时刻，全部压缩又丢视觉细节。<br>方法：MOSAICache 是免训练缓存策略：观察到不同历史帧的空间细节对未来生成的影响不同，于是组合大范围低成本的历史上下文与稀疏的全分辨率关键帧，在固定预算内同时保住长时覆盖与关键细节。<br>为什么值得看：在多个自回归生成器上的 VBench 评测显示其比基线缓存策略更好地平衡视觉连贯与动态运动，且无需重训练，可直接套用到现有长视频系统。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23678">MOSAICache: Heterogeneous Memory for Long-Video Generation</a>
+            <p class="keywords">关键词：自回归视频生成（autoregressive video generation）、缓存策略（cache strategy）、长视频一致性（long-video coherence）、MOSAICache</p>
+          </li>
+          <li class="item">
+            <p>机构：京东（JD.com）、清华大学<br>核心价值问题：视觉叙事与商品展示需要主体身份一致的成组图像，但单图生成器独立采样会身份漂移、跨图不一致；多图微调又会把模型拉离预训练分布、损害基础能力。<br>方法：SFT-OPD 框架先在高质量真实图像组上做监督微调学习跨图依赖（参考丢弃促进噪声输出间信息交换、参考 RoPE 偏移减小位置偏差），再用双教师在线蒸馏校正：冻结的单图基座教师提供生成先验，演化的多图教师提供一致性知识，在学生自生成状态上给出噪声相关的监督。<br>为什么值得看：在 Qwen-Image-Edit-2511 与 Qwen-Image-2.1 上提升跨图一致性且基本保住基座能力，对成组出图的产品场景直接有用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23617">Dual Teacher On-Policy Correction for Multi-Image Fine-Tuning</a>
+            <p class="keywords">关键词：多图生成（multi-image generation）、身份一致性（identity consistency）、在线蒸馏（on-policy distillation）、SFT-OPD</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学洛杉矶分校（UCLA）、Panasonic、NVIDIA<br>核心价值问题：循环扩散 Transformer 通过反复复用同一组模块逐步精炼表示、生成质量高于普通 DiT，但每多一轮循环就多一份计算开销，效率成为瓶颈。<br>方法：C-Looped-DiTs 先压缩图像 token 再进入循环、循环后再解压，用基于熵的区域分组优先压缩那些从额外循环中获益很少的低复杂度区域，大幅降低每轮循环的成本。<br>为什么值得看：以 Looped-DiT-B/16 为基座，在 GenEval、DPG、SpatialGenEval 上性能相当而采样总计算减少 40%，让循环式文生图架构更接近可用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23492">C-Looped-DiTs: Compressed Looped Diffusion Transformers for Efficient Text-to-Image Synthesis</a>
+            <p class="keywords">关键词：循环扩散 Transformer（looped diffusion transformers）、文生图（text-to-image）、计算压缩（compute compression）、C-Looped-DiTs</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1215-1630-academic">
         <header class="round-header">
           <h2 id="round-1215-1630-academic">12 月 15 日 16:30 轮</h2>
@@ -5452,7 +5558,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-morning-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 13 日及之前）</summary>
+<section class="round" aria-labelledby="round-1213-morning-academic">
         <header class="round-header">
           <h2 id="round-1213-morning-academic">12 月 13 日早报</h2>
           <span class="count">11 条</span>
@@ -5515,8 +5623,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 12 日及之前）</summary>
 <section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
@@ -9107,7 +9213,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 15 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 16 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

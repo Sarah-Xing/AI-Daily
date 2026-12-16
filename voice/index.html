@@ -383,6 +383,59 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1216-morning">
+        <header class="round-header">
+          <h2 id="round-1216-morning">12 月 16 日早报</h2>
+          <span class="count">9 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>OpenRouter 于 12 月 15 日宣布 realtime audio 进入 alpha：一个 WebSocket 端点接入 7 家实验室共 12 个实时语音模型（含 OpenAI GPT Realtime 2.1/GPT-Live 1、Gemini 3.8 Live、Grok Voice、Azure Realtime、Qwen Audio 3.1 Realtime、ElevenLabs Realtime/Scribe、Fish Audio Realtime-1 Mini），多数模型统一走 OpenAI Realtime 事件格式，Pipecat/LiveKit Agents 客户端改 URL 和 key 即可切换。价值在把实时语音的跨厂商比选和故障切换变成改一个 model slug；注意 alpha 限制（服务端连接、单会话时长/并发上限、部分账号需开通），以官方文档为准。</p>
+            <a class="source-link" href="https://openrouter.ai/docs/guides/overview/multimodal/realtime.md">OpenRouter Realtime Audio (Alpha) 官方文档：一个 WebSocket 端点接入多家实时语音模型</a>
+            <p class="keywords">关键词：实时语音（realtime audio）、WebSocket、多厂商模型（multi-vendor models）、故障切换（failover）</p>
+          </li>
+          <li class="item">
+            <p>Deutsche Telekom 的 Magenta AI Assistant 于 12 月 15 日在德国和希腊上线 beta，把实时翻译（17 种语言）、通话摘要和通话中问答做进移动网络本身，任意 4G/5G 手机拨号中说 “Hey Magenta” 或按 *9 即可用、无需额外 App；实时翻译由 OpenAI 的全双工语音模型提供，通话助手与摘要由 ElevenLabs（ElevenAgents）提供。2027 年 6 月底前 beta 免费，之后按日/周/月收费。这是运营商网络层语音 agent 的大规模商用落地，值得看全双工翻译在真实电话网的延迟与同意流程。</p>
+            <a class="source-link" href="https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls">Deutsche Telekom 官方发布：Magenta AI Assistant 让电话支持 17 种语言实时翻译、摘要与问答</a>
+            <p class="keywords">关键词：运营商语音助手（carrier voice assistant）、实时翻译（real-time translation）、全双工（full-duplex）、通话摘要（call summary）</p>
+          </li>
+          <li class="item">
+            <p>Neurotechnology 于 12 月 15 日发布 AI SDK 2027.1，新增 TTS 组件（7 种语言、20 个内置声音），并扩展实时转写与说话人分离（转写 6 种语言），全部 on-premises 部署在客户自有服务器。价值主要在数据不出域的合规场景（生物识别/政企），且覆盖立陶宛语、拉脱维亚语、爱沙尼亚语等小语种；性能数字为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.neurotechnology.com/press_release_ai_2027_1_sdk.html">Neurotechnology 官方发布：AI SDK 2027.1 新增文本转语音、实时转写与说话人分离</a>
+            <p class="keywords">关键词：TTS、实时转写（real-time transcription）、说话人分离（speaker diarization）、本地部署（on-premises）</p>
+          </li>
+          <li class="item">
+            <p>Pokka 1.0 于 12 月 16 日上架 Hugging Face：Apache-2.0 的流式多语言 TTS 家族，25 种语言、零样本声音克隆、40 个内置声音，统一 Rust 运行时（Metal/WebGPU/CPU SIMD/浏览器 WASM，无 PyTorch 推理依赖），分 421M 全量版与 91M Mini 版。作者自报 Apple M4 Pro 上 Mini 版 75.4× 实时、TTFA 约 15ms，未经独立验证，且上架时下载/点赞为 0，需谨慎看待成熟度；但“本地多语言 TTS + 纯 Rust 运行时”的组合对端侧语音应用有参考价值。</p>
+            <a class="source-link" href="https://huggingface.co/bgub/pokka">Pokka 1.0：25 种语言、零样本克隆的流式多语言 TTS（Hugging Face 模型卡）</a>
+            <p class="keywords">关键词：流式 TTS（streaming TTS）、多语言（multilingual）、零样本克隆（zero-shot cloning）、端侧推理（on-device inference）</p>
+          </li>
+          <li class="item">
+            <p>ElevenLabs 发帖称 iHeartMedia 正与其合作把头部英文播客带给阿拉伯语听众，涉及 10 万小时以上英文播客内容（厂商自报）。这是 Dubbing v2.5 发布次日的客户落地故事，看点在播客级长音频配音本地化的规模口径。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7538986540740280321/">ElevenLabs 与 iHeartMedia 合作把英文播客带给阿拉伯语听众（ElevenLabs 帖）</a>
+            <p class="keywords">关键词：播客配音（podcast dubbing）、阿拉伯语本地化（Arabic localization）、长音频（long-form audio）、ElevenLabs</p>
+          </li>
+          <li class="item">
+            <p>Krisp 发帖称 Genpact 已部署其口音转换、降噪与语音翻译，宣称规模达每月 800 亿分钟、相关场景回款提升 10–12%（均为厂商自报）。与昨日 Krisp 口音基准是两回事，这条看的是客服场景的部署规模宣称，数字需谨慎。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7538954301457461248/">Krisp 称 Genpact 部署其口音转换、降噪与语音翻译（Krisp 帖，厂商自报）</a>
+            <p class="keywords">关键词：口音转换（accent conversion）、降噪（noise reduction）、语音翻译（speech translation）、客服场景（customer service）</p>
+          </li>
+          <li class="item">
+            <p>PolyAI 的 Matt Henderson 用 EARS-bench（15,218 题）实测 Gemini Decision 2 作为音频决策模型，在其设置下成本约 1 美元对 Astra 约 96 美元，同时指出其在“谁说的/情绪”判断上偏弱（作者自测）。音频大模型做结构化决策的成本与短板，这组对比很有参考价值。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7538934836250710016/">Matt Henderson 实测 Gemini Decision 2 音频决策：EARS-bench 成本与短板（PolyAI）</a>
+            <p class="keywords">关键词：音频决策模型（audio decision model）、EARS-bench、成本对比（cost comparison）、Gemini</p>
+          </li>
+          <li class="item">
+            <p>Neuphonic 的 Sohaib A. 称 NeuTTS-2E 已在 Snapdragon 上跑到 17.3 ms/token，约 125M 激活参数、带情绪控制，Apache-2.0，并经 Qualcomm AI Hub 覆盖 13 款芯片（厂商/作者自报）。端侧 TTS 的延迟与授权组合值得留意。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7538915749021777920/">NeuTTS-2E 在 Snapdragon 上 17.3 ms/token：Apache-2.0 端侧 TTS（Sohaib A. 帖）</a>
+            <p class="keywords">关键词：端侧 TTS（on-device TTS）、Snapdragon、低延迟（low latency）、情绪控制（emotion control）</p>
+          </li>
+          <li class="item">
+            <p>Kshitij Dixit 介绍 Perit 的 SAMVAAD 语音数据平台：覆盖 18 种语言、23 种变体，48kHz 以上无损分轨采集并带反欺骗检查（公司自报）。多语言语音数据的采集规范与防伪，正是低资源语言模型训练的瓶颈环节。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7538823883760746496/">SAMVAAD 语音数据平台：18 种语言、48kHz 无损分轨采集（Kshitij Dixit 帖）</a>
+            <p class="keywords">关键词：语音数据平台（speech data platform）、多语言数据（multilingual data）、无损采集（lossless recording）、反欺骗（anti-spoofing）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1215-2030">
         <header class="round-header">
           <h2 id="round-1215-2030">12 月 15 日 20:30 轮</h2>
@@ -660,7 +713,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 13 日及之前）</summary>
+<section class="round" aria-labelledby="round-1213-2030">
         <header class="round-header">
           <h2 id="round-1213-2030">12 月 13 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -673,7 +728,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-morning">
+<section class="round" aria-labelledby="round-1213-morning">
         <header class="round-header">
           <h2 id="round-1213-morning">12 月 13 日早报</h2>
           <span class="count">9 条</span>
@@ -726,8 +781,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 12 日及之前）</summary>
 <section class="round" aria-labelledby="round-1212-1230">
         <header class="round-header">
           <h2 id="round-1212-1230">12 月 12 日 12:30 轮</h2>
@@ -7650,6 +7703,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1216-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1216-morning-academic">12 月 16 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Zhengjun Yue 宣布综述《Towards Co-Perception, Co-Thinking, and Coordination: A Review of Speech-Centric Interaction in SLMs》：30 多位研究者、7 家机构，给出四阶段路线图，覆盖半双工/全双工模型、语音 agent，以及 17 类交互任务的基准与资源（论文为 GitHub PDF，非 arXiv）。语音交互的分类框架适合用来对照自己工作的定位。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7538934107330748416/">Towards Co-Perception, Co-Thinking, and Coordination 综述发布（Zhengjun Yue 帖）</a>
+            <p class="keywords">关键词：语音交互综述（speech interaction survey）、全双工（full-duplex）、语音 agent（voice agent）、交互基准（interaction benchmarks）</p>
+          </li>
+          <li class="item">
+            <p>Adel Moumen 分享 arXiv 论文 Scaling Laws for Speech-Only Language Models（2612.24604）：纯语音语言模型的计算最优缩放满足 N* ∝ C^0.70，外推约 1.5e21 FLOPs 对应约 7B 模型，并在 33 个语音评测上验证（帖子转述）。纯语音预训练的规模决策少有公开定律，这条值得看其数据配比假设。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7538924679219040256/">Scaling Laws for Speech-Only Language Models（Adel Moumen 帖）</a>
+            <p class="keywords">关键词：纯语音语言模型（speech-only language models）、缩放定律（scaling laws）、预训练（pretraining）、计算最优（compute-optimal）</p>
+          </li>
+          <li class="item">
+            <p>机构：lab260（亚美尼亚埃里温）、BitmanagerAI（迪拜）<br>核心价值问题：语音深伪检测器在自家基准上看似已解决，换新生成器、语言和信道就崩，而这恰是实际部署场景。<br>方法：AASIST4 用 W2V-BERT 2.0 前端加深加宽的 AASIST 图后端，在 42 个语料、40 多种语言、2.6 万小时上训练；同时对 80 多个训练模型做受控研究，并发布 Speech Anti-Spoofing Arena 排行榜（76 个系统、34 个数据集）和 3 个新基准（66 语言 LRLspoof、构音障碍 EchoOfDysarthria、俄语 RuASD）。<br>为什么值得看：15 个公开基准合并 EER 4.05%，约为此前在全部基准上测过的最佳已发布检测器（16.3%）的四分之一，20 个测试集里 16 个最佳；受控研究给出可复用的结论——前端最重要、差距主要来自训练数据而非架构、去掉增强合并 EER 升 59%、KAN 层在规模上无用。模型、代码、数据和排行榜均已开放。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23279">AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks</a>
+            <p class="keywords">关键词：语音深伪检测（speech deepfake detection）、AASIST4、跨语言泛化（cross-lingual generalization）、排行榜（leaderboard）</p>
+          </li>
+          <li class="item">
+            <p>机构：Hippocratic AI、卡内基梅隆大学语言技术研究所（Shinji Watanabe）<br>核心价值问题：人听一通电话会逐渐适应通话里反复出现的专名，ASR 不会；会话 ASR 的实体事先未知、通话中途才出现，预设词表式 biasing 和直接回喂自身转录都会失效或传播错误。<br>方法：开放词表 hypothesis-written memory（HWM）：把 ASR 自身假设中抽出的实体以软 token 写入冻结 speech-LLM 识别器的共享文本-音频嵌入空间，轻量检索头用投影后的音频查询记忆并注入匹配项引导解码；无需预知词表或真值，同一机制支持离线和分块流式。<br>为什么值得看：Fisher 上离线相对 WER 降 13.1–14.6%、流式相对流式基线降 27.0–29.0%（追回分块惩罚的 76–84%），AgentCalls 降 4.3–6.0%，未见过的 TEDLIUM 也有两位数降幅；换到公开冻结识别器 Canary-Qwen-2.5B 上 8 个格子全部更低。对语音 agent 长通话的专名识别是很直接的工程启示。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23471">Note to Self: Grounded Entity Memory for Conversational ASR</a>
+            <p class="keywords">关键词：会话 ASR（conversational ASR）、实体记忆（entity memory）、流式识别（streaming recognition）、专名识别（entity recognition）</p>
+          </li>
+          <li class="item">
+            <p>机构：高丽大学人工智能系、Murf AI<br>核心价值问题：全双工语音到语音对话里，对话级语义处理要与逐帧生成持续协调；语义状态如何持久存在、如何影响正在进行的生成、又如何随对话更新，此前很少被系统研究。<br>方法：Bridge-Duplex 是持久化的语义-生成双流框架，bridge attention 在共享因果时间线上连接两条流，把持久语义记忆暴露给生成流；另用 dialogue next-latent prediction 正则化语义状态演化（由当前用户-系统状态对和下一 token 证据预测下一语义状态）。<br>为什么值得看：摘要称其在多轮对话质量和上下文一致性上优于所基于的全双工模型，选择性 bridge attention 以更低推理成本保留了稠密版大部分多轮语义性能；但摘要未给出具体数字，效果量级需看正文。对做全双工语音 agent 的语义记忆设计有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23558">Bridge-Duplex: Bridging Semantic and Generative Streams for Full-Duplex Speech-to-Speech Dialogue</a>
+            <p class="keywords">关键词：全双工对话（full-duplex dialogue）、语义记忆（semantic memory）、语音到语音（speech-to-speech）、双流架构（dual-stream architecture）</p>
+          </li>
+          <li class="item">
+            <p>机构：贝尔格莱德大学组织科学学院、贝尔格莱德大学数学学院、Factory Group（贝尔格莱德）<br>核心价值问题：多语言又能克隆声音的 TTS 动辄上亿参数要 GPU，几百万参数的只能跑 CPU 但一模型一语言；一个极小模型到底能装下大系统的多少功能？<br>方法：4.6M 参数单模型，声音与语言用分离的查找表嵌入（一种语言录的声音可读其余七种，无说话人录过两种语言），注意力与卷积只看词块和过去以支持流式，另用匹配音高与谱包络时间展布的统计损失治过平滑；123 小时公开录音训练，代码与模型已发布。<br>为什么值得看：八种语言平均 WER 2.4%，比 Piper 低 0.9 个点、比 MMS-TTS 低 6.7 个点，单核 16–69 倍实时、首音频计算 13–80ms；5.0M 克隆变体未见声音的 WER 低于 XTTS-v2 和 OmniVoice（说话人相似度较低）。端侧多语言流式 TTS 的性价比标杆。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24460">Small Enough for One Core: Multilingual Streaming TTS with 4.6M Parameters</a>
+            <p class="keywords">关键词：多语言 TTS（multilingual TTS）、小模型（small models）、流式合成（streaming synthesis）、声音克隆（voice cloning）</p>
+          </li>
+          <li class="item">
+            <p>机构：迪肯大学信息技术学院（墨尔本）、Frontier AI Limited（香港）、Arm（剑桥）<br>核心价值问题：多方对话里语音 agent 要决定沉默、附和还是抢话，过去研究多在双人对话上做轮次预测，但预测准不等于动作对。<br>方法：RealTimeTurn 每 100ms 用因果未来活动预测器估计各参与者未来 2 秒的语音活动（AMI 英语 AUPRC 0.823、AliMeeting 普通话 0.855），动作策略为沉默参与者选 WAIT、BACKCHANNEL 或 SPEAK；系统提供回放、实时麦克风和混合模式，预测、不确定性、动作与延迟都可检查。<br>为什么值得看：44 场留出会议上 support-aligned 策略在 plausibility 过滤评测下 macro-F1 0.369 对梯度提升策略 0.329，插话和误启动分别减少 71% 和 76%；但旧语料事件评测排名反转，120 片段盲评人感无可靠差异——这篇的价值恰在于把&quot;预测精度≠动作质量&quot;的评测陷阱摆到台面上。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23750">RealTimeTurn: An Inspectable Real-Time System for Multiparty Turn-Taking via Causal Floor Awareness and Action Selection</a>
+            <p class="keywords">关键词：轮次预测（turn-taking）、多方对话（multiparty dialogue）、语音 agent（voice agent）、动作选择（action selection）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港大学<br>核心价值问题：前沿音频大模型能报出单个音名、判断两音谁高，但构成旋律与和声的相对音高（音程、和弦）差得很远，瓶颈在结构：音频 token 没有暴露对数频率音高的平移对称性。<br>方法：Pitch-RoPE 是一条轻量旁路，把旋转位置编码带到音高上——按对数频率旋转注意力使音程对移调不变；三阶 chroma 双谱区分共享两两音程的和弦（如大三与小三）；只读问题的门控自学判断问题需要相对音高、绝对音高还是都不需要，无路由标签。<br>为什么值得看：约 49k 合成音高条目训练后，Qwen2.5-Omni-7B 在官方 PitchBench 相对音高从同数据微调的 36.3% 升到 51.9%、和声 23.2% 升到 53.5%，真实吉他旋律与和弦约 83%、未见过的 34 种真实乐器 86.0%，且保留语音与通用音频能力；同一配方可原样迁移到 Audio Flamingo 3 和 Gemma 4。给音频大模型加几何归纳偏置的干净案例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25128">Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry</a>
+            <p class="keywords">关键词：音频大模型（large audio models）、相对音高（relational pitch）、音程（musical intervals）、Pitch-RoPE</p>
+          </li>
+          <li class="item">
+            <p>机构：新加坡理工大学信息通信技术集群、昆山杜克大学自然与应用科学学部<br>核心价值问题：说话人身份与情绪共享声学线索，说话人验证怕情绪变化、情绪识别怕说话人差异；联合学习有互补监督，但本身并不分离这两种属性。<br>方法：TriAD（三嵌入对抗解耦）用对称的跨嵌入对抗器加双向跨干扰度量学习，明确规定表示该抑制什么、保留什么：同说话人跨情绪对齐、同情绪跨说话人对齐，另有残差嵌入承接两种监督属性之外的信息。<br>为什么值得看：七源、留出 IEMOCAP、说话人不相交协议下，四个冻结 SSL 骨干上比 Joint-MTL 的 EER 降 2.25–5.04 个百分点、UAR 升 0.36–6.90 点、联合平衡成功率升 3.32–6.52 点，且双任务都优于各自单任务基线。对同时做声纹与情绪的语音 agent 有直接参考。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23634">Who Speaks, How They Feel, and What Lies Between: TriAD for Speaker-Emotion Disentanglement</a>
+            <p class="keywords">关键词：说话人验证（speaker verification）、情绪识别（emotion recognition）、对抗解耦（adversarial disentanglement）、TriAD</p>
+          </li>
+          <li class="item">
+            <p>机构：庆应义塾大学、东京大学<br>核心价值问题：空间语音转换（只换目标说话人的声音、保留其空间信息和非目标信号）的传统级联依赖已知导向矢量，不依赖该先验的深度学习做法基本未被探索。<br>方法：把多麦克风场景建模为图——声源为节点、传播为边，图神经网络从多通道观测一次前向同时推断干净声源表示与传播描述子，再做转换与空间重混。<br>为什么值得看：MUSHRA 测试中反射系数 r=0.1 和 0.5 时空间一致性接近隐藏参考（r=0.1 时 84.0 对 87.5），说明仅凭观测做 SVC 可行；但 r=0.9 强反射时跌到 26.5、低于两个锚点，强混响仍是未解问题。虚拟空间通信与空间音频编辑方向的新基线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.23586">Observation-Only Spatial Voice Conversion: Joint Source and Propagation Estimation with Graph Neural Networks for SVC</a>
+            <p class="keywords">关键词：空间语音转换（spatial voice conversion）、图神经网络（graph neural networks）、空间音频（spatial audio）、混响（reverberation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1215-morning-academic">
         <header class="round-header">
           <h2 id="round-1215-morning-academic">12 月 15 日早报</h2>
@@ -7791,7 +7902,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-1630-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 13 日及之前）</summary>
+<section class="round" aria-labelledby="round-1213-1630-academic">
         <header class="round-header">
           <h2 id="round-1213-1630-academic">12 月 13 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -7804,7 +7917,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1213-0830-academic">
+<section class="round" aria-labelledby="round-1213-0830-academic">
         <header class="round-header">
           <h2 id="round-1213-0830-academic">12 月 13 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -7817,8 +7930,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 12 日及之前）</summary>
 <section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
@@ -11783,7 +11894,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 15 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 16 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
