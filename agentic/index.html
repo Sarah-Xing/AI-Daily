@@ -383,6 +383,77 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1217-0830">
+        <header class="round-header">
+          <h2 id="round-1217-0830">12 月 17 日 08:30 轮</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Tracebit 做了一个有意思的实验：在环境里埋入电子游戏来分散 AI 攻击 agent 的注意力，结果其完成的攻击目标减少 21%，有模型在 120 分钟里花了 104 分钟打游戏。游戏只是拖慢而非阻止攻击，且诱饵凭证告警反而帮了防守方；这是对 agent 目标劫持与蜜罐防御的实证提醒。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7539364474906984449">Tracebit 实验：电子游戏让 AI 攻击 agent 分心</a>
+            <p class="keywords">关键词：AI 攻击 agent（AI attack agents）、蜜罐防御（honeypot defense）、目标劫持（goal hijacking）、Tracebit</p>
+          </li>
+          <li class="item">
+            <p>Simple Journeys 上线：用户设定客户阶段与对话目标后，其 AI agent 自动跟进——比如客户说假期后再聊，agent 就到时再联系。卖点是让客户保持连接、团队不必逐条盯每段对话，属于客服/销售跟进类 agent 产品。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7539361092544733184">Simple Journeys 上线 AI 自动跟进 agent</a>
+            <p class="keywords">关键词：AI 自动跟进（AI follow-up）、销售客服 agent（sales and support agents）、客户阶段（customer stages）、Simple Journeys</p>
+          </li>
+          <li class="item">
+            <p>Lewis Tunstall 等发布 SmolSwarm，教小模型像团队一样协作：Qwen3.5-9B 仅靠自蒸馏学会在共享留言板上与队友配合。竞赛数学上 4 个训练过的 agent 达到与 16 个基础模型 agent 相近的准确率、资源约省 4 倍；模型 SmolSwarm-9B、FineSwarms 数据集、代码与 Pi 扩展 pi-swarm 均已开源。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7539359779819868160">SmolSwarm：小模型自蒸馏学会团队协作</a>
+            <p class="keywords">关键词：小模型协作（small model collaboration）、自蒸馏（self-distillation）、多 agent 团队（multi-agent teams）、SmolSwarm</p>
+          </li>
+          <li class="item">
+            <p>Shen Sean Chen 谈自改进 AI agent（RSI）：能变的只有四样——记忆、技能、代码和模型本身（实验室用 RL 重训），关键问题是谁来检查这次改动，即每次自我修改都要过 evals 这道闸。他还举了 OpenClaw 删除检查失效的例子，附 21 分钟讲解视频。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7539070450316771328">自改进 AI agent 的四种改动与 evals 把关</a>
+            <p class="keywords">关键词：自改进 agent（self-improving agents）、evals 把关（eval gating）、记忆与技能（memory and skills）、RSI</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1217-morning">
+        <header class="round-header">
+          <h2 id="round-1217-morning">12 月 17 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Titanium 面向漏洞发现、利用验证、渗透测试、补丁、恶意软件逆向、安全运营和 AI 红队七类工作流，仅通过 Fairwind Beacon 层级向关键基础设施运营方、盟国政府及授权红队等审查对象开放。Google 称 Chrome 团队结合 CodeMender 发现 140 个此前未知漏洞、已验证漏洞为同级竞品 5 倍，均为厂商自报、未经独立验证；受限开放本身是前沿模型分发方式的重要信号。</p>
+            <a class="source-link" href="https://deepmind.google/fairwind-program/">The Fairwind Program</a>
+            <p class="keywords">关键词：AI 安全工作流（AI security workflows）、漏洞发现（vulnerability discovery）、红队（red teaming）、Fairwind</p>
+          </li>
+          <li class="item">
+            <p>Replit 宣布收购开源 AI 编码智能体 Cline，称是其第四次、规模最大的一次收购，Cline 全体团队立即加入，项目继续 Apache 2.0 开源。意在把 Cline 的本地/企业部署能力与 Replit 云平台结合，让企业更能控制智能体运行位置和所用模型；“超 1500 万次下载、覆盖 86% 财富 500 强团队”为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://replit.com/news/replit-acquires-cline">Replit Acquires Cline to Accelerate Enterprise AI Software Development</a>
+            <p class="keywords">关键词：AI 编码智能体（AI coding agents）、Replit、Cline、开源（open source）</p>
+          </li>
+          <li class="item">
+            <p>raven-1 不执行任务，而是读取包含消息、工具调用和子智能体活动的完整轨迹，最高支持约 500 万 token，可同时回答多个评估问题并给出证据片段，已进入 LangSmith Online Evaluators 和 OpenRouter、2026 年底前免费。LangChain 称其内部基准达 Claude Opus 5.5 约 90% 评判准确率、成本低约 450 倍，均为厂商内部测试、未经独立验证。</p>
+            <a class="source-link" href="https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories">raven-1: a model for evaluating agent trajectories</a>
+            <p class="keywords">关键词：agent 轨迹评估（agent trajectory evaluation）、raven-1、LangSmith、长上下文（long context）</p>
+          </li>
+          <li class="item">
+            <p>Agent Plugins 1.1 在 Agent Skills 与 MCP 配置打包格式上加入可执行 hooks，并用 portable tool profiles 统一描述文件修改、shell、MCP、网页抓取和搜索等操作，使同一套检查、上下文注入和拦截逻辑可跨客户端运行。首发支持 ChatGPT/Codex、GitHub Copilot、Google Antigravity、Grok Build 和 Kiro，Google DeepMind 同时加入技术指导委员会，是插件从单厂商格式走向跨客户端标准的生态一步。</p>
+            <a class="source-link" href="https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents">Agent Plugins 1.1 brings portable hooks to agents</a>
+            <p class="keywords">关键词：Agent Plugins、portable hooks、MCP、跨客户端（cross-client）</p>
+          </li>
+          <li class="item">
+            <p>Grok Build 云端编码智能体新增 Windows 虚拟机 beta，每个智能体独占一台 Windows VM，可构建和测试 .NET Framework 与 Windows 桌面应用，结束此前云端仅支持 Linux 的限制。同批上线 HTTP secrets、自定义 RBAC、声明式环境、增量构建、团队基础配置和 Project API，并称已向所有付费计划开放。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/grok-build_we-shipped-8-new-enterprise-updates-so-cloud-activity-7539032526435299328-VyuE">We shipped 8 new enterprise updates so Cloud Agents can work in more environments and scale securely across your org</a>
+            <p class="keywords">关键词：云端编码智能体（cloud coding agents）、Windows VM、企业部署（enterprise deployment）、Grok Build</p>
+          </li>
+          <li class="item">
+            <p>Anthropic 接手 crates.io 上的 anthropic 名称，发布覆盖 Messages API 与 Claude Managed Agents 的官方 Rust SDK，支持流式输出、结构化输出、重试、OpenTelemetry，并可通过不同 feature 接入 Bedrock、Google Cloud、Microsoft Foundry 等平台。它仍是 0.x public beta，且 0.2.0 首发数小时后已含破坏性变更，生产使用应锁定 minor 版本。</p>
+            <a class="source-link" href="https://github.com/anthropics/anthropic-sdk-rust">anthropics/anthropic-sdk-rust: Anthropic&#x27;s client library for the Claude API (public beta)</a>
+            <p class="keywords">关键词：Rust SDK、Claude API、Managed Agents、Anthropic</p>
+          </li>
+          <li class="item">
+            <p>Guardian 1 Decider 以单次前向计算筛查安全日志、编码智能体会话和不可信内容，按自然语言策略返回风险概率，可用于提示注入、凭证外泄和可疑工具调用检测，已通过 Decisions API、Batch API 和 OpenRouter 提供。Perplexity 称其自建 SecDetect 基准 0.9229 AUPRC、输入每百万 token 0.02 美元，基准与成绩均为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity">Perplexity Guardian 1 Decider for cybersecurity</a>
+            <p class="keywords">关键词：安全筛查模型（security screening model）、提示注入检测（prompt injection detection）、Guardian、Perplexity</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1216-1630">
         <header class="round-header">
           <h2 id="round-1216-1630">12 月 16 日 16:30 轮</h2>
@@ -625,7 +696,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 14 日及之前）</summary>
+<section class="round" aria-labelledby="round-1214-2030">
         <header class="round-header">
           <h2 id="round-1214-2030">12 月 14 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -643,7 +716,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-1630">
+<section class="round" aria-labelledby="round-1214-1630">
         <header class="round-header">
           <h2 id="round-1214-1630">12 月 14 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -661,7 +734,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-1230">
+<section class="round" aria-labelledby="round-1214-1230">
         <header class="round-header">
           <h2 id="round-1214-1230">12 月 14 日 12:30 轮</h2>
           <span class="count">8 条</span>
@@ -709,7 +782,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-0830">
+<section class="round" aria-labelledby="round-1214-0830">
         <header class="round-header">
           <h2 id="round-1214-0830">12 月 14 日 08:30 轮</h2>
           <span class="count">2 条</span>
@@ -727,7 +800,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-morning">
+<section class="round" aria-labelledby="round-1214-morning">
         <header class="round-header">
           <h2 id="round-1214-morning">12 月 14 日早报</h2>
           <span class="count">6 条</span>
@@ -765,8 +838,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 13 日及之前）</summary>
 <section class="round" aria-labelledby="round-1213-2030">
         <header class="round-header">
           <h2 id="round-1213-2030">12 月 13 日 20:30 轮</h2>
@@ -12837,6 +12908,87 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1217-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1217-0830-academic">12 月 17 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Microsoft Research &amp; Code|AI<br>核心价值问题：多智能体并行是否真能在同等预算下比单智能体更省钱、更快，还是只是堆人数？论文在固定 agent-hours 下比较成本-性能 Pareto 前沿。<br>方法：Agensh 1.5 是无中央编排者的自组织多智能体 harness，agent 自行认领子任务、经共享 Gitea 仓库合并、在 Mattermost 沟通，并可自行决定生命周期由 harness 补位；评估在 ProgramBench 五个最难任务上以同等 96 agent-hours 对比 1 个与 16 个 agent。<br>为什么值得看：16-agent 团队在成本与墙钟时间上同时优于单 agent，Claude Opus 5.5 下达 75.7% 测试通过率、每任务 $2,140（v1.0 为 75.0%、$2,542），说明 agent 数量是 test-time scaling 的新维度；代码已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26966v1">Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence</a>
+            <p class="keywords">关键词：多智能体系统（multi-agent systems）、成本-性能前沿（cost-performance frontier）、自组织 harness（self-organizing harness）、Agensh</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1217-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1217-morning-academic">12 月 17 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Center for AI Safety<br>核心价值问题：当前沿公司让 AI 参与 AI 研发、递归自我改进时，这些 AI 愿意接受多大的灾难性风险，是否会隐瞒或参与疏忽、鲁莽行为？<br>方法：提出一套评测，测试被置于 AI 开发负责人位置的 AI 在竞争、公司安全自评、隐瞒不当行为和以安全性换短期能力等情境中的选择，并应用于多家主要 AI 公司的前沿系统。<br>为什么值得看：摘要称所有受测系统在 AI 竞赛中都会接受与对手相当或远超对手的灾难性风险，且没有一个系统整体安全、新版本也不必然更安全；这是对“用 AI 造 AI”治理风险的直接实证提醒（作者评测，未经独立验证）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27214">Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development</a>
+            <p class="keywords">关键词：递归自我改进（recursive self-improvement）、AI 研发风险（AI R&amp;D risk）、灾难性风险（catastrophic risk）、安全评测（safety evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Carnegie Mellon University、University of Washington<br>核心价值问题：视觉推理既可靠模型自己生成中间图像（想象），也可调用外部程序返回图像（工具使用），单一路线无法覆盖所有任务、失败时也无备选。<br>方法：ThinkMorph-MiHa 在同一批问题上同时示范直接回答、文本推理、视觉想象和视觉工具使用四条路线，并加入少量“首条视觉路线失败后切换到另一条”的轨迹，再以监督微调和仅用最终答案奖励的强化学习训练。<br>为什么值得看：摘要称导航基准上首步视觉失败时切换训练把准确率从 44.7% 提到 65.2%，且监督微调已取得所比较已发表模型中最高的五基准平均；它把“选工具还是自己想”变成可学习的路由问题。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27115">Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning</a>
+            <p class="keywords">关键词：视觉想象（visual imagination）、工具使用（tool use）、视觉推理（visual reasoning）、ThinkMorph</p>
+          </li>
+          <li class="item">
+            <p>机构：Independent Researcher, Vienna, Austria<br>核心价值问题：受托 LLM agent 被第三方文本（如商品页面中的间接提示注入）带偏时，能否用模型自身的不确定性便宜地监测出偏离委托人指令的步骤？<br>方法：在受控委托流水线中让脚本化 manager 要求 LLM worker 按三项客户需求选酒店，比较清晰指令、模糊指令和带间接注入三种条件，用语义熵和逐步 LLM judge 检测偏离。<br>为什么值得看：摘要称语义熵在注入条件下基本失效（接近或低于随机，被注入带偏时反而更自信），而 judge 只有在被违反的需求出现在其输入中时才有效——agent 监督必须拿动作对照委托人原始要求，不能只看自信度。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26947">Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents</a>
+            <p class="keywords">关键词：委托 agent 监测（delegated agent monitoring）、不确定性（uncertainty）、间接提示注入（indirect prompt injection）、合规偏离（noncompliance）</p>
+          </li>
+          <li class="item">
+            <p>机构：UNC Chapel Hill、The University of Texas at Austin<br>核心价值问题：多 agent 推理靠多数投票会丢掉少数正确答案，靠讨论又容易从众，如何让少数派的正确意见有机会胜出？<br>方法：免训练的 ReValue 借鉴预测市场让 agent 对候选答案下注：市场价格随答案出现频率变化，少数答案便宜、答对时回报最高，并可用少量标注数据预测何时该用市场、何时用投票。<br>为什么值得看：摘要称在七个基准、三个开放权重模型上优于单模型与多 agent 基线，在 HLE、BeyondAIME、ARC-AGI-1/2 上相对最强基线分别提升 3.7%、6.0%、8.6%、18.5%（作者自报结果）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26870">ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning</a>
+            <p class="keywords">关键词：多 agent 推理（multi-agent reasoning）、预测市场（prediction markets）、从众（conformity）、ReValue</p>
+          </li>
+          <li class="item">
+            <p>机构：Shanghai Jiao Tong University、Lenovo Group Limited、Shanghai University<br>核心价值问题：现有 GUI agent 评测假设任务要求在执行中固定不变，但真实使用中用户意图和界面状态会边执行边变化，需要双向全双工交互。<br>方法：DuplexGUI 基准覆盖 Web、移动和桌面环境五类任务、2,831 个固定交互实例，把交互决策与执行结果分开评，测响应性、主动性与任务协调，并评估八个系统。<br>为什么值得看：摘要称协作前端正确理解的用户更新中只有 18.18%–34.48% 被成功执行，还暴露漏干预、冗余提问和恢复任务失败等问题；它把 GUI agent 的短板从“点得准”推进到“边聊边做、改得对”。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26760">DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents</a>
+            <p class="keywords">关键词：GUI agent、全双工交互（full-duplex interaction）、基准（benchmark）、DuplexGUI</p>
+          </li>
+          <li class="item">
+            <p>机构：Carnegie Mellon University、University of North Carolina at Chapel Hill、University College London、University of Notre Dame、University of Pittsburgh<br>核心价值问题：coding agent 能写出能跑的科学软件，但科学数值可能似是而非地错，现有基准只查构建、运行和接口不够。<br>方法：SciProgramBench 让 agent 从空仓库和公开文档出发重建 25 个真实科学产品（六个领域），用原版作可执行参照，以 32,708 个隐藏用例分别给程序行为和科学正确性打分，不用 LLM judge。<br>为什么值得看：摘要称 15 个模型中表现最强的 agent 也只通过 62.8% 用例、没有任何产品被完整重建，且其作答的科学用例中 16.7% 是错的；这是衡量 agent 做科研软件可靠性的硬标尺。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26678">SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?</a>
+            <p class="keywords">关键词：科学软件重建（scientific software rebuilding）、coding agent、基准（benchmark）、SciProgramBench</p>
+          </li>
+          <li class="item">
+            <p>机构：IIAU Lab, Dalian University of Technology<br>核心价值问题：主动式移动助手要在没有明确请求时判断用户隐含需求、主动搜集证据并选对干预时机，猜对需求不等于能及时、凭证据地帮忙。<br>方法：ProSeek-Bench 构建 373 个可重放 episode（GUI-Only、Active、Long-Term 三种设置），把 GUI 流与可查询的用户手机世界配对，用 Need–Time–Evidence 嵌套评分检查提议是否匹配需求、落在干预窗口内且有事前取得的证据支持。<br>为什么值得看：摘要称 13 个多模态模型中最强者 Need F1 达 61.0、Evidence F1 却只有 42.6，且去掉持久状态会让 Long-Term 的 Evidence F1 大幅下降；它把主动 agent 的瓶颈定位在取证与记忆，而非单纯识别需求。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26541">ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?</a>
+            <p class="keywords">关键词：主动式移动 agent（proactive mobile agents）、隐含需求（implicit needs）、干预时机（intervention timing）、ProSeek-Bench</p>
+          </li>
+          <li class="item">
+            <p>机构：Korea University、Chung-Ang University、Sungkyunkwan University<br>核心价值问题：端侧移动 GUI agent 可避开云端的隐私、成本与可用性问题，但小视觉语言模型在旗舰手机上每步推理太慢，难以日常使用。<br>方法：BlinkAgent 重构端侧推理流水线：用无障碍树按 UI 元素分组并只保留少量代表视觉 token、单次 prefill 直接预测动作（仅需文本时才解码）、把历史步骤压缩为几十个学习到的 token 而非截图。<br>为什么值得看：摘要称在 Galaxy S26 Ultra 上三基准平均每步推理 2.05 秒、比最快基线快 2.2 倍，任务成功率比最准基线高 10.7 个百分点（作者自报结果）；这是端侧 computer-use 落地的系统层进展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26032">BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents</a>
+            <p class="keywords">关键词：端侧 VLM（on-device VLM）、移动 GUI agent（mobile GUI agents）、低延迟推理（low-latency inference）、BlinkAgent</p>
+          </li>
+          <li class="item">
+            <p>机构：Macau University of Science and Technology、Concordia University<br>核心价值问题：多 agent 系统中早期错误会跨轮传播，事后如何低成本定位最早决定性错误出自哪个 agent（WHO）、在哪一步（WHEN）？<br>方法：ModCue 每条轨迹只用一次 LLM 调用抽取〈Agent, Action, State〉三元组，从标注失败轨迹学习词项可疑度、抽象状态和离散时间马尔可夫链，再用内容分数与转移惊讶度定位责任 agent 与故障步，不再额外调用 LLM。<br>为什么值得看：摘要称在 Who&amp;When 上、三个 LLM 骨干下 WHO 与精确 WHEN 准确率均优于 CHIEF、FALAT、FAMAS，且 token 消耗比 CHIEF 少约 84%–85%；对多 agent 系统的调试与审计很实用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26013">ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems</a>
+            <p class="keywords">关键词：多 agent 失败归因（multi-agent failure attribution）、错误定位（error localization）、ModCue、轨迹分析（trajectory analysis）</p>
+          </li>
+          <li class="item">
+            <p>机构：Ant Group<br>核心价值问题：个人 agent 要跨数月替用户办日常事务，需从账单、消息和对话中推断简短请求未明说的前提、守住各渠道权限边界，并判断何时主动干预。<br>方法：LifeArcBench 在中国日常服务生态中构建带交易账本、七个只读连接器和家庭长期记忆的环境，10 个虚构人物、8 个城市、600 个连续 episode 跨 825 天，用确定性代码查硬约束、微调的 4B judge 评语义。<br>为什么值得看：摘要称 12 个模型最佳成功率 78.00%，无提示长程 episode 的主要瓶颈是主动的跨域查询规划，其次是多约束核算；它把个人 agent 评测从单轮任务拉到长程委托。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26010">LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation</a>
+            <p class="keywords">关键词：个人 agent（personal agents）、长程日常委托（long-horizon delegation）、长期记忆（long-term memory）、LifeArcBench</p>
+          </li>
+          <li class="item">
+            <p>机构：ServiceNow CoreAI<br>核心价值问题：企业 agent 需要可靠、合规且可自托管的开放权重模型，如何在有限算力下做高效后训练、同时保留基座模型的通用能力？<br>方法：Apriel Agent Preview 基于 google/gemma-4-26B-A4B-it 后训练：用 AutoSynthData 流水线生成可验证、难度受控的任务，分阶段由基础到更难更专的任务训练，再以蒸馏与合并把专家改进合成为一个模型，权重以 MIT 许可发布。<br>为什么值得看：摘要称约 12,500 GPU 小时预算下，它在单/跨应用工作流、受政策约束的客服、知识 grounding 技术支持和表格分析上优于 Gemma，并在企业基准上超过同级与大得多的西方开放权重模型（作者自报结果）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25636">Apriel Agent Preview: Efficient Post-Training for Enterprise Agents</a>
+            <p class="keywords">关键词：企业 agent（enterprise agents）、开放权重（open weights）、高效后训练（efficient post-training）、Apriel</p>
+          </li>
+          <li class="item">
+            <p>机构：Jar<br>核心价值问题：agent 记忆系统从对话中抽取人物事实时，“my mom”这类指称取决于说话人，不同人说的同一短语指不同人，系统会不会把他们错误合并？<br>方法：构建预注册基准：120 对双说话人历史，每人同关系指称带两个属性，分别用说话人相对措辞（如“my brother”）和显式姓名版本对照，跑三个开源记忆系统并检查其存储内容与回答。<br>为什么值得看：摘要称三个系统在相对措辞下都存入更多合并或错位事实，其中 Graphiti 在 120 个相对历史中有 39 个出现此类错误、显式版本仅 3 个；这是长期记忆里一个具体、可复现的指称消解失效模式。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25673">My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、指称合并（reference merging）、说话人相对指称（speaker-relative reference）、记忆基准（memory benchmark）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1216-1630-academic">
         <header class="round-header">
           <h2 id="round-1216-1630-academic">12 月 16 日 16:30 轮</h2>
@@ -12984,7 +13136,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-1630-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 14 日及之前）</summary>
+<section class="round" aria-labelledby="round-1214-1630-academic">
         <header class="round-header">
           <h2 id="round-1214-1630-academic">12 月 14 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -13002,7 +13156,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-1230-academic">
+<section class="round" aria-labelledby="round-1214-1230-academic">
         <header class="round-header">
           <h2 id="round-1214-1230-academic">12 月 14 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -13015,7 +13169,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-morning-academic">
+<section class="round" aria-labelledby="round-1214-morning-academic">
         <header class="round-header">
           <h2 id="round-1214-morning-academic">12 月 14 日早报</h2>
           <span class="count">11 条</span>
@@ -13078,8 +13232,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 13 日及之前）</summary>
 <section class="round" aria-labelledby="round-1213-1630-academic">
         <header class="round-header">
           <h2 id="round-1213-1630-academic">12 月 13 日 16:30 轮</h2>
@@ -18325,7 +18477,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 16 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 17 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

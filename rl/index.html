@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1217-morning">
+        <header class="round-header">
+          <h2 id="round-1217-morning">12 月 17 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Perplexity 发布 Hydra 系统及开放权重模型 Hydra 1 Flash，以 GLM-5.3-Flash 为基座、冻结基座并用 rank-32 LoRA 做纯 RL 后训练（无 SFT），多个共享权重的 agent 通过共享留言板与沙箱协作做开放式网页研究。官方称从单 agent 扩到 4 个 peer 时自有 WANDR 基准平均奖励由 65.5% 升至 80.6%，且在 Vals AI Legal Research Bench v2 上为开放权重模型第一，数字为厂商/评测方口径、未经独立复现。它把&quot;多智能体协作本身&quot;作为 RL 训练对象，并把延迟与工具成本写进奖励，权重已上 Hugging Face（MIT 许可）。</p>
+            <a class="source-link" href="https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research">Hydra: Multi-agent reinforcement learning for research</a>
+            <p class="keywords">关键词：多 agent RL（multi-agent RL）、开放权重（open weights）、网页研究（web research）、Hydra</p>
+          </li>
+          <li class="item">
+            <p>Physical Intelligence 发布 π1，把机器人动作作为与语言、图像、视频并列的一等模态做多模态预训练，架构含视觉-语言理解骨干、动作/视频生成 expert，以及预测 value/Q 函数供 RL 使用的 value expert。官方以&quot;physical task horizon&quot;（预期任务进度达 50% 的任务时长）衡量，称 π1 接近 7 分钟、远高于 π0.7 的 39 秒；这是厂商自报指标，50% 进度不等于完整无误完成。长时程机器人任务开始借用 METR 式 time-horizon 度量，且 RL 不再是外挂模块而进入预训练架构。</p>
+            <a class="source-link" href="https://www.pi.website/blog/pi1">π1: Expanding the Horizon of Physical Autonomy</a>
+            <p class="keywords">关键词：机器人基础模型（robot foundation models）、多模态预训练（multimodal pretraining）、value expert、π1</p>
+          </li>
+          <li class="item">
+            <p>OpenRLHF 12 月新增 REINFORCE-K 支持：带 KL 正则重要性采样的稳定异步 RL，用对 vLLM logprobs 的精确未截断重要性权重加对 rollout policy 的 reverse-KL 惩罚，以配置组合实现且无需 reference model，并给出异步 agent 训练脚本。主流开源 RLHF 框架在往&quot;异步 + 无 critic/reference&quot;方向演进，与 Hydra 的异步 RL 叙事呼应。（日期精度只到月，仓库约 16 小时前更新。）</p>
+            <a class="source-link" href="https://github.com/OpenRLHF/OpenRLHF">OpenRLHF: An Easy-to-use, Scalable and High-performance RLHF Framework</a>
+            <p class="keywords">关键词：RLHF 框架（RLHF framework）、异步 RL（asynchronous RL）、REINFORCE-K、OpenRLHF</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1216-morning">
         <header class="round-header">
           <h2 id="round-1216-morning">12 月 16 日早报</h2>
@@ -443,7 +466,7 @@
         </ol>
       </section>
                   <details class="archive">
-        <summary>历史归档（12 月 13 日及之前）</summary>
+        <summary>历史归档（12 月 14 日及之前）</summary>
 <section class="round" aria-labelledby="round-1213-1230">
         <header class="round-header">
           <h2 id="round-1213-1230">12 月 13 日 12:30 轮</h2>
@@ -1314,6 +1337,79 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1217-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1217-morning-academic">12 月 17 日早报</h2>
+          <span class="count">13 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>OCSD（AAAI 2027 接收）官方实现发布，针对 GRPO 轨迹级奖励对 token 级更新指导不足，用 Full 与 Observation-Ablated 两种结构匹配的 replay 视图对比得到稠密 token 级蒸馏信号，再以保号方式与 GRPO 积分。README 称 ALFWorld 上比 GRPO 高 8.9–14.0 个百分点（作者自报）。</p>
+            <a class="source-link" href="https://github.com/yiy1x/OCSD">Agentic Reinforcement Learning with Observation-Calibrated Self-Distillation</a>
+            <p class="keywords">关键词：agentic RL、GRPO、token 级蒸馏（token-level distillation）、OCSD</p>
+          </li>
+          <li class="item">
+            <p>机构：Allen Institute for AI（Ai2）、华盛顿大学、卡内基梅隆大学<br>核心价值问题：最强的网页 agent 都在闭源 API 后面，开源替代又不公开完整训练流程，从业者无从知道性能到底由什么驱动。<br>方法：发布 2B/4B/9B/27B 全开源视觉网页 agent 家族 MolmoWeb2，逐段拆解数据、harness、SFT、RL 与安全配方；RL 在真实网站上跑，异步训练循环加单次 LLM judge 奖励，每步比其基础的同步 OpenWebRL 快约 3 倍。<br>为什么值得看：27B 版 Online-Mind2Web 达 75.3%、长程 Odysseys 完美解题 46.0%，与 GPT-6.2 Astra、Fable 5.2 同档；RL 是最大增益来源——重复循环最多降 3.7 倍、DeepShop 完成率 64.7%→84.2%、WebTailBench2 32.7%→41.6%，且 SFT 里加少量拒绝数据即可让 2B 版拒绝 96.7% 有害任务、RL 几乎不侵蚀。模型、中间 checkpoint、数据与代码全放出，是目前最完整的开源 web agent RL 配方。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27067">MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning</a>
+            <p class="keywords">关键词：视觉网页 agent（visual web agents）、开源训练流程（open training pipeline）、RL、MolmoWeb2</p>
+          </li>
+          <li class="item">
+            <p>机构：Lyncia Lab<br>核心价值问题：多轮次心理咨询中，一次干预会影响来访者后续轮次愿意披露什么；SFT 只学模仿单条回复，模型从没机会观察来访者对自己干预的反应。<br>方法：在 Qwen3-Omni-30B-A3B 上做 SFT + 交互式 RL：构建隐藏状态随对话演化、控制披露程度的模拟来访者，合成多轮次对话做 SFT，RL 课程逐步引入奖励标准、提高来访者难度、延长轮次，最后加动态 rubric。<br>为什么值得看：Omni-PsyBench 文本轨两名 judge 下 7.45/9.23，紧贴最高分 Claude Fable 5.2 的 7.49/9.28；语音轨 9.41 超过最高基线 Claude Opus 5.5+TTS 的 9.16；PsychEval 四量表均值 7.85 为参评最高。模型与训练代码已开源，是交互式 RL 用在长程对话对齐上的完整案例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27068">Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning</a>
+            <p class="keywords">关键词：多轮次心理咨询（multi-session counseling）、交互式 RL（interactive RL）、模拟来访者（simulated clients）、Lyncia-o1</p>
+          </li>
+          <li class="item">
+            <p>机构：新加坡国立大学、Kling AI（快手可灵）、香港科技大学<br>核心价值问题：扩散 RL 能把视觉生成推过预训练上限，但 scaling 时训练低效、超参极敏感、还会意外不稳定，缺乏对&quot;什么让它高效稳定可扩展&quot;的基本理解。<br>方法：从一系列反直觉实验观察出发，把反向过程（Flow-GRPO 家族）、前向过程、混合三种扩散 RL 范式统一到连续时间与空间的策略优化视角下分析；据此形式化 Flow-GRPO-Fast 并提出 DiffusionART-Flash，用少得多的时间步训练。<br>为什么值得看：给出了可直接落地的算法设计、超参调优与大规模后训练配方，包括 MiniMax-H3 的训练配方；核心洞察（梯度权重与动作 credit 在晚期去噪步错配、把梯度主导权还给高噪声步）对所有做 Flow-GRPO 类训练的人都有参考价值。代码与博客均已公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26994">Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning</a>
+            <p class="keywords">关键词：扩散 RL（diffusion RL）、视觉生成（visual generation）、scaling 配方（scaling recipes）、Flow-GRPO</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学（广州）、BrainCo<br>核心价值问题：近距离接抛物时机器人反应时间极短，且手掌及时到位后刚性物体仍会在手指合拢前弹走——&quot;接到&quot;和&quot;接稳&quot;是两个问题。<br>方法：MonoCatch 用单台固定 RGB 相机的前几帧、学习型深度先验加基于重力的轨迹拟合预测拦截点与时机；臂与手用多智能体 RL 训练，手掌随物体运动缓冲冲击、手部以当前臂动作决定合指时机；稀疏光线追踪在单 GPU 上模拟 25,000 个并行环境处理遮挡，并用 real-to-sim 系统辨识校准关节动力学、接触与视觉延迟。<br>为什么值得看：40 个物体训练、10 个未见物体上平均接住率 79.55%（去掉拦截预测降到 62.52%）；零额外训练迁移真机，12 个物体 120 次抛投接住 88 次、78 次完成接住并投进篮筐。单目视觉加多智能体 RL 做动态抓取的完整 sim-to-real 案例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26945">MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand</a>
+            <p class="keywords">关键词：灵巧手接抛物（dexterous catching）、多智能体 RL（multi-agent RL）、轨迹预测（trajectory prediction）、MonoCatch</p>
+          </li>
+          <li class="item">
+            <p>机构：中南大学、南洋理工大学、南京大学<br>核心价值问题：真机 HIL-RL 依赖大量人工干预；已有的自动干预 agent 是开环的，不预判自己纠正动作的后果，未经验证的纠正既浪费昂贵的真机交互、又污染 replay buffer。<br>方法：TrustIntervene 让分层策略提出纠正、再由世界模型 RoleWorld 在执行前&quot;认证&quot;——RoleWorld 是动作条件化的世界模型，把未来想象为任务角色掩码加度量深度并估计任务进度；阶段识别、进度恢复、安全回退三类技能组成免训练干预层级，会让进度倒退或破坏任务角色关系的纠正被过滤掉。<br>为什么值得看：6 个真机任务上任务成功率最高达 93.8%，同时人工干预率降低 9.0%。这是把世界模型从&quot;规划&quot;用途转到&quot;干预质量把关&quot;的思路，直接针对真机 RL 最贵的成本项。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26920">TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning</a>
+            <p class="keywords">关键词：真机 RL（real-robot RL）、人工干预（human intervention）、世界模型认证（world-model certification）、TrustIntervene</p>
+          </li>
+          <li class="item">
+            <p>机构：GigaBrain Team（GigaAI）<br>核心价值问题：精密操作需要适应部署时遇到的位姿、接触与执行误差，离线学好的技能在真机上总差最后一截。<br>方法：GigaBrain-R0 是在线 RL 框架，同时支持人在回路（HIL）与 agent 在回路（AIL，后者实现递归自我改进）：用固定的 GPT-6 Astra 做监督者评估结果、复位场景与机械臂、处理异常状态；离线阶段用关节动作与任务进度监督建立操作先验，在线阶段冻结 VLA 与进度分支、只更新轻量 actor-critic，并用训练期实时分块（RTC）让推理与执行重叠。<br>为什么值得看：5 个精密操作任务、多个机器人平台上，所有在线运行都在第 27–49 个 episode 之间首次达到连续 10 次成功窗口；每任务至少 10 次连续试验成功率接近 100%。用前沿模型当监督者做机器人 RSI 的工程实现已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26856">GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation</a>
+            <p class="keywords">关键词：在线 RL（online RL）、递归自我改进（recursive self-improvement）、精密操作（precise manipulation）、GigaBrain-R0</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学、北京大学、Simplexity Robotics、同济大学<br>核心价值问题：VLA 后训练里稀疏奖励 RL 会惩罚失败轨迹中的有效中间动作、拖慢早期收敛；on-policy 蒸馏（OPD）给稠密教师指导却不直接优化任务成功、还会限制后期超越。<br>方法：Reinforced On-Policy Distillation（ReOPD）动态地把优先级从教师指导切换到环境反馈，次级 credit 只在与主信号更新方向一致时保留；同时支持离散动作与 flow-matching 连续动作两种实例化，并有融合人工纠正片段的 HIL-ReOPD 做真机学习。<br>为什么值得看：LIBERO 与 RoboTwin 2.0 上两种实例化都收敛更快且优于纯 RL，最终 1B 学生策略在任务性能上反超对应的 4B 教师；4 个真机任务、两种机器人本体上优于 SFT 与 RL 基线，学生推理速度还是教师的 2.1 倍。&quot;先靠教师、再超教师&quot;的调度机制值得借鉴。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26675">Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation</a>
+            <p class="keywords">关键词：on-policy 蒸馏（on-policy distillation）、机器人操作（robot manipulation）、VLA 后训练（VLA post-training）、ReOPD</p>
+          </li>
+          <li class="item">
+            <p>机构：华为（香港）<br>核心价值问题：用 GRPO 训编码 agent 的工具调用 rollout 昂贵，而全失败组没有二值奖励对比、稀疏成功组正样本太少——最需要学习的组恰恰不产生梯度信号。<br>方法：STIR（State-Guided Trajectory Intervention and Repair）用结构化执行证据支持教师诊断、经检查的沙箱重入与学生自生成的修正，文本接口对黑盒/白盒教师都适用、不需要其 logits 或梯度；稀疏版替换稀疏成功组中的失败槽位，完整版再为全零组加共享提示组，且都保留修正动作的上下文。<br>为什么值得看：Qwen3-14B 在 SWE-bench Verified 达 20.4%，对比基座 9.8%、GRPO 17.0%，还超过 QwQ-32B 的 18.8%；本地验证 23.13%、比 GRPO 最终 checkpoint 高 4.38 个百分点，到达 GRPO 验证峰值的训练步时间少 17.5%。直击 agentic RL 中&quot;无信号组&quot;的浪费问题。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26329">STIR: State-Guided Trajectory Intervention and Repair for Agentic Reinforcement Learning</a>
+            <p class="keywords">关键词：编码 agent RL（coding agent RL）、GRPO、轨迹干预修复（trajectory intervention and repair）、STIR</p>
+          </li>
+          <li class="item">
+            <p>机构：NVIDIA<br>核心价值问题：视觉上逼真的 real-to-sim 回放不保证控制器能在真机上活下来；数字孪生的价值在于让 agent 在带真实硬件毛病的环境里练、部署、再用真机日志反过来修孪生体。<br>方法：Narcissus 是开源的任意视频、任意机器人 real-to-sim 框架：从普通机器人视频与已知几何出发，解耦快速物理与离线路径追踪相机光学，在同一无焊接摩擦求解器里统一刚体与弹性毛绒、线缆、薄片，配可配置硬件压力套件、自主恢复与真机反馈校准。<br>为什么值得看：跨桌面、双臂、移动、人形多种机器人，盲评 VLM 判别真机与渲染帧接近随机水平，未修改的 π0.5 策略可零样本运行；在双臂 YAM 工作站上，失败驱动的规则演化在仿真中解出整板瓷砖拼装（不更新权重），单次真机校准后原样迁移到 5 个未见布局、零安全停机零人工复位，而零样本与单样本 real-to-sim 基线在真机上失败。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26114">Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution</a>
+            <p class="keywords">关键词：real-to-sim、sim-to-real、数字孪生（digital twin）、Narcissus</p>
+          </li>
+          <li class="item">
+            <p>机构：悉尼科技大学<br>核心价值问题：weight-space programming（WSP）让前沿 LLM agent 直接无梯度改模型权重，热度很高——它到底能不能替代 RL 做后训练？<br>方法：在匹配协议下跨多个语言模型与四个推理基准对比 WSP 与 GRPO，提出 Format-Content Split 把&quot;救回未解析的正确答案&quot;与&quot;真正的内容提升&quot;分开计量，并做消融定位编辑到底改了什么。<br>为什么值得看：结论很硬——WSP 是格式与终止修复、不是 GRPO 的替代品：其增益来自基座答案未解析或被截断的题目，在基座答案可解析的题目上 WSP 只在 20 个设置中提升 1 个、GRPO 提升 12 个；增益主要来自缩放一两个 token（通常是 turn 结束 token 或答案标签 token）的 embedding。对正在评估&quot;免训练改权重&quot;路线的团队是重要的祛魅证据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25872">Can Weight-Space Programming Replace GRPO for LLM Post-Training?</a>
+            <p class="keywords">关键词：weight-space programming、GRPO、LLM 后训练（LLM post-training）、无梯度更新（gradient-free updates）</p>
+          </li>
+          <li class="item">
+            <p>机构：康考迪亚大学、Mila – Quebec AI Institute<br>核心价值问题：在低带宽网络上协同做 LLM 的 pipeline-parallel GRPO，通信是瓶颈；但在线 RL 的策略要自己生成训练数据，激进的激活压缩会先毁掉 rollout 质量。<br>方法：压缩 pipeline-parallel GRPO 全程的激活与激活梯度；混合量化在中等压缩比下保得住学习、更激进就崩，于是学习正交编码基把激活能量集中到高精度坐标，并精修该基以保住 next-token 预测。<br>为什么值得看：11.46 倍载荷压缩下，学习基在第一次策略更新前产生的有信息量奖励组是原始基的 9 倍；Qwen2.5-Math-1.5B、四级模拟 pipeline、300 步实验 MATH-500 avg@8 达 62.4%，对比原始基 21.2%、未压缩 GRPO 63.0%——几乎无损；模拟 20 Mbit/s 链路下打包系统测试 rollout 生成与训练前后向加速 2.81 倍。跨机房/跨地域协同 RL 训练的实用一招。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25732">Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO</a>
+            <p class="keywords">关键词：pipeline-parallel GRPO、低带宽通信（low-bandwidth communication）、激活压缩（activation compression）、学习型旋转（learned rotations）</p>
+          </li>
+          <li class="item">
+            <p>作者：Manu Pareek、Arya Shah、Atul Purohit<br>核心价值问题：无延迟训练的连续控制 RL 策略一遇动作延迟就崩——真机与网络控制回路里延迟不可避免，这个&quot;延迟悬崖&quot;到底该怎么补？<br>方法：系统对比开环 Smith 预测与学习型闭环创新滤波，在 PPO、TD3 与零样本仿真器迁移上做同 checkpoint、匹配正则化的消融；核心是策略平滑加多步开环 Smith 预测，并沿预测器残差正则化策略动作。<br>为什么值得看：五个 MuJoCo 基准上 vanilla PPO 在分布外 3–5 步延迟下损失 91% 回报；四步延迟加 σ=0.05 高斯观测噪声时，匹配正则化的开环预测达 PPO 归一化 IQM 0.750，远高于轻正则开环的 0.380——即不需要更复杂的学习滤波器，调对正则的简单开环预测就够。468 个训练策略的规模让结论相当扎实，对真机部署有直接指导意义。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25689">Surviving the Delay Cliff in Continuous Control RL: When Smooth Open-Loop Smith Prediction Beats Recurrent Policies and Neural Filtering</a>
+            <p class="keywords">关键词：连续控制 RL（continuous control RL）、动作延迟（action delay）、Smith 预测（Smith prediction）、延迟悬崖（delay cliff）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1216-1630-academic">
         <header class="round-header">
           <h2 id="round-1216-1630-academic">12 月 16 日 16:30 轮</h2>
@@ -1463,7 +1559,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 14 日及之前）</summary>
+<section class="round" aria-labelledby="round-1214-morning-academic">
         <header class="round-header">
           <h2 id="round-1214-morning-academic">12 月 14 日早报</h2>
           <span class="count">14 条</span>
@@ -1541,8 +1639,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 13 日及之前）</summary>
 <section class="round" aria-labelledby="round-1212-morning-academic">
         <header class="round-header">
           <h2 id="round-1212-morning-academic">12 月 12 日早报</h2>
@@ -4786,7 +4882,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 16 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 17 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
