@@ -383,6 +383,77 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1217-0830">
+        <header class="round-header">
+          <h2 id="round-1217-0830">12 月 17 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Gradium 发布 Full-Duplex TTS，可同时生成最多三位说话人、各自独立音轨的对话音频，天然处理重叠与打断，并支持情绪标签、笑声和词级重音控制。它支持实时流式、持续追加对话，假期期间向开发者免费开放，合作方包括 LiveKit、Pipecat、Modal、Agora 与 VEED；多说话人全双工生成是语音 agent 从单人播报走向自然对话的关键一步。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7539365134100545539">Gradium 发布 Full-Duplex TTS 多说话人实时语音生成</a>
+            <p class="keywords">关键词：全双工 TTS（full-duplex TTS）、多说话人生成（multi-speaker generation）、重叠与打断（overlap and interruption）、实时流式（real-time streaming）</p>
+          </li>
+          <li class="item">
+            <p>ElevenLabs 发布 Eleven Lipsync，把视频配音扩展到口型同步：译制成任意语言后，模型让每位说话人的口型与新音频匹配。它与 Eleven Dubbing v2.5 的音频层配套，补齐本地化栈的视频层，已在 ElevenAPI、ElevenCreative 和 ElevenLabs 托管 MCP 上线。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7539363474171207681">ElevenLabs 发布 Eleven Lipsync 口型同步配音</a>
+            <p class="keywords">关键词：口型同步配音（lipsync dubbing）、多语言本地化（multilingual localization）、Eleven Lipsync、视频配音（video dubbing）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1217-morning">
+        <header class="round-header">
+          <h2 id="round-1217-morning">12 月 17 日早报</h2>
+          <span class="count">9 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>ElevenLabs 于 12 月 16 日发布 Voice Design v4：用文字描述（年龄、口音、音色、说话风格等）生成面向 Eleven v4 的合成声音，也可 remix 已有声音的口音/年龄，已在 ElevenCreative 的 Voice Creation 标签页和 ElevenAPI 上线。厂商自报盲听测试称 v4 在自然度等六项上更受偏好（如对 v3 自然度 77%），未经独立验证；文档仍称该功能为实验性、生产级一致性仍推荐 Professional Voice Clones。</p>
+            <a class="source-link" href="https://elevenlabs.io/blog/voice-design-v4">Introducing Voice Design v4（ElevenLabs 官方博客）</a>
+            <p class="keywords">关键词：声音设计（voice design）、文本描述生成（text-to-voice）、声音 remix（voice remix）、Eleven v4</p>
+          </li>
+          <li class="item">
+            <p>Vapi 于 12 月 15 日发布自研语音 agent 语言模型 Sapien（12 月 16 日更新博客），所有 Vapi 客户可在控制台或 API（provider=vapi、model=Sapien）直接选用，定位为级联管线中转写与合成之间的决策模型。Vapi 自报 10k token 提示下首 token 中位约 240 ms、p95 约 420 ms，价格比同类模型低 15% 以上，均为厂商自报；其引用的 Bluejay Labs CALLM 公开榜单上 Sapien 处于延迟-准确率 Pareto 前沿。</p>
+            <a class="source-link" href="https://vapi.ai/blog/introducing-vapi-sapien">Introducing Vapi Sapien: an intelligence model built for voice（Vapi 官方博客）</a>
+            <p class="keywords">关键词：语音 agent 语言模型（voice agent LM）、Sapien、级联管线（cascade pipeline）、低延迟（low latency）</p>
+          </li>
+          <li class="item">
+            <p>Gustavo García 发布 2026 年 12 月预览版 transports index，把 WebRTC 与 QUIC/MoQ 放在同一套指标下评测语音与视频 AI，综合音频/视频质量、唇形同步与延迟打分。他的图表里 Chrome 上 WebRTC P2P 以 36.05 居首，并称弱网下 WebRTC 仍胜出（作者自测数字）。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7539353393153314816/">Gustavo García 发布 transports index：WebRTC 与 QUIC/MoQ 的语音视频 AI 传输评测（Gustavo García 帖）</a>
+            <p class="keywords">关键词：WebRTC、QUIC/MoQ、传输评测（transport benchmark）、唇形同步（lip sync）</p>
+          </li>
+          <li class="item">
+            <p>PolyAI 的 Shawn Wen 称 Matt Henderson 本周把两个 PolyAI 模型加入 EARS-bench：其口语对话模型在“说了什么”上 0.945 胜 Dialog 的 0.937，但在“听起来如何”（0.79 对 0.96）与时序（0.72 对 0.89）上落后。厂商员工自报的基准数字，但内容、音色、时序分开打分对语音 agent 评测有参考价值。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/shawn-wen-51b7b958_this-past-week-matt-henderson-added-two-of-share-7539328674639007744-976h/">Shawn Wen 谈 PolyAI 模型上 EARS-bench：内容胜 Dialog、音色与时序落后（Shawn Wen 帖）</a>
+            <p class="keywords">关键词：EARS-bench、PolyAI、内容与音色（content vs timbre）、时序评分（timing score）</p>
+          </li>
+          <li class="item">
+            <p>Samuele Cornell 的语音去噪/语音分离论文获 IEEE SLT 最佳论文奖。语音增强与分离方向在 SLT 拿到最佳论文，值得看其方法与评测设置。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/samuele-cornell-b06750178_as-often-happens-with-papers-that-later-receive-ugcPost-7539273708948029440-ArFp/">Samuele Cornell 语音去噪/分离论文获 IEEE SLT 最佳论文奖（Samuele Cornell 帖）</a>
+            <p class="keywords">关键词：语音去噪（speech denoising）、语音分离（speech separation）、IEEE SLT、最佳论文奖（best paper award）</p>
+          </li>
+          <li class="item">
+            <p>MOSS 宣布 MOSS-Live / EverMe 全双工语音聊天。又一家把全双工做成产品卖点的语音厂商，具体延迟与打断处理细节待看其演示与文档。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/moss-live-brings-full-duplex-voice-chat-to-share-7539264067757121536-j9Em/">MOSS 宣布 MOSS-Live / EverMe 全双工语音聊天（MOSS 帖）</a>
+            <p class="keywords">关键词：全双工语音聊天（full-duplex voice chat）、MOSS-Live、EverMe、实时对话（real-time dialogue）</p>
+          </li>
+          <li class="item">
+            <p>Adi Margolin 称 ConvoZen 已在生产环境跑 NVIDIA Nemotron 3 Diarization，规模约每天 500 万通电话（厂商自报）。说话人分离模型进入大规模客服通话生产，是 diarization 落地的一个实在信号。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/adimargolink_convozen-is-running-nvidia-ai-nemotron-3-share-7539234758413910016-YRXm/">Adi Margolin：ConvoZen 生产环境跑 NVIDIA Nemotron 3 Diarization、约 500 万通/天（Adi Margolin 帖）</a>
+            <p class="keywords">关键词：说话人分离（speaker diarization）、Nemotron 3、客服通话（call center）、生产规模（production scale）</p>
+          </li>
+          <li class="item">
+            <p>Thibault M. 介绍 BOTCAST / Plotweaver 面向非洲语言的语音工具链，覆盖 TTS、语音克隆与转写。低资源语言语音工具的产品化尝试，值得看其语言覆盖与数据来源。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7539239837929766913/">Thibault M. 谈 Plotweaver：面向非洲语言的 TTS、克隆与转写工具链（Thibault M. 帖）</a>
+            <p class="keywords">关键词：非洲语言（African languages）、TTS、语音克隆（voice cloning）、低资源语言（low-resource languages）</p>
+          </li>
+          <li class="item">
+            <p>ETEnterpriseAI 报道 Bajaj Finance 通过 Finserv Intelligence 向班加罗尔的 Vaani AI Research 投资 100 万美元，用于开发本土语音模型与企业级语音 AI 基础设施，服务印度多语言客户开户与客服。印度多语言语音赛道的一个融资信号。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/etenterpriseai-bajajfinance-vaaniai-share-7539218681550004225-a4Rl/">ETEnterpriseAI：Bajaj Finance 投资 100 万美元给 Vaani AI Research 做本土语音模型（ETEnterpriseAI 帖）</a>
+            <p class="keywords">关键词：印度多语言语音（Indian multilingual voice）、本土语音模型（native voice models）、投资（investment）、Vaani AI</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1216-2030">
         <header class="round-header">
           <h2 id="round-1216-2030">12 月 16 日 20:30 轮</h2>
@@ -622,7 +693,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 14 日及之前）</summary>
+<section class="round" aria-labelledby="round-1214-2030">
         <header class="round-header">
           <h2 id="round-1214-2030">12 月 14 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -635,7 +708,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-1630">
+<section class="round" aria-labelledby="round-1214-1630">
         <header class="round-header">
           <h2 id="round-1214-1630">12 月 14 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -648,7 +721,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-1230">
+<section class="round" aria-labelledby="round-1214-1230">
         <header class="round-header">
           <h2 id="round-1214-1230">12 月 14 日 12:30 轮</h2>
           <span class="count">8 条</span>
@@ -696,7 +769,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-0830">
+<section class="round" aria-labelledby="round-1214-0830">
         <header class="round-header">
           <h2 id="round-1214-0830">12 月 14 日 08:30 轮</h2>
           <span class="count">5 条</span>
@@ -729,7 +802,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-morning">
+<section class="round" aria-labelledby="round-1214-morning">
         <header class="round-header">
           <h2 id="round-1214-morning">12 月 14 日早报</h2>
           <span class="count">6 条</span>
@@ -767,8 +840,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 13 日及之前）</summary>
 <section class="round" aria-labelledby="round-1213-2030">
         <header class="round-header">
           <h2 id="round-1213-2030">12 月 13 日 20:30 轮</h2>
@@ -7757,6 +7828,49 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1217-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1217-morning-academic">12 月 17 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：XPeng Inc.、北京大学、香港大学、中国科学院、新加坡国立大学、香港科技大学（广州）、浙江大学<br>核心价值问题：把语音等多模态硬塞进大语言模型会损伤其推理能力，而用离散文本串联冻结模型又丢失副语言线索、断开梯度且只能轮流等待，如何在不破坏已对齐智能的前提下实现全双工语音？<br>方法：Skydive Duo 用可微潜空间 harness 把 100% 冻结的 LLM 与轻量语音塔耦合，逐层低秩加性投影接入；同一冻结 LLM 与共享语音塔复用于四条状态隔离的锁步流，在自然双轨对话上训练并用非破坏性静音门控，靠全双工权重对称削减可训参数。<br>为什么值得看：作者报告在冻结的 27B 与 313B MoE 骨干上只更新不到 1% 参数、文本路径零漂移，实现 4.30 倍实时统一语音理解与合成、160 ms 首音响应，且称超过 130B 单体模型 Chimera-130B；数字为作者自报、未经独立验证，但冻结骨干+潜空间桥接是全双工语音的一条新路线，且已放出代码与模型。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27098">Skydive Duo: Bridge, Don&#x27;t Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech</a>
+            <p class="keywords">关键词：全双工语音（full-duplex speech）、冻结语言模型（frozen LM）、潜空间 harness（latent harness）、多模态（multimodality）</p>
+          </li>
+          <li class="item">
+            <p>机构：腾讯 IEGG<br>核心价值问题：同声传译语音到语音模型常能快速开口却在短语中途卡顿停顿，翻译质量指标看不出播放连续性，如何同时做到低延迟、保音色韵律且不停顿？<br>方法：LIVoice-Simul 是开源权重的端到端流式同传模型族（0.6B 中英、4B 覆盖中英日韩十个方向），Thinker–Talker 架构带显式读写决策，门控桥把已提交文本与上下文状态传给 Talker，因果声学后端以源说话人音色渲染；五阶段训练课程维持跨提交韵律，推理用异步队列、RelayCache 限缓存、可调写阈值控启动延迟，并提出 FluentS2STBench 与语法感知停顿分数 GAP 度量过量静音。<br>为什么值得看：4B 模型在 13 个子集的 12 个上 GAP 排名第一或第二，FLEURS 十方向平均 23.17 ASR-BLEU，ACL 60/60 英译中说话人相似度与韵律保持第一；0.6B 在 RealSI 上首音中位延迟英译中 1.33 秒、中译英 1.38 秒（均为作者自报）。把停顿连续性做成可测指标，对实时语音翻译产品很有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26159">LIVoice-Simul Technical Report</a>
+            <p class="keywords">关键词：同声传译（simultaneous interpretation）、流式语音翻译（streaming speech translation）、Thinker–Talker、开源权重（open weights）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学（深圳）、腾讯混元、Amphion Technology Co., Ltd.<br>核心价值问题：长语音对话里正确的回复常取决于用户不再重述的状态（情绪漂移、几十轮前的偏好），语音语言模型每轮重读全部历史仍会让线索随历史变长而淡化，藏在声音里的线索尤甚。<br>方法：SOFT（测试时快速权重自蒸馏）把会话状态存进一小组会话权重：每轮冻结模型读全历史作教师，带 0.08M–0.13M 快速权重的短窗口学生无标签地拟合教师，学生回复写回对话使后续教师读到更好的历史，形成自举回路。<br>为什么值得看：两个骨干上 SOFT 在情绪、韵律、长程偏好控制上都超过短上下文与全上下文解码（LLM 裁判与人类评分一致），模拟用户交互下仍保持领先；逐字回忆是例外，但把状态加到全历史解码可把精确记忆命中从 0.41 提到 0.60。给语音 agent 的会话记忆提供了一个参数化而非纯上下文的方案，代码已公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25816">Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models</a>
+            <p class="keywords">关键词：语音语言模型（speech language models）、隐含状态（implicit state）、测试时自蒸馏（test-time self-distillation）、长对话（long dialogue）</p>
+          </li>
+          <li class="item">
+            <p>机构：VoxNexus（新加坡）<br>核心价值问题：N-best 蒸馏能让 transducer 学生在候选列表里选对转写，自由解码时却可能把大半内容删掉只输出短句——选得对为什么认不对？<br>方法：作者诊断发现 listwise KL 蒸馏提升选择却把自由解码字错率从 6.16% 抬到 8.60%，且不同种子的 KL 模型都偏好彼此的短输出而非融合教师与生成器分数的目标；加入目标似然损失可逆转这种偏好。两次运行五个测试集上，严重删除事件从 KL 基线的 1995 次降到仅目标损失 23 次、两者结合 16 次，剔除严重案例后保留 KL 在每个集上都进一步降错。<br>为什么值得看：这是一个可直接落地的蒸馏配方修正——相对排序监督必须配绝对似然监督，否则学生学到的是列表内偏好而非完整转写；作者还提醒要逐域检查列表覆盖率（会议域 58/259 条 oracle 不及 ASR-only 解码，贡献了联合训练净增错误的绝大部分）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26096">Better Selection, Worse Recognition? Joint Relative and Absolute Supervision for N-Best ASR Distillation</a>
+            <p class="keywords">关键词：N-best 蒸馏（N-best distillation）、ASR、选择与识别（selection vs recognition）、transducer</p>
+          </li>
+          <li class="item">
+            <p>机构：南开大学<br>核心价值问题：增益方向是相对于源录音定义的，但音频语言模型的声学探针常用单个隐藏状态，探不出相对变化，模型内部到底有没有编码音量增益方向？<br>方法：AcousticCompass 用匹配录音对做探针：独立编码的状态差分，或把同一对以两种顺序呈现取顺序敏感分量；在两个冻结音频语言模型、两个语音语料上评估，并做层间可解码性与原生响度判断对照。<br>为什么值得看：匹配探针准确率 82.79%–97.71%，远高于单状态探针的 53.36%–64.05%，但模型原生的 A/B 响度判断仍接近随机——表示里有信息、行为上用不上。这一落差对音频大模型的声学理解评测很有警示意义：探针能解码不等于模型会用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26262">AcousticCompass: Matched Representations Reveal Gain Direction in Audio Language Models</a>
+            <p class="keywords">关键词：音频语言模型（audio language models）、增益方向（gain direction）、匹配表征（matched representations）、探针（probing）</p>
+          </li>
+          <li class="item">
+            <p>机构：秘鲁天主教大学（PUCP）Chana Station for Language Sciences and Interculturality<br>核心价值问题：普诺克丘亚语 ASR 的最强开放模型（7B LLM-ASR）大到当地硬件跑不动，且训练提示被多人反复朗读，模型会背提示、已见句子上的分数虚高，如何在消费级 GPU 上做出可信的低资源 ASR？<br>方法：LoRA 适配的 7B LLM-ASR 教师给额外音频打标并把 token 级知识蒸馏进 300M 编码器学生；按推理显存/速度提交三档系统（8 GB 消费卡到 24 GB 卡），每档都汇集多模型候选转写，用带词/字/子词克丘亚语言模型与普诺方言标记的成对重排序器挑选；所有系统都在未见句子与未见说话人上选型。<br>为什么值得看：官方测试 Chana-L/M/S 分别以 11.93、12.11、13.73 WER 排名第一、第二、第四，远胜组织者最强基线 18.81；蒸馏在未见朗读语音上带来 2.3 个 WER 点、重排序再增 0.9–1.6 点。低资源语言上教师蒸馏+候选重排序的完整实战记录。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.25566">Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR</a>
+            <p class="keywords">关键词：克丘亚语 ASR（Quechua ASR）、低资源（low-resource）、师生迁移（teacher-student transfer）、候选重排序（candidate reranking）</p>
+          </li>
+          <li class="item">
+            <p>机构：斯里兰卡佩拉德尼亚大学计算机工程系、莫拉图瓦大学计算机科学与工程系<br>核心价值问题：斯里兰卡泰米尔语方言差异显著但缺乏方言敏感的 ASR 评测资源，句子级语料又混入上下文效应，如何受控地测发音层面的方言差异？<br>方法：构建 2800 条孤立词录音基准：140 名母语者、科伦坡/贾夫纳/上山地区/穆斯林泰米尔四个方言组、每人读 20 个经语言学筛选的词；对 Whisper、XLSR-53、MMS 等五个多语言 ASR 模型做全量微调并以字错率评测。<br>为什么值得看：受控协议下 Whisper-Medium 总体字错率最低，方言间差异明显大于性别间差异；作者坦承规模小、仅孤立词，定位是发音敏感的受控基准而非会话 ASR 语料的替代（已录用 IEEE SLT 2026）。对低资源方言 ASR 的评测设计有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26525">A Controlled Dialect-Aware Benchmark for Sri Lankan Tamil Low-Resource ASR</a>
+            <p class="keywords">关键词：泰米尔语方言（Tamil dialects）、低资源 ASR（low-resource ASR）、方言基准（dialect benchmark）、发音差异（pronunciation differences）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1216-morning-academic">
         <header class="round-header">
           <h2 id="round-1216-morning-academic">12 月 16 日早报</h2>
@@ -7908,7 +8022,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1214-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 14 日及之前）</summary>
+<section class="round" aria-labelledby="round-1214-morning-academic">
         <header class="round-header">
           <h2 id="round-1214-morning-academic">12 月 14 日早报</h2>
           <span class="count">8 条</span>
@@ -7956,8 +8072,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 13 日及之前）</summary>
 <section class="round" aria-labelledby="round-1213-1630-academic">
         <header class="round-header">
           <h2 id="round-1213-1630-academic">12 月 13 日 16:30 轮</h2>
@@ -11948,7 +12062,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 16 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 17 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
