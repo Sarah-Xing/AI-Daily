@@ -383,6 +383,77 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1218-0830">
+        <header class="round-header">
+          <h2 id="round-1218-0830">12 月 18 日 08:30 轮</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Google Research 介绍 Deep Review，一个用证据核查模型输出的验证 harness；帖中称它能在 15% 的任务中抓到错误、把某基准准确率从 79% 提到 99%（厂商自报，未经独立验证）。给 agent 输出加一层证据核查，是长程任务可靠性的一条实际路线。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7539728613231857665">Google Research Deep Review：用证据核查模型输出的验证 harness</a>
+            <p class="keywords">关键词：输出验证（output verification）、证据核查（evidence checking）、Deep Review、验证 harness（verification harness）</p>
+          </li>
+          <li class="item">
+            <p>NVIDIA AI 称 Danaher 正在用 Claude 配合 NVIDIA BioNeMo 与 OpenShell，为生命科学工作流构建 agent。这是大模型加领域模型加运行环境打包进企业流程的一个落地样本，具体效果帖中未给数字。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7539725162204745728">Danaher 用 Claude、NVIDIA BioNeMo 与 OpenShell 构建生命科学 agent</a>
+            <p class="keywords">关键词：生命科学 agent（life sciences agents）、Claude、BioNeMo、OpenShell</p>
+          </li>
+          <li class="item">
+            <p>Kaggle 发布 QualsBench，一个评测 AI agent 处理资格类任务的基准（该帖由 Bojan Tunguz 点赞进入信息流）。agent 基准继续向具体职业任务细化，选型时可与通用基准对照看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7539705944281243648">Kaggle 发布 QualsBench：评测 AI agent 的资格类任务基准</a>
+            <p class="keywords">关键词：agent 基准（agent benchmark）、QualsBench、资格类任务（qualification tasks）、Kaggle</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1218-morning">
+        <header class="round-header">
+          <h2 id="round-1218-morning">12 月 18 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Perplexity 推出编码 agent，在 Mac 应用与 macOS/Linux CLI 中可于同一任务内跨厂商切换前沿模型、经 Connected Devices 在本地/远程 Linux/GPU 机器上运行，并由持久 agent Teammates 接长任务，面向 Pro/Max。它把竞争点从单模型移到 harness 与多模型编排；官方称其 CLI 在 Artificial Analysis Coding Agent Index v2.1 以 Gemini 4 Carbon 写、Claude Opus 5.5 审的组合得 60.2 分居首，该分数为厂商引用的第三方榜单、成本口径需另看，未经独立验证。</p>
+            <a class="source-link" href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering">Introducing Perplexity for Engineering</a>
+            <p class="keywords">关键词：编码 agent（coding agents）、多模型编排（multi-model orchestration）、Perplexity、harness</p>
+          </li>
+          <li class="item">
+            <p>Anthropic 把 Enterprise Frontier Safeguards 的零数据保留从企业内部使用扩展到 Claude 构建者的合格终端客户，公开 beta 覆盖 Claude Platform、AWS、Bedrock 与 Google Cloud，Foundry 待上线；输入输出存入客户/构建者自有 S3/GCS，Anthropic 称自身与云厂商不留副本、无人工审查、不用于训练。这让编码 agent、法律、金融等产品能在最强模型（如 Claude Fable 5.2）上向客户提供 ZDR，是 agent 产品进受监管行业的合规拼图；资格需双方审批，Batch/Managed Agents/PHI 等不在覆盖内。</p>
+            <a class="source-link" href="https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards">Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers</a>
+            <p class="keywords">关键词：零数据保留（zero data retention）、Claude、企业合规（enterprise compliance）、Frontier Safeguards</p>
+          </li>
+          <li class="item">
+            <p>Mistral 宣布 Studio Workflows 从公开预览转 GA，提供稳定 API、审计日志、安全加固与完整支持，用于多步 LLM 流水线、人工审批与持久 agent 编排（底层为 Temporal 持久执行，厂商自述）。这是欧洲厂商把 agent 工作流推向生产级企业流程的信号，值得看其与 LangGraph/Temporal 自建方案的取舍；自助计费细节以官方定价页为准。</p>
+            <a class="source-link" href="https://docs.mistral.ai/resources/release-notes">Release notes | Mistral documentation（Workflows General Availability）</a>
+            <p class="keywords">关键词：agent 工作流（agent workflows）、Mistral、持久执行（durable execution）、Temporal</p>
+          </li>
+          <li class="item">
+            <p>OpenAI 为 ChatGPT、dots 与 Codex 的受支持插件推出 Managed Authorization beta：管理员可用 OpenAI 签发身份或 Okta Cross App Access 自动为团队连接 20+ 插件（如 Slack、Notion、Figma），成员免逐个登录，Microsoft Entra Agent ID 待上线，限合格 Business/Enterprise 工作区。这解决企业 agent 接入内部工具的身份开通瓶颈，是 MCP/插件生态走向企业管控的一步；一手公告在 X 与 Help Center，本条链接为媒体转述。</p>
+            <a class="source-link" href="https://www.advanceintelligence.ai/story/2026-12-17-11">OpenAI Launches Managed Authorization for Over 20 Plugins Across ChatGPT, dots, and Codex With Okta and OpenAI Issued Identity</a>
+            <p class="keywords">关键词：插件授权（plugin authorization）、Managed Authorization、Okta、企业 agent（enterprise agents）</p>
+          </li>
+          <li class="item">
+            <p>Codex CLI 发布 rust-v0.179.0：TUI 专注模式、Vim 式记录复制、Cloud 任务置顶，并收紧沙箱——沙箱命令以无限制方式重试须单独批准、只读沙箱限制穿透符号链接。版本迭代虽小，沙箱审批收紧对在生产仓库跑编码 agent 的团队是实在的安全改进。</p>
+            <a class="source-link" href="https://github.com/openai/codex/releases">OpenAI Codex CLI Releases（rust-v0.179.0）</a>
+            <p class="keywords">关键词：Codex CLI、编码 agent（coding agents）、沙箱审批（sandbox approval）、开源（open source）</p>
+          </li>
+          <li class="item">
+            <p>Edison Scientific（FutureHouse 分拆）宣布与 Eli Lilly 多年期研究合作，为药物发现的分子发现任务开发专用科学 agent、后训练模型与评测基准。垂直科学 agent 从卖工具走向与大药企共建模型与基准，值得跟踪其 Kosmos 平台在真实研发管线中的落地；金额与里程碑未披露，效果未经验证。</p>
+            <a class="source-link" href="https://www.biospace.com/press-releases/edison-scientific-announces-collaboration-with-lilly-to-accelerate-discovery-and-development-of-new-medicines">Edison Scientific Announces Collaboration with Lilly to Accelerate Discovery and Development of New Medicines</a>
+            <p class="keywords">关键词：科学 agent（scientific agents）、药物发现（drug discovery）、Edison Scientific、Eli Lilly</p>
+          </li>
+          <li class="item">
+            <p>旧金山 Solid 宣布 600 万美元种子轮（Glasswing Ventures 与 Runa Capital 领投，OpenAI、Nvidia 等天使参与），其 agent 各自拥有独立机器、账号与批准预算，在客户设定的支出/访问/审批边界内跑端到端业务运营。卖点是运行时与权限治理而非新模型，呼应企业 agent 落地的瓶颈转移；客户与收入数字为厂商自述、未经独立验证。</p>
+            <a class="source-link" href="https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html">Solid Raises $6M Seed to Deliver Autonomous Business Operations</a>
+            <p class="keywords">关键词：自主业务运营（autonomous business operations）、agent 权限治理（agent permission governance）、Solid、种子轮（seed funding）</p>
+          </li>
+          <li class="item">
+            <p>伦敦 Vertical 出隐身并宣布 1500 万美元种子轮（Founders Fund 与 Creandum 领投），云端 agent 接管完整工程目标，在团队现有工具中跑几何、网格与流体/热/结构/核仿真闭环并以物理校验。公司称已有 5 家欧美客户（航空航天、国防、太空、聚变/裂变），客户未具名、准确率与省时数字未公布，均为厂商自报未经验证；一手官网未取得可引链接，本条为媒体消息。</p>
+            <a class="source-link" href="https://dealroom.co/news/182845-vertical-raises-15m-seed-to-build-an-autonomous-engineer/">Vertical raises $15M seed to build an autonomous engineer</a>
+            <p class="keywords">关键词：自主工程 agent（autonomous engineer）、工程仿真（engineering simulation）、Vertical、物理校验（physics validation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1217-1630">
         <header class="round-header">
           <h2 id="round-1217-1630">12 月 17 日 16:30 轮</h2>
@@ -627,7 +698,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1215-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 15 日及之前）</summary>
+<section class="round" aria-labelledby="round-1215-2030">
         <header class="round-header">
           <h2 id="round-1215-2030">12 月 15 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -645,7 +718,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1215-1630">
+<section class="round" aria-labelledby="round-1215-1630">
         <header class="round-header">
           <h2 id="round-1215-1630">12 月 15 日 16:30 轮</h2>
           <span class="count">4 条</span>
@@ -673,7 +746,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1215-1230">
+<section class="round" aria-labelledby="round-1215-1230">
         <header class="round-header">
           <h2 id="round-1215-1230">12 月 15 日 12:30 轮</h2>
           <span class="count">4 条</span>
@@ -701,7 +774,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1215-0830">
+<section class="round" aria-labelledby="round-1215-0830">
         <header class="round-header">
           <h2 id="round-1215-0830">12 月 15 日 08:30 轮</h2>
           <span class="count">3 条</span>
@@ -724,7 +797,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1215-morning">
+<section class="round" aria-labelledby="round-1215-morning">
         <header class="round-header">
           <h2 id="round-1215-morning">12 月 15 日早报</h2>
           <span class="count">6 条</span>
@@ -762,8 +835,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 14 日及之前）</summary>
 <section class="round" aria-labelledby="round-1214-2030">
         <header class="round-header">
           <h2 id="round-1214-2030">12 月 14 日 20:30 轮</h2>
@@ -12974,6 +13045,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1218-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1218-morning-academic">12 月 18 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：THU、PKU、SJTU、ZJU、SUSTech、CUHK、UIUC、NTU、Einsia.AI<br>核心价值问题：真实视频制作要求 agent 闭环理解原始多模态素材、规划剪辑、调用代码或编辑工具并渲染成片，现有基准却只测孤立视觉子任务、短片段扩散编辑或纯文本代理，测不出端到端专业制作能力。<br>方法：FrontierCutBench 含 225 个真实任务、9 个类别，覆盖短到长音视频的日常后期与 Code2Video 程序化创作，要求交付可编辑工程；按真值确定性分三层：L1 程序化精确判分、L2 参考检查加独立缺陷扣分、L3 以证据为据、经人类判断校准的 rubric 评分。<br>为什么值得看：作者自报评测 13 个 agent，无一总分达到 60/100，Manus 2.0 第一，GPT-6.3-astra 与 Gemini 4 Neon 紧随；程序化创作普遍强于真实素材后期与长程剪辑，细粒度时空精度和持续叙事控制是决定性瓶颈。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29424">FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</a>
+            <p class="keywords">关键词：视频剪辑 agent（video editing agents）、FrontierCutBench、端到端制作（end-to-end production）、基准（benchmark）</p>
+          </li>
+          <li class="item">
+            <p>机构：CORE Robotics Lab, Georgia Institute of Technology<br>核心价值问题：人机团队平均胜过人 alone，却输给人和 AI 中更强的一方；双方互相适应、彼此建模这一共适应过程本身可能就是团队难以收敛的原因。<br>方法：把团队建模为两个通过对方心智模型互相适应的伙伴，借多智能体学习中的博弈动力学分解，把联合更新拆成指向均衡的 pull 与心智模型不一致时出现的 curl 旋转，并给出机器人单方即可施加的修正和模型依赖的 teaming index。<br>为什么值得看：作者引用 106 项实验的元分析（人机团队对人 alone 的 Hedges&#x27; g=0.64、对更强一方 g=-0.23，均为文献数字），并证明收敛、模型修复与持续响应是三种不同性质，提醒评测 agent 团队时要同时测适应过程而不只是任务分。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29398">Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt</a>
+            <p class="keywords">关键词：人机共适应（human-AI co-adaptation）、心智模型（mental models）、博弈动力学（game dynamics）、机器人团队（robot teams）</p>
+          </li>
+          <li class="item">
+            <p>机构：Carnegie Mellon University、San Francisco State University<br>核心价值问题：编码 agent 的 harness 做上下文压缩时可能丢掉模型需要的文件，重新读入又触发新一轮压缩丢掉另一文件，形成读对了文件却永远凑不齐的自诱导活锁，烧掉大量 token 却无进展。<br>方法：把模型换成读缺失文件、文件齐了就行动的脚本来定义活锁，分析摘要中已完成步骤清单挤占下一步空间的条件，从 harness 代码与实测请求大小预注册预测成败，并做只看新文本/新工具组合的进展监测器。<br>为什么值得看：作者自报预注册预测在新文件数/大小上命中 60/62，六个已发布 harness 均复现循环，某次 Hermes 运行发出 1.32 亿输入 token 无结果；监测器在留出设置上停掉全部 48 个脚本循环且放行全部 48 个对照，循环时转发 token 减少 86.8%–99.8%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29384">Self-Induced Livelock in LLM Agent Harnesses</a>
+            <p class="keywords">关键词：agent harness、上下文压缩（context compaction）、活锁（livelock）、进展监测（progress monitoring）</p>
+          </li>
+          <li class="item">
+            <p>机构：Peking University<br>核心价值问题：世界-动作模型适合快速、领域专精的机器人执行，但现有模型依赖数十亿参数的预训练视频或视觉语言骨干，推理延迟挡住消费级 GPU 上的高频闭环控制。<br>方法：SwiftWAM 是从零训练的极简潜空间 flow-matching 世界-动作模型，基于冻结的紧凑视觉特征；每步用一次滚动去噪推进稠密近程与稀疏远程槽位，只把近程计划交给不看语言的逆动力学模型，并原生支持特征规范化与全程记忆，另有异步低延迟变体。<br>为什么值得看：作者自报 RoboTwin 2.0 C2R 平均 78.7%、超过包括同数据微调的 π0.5 在内的多个数十亿参数预训练模型；0.85B 模型在 LIBERO 语言改写上 80.7%，异步版 LIBERO-Para 97.1%，单张 RTX 4090 上 0.63B 模型闭环 15–30 Hz。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29342">SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation</a>
+            <p class="keywords">关键词：世界-动作模型（world-action models）、机器人控制（robot control）、潜空间 flow matching（latent flow matching）、SwiftWAM</p>
+          </li>
+          <li class="item">
+            <p>作者：Alan Zhu、Joseph E. Gonzalez<br>核心价值问题：agent 将代表用户在排程、销售乃至外交中与他人争取利益，但现有混合动机评测多看集体结果或至多几个参与方，测不出它在多方谈判中维护用户利益的真实能力。<br>方法：PluribusBench 含六个共识构建环境，最多 20 个偏好不同的 agent 实时谈判达成共识；评测六个语言模型共 3,600 局，并分析提示框架敏感性、早期提案偏置及机制与自博弈提示优化等缓解手段，公开全部日志。<br>为什么值得看：作者自报以最大化奖励为提示的 agent 会被策略性提示的对手利用、对方奖励高出至多 76%；当所有 agent 都用策略提示时全局奖励崩塌至多 84%，说明当前 agent 尚不胜任代表用户谈判。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29306">PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?</a>
+            <p class="keywords">关键词：多方谈判（multi-party negotiation）、PluribusBench、用户利益代表（representing user interests）、agent 基准（agent benchmark）</p>
+          </li>
+          <li class="item">
+            <p>机构：Shanghai Jiao Tong University、Zhejiang University、Tsinghua University、State Key Laboratory of General Artificial Intelligence, BIGAI<br>核心价值问题：自动合成数据能提升长程工具使用，但现有方法打不准模型的具体弱点，还依赖昂贵的可执行环境。<br>方法：EvoSynth 是自进化、无需执行的数据合成框架，维护层次化能力进化树，从评测失败中把泛化能力节点细化为子节点并据此指导合成，再用 LLM 世界模拟器直接模拟工具交互的环境观测，合成轨迹与历史数据合并后只做监督微调。<br>为什么值得看：作者自报仅 SFT 训练 Qwen3-8B 后，在 MCP-Universe、MCP-Atlas、Claw-Eval、Toolathlon 上分别提升 +26.80%、+34.31%、+17.24%、+5.91%，超过 8B–14B 的 agent 训练基线，部分任务胜过更大的基础模型。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29131">EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis</a>
+            <p class="keywords">关键词：工具使用数据合成（tool-use data synthesis）、自进化（self-evolving）、能力诊断（capability diagnosis）、EvoSynth</p>
+          </li>
+          <li class="item">
+            <p>机构：Samsung Research America、Samsung Electronics, Korea<br>核心价值问题：agent 长期记忆的选择不该只按相关性或新颖度近似，生成式选择器与学习型记忆策略又要额外训练和交互；记忆的价值应按它对下游任务效用的实际贡献定义。<br>方法：提出轨迹落地的 Value-aware Memory（VAM）估计器，以查询条件下的边际贡献定义记忆价值，直接导出低开销 Top-K 选择，无需额外学习型选择器与 rollout，并给出 Valuation Reliability Assessment 量化轨迹证据是否足以支撑估值可信。<br>为什么值得看：作者自报在 HotpotQA、ALFWorld、ToolBench 上取得有利的性能-成本权衡，跨任务时仅用训练任务轨迹估值也能为结构匹配的未见测试任务做有效记忆选择，给重复运行于有界工作流的 agent 提供可落地的记忆定价方式。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29081">From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、记忆价值（memory valuation）、轨迹证据（trajectory evidence）、低开销选择（low-overhead selection）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Cambridge、Google Cloud AI Research<br>核心价值问题：开发者该优化单 agent 系统还是搭多 agent 系统？多 agent 靠分工与独立上下文看似应占优，但优化过的单 agent 在现代骨干上能否追平这些收益此前缺乏受控比较。<br>方法：在推理、业务自动化、文档研究与软件工程任务上，用 Claude Sonnet 4.6 与 5、Gemini 3.8 Flash、Qwen3-235B 受控对比优化过的单 agent 与多 agent 系统，并让优化器在两者间自由构建选择。<br>为什么值得看：作者自报在最新模型（Sonnet 5、Gemini 3.8 Flash）上单 agent 追平或胜过每个多 agent 系统，成本至多低 3 倍、中位延迟至多低 3 倍；多 agent 只在较旧较弱骨干上占优，给出先优化单 agent 的实用默认。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28759">What Do Additional Agents Buy? A Controlled Comparison of Single- &amp; Multi-Agent Systems</a>
+            <p class="keywords">关键词：单 agent 与多 agent（single vs multi-agent）、受控比较（controlled comparison）、成本延迟（cost and latency）、系统优化（system optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：School of Cyber Engineering, Xidian University<br>核心价值问题：工具型 agent 把受攻击者影响的上下文与能发消息、改文件、跑命令的凭证结合在一起，文档、工具输出、记忆或委派信息会被当作可持久、可转让、可重放的副作用许可，即 authority laundering。<br>方法：CapProof 是面向有状态 agent 的授权层，组合可验证的权限转移证据与可消耗的能力状态；确定性验证器检查权限源于结构化授权、经类型化转移逐级衰减并绑定规范化动作，持久账本再预留匹配能力并签发经 sink 检查的 ExecutionLease。<br>为什么值得看：作者自报 400 例基准两次确定性复现中 200 个攻击有 185 个安全终结、200 个良性对照全部提交，密封集 50 个攻击无一产生未授权效果，MCP 消息与文件路径中位延迟约 80 ms，主张限于至多一次授权而非恰好一次外部效果。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28569">CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents</a>
+            <p class="keywords">关键词：工具型 agent 授权（tool-using agent authorization）、能力证明（capability proof）、提示注入防御（prompt injection defense）、CapProof</p>
+          </li>
+          <li class="item">
+            <p>机构：Georgia Institute of Technology、Google Cloud AI、Google Research<br>核心价值问题：搜索 agent 的后训练需要随其变强而持续变难的问题和反复昂贵的搜索，固定题库很快被学穿，真实网页搜索训练成本又高。<br>方法：用 agent 自身的搜索尝试反过来精炼下一轮训练题，在 6.45 亿文档的本地环境近似真实网页搜索；证据图来自维基超链接文章，高吞吐筛选环与验证引导环分别供冷启动 SFT 与异步 RL，奖励只给答对且按报告对证据图主张的覆盖计分。<br>为什么值得看：作者自报内部评测从 SFT 后 46.8% 经两轮 RL 升到 73.1%，35B 的 Cirrus-Search 在 BrowseComp-Plus 95.5%、真实搜索 BrowseComp 85.6%、带工具的 Humanity&#x27;s Last Exam 纯文本版 55.4%，多 agent 配置进一步升至 89.1%/59.4%/90.9%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28290">Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis</a>
+            <p class="keywords">关键词：搜索 agent（search agents）、自改进训练（self-improving training）、任务合成（task synthesis）、RL</p>
+          </li>
+          <li class="item">
+            <p>机构：Ben-Gurion University of the Negev<br>核心价值问题：广义规划中 LLM 能凭少数训练问题与手写 PDDL 领域模型合成可复用的规划程序，但手写模型需要专家懂动力学；从带状态的解题轨迹里学出的动作模型能否替代手写模型？<br>方法：在七个匿名化基准域上，对比四种动作模型学习方法、LLM 从相同全观测轨迹自写的模型、以及只给轨迹不用模型三种做法，以限时内解出的测试问题覆盖率为指标，并用 Qwen3.8-27B 与更强的 Claude Opus 5.5 分别验证。<br>为什么值得看：作者自报只给轨迹时解出 77% 测试问题、手写模型为 87%，能表达全部七域的两种学习器追回大部分差距；反之让 LLM 自写领域模型使覆盖率约减半，说明学模型与写模型是两回事。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28069">Do LLMs Need a Domain? Learning Action Models for Generalized Planning</a>
+            <p class="keywords">关键词：广义规划（generalized planning）、动作模型学习（action model learning）、PDDL、LLM 规划（LLM planning）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1217-2030-academic">
         <header class="round-header">
           <h2 id="round-1217-2030-academic">12 月 17 日 20:30 轮</h2>
@@ -13172,7 +13306,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1215-1630-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 15 日及之前）</summary>
+<section class="round" aria-labelledby="round-1215-1630-academic">
         <header class="round-header">
           <h2 id="round-1215-1630-academic">12 月 15 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -13185,7 +13321,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1215-morning-academic">
+<section class="round" aria-labelledby="round-1215-morning-academic">
         <header class="round-header">
           <h2 id="round-1215-morning-academic">12 月 15 日早报</h2>
           <span class="count">10 条</span>
@@ -13243,8 +13379,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 14 日及之前）</summary>
 <section class="round" aria-labelledby="round-1214-1630-academic">
         <header class="round-header">
           <h2 id="round-1214-1630-academic">12 月 14 日 16:30 轮</h2>
@@ -18584,7 +18718,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 17 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 18 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
