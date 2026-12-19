@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1219-morning">
+        <header class="round-header">
+          <h2 id="round-1219-morning">12 月 19 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Prime Intellect 12 月 18 日发布 INTELLECT-4：284B MoE（13B 激活）、1M 上下文，从 DeepSeek-V4-Flash base 做完整后训练，异步 RL 跑了 1,130 步、9.5 天、456 张 B200、500 多万条 rollout，权重（MIT）与 prime-rl、verifiers、Prime Agent 整套开源栈一并放出。基准为厂商自报、未经独立验证；对 RL 来说最值得看的是这套可复现的异步 RL 配方与长时程 rollout（单条最长 48 小时）的工程取舍。</p>
+            <a class="source-link" href="https://www.primeintellect.ai/blog/intellect-4">INTELLECT-4（Prime Intellect 官方博客）</a>
+            <p class="keywords">关键词：异步 RL（asynchronous RL）、INTELLECT-4、长时程 rollout（long-horizon rollouts）、开源后训练（open post-training）</p>
+          </li>
+          <li class="item">
+            <p>NVIDIA 发布 Nemotron-Labs Cascade-3（30B MoE、3B 激活，OpenMDW-1.1 开源）：从 Nemotron-3-Nano-30B-A3B base 用 Cascade RL 加多域 on-policy 蒸馏（MOPD）后训练，面向 agentic coding、终端与网络安全等任务。Cascade 系列把分域 RL 专家再蒸馏回单模型，是大厂公开配方里少见的完整路线，模型卡含评测设置可对照复现。</p>
+            <a class="source-link" href="https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B">nvidia/Nemotron-Labs-Cascade-3-30B-A3B（Hugging Face 模型卡）</a>
+            <p class="keywords">关键词：Cascade RL、多域蒸馏（multi-domain distillation）、Nemotron、agentic coding</p>
+          </li>
+          <li class="item">
+            <p>Hugging Face 12 月 18 日博客介绍 Qwen4 harness adapters：在 agent harness 内用 RL 训练一个 LoRA adapter、冻结基座，一个 adapter 同时覆盖 low/high/xhigh 三档 reasoning effort（TRL AsyncGRPOTrainer、UltraTerminal 任务）。SWE-bench Pro Hard 上 high 档解题率 69.3%（avg@3）与基座持平，每解一题的输出 token 比基座 low 档少 21%——不换模型、只训 adapter 压 token 成本的实测配方，训练方法一并公开。</p>
+            <a class="source-link" href="https://huggingface.co/blog/qwen4-harness-adapters">The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</a>
+            <p class="keywords">关键词：RL harness adapter（RL harness adapters）、LoRA、reasoning effort、token 效率（token efficiency）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1218-0830">
         <header class="round-header">
           <h2 id="round-1218-0830">12 月 18 日 08:30 轮</h2>
@@ -453,7 +476,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-morning">
+                  <details class="archive">
+        <summary>历史归档（12 月 16 日及之前）</summary>
+<section class="round" aria-labelledby="round-1216-morning">
         <header class="round-header">
           <h2 id="round-1216-morning">12 月 16 日早报</h2>
           <span class="count">3 条</span>
@@ -476,8 +501,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 15 日及之前）</summary>
 <section class="round" aria-labelledby="round-1215-1630">
         <header class="round-header">
           <h2 id="round-1215-1630">12 月 15 日 16:30 轮</h2>
@@ -1384,6 +1407,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1219-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1219-morning-academic">12 月 19 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Meta<br>核心价值问题：过程奖励模型常用的步级 AUROC 在&quot;首错之后全算错&quot;的吸收标签约定下，会奖励一个根本不读推理、只知道步骤位置或所属语料的打分器，评测数字因此失真。<br>方法：精确量化这两种捷径，并提出 first-error 指标族 A_hazard：每条解只保留到首个错误，该错误只与同语料、同位置、同长度解中的正确步比较，使语料/位置/长度打分器恒得 0.5。<br>为什么值得看：留出集上 93.84% 的比较对跨语料，只知语料、不读文本的打分器 pooled AUROC 达 0.9228，反超微调的 31B 验证器（0.9151）；预设的 best-of-8 终答测试中，19 对打分器有明确优劣，A_hazard 与之吻合 18 对，pooled AUROC 至多 13 对——做 PRM/RLVR 验证器评测的人应换指标。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29403">Curse of Corpus: Do Models Reason Beyond Counting and Composition?</a>
+            <p class="keywords">关键词：过程奖励模型（process reward models）、首错指标（first-error metrics）、A_hazard、AUROC 失真（AUROC distortion）</p>
+          </li>
+          <li class="item">
+            <p>机构：Tsinghua University、The Chinese University of Hong Kong, Shenzhen、Beijing University of Posts and Telecommunications（清华、港中大（深圳）、北邮）<br>核心价值问题：长时程 agentic 视频生成只有终局奖励，单个工具调用拿不到局部监督，而直接比较替代动作要把多个视频都渲染打分完，太贵。<br>方法：ReelBranch 在每个训练检查点用冻结的已打分续作库、以相似度加权估计同一工具不同参数的价值，CacheTree 聚类语义相近路径分配固定分支预算，AsyncFlow 让策略更新与后台 rollout 重叠，并给出奖励估计误差的条件界。<br>为什么值得看：作者自报在九种配置中三项指标全第一，相对基座 Qwen3.8-27B 在 VBench (6D)、ViMax-Bench、VBench-Long (6D) 分别提升 4.64、5.28、4.08 分，是&quot;视频未生成完先做局部信用分配&quot;的可复用思路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29305">ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation</a>
+            <p class="keywords">关键词：agentic 视频生成（agentic video generation）、局部信用分配（local credit assignment）、ReelBranch、工具调用 RL（tool-call RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：Xi&#x27;an Jiaotong University、Nanyang Technological University、University of Macau、A*STAR（西安交通大学、南洋理工大学、澳门大学、A*STAR）<br>核心价值问题：代码 RLVR 需要在行动前拿到可靠反馈，但短测试前缀分不开候选、深测试套件延迟长、中间编辑没有可运行入口、每步问前沿模型又太贵。<br>方法：CodeVerifier 是生成式验证器，在最终测试前判断代码状态，输出理由、需修复的行区间和裁决；用执行结果与成功修复构造结构化目标，两阶段分别优化裁决与区间。<br>为什么值得看：作者自报 9B 版胜同规模 prompting judge 3.2 分、胜近规模标量奖励模型逾 12 分、甚至超过其 397B 教师；LiveCodeBench 残差上一次 9B 判断抵八个额外测试，TACO 最难切片上同召回执行慢 6.5 倍——可作 RL 奖励替代反复执行。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29253">Generative Verification of Evolving Code States for Early Feedback and RL Rewards</a>
+            <p class="keywords">关键词：代码 RLVR、生成式验证器（generative verifiers）、CodeVerifier、早期反馈（early feedback）</p>
+          </li>
+          <li class="item">
+            <p>机构：NVIDIA、EPFL、Stanford University<br>核心价值问题：端到端驾驶策略多靠行为克隆，自己开车时会进入演示未覆盖的状态、误差 compounding；闭环训练又缺可扩展基建，且流匹配动作头的训练配方难调。<br>方法：搭建模型无关的高吞吐闭环训练基建，对比 Flow-GRPO 与闭环 SFT，并提出 Corrected Self-Distillation（CSD）：专家版 E-CSD 与奖励版 R-CSD，后者按场景几何与记录的他车未来检查自有规划、修复失败规划后蒸馏。<br>为什么值得看：作者自报在 AlpaSim 中 R-CSD 把强基座 VLA Alpamayo 2 Edge 的每事故平均行驶距离提升 2.6 倍、停车标志场景成功率提升 6 倍，算力不到 BC 的 3%——闭环后训练对已强策略仍有大增益。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29249">Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving</a>
+            <p class="keywords">关键词：闭环后训练（closed-loop post-training）、流匹配策略（flow-matching policies）、自动驾驶（autonomous driving）、自蒸馏（self-distillation）</p>
+          </li>
+          <li class="item">
+            <p>机构：National University of Singapore（新加坡国立大学）<br>核心价值问题：用二值成功奖励 RL 训练&quot;会用机器人&quot;的推理智能体（RUA）成本很高：分不开&quot;差点成功&quot;与&quot;毫无进展&quot;的失败，也分不开简洁与冗长推理的成功。<br>方法：PEAR-Go 用 Atomic-Task Training 把演示拆成短且可验证的原子任务，用 Thinking Allowance Reward 只对超出每轮额度的思考打折，推理时 Action-aware Context Dropping 丢弃已完成子任务的推理与图像。<br>为什么值得看：作者自报 LIBERO 上训练成本降逾 80%、推理 token 降 78%，成功率 73.4%→76.5%；零样本 RoboLab 推理 token 降 80%、成功率 20.4%→26.8%，是机器人智能体降本的实测配方。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29072">PEAR-Go: Learning to Use Robots Efficiently</a>
+            <p class="keywords">关键词：机器人推理智能体（robot-using agents）、原子任务训练（atomic-task training）、PEAR-Go、思考额度奖励（thinking allowance reward）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Kentucky（肯塔基大学）<br>核心价值问题：低秩 MDP 能否只用最大似然估计（MLE）预言机加多项式计算，就达到近最优的 PAC 样本复杂度，此前不清楚。<br>方法：提出 uncertainty marking 算法：探索奖励用&quot;至少出现一次不确定性标记&quot;的概率控制整条轨迹的模型误差，奖励估计与乐观规划均多项式时间，覆盖时齐与非时齐 MDP。<br>为什么值得看：给出同质情形 Õ(H³dA log|Θ|/ε²)、非同质 Õ(H⁴dA log|Θ|/ε²) 的 episode 界，并有对数因子内匹配的下界，证明近最优——低秩 RL 理论的一个干净收尾。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28975">Near-optimal PAC Learning for Low-rank MDPs</a>
+            <p class="keywords">关键词：低秩 MDP（low-rank MDPs）、PAC 学习（PAC learning）、uncertainty marking、样本复杂度（sample complexity）</p>
+          </li>
+          <li class="item">
+            <p>机构：Riemann Dynamics、CUHK、SJTU、THU、NTU<br>核心价值问题：VLA/世界动作模型只学短时程动作，机器人使用智能体又常把感知与抓取外包给外部模块、或只产步级动作且缺标定 3D 几何，场景变化或动作失败时难以改计划。<br>方法：Native-RUA 是开源权重 VLM 后训练模型，从 RGB 视图与机器人状态写可执行 Python 子目标：2D 定位经标定相机几何抬升为 3D 锚点，受控执行在子目标完成或运动异常时返回新观测与结构化回执，状态版本化记忆管理锚点新旧；训练走持续预训练、SFT、迭代在线 RL 加巩固 SFT。<br>为什么值得看：作者自报 Native-RUA-9B 在 RoboDojo 成功率 51.3%、随机化 RoboTwin 2.0（仅 clean 训练）55.6%、LIBERO/LIBERO-PRO/LIBERO-Plus 平均 84.4%，并有真机双臂演示——&quot;原生会用机器人&quot;的开源基座值得跟踪。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28879">Native-RUA: Learning to Use Robots Beyond Action Policies</a>
+            <p class="keywords">关键词：机器人使用智能体（robot-using agents）、Native-RUA、3D 锚点（3D anchors）、在线 RL（online RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：Purdue University（普渡大学）<br>核心价值问题：流策略的安全约束难加：多数方法优化的是流内部代理目标而非实际部署的端点策略，代理—端点不匹配会削弱 primal-dual RL 的安全修正——调大拉格朗日乘子，策略大变而成本只降一点。<br>方法：Flow-Lag 把端点成本信息沿流动力学传播，度量实际策略更新的安全响应，据此自适应乘子并校准更新，把 primal-dual 修正直接挂到端点效果上。<br>为什么值得看：作者自报在 Safety-Gymnasium 导航与速度约束 Safe MuJoCo 基准上，奖励—安全表现优于代表性流策略与传统安全 RL 基线；&quot;代理目标≠部署策略&quot;这一诊断对所有流策略 RL 都适用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28806">Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies</a>
+            <p class="keywords">关键词：安全流策略（safe flow policies）、primal-dual RL、Flow-Lag、端点成本（endpoint cost）</p>
+          </li>
+          <li class="item">
+            <p>机构：Wuhan University（武汉大学）<br>核心价值问题：人形机器人足球技能通常建在动捕运动先验上或一技能一跑再拼凑，扩到全初始条件范围靠手工、已发表系统单技能要 158–192 GPU 小时。<br>方法：人机回路递归改进：并行 offline-to-online Q-learning 无需动捕数据，每版从新权重起步、用运动策略与脚本专家及历代版本的 rollout 做离线数据，LLM 编码智能体按上一版分数、rollout 反馈与经验库设计下一版。<br>为什么值得看：作者自报 Booster K1 三条链主路径仅 5.1、16.2、10.1 GPU 小时：±80°、0.5–1.5m 踢球成功率 98.1%，全向带球 98.0%，停滚动球 84.8%；同先验下 Unitree G1 踢球达 90% 成功率所用 GPU 小时比 PPO 少 44–57%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28589">ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement</a>
+            <p class="keywords">关键词：人形机器人足球（humanoid robot soccer）、offline-to-online Q-learning、ReSoccer、人机回路（human-in-the-loop）</p>
+          </li>
+          <li class="item">
+            <p>机构：Tsinghua University、Manifold AI（清华大学、Manifold AI）<br>核心价值问题：双手弹钢琴是灵巧操作的硬测试，RL 通常每首曲子单独训一个无模型策略、耗数百万环境步，学到的接触物理锁死在该曲谱的价值函数里。<br>方法：PianoDream 学一个与曲谱无关的可微世界模型，把曲谱奖励沿几步预测微分变成动作；设计包括音符前预备闲置手指、短 rollout 覆盖近时效应、在真实状态上学状态价值。<br>为什么值得看：作者自报 ETUDE-12 十二首平均 F1 0.785 对 DroQ 的 0.561、每首都更高，仅 64k 环境步即达 0.522（DroQ 0.122）；单策略零样本弹十首留出曲 F1 0.516 对 0.270——可微世界模型跨任务迁移的强证据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28310">PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models</a>
+            <p class="keywords">关键词：灵巧操作（dexterous manipulation）、可微世界模型（differentiable world models）、PianoDream、双手弹琴（bimanual piano）</p>
+          </li>
+          <li class="item">
+            <p>作者：Van Thanh Pham、Duy Tung Doan、Dzung Nguyen、Dinh Viet Sang、Dung D. Le、Khac Hoai Nam Bui<br>核心价值问题：段级 RLVR 能做更细信用分配，但现有方法要么靠未接地于可验证结果的过程奖励模型，要么 Monte Carlo rollout 不看各状态价值已估得多准、平均分配浪费预算。<br>方法：VDRA 按子价值离散度重新分配固定主 rollout 预算，展开前用轻量短时程代理估计离散度，并按采样误差经价值回溯传播到已有优势的程度给节点加权，保留验证器接地的 Monte Carlo 估计。<br>为什么值得看：作者自报数学推理基准上 1.5B 与 7B 规模宏平均精度均胜均匀段级分配，Qwen3-1.7B 上 10 个训练 GPU 小时后在五种 RLVR 方法中精度最高——rollout 预算分配是可直接借用的效率杠杆。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28305">VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization</a>
+            <p class="keywords">关键词：段级 RLVR（segment-level RLVR）、rollout 预算分配（rollout allocation）、VDRA、价值离散度（value dispersion）</p>
+          </li>
+          <li class="item">
+            <p>作者：Guhan Chen、Zixiong Yu、Bohan Li、Hejin Wang、Songtao Tian、Yexin Xie、Peng Yuan、Xiaojun Meng<br>核心价值问题：RLVR 训练任务池常用正确率、奖励方差、混合结果组占比判断质量，但这三个结果统计量并不决定策略梯度学得多快。<br>方法：在 selector 模型中证明：固定任务阶数 h 时三统计量收敛到与 h 无关的极限，而总体梯度流耗时 Θ(d^h)；定义 reward-leap order k，证明 d^k 是单位训练预算下所有自适应分配的最优速率，并给出图上成对任务的最优时间公式，用 REINFORCE 仿真与一层 Transformer 验证。<br>为什么值得看：它把&quot;挑成功率适中的任务&quot;这类经验法则改写成&quot;训练时还剩多少未知原语&quot;的可算条件，对 RLVR 课程与任务配比设计有直接指导意义。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28033">The Matched-Outcome Paradox: Minimax Topologies for Credit Assignment in Verifiable RL</a>
+            <p class="keywords">关键词：RLVR 任务选择（RLVR task selection）、信用分配（credit assignment）、reward-leap order、匹配结果悖论（matched-outcome paradox）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1218-morning-academic">
         <header class="round-header">
           <h2 id="round-1218-morning-academic">12 月 18 日早报</h2>
@@ -1556,7 +1647,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-1630-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 16 日及之前）</summary>
+<section class="round" aria-labelledby="round-1216-1630-academic">
         <header class="round-header">
           <h2 id="round-1216-1630-academic">12 月 16 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -1569,7 +1662,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-morning-academic">
+<section class="round" aria-labelledby="round-1216-morning-academic">
         <header class="round-header">
           <h2 id="round-1216-morning-academic">12 月 16 日早报</h2>
           <span class="count">12 条</span>
@@ -1637,8 +1730,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 15 日及之前）</summary>
 <section class="round" aria-labelledby="round-1215-morning-academic">
         <header class="round-header">
           <h2 id="round-1215-morning-academic">12 月 15 日早报</h2>
@@ -5028,7 +5119,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 18 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 19 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

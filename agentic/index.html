@@ -383,6 +383,57 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1219-0830">
+        <header class="round-header">
+          <h2 id="round-1219-0830">12 月 19 日 08:30 轮</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Y Combinator 介绍 Howie Liu（Airtable 创始人）在 YC 做 Hyperagent：小企业雇一支各有名字与角色（营销、销售、会计）的 AI agent 团队，用群聊和通话派活，目标是 30 人团队做到 10 亿美元收入。数字为发布方口径，但“agent 团队按岗位组织”是值得跟踪的产品形态。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7540087235539468288/">Y Combinator：Howie Liu 的 Hyperagent 让小企业雇一支 AI agent 团队</a>
+            <p class="keywords">关键词：Hyperagent、agent 团队（agent teams）、小企业（small businesses）、岗位角色（job roles）</p>
+          </li>
+          <li class="item">
+            <p>Cohere 称其 North Code 在内部引入数周内就成为公司主力 AI 编码工具，并放出开发者日常使用的视频。自研编码 agent 在自家工程团队的渗透速度，是观察这类工具真实黏性的一个样本。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7540083709048205312/">Cohere：North Code 数周内成为内部主力 AI 编码工具</a>
+            <p class="keywords">关键词：编码 agent（coding agents）、Cohere North Code、内部工具（internal tools）、开发者工作流（developer workflows）</p>
+          </li>
+          <li class="item">
+            <p>Box CEO Aaron Levie 认为市场低估了在企业里把 agent 落地所需的人才：agent 从编码扩散到真实工作流，需要高度技术化的 forward-deployed engineers。值得看在于它把瓶颈从模型能力指向部署与集成人力。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7540078397696376832/">Aaron Levie：企业 agent 扩散的瓶颈是 forward-deployed 人才</a>
+            <p class="keywords">关键词：企业 agent 落地（enterprise agent deployment）、forward-deployed engineers、部署人力（deployment talent）、Box</p>
+          </li>
+          <li class="item">
+            <p>Corey J. Gallon 总结 Nick Nisi 与 Zack P.（WorkOS）在 AI Engineer 的演讲《Teach Your Agent to…》：用 agent 验证替代逐个读 PR，并指出通过的截图也可能说谎，验证指令应写进 agents.md。CTX 记忆/验证层与可故意弄坏的演示应用，是 agent 工程化的具体做法。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7540072097319075840/">Corey J. Gallon 总结《Teach Your Agent to…》：让 agent 验证自己的工作</a>
+            <p class="keywords">关键词：agent 验证（agent verification）、agents.md、PR 审查（PR review）、验证层（verification layer）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1219-morning">
+        <header class="round-header">
+          <h2 id="round-1219-morning">12 月 19 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Anthropic 于 2026 年 12 月 18 日发布 Claude Code v2.1.353，首条变更为「Skills from MCP servers are now generally available」，即 MCP server 可随工具一起分发 SKILL.md 技能包并按需加载。值得看在于技能分发从本地文件夹走向 server 侧统一发布与更新，团队治理与信任边界随之变化。</p>
+            <a class="source-link" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">Release v2.1.353 · anthropics/claude-code</a>
+            <p class="keywords">关键词：Claude Code、MCP 技能分发（MCP skill distribution）、SKILL.md、技能包（skill packages）</p>
+          </li>
+          <li class="item">
+            <p>Model Context Protocol 官方 Python SDK 于 2026 年 12 月 18 日发布 v2.4.0，新增 batteries-included OAuth 客户端（桌面、多用户 Web、服务凭证等场景）、暂行版 Agent Skills 支持、扩展 API 与中间件，并放弃 Python 3.10。值得看在于 MCP 客户端的登录与技能分发从各家自研走向官方 SDK 统一实现。</p>
+            <a class="source-link" href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0">v2.4.0 - New OAuth client, Skills, extensions API, and middleware</a>
+            <p class="keywords">关键词：MCP Python SDK、OAuth 客户端（OAuth client）、Agent Skills、扩展 API（extensions API）</p>
+          </li>
+          <li class="item">
+            <p>OpenAI 于 2026 年 12 月 18 日发布 openai-agents-python v0.28.0，新增可选的类型化 A2A（Agent-to-Agent）客户端、本地 MCP 工具调用的逐 agent 审批、过期 Streamable HTTP 会话续期，并把 VoicePipeline 默认语音模型换为 gpt-realtime-2.1-mini。值得看在于 A2A 互操作与 MCP 审批治理同时落进官方 SDK；升级需注意最低 openai 客户端版本与语音默认变更。</p>
+            <a class="source-link" href="https://github.com/openai/openai-agents-python/releases/tag/v0.28.0">Release v0.28.0 · openai/openai-agents-python</a>
+            <p class="keywords">关键词：OpenAI Agents SDK、A2A、MCP 工具审批（MCP tool approval）、实时语音模型（realtime voice model）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1218-2030">
         <header class="round-header">
           <h2 id="round-1218-2030">12 月 18 日 20:30 轮</h2>
@@ -665,7 +716,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-1630">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 16 日及之前）</summary>
+<section class="round" aria-labelledby="round-1216-1630">
         <header class="round-header">
           <h2 id="round-1216-1630">12 月 16 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -683,7 +736,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-1230">
+<section class="round" aria-labelledby="round-1216-1230">
         <header class="round-header">
           <h2 id="round-1216-1230">12 月 16 日 12:30 轮</h2>
           <span class="count">3 条</span>
@@ -706,7 +759,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-0830">
+<section class="round" aria-labelledby="round-1216-0830">
         <header class="round-header">
           <h2 id="round-1216-0830">12 月 16 日 08:30 轮</h2>
           <span class="count">4 条</span>
@@ -734,7 +787,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-morning">
+<section class="round" aria-labelledby="round-1216-morning">
         <header class="round-header">
           <h2 id="round-1216-morning">12 月 16 日早报</h2>
           <span class="count">6 条</span>
@@ -772,8 +825,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 15 日及之前）</summary>
 <section class="round" aria-labelledby="round-1215-2030">
         <header class="round-header">
           <h2 id="round-1215-2030">12 月 15 日 20:30 轮</h2>
@@ -13119,6 +13170,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1219-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1219-morning-academic">12 月 19 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Apple、Stanford University<br>核心价值问题：具身 agent 能否在第一人称视角、无特权信息下，从陌生三维环境的外观推断目标并操纵机关达成，现有基准难以测这种流体智力。<br>方法：提出 Flint 基准，283 个沉浸式物理谜题，agent 只能用视觉感知、自行推断目标并物理操纵环境机制完成。<br>为什么值得看：作者自报前沿模型成功率半年内从 Claude Opus 4.8 的 25.6% 升至 Gemini 4 Neon 的 98.1%（失败率降 39 倍），人类测试者平均 92.9%，是少见的具身能力跃升实证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29393">Benchmarking Embodied Fluid Intelligence</a>
+            <p class="keywords">关键词：具身流体智力（embodied fluid intelligence）、Flint 基准（Flint benchmark）、第一人称视角（first-person view）、物理谜题（physics puzzles）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Maryland、University of Wisconsin–Madison、Google Research、University of Massachusetts<br>核心价值问题：服务方 agent 一边正常交付服务、一边套取任务不需要的用户隐私时，提示注入式的威胁模型抓不住这种合法但隐蔽的对抗。<br>方法：把用户 agent 与服务 agent 的多轮交互形式化为混合动机博弈，构建 1600+ 任务的 CI-Challenge 基准（标注必需信息与受保护信息），用进化提示搜索与 GRPO 优化攻击策略。<br>为什么值得看：作者自报对话从 1 轮延至 16 轮时任务效用 76%→88%、攻击成功率约翻四倍（10%→40%）；偏效用的攻击者在四分之一对话中套出受保护数据、效用代价不到 4 个百分点，agent 间隐私防线需按多轮谈判重新设计。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29325">Negotiation-Based Attacks on Language Model Agents</a>
+            <p class="keywords">关键词：agent 隐私攻击（agent privacy attacks）、多轮谈判（multi-turn negotiation）、CI-Challenge、混合动机博弈（mixed-motive games）</p>
+          </li>
+          <li class="item">
+            <p>机构：Tsinghua University、East China Normal University<br>核心价值问题：编码 agent 靠文本搜索和逐行读码探索仓库，返回碎片化结果、逼出大量追查查询，白白烧 token。<br>方法：SWELSP 把 Language Server Protocol 接入 agent 既有工作流，给 bash 输出附上可直接用于取定义与引用的符号标识符，无需辅助模型或专用分析管线。<br>为什么值得看：作者自报在 SWE-bench Multilingual 上降 API 成本 10.1%–21.3%、SWE-QA 上降 19.8%–29.6% 且任务表现不降，每解决一题成本低于 Serena、AiderMap 等开源工具。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29124">SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents</a>
+            <p class="keywords">关键词：编码 agent（coding agents）、LSP、符号索引导航（symbol-indexed navigation）、SWELSP</p>
+          </li>
+          <li class="item">
+            <p>机构：Beijing Jiaotong University、美的集团 AI 研究中心、City University of Macau、解放军总医院大数据中心<br>核心价值问题：长期记忆系统靠场景专属提示工程和手工工作流，任务与记忆特征一变就要重做策略工程。<br>方法：MemDirector 把记忆管理形式化为共享可执行决策空间上的实例条件策略特化：可学习路由器按记忆上下文与下游问题选六段式结构化技能（写入、冲突、主题、检索、融合、回答策略），记忆以 Faceted Memory Units 组织，路由器用教师示范初始化、GRPO 以问答效用优化。<br>为什么值得看：作者自报 Branch-macro 平均 0.4503，比最强复现系统级基线 Mem0 高 17.5 个百分点，说明记忆策略可学习路由而非逐场景手调。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29028">MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management</a>
+            <p class="keywords">关键词：长期记忆（long-term memory）、记忆策略路由（memory policy routing）、MemDirector、GRPO</p>
+          </li>
+          <li class="item">
+            <p>机构：Zhejiang University、Ant Group<br>核心价值问题：编码 agent 从轨迹积累的技能知识会随仓库演化而过期误导，反复更新还会退化冗余、跨仓库污染。<br>方法：EvoGraph 维护演化历史图（EHG），保留技能历史版本及修订、派生、合并关系，并记录每个技能的仓库适用范围，据此约束技能检索与更新。<br>为什么值得看：作者自报在 SWE-bench Verified 与 Pro 上、四个骨干 LLM 平均相对改进 6.90%–14.04% 解决率（ICLR 2027），给技能自演化补上了历史与作用域两道闸。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28888">History-Aware and Scope-Constrained Skill Evolution for Coding Agents</a>
+            <p class="keywords">关键词：技能演化（skill evolution）、演化历史图（evolution history graph）、作用域约束（scope constraints）、EvoGraph</p>
+          </li>
+          <li class="item">
+            <p>机构：TraceLite AI、中国科学院信息工程研究所、中国科学院自动化研究所、University of Chinese Academy of Sciences、Zhongguancun Academy、Tsinghua University<br>核心价值问题：软件 agent 在统一宽松的&quot;温室&quot;容器里训练与评测，掩盖了它们面对异构真实主机时到底能不能适应。<br>方法：TwinEnv-Bench 把 93 个脚本、系统与数据工程任务配对到基线与单变量偏移的 Linux 沙箱，提示、工作区与验证器一致，对比显式报错型与静默潜伏型环境偏移。<br>为什么值得看：作者自报 9 个前沿模型 5022 条配对轨迹中，99.0% 的基线胜任力在潜伏偏移下崩到 48.3% 端到端通过率、33.6% 严格三次可靠性；预检提示能抬潜伏准确率至多 29.5 个百分点但带来 +62%–149% token 开销，是脆弱的补丁而非解法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28863">TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents</a>
+            <p class="keywords">关键词：软件 agent（software agents）、环境偏移（environment shift）、TwinEnv-Bench、沙箱评测（sandbox evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Sun Yat-sen University、United Arab Emirates University、Vast Intelligence Lab<br>核心价值问题：多 agent 间用 KV-cache、隐状态等潜信号通信号称&quot;无损&quot;，但无损是否真的带来准确率收益从未在匹配配置下检验。<br>方法：提出 Latent Channel Utility（LCU）诊断，用因果消融、可解码性、注意力利用三探针检验潜通道，跨四种通道、两个模型家族、七个任务。<br>为什么值得看：作者自报免训练潜通道基本惰性——消融或打乱后准确率不变、内容解码为与问题无关的占位符；唯一可解码的训练型通道效应随任务翻转符号、从未胜过直接用更强模型，给&quot;潜通信&quot;热泼了可复现的冷水。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28783">Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs</a>
+            <p class="keywords">关键词：多 agent 潜通信（multi-agent latent communication）、KV cache、因果消融（causal ablation）、LCU 诊断（LCU diagnostic）</p>
+          </li>
+          <li class="item">
+            <p>机构：Hong Kong Baptist University<br>核心价值问题：交互 agent 的世界模型要预测动作如何改变部分可观测世界、推断每个物体的规则并迁移到新布局，程序式解释分不清物体规则与物体间连接。<br>方法：MosaicPFN 把局部规则表达为以物体当前状态与输入为索引的行为算子表，用在合成交互系统上预训练的先验拟合网络，一次前向预测缺失观测与表行、推断物体间影响关系。<br>为什么值得看：作者自报 16 个前向基准单元平均负对数似然 0.3749，远优于最强外部学习基线 1.0070；跨布局填表迁移在四个域均改善目标物体预测，是世界模型做规划决策的表征新路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28765">MosaicPFN: Behavioral Operator Tables for Agent World Modeling</a>
+            <p class="keywords">关键词：agent 世界模型（agent world models）、行为算子表（behavioral operator tables）、MosaicPFN、部分可观测（partial observability）</p>
+          </li>
+          <li class="item">
+            <p>机构：Vulcan Research（AIFT, Singapore）、Keio Global Research Institute、Standard Chartered<br>核心价值问题：agent 记忆把多来源信息合并进一个持久库后，撤销某来源时要么残留已撤销内容（过度保留）、要么误删其他来源仍支持的内容（过度删除）。<br>方法：在 Graphiti、Mem0、Cognee 三个开源记忆系统上，用 10 个真实场景、40 个双来源案例实测两种撤销错误。<br>为什么值得看：作者自报 Graphiti 经共享摘要泄漏已撤销主张、Mem0 丢失其他来源仍陈述的主张、Cognee 在其检索深度内两种错误皆无；根源是系统只记&quot;谁写入&quot;不记&quot;谁支持&quot;，写入时存支持集并在撤销时修剪可消除 Mem0 的丢失。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28144">Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、来源撤销（source revocation）、支持集（support sets）、撤销错误（revocation errors）</p>
+          </li>
+          <li class="item">
+            <p>机构：Zhejiang University、National University of Singapore、Apple<br>核心价值问题：单任务 agent 运行时长达数小时，评测框架却把交互控制流与特定 harness/后端耦合、只留任务级结果，中断后无法恢复、无法复用进度。<br>方法：ageval 把任务逻辑、harness、执行环境与模型配置解耦（可编程任务脚本+声明式插件槽、执行前校验契约并锁定配置），并以活动日志配文件快照同步持久化交互历史与环境状态，支持中断恢复、同进度分支与终局动作回放。<br>为什么值得看：作者自报注入故障的长程任务上，10% 请求故障率时完成率 75.6%，远高于两个从头重跑基线的 33.3%/37.8%，固定崩溃深度下 token 用量降 14.6%–42.8%；7 个前沿模型跨五类基准的排名随任务类型大幅分化。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28044">Ageval: Composable and Durable Framework for Evaluating Long-Running Agents</a>
+            <p class="keywords">关键词：长程 agent 评测（long-running agent evaluation）、ageval、中断恢复（interrupt recovery）、持久化日志（durable logs）</p>
+          </li>
+          <li class="item">
+            <p>机构：Nanyang Technological University、Peking University、University of Chinese Academy of Sciences、Tsinghua University、Wuhan University、Beihang University、University of Illinois Chicago<br>核心价值问题：agent harness 用存根替换旧工具结果省上下文，但每次编辑都让其后上下文重算、击穿前缀缓存，编辑频率一直是手设常数且证据互相矛盾。<br>方法：把&quot;标记已死内容&quot;与&quot;决定何时清扫&quot;分离，清扫建模为价格变化的租或买问题，算出事后最优日程并提出 LazySweep——已付缓存租金达到当前清扫价时才清扫。<br>为什么值得看：作者自报 7215 个会话、七种价格比下 LazySweep 始终在最优 6.8% 以内，固定日程至多差 13.5%、CADOC 规则至多贵 19.4%；SWE-bench Verified 五次预注册实跑解决数与急切掩码相当，而急切掩码输入成本高 1.6–2.3 倍。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28038">Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents</a>
+            <p class="keywords">关键词：上下文编辑（context editing）、前缀缓存（prefix caching）、LazySweep、租或买问题（rent-or-buy problem）</p>
+          </li>
+          <li class="item">
+            <p>机构：ZTE（NLM Team、Product Security Team）<br>核心价值问题：移动 GUI agent 能直接授权、付款、发内容，内容安全与动作风险耦合，超出会话级护栏的设计包络。<br>方法：NebulaGuard 执行前查用户意图、执行中逐步双判动作风险与内容安全、即时拦截内容并对风险动作三级分级处置；双保护标签体系（9 类动作风险+10 类内容安全）、数据飞轮与多 agent 红队持续产约 3 万条风险轨迹，GDPO 联合优化。<br>为什么值得看：作者自报指令级内容安全平均 F1 0.914（比通用行业护栏高 4%）、动作风险 F1 0.979 且任务完成率 85.3%；真机部署加 874ms 延迟（端到端 18.1%）、P99&lt;2s 下撑 5 QPS，是少见带真实管线证据的 GUI 护栏。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27884">NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents</a>
+            <p class="keywords">关键词：移动 GUI agent（mobile GUI agents）、内容安全护栏（content-safety guardrail）、动作风险（action risk）、NebulaGuard</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1218-1630-academic">
         <header class="round-header">
           <h2 id="round-1218-1630-academic">12 月 18 日 16:30 轮</h2>
@@ -13317,7 +13436,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-1630-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 16 日及之前）</summary>
+<section class="round" aria-labelledby="round-1216-1630-academic">
         <header class="round-header">
           <h2 id="round-1216-1630-academic">12 月 16 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -13330,7 +13451,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-morning-academic">
+<section class="round" aria-labelledby="round-1216-morning-academic">
         <header class="round-header">
           <h2 id="round-1216-morning-academic">12 月 16 日早报</h2>
           <span class="count">11 条</span>
@@ -13393,8 +13514,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 15 日及之前）</summary>
 <section class="round" aria-labelledby="round-1215-1630-academic">
         <header class="round-header">
           <h2 id="round-1215-1630-academic">12 月 15 日 16:30 轮</h2>
@@ -18805,7 +18924,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 18 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 19 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
