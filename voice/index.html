@@ -383,6 +383,24 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1219-morning">
+        <header class="round-header">
+          <h2 id="round-1219-morning">12 月 19 日早报</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>AssemblyAI 于 12 月 18 日在其 LLM Gateway 上线 AssemblyAI Gemma 4 31B（assemblyai-gemma-4-31b），这是跑在自家推理栈上、为语音 agent 调优的开放权重模型，支持工具调用。AssemblyAI 称其语音 agent 测试中首 token 中位延迟 124ms，定价为输入 0.35 美元/百万 token、输出 1.00 美元/百万 token；延迟数字为厂商自报，未经独立验证。级联式语音 agent 的 LLM 一环有了专为低延迟托管的选项，可与昨日演示的 STT 延迟数字对照看整条链路。</p>
+            <a class="source-link" href="https://webflow.assemblyai.com/blog/assemblyai-gemma-4-31b">Introducing AssemblyAI Gemma 4 31B, optimized for voice agents（AssemblyAI 官方发布页）</a>
+            <p class="keywords">关键词：语音 agent LLM（voice agent LLM）、Gemma 4 31B、低延迟推理（low-latency inference）、工具调用（tool calling）</p>
+          </li>
+          <li class="item">
+            <p>个人开发者 Anurag Kanade 于 12 月 18 日在 Hugging Face 发布 Halo Voice 1.1B，一个 1.11B 参数的开放权重实时语音模型（Apache 2.0），把语音识别、8 类轮次/打断检测与对话语言模型装进单个 checkpoint，输出文本需外接任意 TTS。模型卡称其在 LibriSpeech test-clean 上 WER 2.68%、每 320ms 做一次轮次状态判断，4-bit MLX 版约 659MB 可在 Apple Silicon 本地跑；这些数字均为作者自报，未经独立验证。把 turn detection 内建进小模型是本地语音 agent 的一条轻量路线，值得与级联方案对照。</p>
+            <a class="source-link" href="https://huggingface.co/edwixx/halo-1.1b">Halo Voice 1.1B：内建 8 类轮次检测的紧凑实时语音模型（Hugging Face 模型卡）</a>
+            <p class="keywords">关键词：实时语音模型（realtime voice model）、轮次检测（turn detection）、打断检测（interruption detection）、端侧部署（on-device deployment）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1218-1630">
         <header class="round-header">
           <h2 id="round-1218-1630">12 月 18 日 16:30 轮</h2>
@@ -625,7 +643,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 16 日及之前）</summary>
+<section class="round" aria-labelledby="round-1216-2030">
         <header class="round-header">
           <h2 id="round-1216-2030">12 月 16 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -638,7 +658,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-1630">
+<section class="round" aria-labelledby="round-1216-1630">
         <header class="round-header">
           <h2 id="round-1216-1630">12 月 16 日 16:30 轮</h2>
           <span class="count">3 条</span>
@@ -661,7 +681,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-1230">
+<section class="round" aria-labelledby="round-1216-1230">
         <header class="round-header">
           <h2 id="round-1216-1230">12 月 16 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -679,7 +699,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-morning">
+<section class="round" aria-labelledby="round-1216-morning">
         <header class="round-header">
           <h2 id="round-1216-morning">12 月 16 日早报</h2>
           <span class="count">9 条</span>
@@ -732,8 +752,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 15 日及之前）</summary>
 <section class="round" aria-labelledby="round-1215-2030">
         <header class="round-header">
           <h2 id="round-1215-2030">12 月 15 日 20:30 轮</h2>
@@ -8161,7 +8179,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1216-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 16 日及之前）</summary>
+<section class="round" aria-labelledby="round-1216-morning-academic">
         <header class="round-header">
           <h2 id="round-1216-morning-academic">12 月 16 日早报</h2>
           <span class="count">10 条</span>
@@ -8219,8 +8239,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 15 日及之前）</summary>
 <section class="round" aria-labelledby="round-1215-morning-academic">
         <header class="round-header">
           <h2 id="round-1215-morning-academic">12 月 15 日早报</h2>
@@ -12352,7 +12370,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 18 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 19 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
