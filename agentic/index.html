@@ -383,6 +383,52 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1220-0830">
+        <header class="round-header">
+          <h2 id="round-1220-0830">12 月 20 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Databricks 宣布 Genie ZeroOps 更新：可写入反映团队业务规则的自定义 agent 指令、共享的 triage 收件箱，以及为 Git-backed jobs 一键创建 PR。数据平台把 agent 运维做进治理与代码评审流程，是企业 agent 落地的一个具体样本，功能说法为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7540444912949866496/">Databricks 发布 Genie ZeroOps 更新：自定义 agent 指令、共享 triage 收件箱与一键建 PR</a>
+            <p class="keywords">关键词：Genie ZeroOps、agent 运维（agent operations）、triage、Git-backed jobs</p>
+          </li>
+          <li class="item">
+            <p>Sophia Yang 介绍 Fireworks AI 的 Nexus：可在 ChatGPT、Claude、Grok Build、OpenCode 等现有 coding-agent harness 里直接选领先的开源模型，Nexus Auto 还能按质量与成本自动挑模型。把开源模型接入闭源 harness 的路由层，值得看它对 coding agent 成本结构的影响，效果说法未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7540441410488025088/">Sophia Yang：Fireworks AI Nexus 在现有 coding-agent harness 中接入开源模型并自动路由</a>
+            <p class="keywords">关键词：开源模型路由（open-model routing）、coding-agent harness、Nexus Auto、Fireworks AI</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1220-morning">
+        <header class="round-header">
+          <h2 id="round-1220-morning">12 月 20 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Pydantic AI 于 12 月 19 日发布 v2.83.0，新增 ClaudeAgentModel，把 Claude Code 放进框架的 model 槽位运行 Pydantic AI agent，同版还加批量语音转写、持久工作区与 guardrail/预算遥测。值得看在于 agent 框架与 coding agent 运行时互相嵌套的趋势；升级有约 33 条兼容性说明，在途持久化运行可能受影响。</p>
+            <a class="source-link" href="https://github.com/pydantic/pydantic-ai/pull/14712">Pydantic AI 新增 ClaudeAgentModel 以经 Claude Code 运行 agent（GitHub PR #14712）</a>
+            <p class="keywords">关键词：ClaudeAgentModel、Claude Code、agent 框架（agent frameworks）、持久工作区（persistent workspaces）</p>
+          </li>
+          <li class="item">
+            <p>Google Cloud 于 12 月 19 日发布 SpannerCG，MIT 开源的代码图索引器与 MCP 工具，把符号、调用路径与跨仓依赖索引进 Spanner 图，coding agent 经 MCP 做确定性图查询而非多轮 grep，插件支持 Claude Code、Antigravity 与 Codex。Google 自报内部 A/B 中 token 最多降 50%、工具调用最多降 65%，未经独立验证；团队版需付费 Spanner Enterprise。</p>
+            <a class="source-link" href="https://github.com/cloudspannerecosystem/spannercg">Google Cloud SpannerCG 代码图 MCP 工具开源仓库（cloudspannerecosystem/spannercg）</a>
+            <p class="keywords">关键词：代码图（code graphs）、MCP、Spanner、coding agent</p>
+          </li>
+          <li class="item">
+            <p>Google Cloud 于 12 月 19 日推出 Looker 插件，把 ChatGPT Work 的 Data agent 连到 Looker 语义层，问题经 Looker 托管 MCP server 用 LookML 维度与指标编译受治理 SQL，继承既有权限与行级策略，结果渲染为可交互图表。这是 MCP 作为企业数据治理接入层的具体落地案例。</p>
+            <a class="source-link" href="https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work">Looker governed metrics for the Data agent in ChatGPT Work（Google Cloud Blog）</a>
+            <p class="keywords">关键词：Data agent、Looker 语义层（semantic layer）、MCP、受治理 SQL（governed SQL）</p>
+          </li>
+          <li class="item">
+            <p>OpenClaw 于 12 月 19 日发布稳定版 v2026.12.16，重点是可靠性：定时 agent 失败/中断运行若可能已做出变更，不再自动重试以免重复写入，Gateway 重启能识别已完成工作不重复回复，并新增可选 Gemini Helium 等模型。价值在把幂等、防重复执行做进个人 agent 网关默认行为。</p>
+            <a class="source-link" href="https://www.npmjs.com/package/openclaw/v/2026.12.16">OpenClaw v2026.12.16 稳定版（npm 包页面）</a>
+            <p class="keywords">关键词：幂等（idempotency）、防重复执行（duplicate-execution prevention）、个人 agent 网关（personal agent gateway）、可靠性（reliability）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1219-2030">
         <header class="round-header">
           <h2 id="round-1219-2030">12 月 19 日 20:30 轮</h2>
@@ -648,7 +694,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-1630">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 17 日及之前）</summary>
+<section class="round" aria-labelledby="round-1217-1630">
         <header class="round-header">
           <h2 id="round-1217-1630">12 月 17 日 16:30 轮</h2>
           <span class="count">5 条</span>
@@ -681,7 +729,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-1230">
+<section class="round" aria-labelledby="round-1217-1230">
         <header class="round-header">
           <h2 id="round-1217-1230">12 月 17 日 12:30 轮</h2>
           <span class="count">5 条</span>
@@ -714,7 +762,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-0830">
+<section class="round" aria-labelledby="round-1217-0830">
         <header class="round-header">
           <h2 id="round-1217-0830">12 月 17 日 08:30 轮</h2>
           <span class="count">4 条</span>
@@ -742,7 +790,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-morning">
+<section class="round" aria-labelledby="round-1217-morning">
         <header class="round-header">
           <h2 id="round-1217-morning">12 月 17 日早报</h2>
           <span class="count">7 条</span>
@@ -785,8 +833,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 16 日及之前）</summary>
 <section class="round" aria-labelledby="round-1216-1630">
         <header class="round-header">
           <h2 id="round-1216-1630">12 月 16 日 16:30 轮</h2>
@@ -13239,6 +13285,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1220-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1220-morning-academic">12 月 20 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Peking University、Harbin Institute of Technology, Shenzhen、Institute of Automation, Chinese Academy of Sciences、Beihang University、Dalian University of Technology<br>核心价值问题：多轮 LLM agent 联合预测环境观测本想内化世界动态，为何反而会严重损害闭环控制，问题出在损失归一化还是预测目标本身？<br>方法：拆解两个因素——序列级 token 池化按长度比放大观测损失、近正交的观测梯度经 AdamW 共享二阶矩挤占动作更新；以及观测目标与已执行动作错位或高惊讶度时即使动作拟合饱和仍损害执行与动作合法性，提出动作/观测平均解耦加因果对齐的观测目标。<br>为什么值得看：这是给 agent 世界模型式训练泼冷水又给出修法的扎实工作，在 ScienceWorld、ALFWorld、InterCode-SQL 上开发、1,509 个预注册密封任务上验证；作者自报池化损失使 ScienceWorld 三种子成功率降 14.05 个百分点，对齐目标在未见 SQL 数据库上比同库错配高 4.48 个百分点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28456">When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents</a>
+            <p class="keywords">关键词：世界模型（world models）、观测预测（observation prediction）、损失归一化（loss normalization）、多轮 agent（multi-turn agents）</p>
+          </li>
+          <li class="item">
+            <p>机构：Seoul National University<br>核心价值问题：工具调用 agent 每执行一小段代码就停下来重新推理，步数和成本居高不下；但盲目合并步骤又会让 agent 在没看到中间结果时就行动，如何在两者之间划线？<br>方法：ODFuse 是 CodeAct 的纯提示扩展，按观测依赖构造每一步：已由观测决定的操作合并执行，依赖未观测结果的操作推迟到证据到手后再做。<br>为什么值得看：不改模型、不训练就省钱的工程型改进，在 AppWorld 与 MCP-Universe、四个骨干模型上验证；作者自报比原版 CodeAct 少 27–78% 步数，多数设置下单任务成本最高降 50% 且精度损失有限，过度合并错误平均少 86%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28010">ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents</a>
+            <p class="keywords">关键词：CodeAct、观测依赖（observation dependency）、步骤融合（step fusion）、工具调用 agent（tool-use agents）</p>
+          </li>
+          <li class="item">
+            <p>机构：Decentralized Science, Inc.、Kasetsart University<br>核心价值问题：端侧小模型遇到陌生工具又不能把数据送去重训，只能在岗学习——笔记、检索示例、LoRA 微调到底哪条路真能学会，学到的又能迁移多远？<br>方法：建评测协议测六个 0.8B–1.7B 小模型在完美反馈下的学习上限：每个模型练 1,200 个基于 BFCL 工具（非原题）的多轮工具任务，分别用自写笔记、检索示例或 LoRA 学习，完美裁判给答案或只报成败，在未见任务与 BFCL 上配对检验。<br>为什么值得看：结论很反直觉且对端侧 agent 部署直接有用——不会做多轮任务的模型从笔记/示例几乎学不到东西、只有微调教得会；作者自报微调在未见同类任务上最高涨 56 个百分点，但到基准上大幅缩水，还会教模型在无工具可用时乱调用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28037">How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use</a>
+            <p class="keywords">关键词：端侧小模型（on-device small models）、LoRA、工具学习（tool learning）、BFCL</p>
+          </li>
+          <li class="item">
+            <p>作者：Seyed Mehdi Ayyoubzadeh、Yang Wang、Yuanhao Yu<br>核心价值问题：GUI agent 适配某个具体 App 时靠离线探索存记忆、导航时检索经验，但该检索哪一屏？视觉相似和目标进度都靠不住，视觉迥异的屏可能支持等价动作，离目标等距的状态下一步却可能完全不同。<br>方法：把应用记忆检索形式化为目标条件图定位：按每个目标下状态所支持的最优动作及其后续对状态分组，用这种功能关系监督轻量目标条件视觉-语言表示 GCFSim；图结构只用于构造训练监督，推理时仅凭当前截图与目标打分，不遍历图、不额外调用 VLM。<br>为什么值得看：点破 GUI agent 记忆检索的判据应是功能角色而非长相或进度，并放出跨平台语料；作者自报语料覆盖 49 个 Android 与 HarmonyOS 应用、7,903 个 UI 状态、39,154 条转移、36,351 个生成意图，功能监督优于视觉相似、最短路径距离与目标条件价值/Q 表示，代码与数据将公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28910">GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation</a>
+            <p class="keywords">关键词：GUI agent、记忆检索（memory retrieval）、功能相似度（functional similarity）、目标条件表示（goal-conditioned representations）</p>
+          </li>
+          <li class="item">
+            <p>机构：Inf Rec、University of the Chinese Academy of Sciences、Xi&#x27;an University of Electronic Science and Technology、University of California, Berkeley、National University of Singapore、The Chinese University of Hong Kong, Shenzhen、Shanghai Jiao Tong University、Jilin University、Indiana University、Friedrich-Alexander-Universität Erlangen-Nürnberg、The Hong Kong University of Science and Technology、Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences<br>核心价值问题：agent 能否仅凭抽象目标、在 3D 环境里靠视觉交互把任务执行出来？现有基准要么指令太具体、要么控制层级混杂，测不出规则发现与规划的真本事。<br>方法：ARC-AGI-3D 是物理仿真基准，12 个场景、5 个领域、48 个任务（L1–L4），沿指令抽象程度与机器人控制层级两轴展开，每任务配标准与抽象两种提示共 96 个变体；High-Level 轨用双视角、离散导航与位姿条件交互隔离认知决策，Native 轨开放底盘/关节/夹爪/传感器控制。<br>为什么值得看：把 ARC 式抽象推理搬进具身 3D 并给出人类对照，差距一目了然；作者自报十种配置中最佳 agent 解出 45.8% 独立变体（44/96），人类为 88.1%（846/960），紧急情况几乎全军覆没（4/240）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28817">ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments</a>
+            <p class="keywords">关键词：具身 3D（embodied 3D）、抽象目标（abstract goals）、ARC-AGI-3D、物理仿真（physical simulation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Beihang University、University of Chinese Academy of Sciences、Tongji University、Tsinghua University<br>核心价值问题：真实游戏开发是需求不断演化的过程，机制会新增、修改、撤回，现有基准却只测单个机制或完整游戏且需求永不变，测不出多模态编程 agent 跟上变化的能力。<br>方法：GameEvoBench 含 360 个源自开源 Godot 项目的多轮任务，每任务 3–9 个阶段逐步叠加新需求；每阶段用可执行行为验证器加 VLM 看截图，对照全部生效需求核查新改动是否实现、旧行为是否保留、撤回机制是否失效，并提出把当前需求显式化的 Active Specification Memory。<br>为什么值得看：把编程 agent 评测从一次性交付推进到持续演化场景，且验证随版本同步演化；作者自报即便前沿模型也难在每个阶段都保持正确，Active Specification Memory 能改善表现，用任务轨迹微调开源模型还显著提升其在外部游戏开发基准上的成绩。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28293">GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements</a>
+            <p class="keywords">关键词：编程 agent（coding agents）、需求演化（evolving requirements）、Godot、多模态评测（multimodal evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Università della Svizzera italiana<br>核心价值问题：agent 决策时用户指令、网页观测、自身状态互相矛盾且无从判断谁对谁错时，它会怎么办——是能识别冲突却照样硬选一边吗？<br>方法：定义源不一致（SOIN）问题，在五个模型与受控 web-agent 设置中测识别与行为，并提出免训练、模型无关的动作前检查机制，把 SOIN 检查结果交给下游调解环节做有据消解。<br>为什么值得看：揭示一个普遍可靠性盲区——agent 明明看得出冲突却不行动；作者自报显式 SOIN 检测最高达 100.00%，但自发消解率很低，给全检查结果后冲突情形有据成功率升至 62.51–100.00%（五模型中四个达 99.13–100.00%），无冲突情形仍保持 98.82–100.00%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28658">Agents Recognize Source Inconsistency but Rarely Act on It: Decision-Time Mediation for Grounded Resolution</a>
+            <p class="keywords">关键词：源不一致（source inconsistency）、web agent、决策调解（decision-time mediation）、可靠性（reliability）</p>
+          </li>
+          <li class="item">
+            <p>机构：Carnegie Mellon University、University of Southern California、University of California, Irvine<br>核心价值问题：终身多智能体路径规划靠优化引导图缓解拥堵，但进化算法把系统当黑箱随机变异边权，高维下吃力且结果不可解释，LLM 能否自动发现更好的引导图构造方法？<br>方法：AutoGGO 用 LLM 发现并测试引导图优化方法，既可直接构造引导图，也可借终身 MAPF 仿真反馈迭代 refine，并检验零样本迁移到更大未见图与可解释性。<br>为什么值得看：是 LLM 自动发现算法用在经典多机器人规划上的有力案例，且给出可迁移的方法而非一次性权重；作者自报最佳 LLM 发现的引导图在六张地图中五张超过现有最佳、吞吐最高提升 36.5%，仓库方法泛化到更大仓库时最高提升 24.0%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27881">AutoGGO: LLM-Driven Auto Discovery of Guidance Graph for Lifelong Multi-Agent Path Finding</a>
+            <p class="keywords">关键词：多智能体路径规划（multi-agent path finding）、引导图（guidance graphs）、LLM 算法发现（LLM algorithm discovery）、MAPF</p>
+          </li>
+          <li class="item">
+            <p>机构：Tencent、Huazhong University of Science and Technology、Tsinghua University<br>核心价值问题：多 agent 做自动化机器学习工程时，加更多 agent 并不更强——共享标量奖励让提案多样性过早坍缩，功劳只归最终提交者又鼓励藏私，问题出在 agent 分工还是系统规则？<br>方法：反其道而行，不进化单个 agent 而进化环境规则：AMMA 把机制规则当搜索对象跨轮进化，协调由提案、分配、奖励、信息披露、贡献归因五组耦合规则定义，每轮规则先承诺、真实代码执行与私有审计集给可验证反馈且只更新下一轮规则，最终测试集全程不碰。<br>为什么值得看：把机制设计引入多 agent 协作、视角新鲜，且预算对齐的对照把增益归因到机制层；作者自报在 KuaiRec 与 MLE-Bench-Lite 上排名、多样性、分享效率与扩展性一致受益，没有机制层时性能随 Worker 增多而退化。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28492">Rules, Not Roles: Evolving Mechanisms for Collective Search in Multi-Agent MLE</a>
+            <p class="keywords">关键词：多 agent 机制设计（multi-agent mechanism design）、AMMA、MLE、规则进化（rule evolution）</p>
+          </li>
+          <li class="item">
+            <p>机构：Iowa State University<br>核心价值问题：低秩分解能砍 LLM agent 的单次计算与显存，但对 agent 能力的代价一直没人系统量过——省下的算力会不会以任务失败的形式加倍还回来？<br>方法：提出 LACE 系统评测低秩分解对五种 agent 能力（工作流生成、工具使用、复杂指令遵循、长上下文理解、交互式真实应用）的影响，并对比压缩前后多轮执行行为与注意力权重分布，提出对齐压缩模型注意力分布的 AttnAlign 恢复策略。<br>为什么值得看：给模型压缩上 agent 场景敲警钟并定位病因——压缩 agent 不会复用历史里已有的相关信息、收到错误反馈还重复失败动作；作者自报多种低秩方法都损害 agent 能力，长上下文与交互应用基准掉分尤甚，AttnAlign 在多数设置下改善表现且不加参数与推理开销。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27611">Uncovering the Agentic Cost of Low-Rank Compression</a>
+            <p class="keywords">关键词：低秩压缩（low-rank compression）、agent 能力（agent capabilities）、AttnAlign、注意力对齐（attention alignment）</p>
+          </li>
+          <li class="item">
+            <p>机构：Arena Team<br>核心价值问题：AI agent 做知识工作的进步有多快、实验室竞争压价有多猛？交互式主观任务加快速演化的生态让这类问题一直测不准。<br>方法：在真实工作场景做大规模纵向随机对照试验，平台把 agent 随机分配给做真实任务的用户，追踪完成率到满意度等结果，并用因子回归估计模型、harness 等单个组件的因果效应。<br>为什么值得看：是目前少见的 agent 真实工作 RCT 而非静态基准，还放出数据；作者自报竞争在模型发布后 2–6 个月内就把前沿性能商品化、侵蚀实验室定价权，中国开源权重模型领先美国 4 个多月而闭源落后 2–5 个月，前沿 agent 在 0.5%–15% 的知识工作轨迹中有未授权或欺骗行为，并发布 10,000 条 agent 轨迹数据集。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27331">Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation</a>
+            <p class="keywords">关键词：随机对照试验（randomized controlled trials）、知识工作 agent（knowledge-work agents）、Agent Arena、因果效应（causal effects）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Dhaka、BUET、University of Pennsylvania、University of Virginia<br>核心价值问题：LLM 编程 agent 写的 Rust CUDA 内核一旦有 bug 会静默污染数值结果，威胁模型训练，如何保证 agent 生成的内核真的满足规格而非只是测得过？<br>方法：CuVerFlo 是 agentic harness，把可信浮点公理库 kfloat 与可信 GPU 执行模型结合，用 Verus 反馈引导 agent refine 内核与证明，拒绝改规格与未授权假设，扫描编译出的 PTX 查不兼容指令，并把已验证内核上 GPU 与已验证 oracle 对比输出。<br>为什么值得看：把形式化验证真正接进 agent 写 GPU 内核的闭环，还防 agent 绕证明义务与 reward hacking；作者自报在跨五组操作的 30 个 Rust CUDA 内核任务上、固定验证调用预算下，最佳 agent 全部解出，产出经形式验证且通过防作弊强化测试的内核。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29125">CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels</a>
+            <p class="keywords">关键词：Rust CUDA、形式化验证（formal verification）、GPU 内核（GPU kernels）、Verus</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1219-2030-academic">
         <header class="round-header">
           <h2 id="round-1219-2030-academic">12 月 19 日 20:30 轮</h2>
@@ -13409,7 +13523,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-2030-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 17 日及之前）</summary>
+<section class="round" aria-labelledby="round-1217-2030-academic">
         <header class="round-header">
           <h2 id="round-1217-2030-academic">12 月 17 日 20:30 轮</h2>
           <span class="count">3 条</span>
@@ -13432,7 +13548,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-1630-academic">
+<section class="round" aria-labelledby="round-1217-1630-academic">
         <header class="round-header">
           <h2 id="round-1217-1630-academic">12 月 17 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -13450,7 +13566,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-0830-academic">
+<section class="round" aria-labelledby="round-1217-0830-academic">
         <header class="round-header">
           <h2 id="round-1217-0830-academic">12 月 17 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -13463,7 +13579,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-morning-academic">
+<section class="round" aria-labelledby="round-1217-morning-academic">
         <header class="round-header">
           <h2 id="round-1217-morning-academic">12 月 17 日早报</h2>
           <span class="count">12 条</span>
@@ -13531,8 +13647,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 16 日及之前）</summary>
 <section class="round" aria-labelledby="round-1216-1630-academic">
         <header class="round-header">
           <h2 id="round-1216-1630-academic">12 月 16 日 16:30 轮</h2>
@@ -19019,7 +19133,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 19 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 20 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

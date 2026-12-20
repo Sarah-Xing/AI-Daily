@@ -383,6 +383,39 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1220-morning">
+        <header class="round-header">
+          <h2 id="round-1220-morning">12 月 20 日早报</h2>
+          <span class="count">5 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>个人开发者于 12 月 20 日在 Hugging Face 发布 Eliana-ASR-2.0-vi，一个 363M 参数的越南语语音识别模型，同一套权重同时支持离线转录与 0.48 秒分块的实时流式识别（输出小写、无标点）。模型卡称其在自建 Group A 测试上离线 WER 4.19%、流式 4.98%，均为作者自报、未经独立验证，且为非商用许可。单权重兼顾流式与离线、专攻单一语言的路线，对低资源语言 ASR 的工程取舍有参考价值。</p>
+            <a class="source-link" href="https://huggingface.co/nhathoangdev/Eliana-ASR-2.0-vi">Eliana-ASR-2.0-vi：363M 越南语 ASR，单权重兼顾离线与 0.48 秒流式（Hugging Face 模型卡）</a>
+            <p class="keywords">关键词：越南语 ASR（Vietnamese ASR）、流式识别（streaming recognition）、离线转录（offline transcription）、低资源语言（low-resource languages）</p>
+          </li>
+          <li class="item">
+            <p>Max F. 发布 Owlet Reader，主张朗读场景不应默认走云端 TTS，改用本地自然语音加听写，模型下载 92–326 MB、经 WebGPU 在设备端运行（帖中提到 Kokoro、Whisper、Supertonic）。这是端侧语音产品的一个新样本，音质与性能说法为作者自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7540419740062801920/">Max F. 发布 Owlet Reader：本地自然语音朗读加听写，模型经 WebGPU 端侧运行</a>
+            <p class="keywords">关键词：本地 TTS（on-device TTS）、WebGPU、Kokoro、端侧朗读（on-device reading）</p>
+          </li>
+          <li class="item">
+            <p>Dwain B. 宣布 asiant.ai 与 EryriLabs-Cymraeg-duplex，称其为本地威尔士语全双工语音系统：240 ms 原始麦克风音频流式进入 LLM 的 KV cache，同时在 CPU 上流式合成威尔士语 TTS、零 GPU 显存，并附威尔士语电话预订 agent Mali 与开放的威尔士语模型。全双工加低资源语言的组合值得看，“全球首个”与延迟数字为作者自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7540419747620753408/">Dwain B.：asiant.ai 威尔士语本地全双工语音系统，CPU 流式 TTS 零 GPU 显存</a>
+            <p class="keywords">关键词：威尔士语（Welsh）、全双工语音（full-duplex speech）、CPU TTS、KV cache</p>
+          </li>
+          <li class="item">
+            <p>Abhiyan Khanal 介绍 Neplish：用约 30 小时数据 LoRA 微调 Whisper，做尼泊尔语–英语语码转换 ASR。语码转换是低资源语言识别的硬骨头，小数据 LoRA 的做法可作参照，结果为作者自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/abhiyan-khanal-4406b2248_speechrecognition-nepalinlp-whisper-ugcPost-7540425963260559360-SY7n/">Abhiyan Khanal：Neplish 尼泊尔语–英语语码转换 ASR，Whisper LoRA 微调</a>
+            <p class="keywords">关键词：语码转换 ASR（code-switching ASR）、Whisper、LoRA、尼泊尔语（Nepali）</p>
+          </li>
+          <li class="item">
+            <p>Muhammad Waqas 讨论 Deepgram Flux 式处理口头自我纠正（如“actually, four”）的做法，即语音 agent 如何在用户改口时跟上意图。这是轮次与纠错鲁棒性的具体工程点，产品说法未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/rai-muhammad-waqas-ai_the-transcript-says-actually-four-the-share-7540372251720830976-mCyz/">Muhammad Waqas：Deepgram Flux 式口头自我纠正处理与语音 agent 纠错鲁棒性</a>
+            <p class="keywords">关键词：口头自我纠正（spoken self-correction）、语音 agent（voice agents）、轮次处理（turn handling）、Deepgram Flux</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1219-1630">
         <header class="round-header">
           <h2 id="round-1219-1630">12 月 19 日 16:30 轮</h2>
@@ -524,7 +557,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 17 日及之前）</summary>
+<section class="round" aria-labelledby="round-1217-2030">
         <header class="round-header">
           <h2 id="round-1217-2030">12 月 17 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -542,7 +577,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-1630">
+<section class="round" aria-labelledby="round-1217-1630">
         <header class="round-header">
           <h2 id="round-1217-1630">12 月 17 日 16:30 轮</h2>
           <span class="count">6 条</span>
@@ -580,7 +615,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-1230">
+<section class="round" aria-labelledby="round-1217-1230">
         <header class="round-header">
           <h2 id="round-1217-1230">12 月 17 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -598,7 +633,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-0830">
+<section class="round" aria-labelledby="round-1217-0830">
         <header class="round-header">
           <h2 id="round-1217-0830">12 月 17 日 08:30 轮</h2>
           <span class="count">2 条</span>
@@ -616,7 +651,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-morning">
+<section class="round" aria-labelledby="round-1217-morning">
         <header class="round-header">
           <h2 id="round-1217-morning">12 月 17 日早报</h2>
           <span class="count">9 条</span>
@@ -669,8 +704,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 16 日及之前）</summary>
 <section class="round" aria-labelledby="round-1216-2030">
         <header class="round-header">
           <h2 id="round-1216-2030">12 月 16 日 20:30 轮</h2>
@@ -8139,7 +8172,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-1630-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 17 日及之前）</summary>
+<section class="round" aria-labelledby="round-1217-1630-academic">
         <header class="round-header">
           <h2 id="round-1217-1630-academic">12 月 17 日 16:30 轮</h2>
           <span class="count">3 条</span>
@@ -8162,7 +8197,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-1230-academic">
+<section class="round" aria-labelledby="round-1217-1230-academic">
         <header class="round-header">
           <h2 id="round-1217-1230-academic">12 月 17 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -8175,7 +8210,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-morning-academic">
+<section class="round" aria-labelledby="round-1217-morning-academic">
         <header class="round-header">
           <h2 id="round-1217-morning-academic">12 月 17 日早报</h2>
           <span class="count">7 条</span>
@@ -8218,8 +8253,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 16 日及之前）</summary>
 <section class="round" aria-labelledby="round-1216-morning-academic">
         <header class="round-header">
           <h2 id="round-1216-morning-academic">12 月 16 日早报</h2>
@@ -12409,7 +12442,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 19 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 20 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
