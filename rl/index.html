@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1220-morning">
+        <header class="round-header">
+          <h2 id="round-1220-morning">12 月 20 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Applied Intuition 发布接触丰富型机器人装配的 RL 仿真研究：用自动合成的解析接触基元（analytical contact primitives）替代稠密网格接触求解，保留任务关键动力学。官方报告螺母螺栓任务吞吐比 SDF 基线快 283.6 倍、零样本成功率 59%（微调后 92.6%），齿轮与 RJ45 任务零样本成功率约 92% 以上；数字为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.appliedintuition.com/research-blog/primitive-simulation-models-for-contact-rich-rl">Primitive Simulation Models Unleash Contact-Rich Reinforcement Learning（Applied Intuition 官方研究博客）</a>
+            <p class="keywords">关键词：接触丰富 RL（contact-rich RL）、机器人装配（robotic assembly）、仿真基元（simulation primitives）、零样本（zero-shot）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1219-morning">
         <header class="round-header">
           <h2 id="round-1219-morning">12 月 19 日早报</h2>
@@ -453,7 +466,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-morning">
+                  <details class="archive">
+        <summary>历史归档（12 月 17 日及之前）</summary>
+<section class="round" aria-labelledby="round-1217-morning">
         <header class="round-header">
           <h2 id="round-1217-morning">12 月 17 日早报</h2>
           <span class="count">3 条</span>
@@ -476,8 +491,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 16 日及之前）</summary>
 <section class="round" aria-labelledby="round-1216-morning">
         <header class="round-header">
           <h2 id="round-1216-morning">12 月 16 日早报</h2>
@@ -1407,6 +1420,34 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1220-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1220-morning-academic">12 月 20 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：复旦大学、腾讯优图实验室、上海交通大学<br>核心价值问题：GRPO 在一组尝试全错时奖励无差异、学习信号消失，难题恰恰学不到东西。<br>方法：FORGE 让同一策略从自身失败尝试中提炼中间子问题（无需参考解），再重做原题；子问题重试出现对错对比时，同时训练求解者并奖励出题者。<br>为什么值得看：350 步受控对比胜过 GRPO、DAPO 及参考引导的 HATCH/SAGE；2 万题内、500 步训练后在七个数学基准上 Pass@1 比官方后训练 Qwen3.5-4B 高 5.05 个百分点、Pass@32 高 12.18 个百分点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.27975">Forging Obstacles into Reasoning via Guided Exploration</a>
+            <p class="keywords">关键词：GRPO、子问题提炼（subproblem distillation）、失败尝试（failed attempts）、FORGE</p>
+          </li>
+          <li class="item">
+            <p>机构：香港理工大学、香港科技大学<br>核心价值问题：GUI 点击定位的二值奖励在整组同成同败时无信息，且把近失与远错压成同一监督。<br>方法：GSVPO 采样多个全局点击提案，在熵自适应放大视图下复查，再以跨轨迹自验证的一致性构造连续、无标签的定位奖励，可用于免训练重加权、测试时 RL 与 GRPO 奖励增强。<br>为什么值得看：六个 GUI 定位基准、六个视觉语言模型上免训练版改善 32/36 个组合，平均提升 6.03 个百分点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28647">Group-Relative Self-Verified Policy Optimization for Label-Free GUI Grounding</a>
+            <p class="keywords">关键词：GUI 定位（GUI grounding）、连续奖励（continuous rewards）、自验证（self-verification）、GSVPO</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST<br>核心价值问题：生成式机器人策略靠演示数据有上限，直接 RL 适配又贵又不稳，冻结基策略只加 steering 模块则受限于原分布。<br>方法：SRS 在冻结基策略外加 steering、refinement、selection 三模块：refinement 生成基策略产不出的动作，selection 在基动作与精炼动作间择优，在线 RL 只训辅助模块。<br>为什么值得看：作者报告在标准仿真基准与真实操作任务上一致优于此前改进预训练策略的 RL 方法，是生成式策略低成本适配的实用路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28005">Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL</a>
+            <p class="keywords">关键词：生成式策略（generative policies）、在线 RL（online RL）、机器人操作（robot manipulation）、SRS</p>
+          </li>
+          <li class="item">
+            <p>机构：香港理工大学、四川大学、上海交通大学、华为<br>核心价值问题：多教师 on-policy 蒸馏只监督最终输出，但 RL 专家模型与基模型的分歧主要在中间层，输出层监督补不上。<br>方法：Depth-MOPD 沿学生轨迹融合多位专家在动态选定深度的中间预测，按与学生需求的对齐度加权，并在线挑选高损失层。<br>为什么值得看：两个模型家族、三个规模上弥合约 90% 的基模型到专家差距，整体恢复率比按域路由 MOPD 高 8.2–14.5 个百分点，动态选层还比全深度监督少 39.7% 训练算力。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.28238">A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth</a>
+            <p class="keywords">关键词：多教师蒸馏（multi-teacher distillation）、on-policy 蒸馏（on-policy distillation）、中间层监督（intermediate supervision）、Depth-MOPD</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1219-morning-academic">
         <header class="round-header">
           <h2 id="round-1219-morning-academic">12 月 19 日早报</h2>
@@ -1548,7 +1589,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-2030-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 17 日及之前）</summary>
+<section class="round" aria-labelledby="round-1217-2030-academic">
         <header class="round-header">
           <h2 id="round-1217-2030-academic">12 月 17 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -1561,7 +1604,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-1630-academic">
+<section class="round" aria-labelledby="round-1217-1630-academic">
         <header class="round-header">
           <h2 id="round-1217-1630-academic">12 月 17 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -1574,7 +1617,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1217-morning-academic">
+<section class="round" aria-labelledby="round-1217-morning-academic">
         <header class="round-header">
           <h2 id="round-1217-morning-academic">12 月 17 日早报</h2>
           <span class="count">13 条</span>
@@ -1647,8 +1690,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 16 日及之前）</summary>
 <section class="round" aria-labelledby="round-1216-1630-academic">
         <header class="round-header">
           <h2 id="round-1216-1630-academic">12 月 16 日 16:30 轮</h2>
@@ -5119,7 +5160,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 19 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 20 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
