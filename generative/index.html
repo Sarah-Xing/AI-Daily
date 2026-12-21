@@ -5623,6 +5623,24 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1220-2030-academic">
+        <header class="round-header">
+          <h2 id="round-1220-2030-academic">12 月 20 日 20:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Nubank<br>核心价值问题：能否把语言模型式的规模化训练用到金融序列上，用一个共享模型预测违约、逾期、消费、余额与损失严重度等多种未来金融结果，而不是为每个产品和人群单独建模。<br>方法：NuFormer 2.0 从用户事件序列学习，共享的任务条件化解码器支持五类共 40 个预测目标；最大配置 NuFormer 2.1 达 20 亿参数、32K 上下文，混合 Gated DeltaNet 线性注意力与 softmax 注意力，用金融历史 next-token prediction 加数值结果并行 token prediction 训练，预训练与微调合计约 9 万亿 token positions。<br>为什么值得看：作者称从 2025 年 NuFormer 1.0 到 2.1，巴西信用卡风险预测累计提升约 3.4 个 AUC 百分点，训练 MFU 提升到近 40%、吞吐 2.7 倍，蒸馏版 Mini 生产推理吞吐 4.4 倍；是金融基础模型落到生产规模的完整案例，数字为作者自报。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.30145">NuFormer 2.0: The next generation of finance foundation models</a>
+            <p class="keywords">关键词：NuFormer 2.0、金融基础模型（finance foundation model）、事件序列（event sequence）、风险预测（risk prediction）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST、AWS AI Lab<br>核心价值问题：test-time training 让模型推理时用输入上下文更新部分参数、把它们变成动态记忆；但 In-Place TTT 复用的现有 MLP 参数已编码有用计算，上下文适配与保留预训练能力之间存在张力。<br>方法：作者系统分析多种 fast-weight 学习规则、更新目标与 write/forget 门控机制，追踪训练动态如何改变模型对证据的注意与门控选择性。<br>为什么值得看：核心发现是 In-Place TTT 能改变模型表现、却不产生对推理时 fast-weight 更新的相应依赖，模型在训练中逐步限制更新对计算的影响；推理时放大更新可保住长上下文检索但损害预训练能力。对做动态记忆与上下文适配的人，这是少见的机制层面负结果分析。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20740">Test-Time Training for Pretrained LLMs: An Empirical Study of Limited Fast-Weight Utilization</a>
+            <p class="keywords">关键词：test-time training、fast-weight、动态记忆（dynamic memory）、长上下文检索（long-context retrieval）、预训练 LLM（pretrained LLM）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1220-1230-academic">
         <header class="round-header">
           <h2 id="round-1220-1230-academic">12 月 20 日 12:30 轮</h2>

@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1220-2030">
+        <header class="round-header">
+          <h2 id="round-1220-2030">12 月 20 日 20:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Artificial Analysis 介绍开源项目 Tokedex，一个面向 coding agent 的路由器。帖子称仓库链接在下方，但信息流文本未完整显示外部地址，本轮以原帖链接为准；agent 工具链的模型与请求路由正成为独立一层，值得看它如何做选择与回退，功能说法未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7540598325947932672">Artificial Analysis：Tokedex，面向 coding agent 的开源路由器</a>
+            <p class="keywords">关键词：Tokedex、coding agent、模型路由（model routing）、开源路由器（open-source router）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1220-1630">
         <header class="round-header">
           <h2 id="round-1220-1630">12 月 20 日 16:30 轮</h2>
@@ -13336,6 +13349,24 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1220-2030-academic">
+        <header class="round-header">
+          <h2 id="round-1220-2030-academic">12 月 20 日 20:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Institute of Automation, Chinese Academy of Sciences、National University of Defense Technology、Tsinghua University、University of Waterloo、Harbin Institute of Technology、Nanjing University of Science and Technology、GigaAI、The Chinese University of Hong Kong, Shenzhen<br>核心价值问题：3D 点云语言模型通常靠预训练点云编码器提取特征，编码器为预定义任务优化、与下游 3D 理解存在表征瓶颈；单次闭卷生成也无法主动查看相关 3D 区域或检索外部知识。<br>方法：PointTool 用 Alignment-Free Patch Tokenization 局部聚合原始点云、保留细粒度几何结构，用 Decoupled Point-Text LoRA 在冻结 LLM 内做全局聚合与 3D 知识内化，再以 Program-Supervised Tool Reasoning 让模型通过可执行工具操作原始 3D 数据与外部资源；配套 PointCloud-TR 基准含 13K 个 3D 物体、39.8K 问题与 35.6K 工具轨迹。<br>为什么值得看：无编码器加工具增强是 3D 多模态 agent 的一条新路线，作者称在标准与复杂 3D 理解任务上均表现强劲；对做空间推理与 tool use 的人，轨迹基准本身也值得一看。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2611.29194">Unleashing the Value of Raw Point Clouds for 3D Understanding with LLMs</a>
+            <p class="keywords">关键词：PointTool、3D 点云（3D point cloud）、无编码器（encoder-free）、工具推理（tool reasoning）、3D 理解（3D understanding）</p>
+          </li>
+          <li class="item">
+            <p>机构：IIIT Hyderabad、Delhi Technological University、University of Adelaide<br>核心价值问题：机器人导航规划需要理解场景几何与可通行性；经典方法依赖精确 3D 地图，学习方法预测到目标距离或图像间时间距离则要么过拟合场景布局、要么缺几何理解，且多为图像级标量代价、信息量不足以引导机器人。<br>方法：Plann3r 以 3D 为锚，预测任意子目标像素的像素级测地距离规划代价，并以两种方式接入 VGGT-Nav 导航管线：离线建图与全局规划阶段迭代生成子目标和参考图像全局代价图，执行阶段同时做定位与规划、生成直接条件化学习控制策略的局部代价图；代码、模型与 demo 已公开，该工作为 CoRL 2026 论文。<br>为什么值得看：作者称 Plann3r 与 VGGT-Nav 在既有 prior-traversal 导航基准上大幅优于基线，并有 sim-to-real 真实世界演示；像素级代价图给具身 agent 的规划层提供了比标量代价更可用的中间表征。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.24826">Plann3r: Predicting Planning Costs Grounded in 3D</a>
+            <p class="keywords">关键词：Plann3r、机器人导航（robot navigation）、像素级规划代价（pixel-wise planning cost）、3D 几何（3D geometry）、具身 agent（embodied agent）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1220-1230-academic">
         <header class="round-header">
           <h2 id="round-1220-1230-academic">12 月 20 日 12:30 轮</h2>
