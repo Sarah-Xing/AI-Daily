@@ -383,6 +383,24 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1221-morning">
+        <header class="round-header">
+          <h2 id="round-1221-morning">12 月 21 日早报</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Reflection AI 发布把自家代码库变成 RL 训练场的配方：Repo2RLEnv 把 Git 历史提交转成编码任务（改前代码+问题描述+单元测试打分，原始修复隐藏），用 OpenEnv+Miles+SGLang 对 501B 开源权重 Beam 1.0 做 GRPO 后训练。官方报告自家 Mirror CLI 14 个留出任务上 LoRA 版 mean@8 从 31.3% 升到 56.3%、pass@8 从 57.1% 升到 92.9%（厂商自报、未独立验证，样本小）；文中披露模型抄历史修复的 reward hacking 及对策，对做 RL 环境的人有参考价值。</p>
+            <a class="source-link" href="https://reflection.ai/blog/customize-beam-codebase">Post-train Beam 1.0 on your own codebase（Reflection AI 官方博客）</a>
+            <p class="keywords">关键词：后训练（post-training）、Beam 1.0、代码库定制（codebase customization）、Reflection AI</p>
+          </li>
+          <li class="item">
+            <p>ModelScope 今天在 Hugging Face 社区博客详解 MS-SWIFT 5.0（5.0 本体 12 月 9 日已发布）：训练拆成 rollout/打分/优势估计/权重同步等标准化组件，支持全异步 Agentic RL（采样与训练重叠、max_staleness 控制策略陈旧度）、FP8 训练与外部 CLI agent harness 接口。异步 GRPO 步时缩短 23.9% 等数字为厂商自报、未经独立验证；国产训练框架把异步 RL 做成标准件，值得对照 prime-rl 等开源栈看。</p>
+            <a class="source-link" href="https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age">MS-SWIFT 5.0: A Training Framework for Speed and Agentic Customization（Hugging Face 社区博客）</a>
+            <p class="keywords">关键词：MS-SWIFT、训练框架（training framework）、agentic 定制（agentic customization）、后训练（post-training）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1220-1230">
         <header class="round-header">
           <h2 id="round-1220-1230">12 月 20 日 12:30 轮</h2>
@@ -432,7 +450,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1218-0830">
+                  <details class="archive">
+        <summary>历史归档（12 月 18 日及之前）</summary>
+<section class="round" aria-labelledby="round-1218-0830">
         <header class="round-header">
           <h2 id="round-1218-0830">12 月 18 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -445,7 +465,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1218-morning">
+<section class="round" aria-labelledby="round-1218-morning">
         <header class="round-header">
           <h2 id="round-1218-morning">12 月 18 日早报</h2>
           <span class="count">5 条</span>
@@ -479,8 +499,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 17 日及之前）</summary>
 <section class="round" aria-labelledby="round-1217-morning">
         <header class="round-header">
           <h2 id="round-1217-morning">12 月 17 日早报</h2>
@@ -1433,6 +1451,44 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1221-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1221-morning-academic">12 月 21 日早报</h2>
+          <span class="count">6 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Microsoft Research、Georgia Institute of Technology<br>核心价值问题：在线 RL 需要能忠实模拟真实工作流的环境，搭建这类环境已成 LLM agent 训练的瓶颈；能否只用已记录的离线轨迹做 on-policy RL？<br>方法：SOLO 把离线轨迹改造成自监督任务——将随机动作或观测替换为貌似合理的备选，要求策略在单次回复中识别出被替换处，以此奖励策略推理环境动力学。<br>为什么值得看：在多个 agent 基准上超过行为克隆与世界模型基线，且是有效的在线 RL 初始化；在比训练更难的任务和同环境新任务上仍有大幅增益（行为克隆在此崩溃），顺序学新领域时也不遗忘。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.31328">SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions</a>
+            <p class="keywords">关键词：on-policy RL、自监督（self-supervised）、离线交互（offline interactions）、SOLO</p>
+          </li>
+          <li class="item">
+            <p>机构：XPENG Robotics（小鹏机器人）<br>核心价值问题：可验证奖励 RL 中，全部 rollout 都失败的任务没有组相对信号、只能被丢弃；但换 harness 或给教师诊断就能救回不少——这些增益能否内化进权重、撤掉支撑后还在？<br>方法：InScribe 两阶段 on-policy RL：阶段 I 让策略每题先自己写 harness（写 harness 本身成为动作，用一次即弃）；阶段 II 只在仍解不出的残余任务上继续训练，保留 harness 生成并加入验证器知情的教师诊断作上下文，主评测用固定 harness、无生成 harness、无教师提示。<br>为什么值得看：9B 学生在 Terminal-Bench 2.0 上比 Stock RL 高 7.49 个百分点、SWE-bench Verified 高 6.74 个百分点（比基座分别高 10.1、11.0 分），且能迁移到未见过的 function-calling 与交互 agent 基准。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.30546">InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning</a>
+            <p class="keywords">关键词：agentic RL、脚手架内化（scaffold internalization）、InScribe、后训练（post-training）</p>
+          </li>
+          <li class="item">
+            <p>机构：Carnegie Mellon University、University of Toronto、University of Washington<br>核心价值问题：人形机器人 loco-manipulation 依赖任务专属的动作参考与模仿训练，采集/生成参考成本高且难泛化到多样的起止构型。<br>方法：ResetBot 用 agentic reset synthesis——编码 agent 生成并验证覆盖任务工作包络的&quot;有力&quot;重置状态（同时恢复执行器目标与低层控制器历史，保留承重接触所需的出力），策略从这些中间状态出发、用冻结的行为基础模型作平衡先验在笛卡尔空间探索，全任务共享同一奖励，无需任务专属动作参考。<br>为什么值得看：为接触丰富的人形全身技能提供了一条免模仿参考的 RL 路线，并已在真实人形机器人上评估 sim-to-real 迁移（摘要未给出成功率数字）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.31359">Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、移动操作（loco-manipulation）、agentic 重置合成（agentic reset synthesis）、仿真（simulation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Imperial College London、Quantum Dynamics<br>核心价值问题：Q-chunking 让策略一次输出一串动作、用一个 critic 给整串打分，但机器人各部位时间尺度不同（如移动底盘+双臂、手臂+灵巧手），整串同节奏既浪费又别扭；中途重规划又会让 critic 给未执行动作打分、破坏价值学习。<br>方法：Factored Q-Chunking（FQC）把慢部位动作承诺满整个 chunk、快部位中途重规划一次，并给每个部位配专属 critic、只评它实际执行的动作，再用 critic 排序候选动作。<br>为什么值得看：DexJoCo 在线微调合并成功率 0.231→0.327，BiGym 与单 critic 基线相当（0.440 vs 0.480），真实人形臂+灵巧手 60 个 episode 成功 40 次（基线 28 次）；消融显示 critic 与实际执行对齐是关键。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.30343">Factored Q-Chunking</a>
+            <p class="keywords">关键词：Q-chunking、因子化（factored）、RL 动作块（action chunking）、值函数（value functions）</p>
+          </li>
+          <li class="item">
+            <p>机构：Brown University、AI Robotics<br>核心价值问题：视觉语言模型被用作机器人操作奖励模型来过滤/重排 rollout，但评测多用明显失败（如掉落物体）；当策略已相当 competent、失败多为&quot;差一点&quot;时，裁判还分得清吗？<br>方法：在仿真中对每个任务测出物体可移动的成功边界，构造刚越界的 near-miss 与远越界的 gross failure，测试 13 个裁判在 4 个 LIBERO 套件上的区分能力，并用 OpenVLA 自身失败和盲法人类研究交叉验证。<br>为什么值得看：所有可用裁判区分成功与 near-miss 都比区分 gross failure 差；best-of-3 挑选时 near-miss 平均抹掉裁判相对随机挑选优势的 30–61%——直接给&quot;VLM 当奖励模型&quot;这条路线敲了警钟。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.30279">Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation</a>
+            <p class="keywords">关键词：奖励模型（reward models）、视觉语言模型（vision-language models）、机器人操作（robot manipulation）、近失误（near-misses）</p>
+          </li>
+          <li class="item">
+            <p>机构：南洋理工大学（NTU）、清华大学（THU）、Mila、牛津大学<br>核心价值问题：大规模并行交互能&quot;发现&quot;罕见的成功行为，但策略往往要很久才学会稳定复现、甚至预算内学不会——存在 discovery-mastery gap。<br>方法：REAP（return-guided reallocation of the replay budget）把基础采样分布与正的中心化 return-to-go 成比例的分布混合，分数在 episode 结束时由观测奖励一次算好、训练中固定，不增加交互与更新预算。<br>为什么值得看：在 48 个控制任务上，REAP 让基线学不会的稀疏奖励任务变得可学、其余任务样本效率显著提升——一个简单通用的 replay 预算再分配机制。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.29924">From Discovery to Mastery: Reallocating the Replay Budget in Massively Parallel Reinforcement Learning</a>
+            <p class="keywords">关键词：大规模并行 RL（massively parallel RL）、回放预算（replay budget）、探索到精通（discovery to mastery）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1220-1630-academic">
         <header class="round-header">
           <h2 id="round-1220-1630-academic">12 月 20 日 16:30 轮</h2>
@@ -1555,7 +1611,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1218-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 18 日及之前）</summary>
+<section class="round" aria-labelledby="round-1218-morning-academic">
         <header class="round-header">
           <h2 id="round-1218-morning-academic">12 月 18 日早报</h2>
           <span class="count">13 条</span>
@@ -1628,8 +1686,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 17 日及之前）</summary>
 <section class="round" aria-labelledby="round-1217-2030-academic">
         <header class="round-header">
           <h2 id="round-1217-2030-academic">12 月 17 日 20:30 轮</h2>
@@ -5199,7 +5255,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 20 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 21 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
