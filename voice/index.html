@@ -8089,6 +8089,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1220-1630-academic">
+        <header class="round-header">
+          <h2 id="round-1220-1630-academic">12 月 20 日 16:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Johns Hopkins University（Human Language Technology Center of Excellence）、Carnegie Mellon University（Language Technologies Institute）<br>核心价值问题：噪声语音分离通常用全合成混合训练，泛化到真实场景受限；改用域内带噪语音训练又会因背景噪声不可分与损失对称性，让模型把混合噪声保留在估计里。作者称该工作在 Palermo 的 IEEE SLT 2026 获最佳论文奖。<br>方法：ring mixing 让每个源出现在两个不同混合中，再加 Signal-to-Consistency-Error Ratio（SCER）辅助损失，惩罚同一源在不同混合中的不一致估计，打破对称性、激励去噪。<br>为什么值得看：只用带噪录音训练，WHAM! 基准上残余噪声可降一半以上，并已在自然带噪的 VoxCeleb 语音上演示；对真实世界 in-the-wild 数据训练分离系统是直接可用的思路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2604.08415">Ring Mixing with Auxiliary Signal-to-Consistency-Error Ratio Loss for Unsupervised Denoising in Speech Separation</a>
+            <p class="keywords">关键词：语音分离（speech separation）、去噪（denoising）、无监督学习（unsupervised learning）、ring mixing、SCER</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1219-2030-academic">
         <header class="round-header">
           <h2 id="round-1219-2030-academic">12 月 19 日 20:30 轮</h2>
