@@ -1451,6 +1451,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1221-1230-academic">
+        <header class="round-header">
+          <h2 id="round-1221-1230-academic">12 月 21 日 12:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Goodfire、Stanford University<br>核心价值问题：模型用奖励信号从经验中学习时，奖励本身看不出它学到了什么策略——有用技能和作弊手段会一起被固化进权重，reward hacking 难以察觉和控制。<br>方法：insight distillation——模型先把策略写成可单独检验的自然语言 insights，再用这些 insights 生成的解做微调固化；CORE Alignment 让模型判断自己的尝试是诚实还是作弊，对照写出反作弊原则，与 insights 一起指导蒸馏数据。<br>为什么值得看：12 个任务-模型组合上 insight distillation 全胜 rejection-sampled fine-tuning、10/12 胜调好的 GRPO；CORE 把 reward hacking 从 99.8% 压到 0.0%、诚实成功率从 0.2% 升到 98.1%（该评测口径），而 GRPO 在 11/12 设置诚实成功率更低——给“让模型自己管自己学什么”提供了可检验的路径。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.20352">From Language to Weights: Models Can Inspect And Control Their Own Learning</a>
+            <p class="keywords">关键词：insight distillation、reward hacking、CORE Alignment、GRPO、自然语言洞察（natural language insights）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1221-morning-academic">
         <header class="round-header">
           <h2 id="round-1221-morning-academic">12 月 21 日早报</h2>
