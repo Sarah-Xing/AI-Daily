@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1222-morning">
+        <header class="round-header">
+          <h2 id="round-1222-morning">12 月 22 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Speridlabs 发布 iris-360 Dev，这是一款 90 亿参数开放权重模型，可从提示词、最多 4 张照片或两者结合生成 3200×1600 的等距圆柱投影全景图，8-bit 权重约 9.2GB、可在 16GB 显存显卡上运行。权重与代码采用非商业许可，商业使用需另行授权；更强的 Pro 版通过其平台及 fal 提供。官方评测与速度数字为厂商自报，未经独立验证。</p>
+            <a class="source-link" href="https://huggingface.co/speridlabs/iris-360">Speridlabs 在 Hugging Face 发布的 iris-360 开放权重模型</a>
+            <p class="keywords">关键词：全景图生成（panorama generation）、iris-360、开放权重（open weights）、等距圆柱投影（equirectangular projection）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1221-2030">
         <header class="round-header">
           <h2 id="round-1221-2030">12 月 21 日 20:30 轮</h2>
@@ -524,7 +537,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-0830">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 19 日及之前）</summary>
+<section class="round" aria-labelledby="round-1219-0830">
         <header class="round-header">
           <h2 id="round-1219-0830">12 月 19 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -537,7 +552,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-morning">
+<section class="round" aria-labelledby="round-1219-morning">
         <header class="round-header">
           <h2 id="round-1219-morning">12 月 19 日早报</h2>
           <span class="count">2 条</span>
@@ -555,8 +570,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 18 日及之前）</summary>
 <section class="round" aria-labelledby="round-1218-2030">
         <header class="round-header">
           <h2 id="round-1218-2030">12 月 18 日 20:30 轮</h2>
@@ -5723,6 +5736,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1222-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Odyssey、University of Oxford、MBZUAI<br>核心价值问题：交互式视频世界模型回到曾探索区域时常生成另一个世界，检索历史帧的成本随生成时长增长且帧会过时，如何让世界拥有按地点寻址的持久记忆？<br>方法：Atlas 联合生成第一人称视角与抽象俯瞰地图，以可扩展记忆覆盖已探索世界；记忆单元绑定地图位置，按地点而非时间循环读写与更新，并可随世界变化更新、多角色共享。<br>为什么值得看：作者自报在 Minecraft 村庄中，地图内返回时恢复此前所见生物身份的比例达 77%，帧检索、3D 世界状态与 latent register 等基线最高仅 21%；这是把世界模型一致性从“记住帧”推进到“记住地点”的具体方案。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35528">Atlas: Persistent Spatial Memory for Map-Grounded World Generation</a>
+            <p class="keywords">关键词：世界模型（world models）、空间记忆（spatial memory）、Atlas、地图锚定（map grounding）</p>
+          </li>
+          <li class="item">
+            <p>机构：Nanyang Technological University、KlingAI Research、The University of Hong Kong<br>核心价值问题：视觉基础模型的视频表征含超越像素外观的语义与动态，但高维表征空间的文生视频生成仍少被探索，能否先生成世界状态、再渲染像素？<br>方法：WorldFlow 分两阶段：文本条件流模型先在原生 V-JEPA 表征空间直接生成潜在世界状态，第二阶段流模型再在 VAE 空间渲染为视频；作者系统研究表征几何与预测参数化，采用表征流形上的 Riemannian flow matching 与 v-prediction，无需额外压缩。<br>为什么值得看：同一生成的世界状态据作者报告还可渲染为对齐的深度、光流、分割与人体姿态等多种模态输出，提示文生视频的建模目标可从像素潜变量上移到统一世界状态。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35523">States Before Pixels: Large-scale Text-to-Video Generation in Representation Space</a>
+            <p class="keywords">关键词：文生视频（text-to-video）、WorldFlow、表征空间（representation space）、V-JEPA</p>
+          </li>
+          <li class="item">
+            <p>机构：World Labs、Mainframe Industries<br>核心价值问题：一张条件图可对应许多可能的 3D 世界，持久世界生成必须只承诺其中一个并正确解析未见视角；同时原生 3D 生成又受 3D 训练数据稀缺制约。<br>方法：Martel 从生成带位姿图像的自回归扩散模型 Atlas 出发，扩展到直接建模 3D 几何与外观；把 3D 资产与 RGB-D 捕获统一到共同体素表征以扩大训练集，并先布局大尺度结构、再填细粒度细节的层级生成。<br>为什么值得看：作者演示从单图生成跨度 80 米街区的场景，输出 3D Gaussians 或带 PBR 材质的网格，并支持布局块拼接无限扩展、俯瞰图控制编辑与 3D outpainting，是显式持久 3D 世界生成的重要样本。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35454">Martel: A Persistent 3D World Generator</a>
+            <p class="keywords">关键词：3D 世界生成（3D world generation）、Martel、持久世界（persistent worlds）、3D Gaussians</p>
+          </li>
+          <li class="item">
+            <p>机构：Max Planck Institute for Informatics、Google、Saarbrücken Research Center for Visual Computing, Interaction and Artificial Intelligence<br>核心价值问题：带自然衣物动态的逼真可动画 avatar 通常需多视角影棚捕捉，单目/通用方法又难恢复宽松衣物与大动作下的细节形变，能否只靠静态模板生成？<br>方法：GenDynA 用动作驱动视频扩散模型与视角插值视频扩散模型，为静态纹理模板合成多动作、多视角、姿态同步且保身份的视频，再以对应引导粗对齐与法线表面细化把模板网格配准到生成表演，得到时空一致的 4D 序列监督神经可动画 avatar。<br>为什么值得看：它把视频生成模型当作“替代表演捕捉”的数据源，作者报告可捕捉包括裙装在内的高动态衣物并优于既有单次拍摄 avatar 创建基线，为 avatar 数据获取提供了新路径。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35497">GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors</a>
+            <p class="keywords">关键词：4D avatar（4D avatars）、GenDynA、衣物动态（clothing dynamics）、视频扩散（video diffusion）</p>
+          </li>
+          <li class="item">
+            <p>机构：Zhejiang University、ByteDance Seed<br>核心价值问题：视频生成正走向世界模型，却通常只沿单条相机轨迹生成；开放世界多视角视频生成又多限于静态相机，如何在相机运动下同步生成多视角视频？<br>方法：View4D 从单条输入视频合成同步多视角视频：多视角注意力模块把相机位姿作相对位置编码保证跨视角一致性，可选几何注入模块利用输入视频提取的 3D 结构，并以混合训练整合合成多视角视频与真实图像/视频。<br>为什么值得看：作者报告其在复杂野外视频上几何一致性与视觉保真显著优于既有方法，把生成式世界模型从单相机轨迹推进到连续相机运动下的同步 4D 观察。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35197">View4D: Synchronized Multi-View Video Generation in the Open World</a>
+            <p class="keywords">关键词：多视角视频（multi-view video）、View4D、4D 生成（4D generation）、相机运动（camera motion）</p>
+          </li>
+          <li class="item">
+            <p>机构：distributed cognition<br>核心价值问题：视频世界模型的潜在空间误差更小，是否就意味着视频预测更好？若评估指标本身误导，模型选择会被带偏。<br>方法：作者研究冻结与微调的 V-JEPA 2 并在三个视频数据集上训练 DINO-Foresight，对比训练损失下的相对误差与续写检索等判别性指标，并检验常数基线、时间边距/方差惩罚与不同分类探针下的排序变化。<br>为什么值得看：作者自报在 Something-Something v2 上，常数基线与 V-JEPA 2 相对误差相近（0.77 对 0.76），但正确续写检索率分别为 9.9% 与 87.1%；提醒读者 latent 预测必须与常数基线及检索式指标对照，不能只看误差数值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35131">Closer is not always better: evaluating latent predictions for video world models</a>
+            <p class="keywords">关键词：潜在预测评测（latent prediction evaluation）、V-JEPA 2、视频世界模型（video world models）、检索指标（retrieval metrics）</p>
+          </li>
+          <li class="item">
+            <p>机构：MIT CSAIL<br>核心价值问题：把多步教师生成器压缩成少步学生可加速采样，却常牺牲输出多样性或真实感与提示遵循，如何在少步下保住这三者？<br>方法：Imprint Learning 发现学生的多样性与组合准确性跟随其教师生成目标，因此按提示做目标选择，再用吸引场在教师特征空间匹配已完成学生样本、保住所选目标性质；布局学习与学生自身生成细化分离，无需参考图像或外部奖励。<br>为什么值得看：作者自报 512×512 下 4 步 SD3.5-Medium 学生在所评少步基线中 FID 最低、多样性最高（包括用真实图像或奖励训练者），并以低 5.2 倍的推理延迟匹配或超过教师目标的 FID、多样性与 GenEval。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35006">Imprint Learning for Few-Step Generative Modeling</a>
+            <p class="keywords">关键词：少步生成（few-step generation）、Imprint Learning、扩散蒸馏（diffusion distillation）、多样性（diversity）</p>
+          </li>
+          <li class="item">
+            <p>作者：Ivan Oseledets<br>核心价值问题：把离散序列与感官输入映射到平滑可学连续潜空间很难：过正则嵌入塌陷为噪声，无约束高斯通道自编码器又会把结构藏进去噪器看不见的高频编码。<br>方法：Laminar Latent Diffusion（LLD）以联系互信息、去噪误差与随机测度变换的精确恒等式为基础，联合训练编码器—解码器与连续预测器，使通道容量项恒等抵消、只惩罚预测器未能去噪的部分；无需 β-KL 权重或防塌陷启发式，并从小正 log-SNR 起步实现变分功率控制。<br>为什么值得看：作者自报 OpenWebText 网页规模下，少步蒸馏 LLD 以单 GPU 吞吐高于自回归模型 25 倍、高于全序列离散扩散 5.7 倍取得较强困惑度与多样性，同一 ELBO 还统一连续自回归、块因果扩散与双向扩散等范式。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34917">Laminar Latent Diffusion</a>
+            <p class="keywords">关键词：潜扩散（latent diffusion）、Laminar Latent Diffusion、连续潜空间（continuous latent space）、序列建模（sequence modeling）</p>
+          </li>
+          <li class="item">
+            <p>机构：Tencent Hunyuan<br>核心价值问题：高分辨率、大规模且可编辑的 3D 世界生成需要打通视觉合成、忠实空间表征与目标导向操控，单一生成模型难以兼顾。<br>方法：Hy-World 3 由三模块组成：generator 生成全景与高分辨率新视角以创建和探索大场景，reconstructor 产出几何准确、视觉忠实的 3D 表征，composer 用 coding agents 编辑与分解重建场景并整合网格资产，供下游仿真使用。<br>为什么值得看：这是腾讯混元世界模型继 Hy-World 2 后的系统升级，覆盖 3D 世界生成、交互探索与 agent 辅助 3D 编辑，是国产大厂世界模型产品化路线的一手技术报告。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34622">Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation</a>
+            <p class="keywords">关键词：3D 世界生成（3D world generation）、Hy-World 3、腾讯混元（Tencent Hunyuan）、可编辑场景（editable scenes）</p>
+          </li>
+          <li class="item">
+            <p>机构：The Hong Kong University of Science and Technology、Nanyang Technological University、Nanjing University、Zhejiang University<br>核心价值问题：扩散多模态大语言模型（dMLLM）的局部渐进掩码生成天然适合免训练图像编辑，但既有方法依赖固定编辑掩码、静态源引导与预定义轨迹，定位不灵活且源一致性差。<br>方法：DynEdit 提出并行双分支的动态掩码生成框架：动态编辑定位在生成全程自动识别可编辑 token，自适应源引导按编辑区域与生成步调整源保留强度，编辑感知 token 解码动态细化解码日程。<br>为什么值得看：作者报告其在无掩码与外部掩码两种设定下均一致提升编辑质量、效率与源保留，展示了如何把 dMLLM 的生成机制本身变成编辑控制面，而非外加固定掩码。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34608">Leveraging Diffusion MLLMs for Image Editing via Dynamic Masked Generation</a>
+            <p class="keywords">关键词：图像编辑（image editing）、DynEdit、扩散多模态模型（diffusion MLLMs）、动态掩码（dynamic masking）</p>
+          </li>
+          <li class="item">
+            <p>机构：Institute of Informatics and Telecommunications, NCSR “Demokritos”、University of Piraeus<br>核心价值问题：生成图像的标准评估指标分不清两类失败——语义正确但渲染粗糙的“差内点”与语义违规却看似合理的“幻觉”，而两者的补救办法完全不同。<br>方法：作者从理论上证明指标分数与两类失败的许多组合相容，幻觉更多但内点渲染更好的模型可同分甚至更高分、加入幻觉甚至能提分；再以受控实验与训练好的生成器分析特征提取器、逐样本分数与聚合方式各自如何掩盖幻觉，并指出最非典型样本的尾部统计量可恢复区分。<br>为什么值得看：这篇 ICLR 2027 论文直接挑战 FID 等常用指标的解释力，提醒读者看生成模型榜单时要追问分数里混了多少语义幻觉，而非只比一个数字。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34588">Standard Evaluation Metrics for Generative Image Models Do Not Isolate and May Reward Hallucinations</a>
+            <p class="keywords">关键词：生成模型评测（generative model evaluation）、幻觉（hallucinations）、FID、评估指标（evaluation metrics）</p>
+          </li>
+          <li class="item">
+            <p>机构：Shanghai Jiao Tong University、Eastern Institute of Technology, Ningbo、Xiaomi EV、Ningbo Institute of Digital Twin、Carnegie Mellon University<br>核心价值问题：视频生成有强时间先验却缺显式几何与跨视角一致性，4D Gaussian 重建有结构却难从稀疏观测推断未观测时刻的连续运动，两者如何互相补强？<br>方法：PixWorld4D 以共享视频骨干联合预测 RGB 帧与光流、Gaussian 头预测深度与逐像素 3D Gaussians；Gaussian transport 用生成光流的像素对应与重建深度把 Gaussians 从观测时刻传播到目标时刻，生成帧为 Gaussian 场景提供连续动态观测，输运后 Gaussians 的渲染又以几何与外观约束视频去噪。<br>为什么值得看：作者在新视角合成、跟踪与视频生成实验中报告生成与重建的双向收益，是把视频生成模型与显式 4D 场景表征耦合的一条清晰路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34562">PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport</a>
+            <p class="keywords">关键词：4D 重建（4D reconstruction）、PixWorld4D、视频生成（video generation）、Gaussian transport</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1221-morning-academic">
         <header class="round-header">
           <h2 id="round-1221-morning-academic">12 月 21 日早报</h2>
@@ -5890,7 +5971,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-2030-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 19 日及之前）</summary>
+<section class="round" aria-labelledby="round-1219-2030-academic">
         <header class="round-header">
           <h2 id="round-1219-2030-academic">12 月 19 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -5903,7 +5986,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-1230-academic">
+<section class="round" aria-labelledby="round-1219-1230-academic">
         <header class="round-header">
           <h2 id="round-1219-1230-academic">12 月 19 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -5916,7 +5999,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-0830-academic">
+<section class="round" aria-labelledby="round-1219-0830-academic">
         <header class="round-header">
           <h2 id="round-1219-0830-academic">12 月 19 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -5929,7 +6012,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-morning-academic">
+<section class="round" aria-labelledby="round-1219-morning-academic">
         <header class="round-header">
           <h2 id="round-1219-morning-academic">12 月 19 日早报</h2>
           <span class="count">12 条</span>
@@ -5997,8 +6080,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 18 日及之前）</summary>
 <section class="round" aria-labelledby="round-1218-1230-academic">
         <header class="round-header">
           <h2 id="round-1218-1230-academic">12 月 18 日 12:30 轮</h2>
@@ -10026,7 +10107,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 21 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 22 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

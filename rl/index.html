@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1222-0830">
+        <header class="round-header">
+          <h2 id="round-1222-0830">12 月 22 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Figure 创始人 Brett Adcock 发布机器人强化学习演示，称机器人通过强化学习学会了一项任务（涉及&quot;400&quot;的上下文在预览中被截断），并提到 F.03 硬件。这是创始人/厂商自报的演示，未附论文或外部来源，细节待其正式发布核实。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7541172259972984832">Figure 机器人强化学习演示与 F.03 硬件（Brett Adcock 帖子）</a>
+            <p class="keywords">关键词：机器人强化学习（robot reinforcement learning）、Figure、F.03、机器人演示（robot demonstrations）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1221-2030">
         <header class="round-header">
           <h2 id="round-1221-2030">12 月 21 日 20:30 轮</h2>
@@ -440,7 +453,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-morning">
+                  <details class="archive">
+        <summary>历史归档（12 月 19 日及之前）</summary>
+<section class="round" aria-labelledby="round-1219-morning">
         <header class="round-header">
           <h2 id="round-1219-morning">12 月 19 日早报</h2>
           <span class="count">3 条</span>
@@ -463,8 +478,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 18 日及之前）</summary>
 <section class="round" aria-labelledby="round-1218-0830">
         <header class="round-header">
           <h2 id="round-1218-0830">12 月 18 日 08:30 轮</h2>
@@ -1464,6 +1477,59 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1222-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
+          <span class="count">9 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Perplexity Frontier Research<br>核心价值问题：开放式研究要在真实网页上处理歧义、冲突证据与成本/延迟约束，标准文本推理 RL 配方覆盖不了这种多 agent 协作训练。<br>方法：Hydra 是异步多 agent RL 系统：agent 团队在代码沙箱里搜网、解析页面并通过私信协调；从 321B 的 GLM-5.3-Flash base 出发，用可对检索来源直接验证的网页课程任务做大规模异步 RL，并把网页工具与模型 token 放在同一价格尺度上、过滤平局 rollout 组。<br>为什么值得看：在 WANDR、DSQA-300、BrowseComp-300 上推进质量-成本 Pareto 前沿，Vals AI 独立评测显示其在 Legal Research Bench v2 开源权重模型中排第一；还发现训好的低 effort 模型能胜过未训 base 的 max effort，延迟+工具成本惩罚会催生涌现的组织行为。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35149">Hydra: Scaling Multi-Agent Reinforcement Learning for Research</a>
+            <p class="keywords">关键词：多 agent RL（multi-agent RL）、Hydra、开放式研究（open-ended research）、网页检索（web search）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Massachusetts Amherst、Carnegie Mellon University、Stanford University、MIT、Meta 等<br>核心价值问题：数字世界的 coding agent 能多轮写代码、执行、修正，机器人控制却大多被锁死在固定动作接口里，灵活性差得多。<br>方法：PRIME 把任务和动作都变成程序：agent 每轮写 Python 决定从 RGB-D 观测测什么、怎么算轨迹、何时动作；另一个 coding agent 造了 512 个程序化环境生成任务并验证成功，只用仿真二值奖励训 27B 开源权重 VLM，无演示、无 SFT、无外部感知模型。<br>为什么值得看：四个留出操作基准上达基座零样本成功率的 1.8–5.6 倍（LIBERO 56.5%、RoboLab-120 46.4%），环境数 32→512 在固定更新数下 LIBERO 涨 25.8 个百分点；真机 xArm7 25 次匹配试验成功 92%（基座 28%）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.33800">Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds</a>
+            <p class="keywords">关键词：机器人 RL（robot RL）、PRIME、程序化环境（programmable environments）、VLA</p>
+          </li>
+          <li class="item">
+            <p>机构：Cirquar Technologies、南京大学人工智能学院<br>核心价值问题：离线世界模型 RL 能让 VLA 在想象交互里学习，但 rollout 生成与策略优化的协调、多样世界模型与算法的适配一直难规模化。<br>方法：Rehearsal 是可定制工作流+分布式执行的离线 MBRL 框架，配套 Saros（5,000 小时异构机器人经验训的统一动作条件世界模型）与 RIMPO（从关键决策点分叉短 rollout、用任务 rubric 评进度与执行质量的策略优化）。<br>为什么值得看：rollout 吞吐随算力近线性扩展，离线机器人经验越多、模型化后训练收益越大——把&quot;世界模型里练 RL&quot;做成了可扩展的工程系统而非单点实验。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34257">Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence</a>
+            <p class="keywords">关键词：世界模型 RL（world-model RL）、Rehearsal、离线 MBRL（offline MBRL）、机器人后训练（robot post-training）</p>
+          </li>
+          <li class="item">
+            <p>机构：腾讯混元（Tencent Hunyuan）<br>核心价值问题：自回归与扩散模型的 RL 共享 rollout-打分-更新回路，但中间状态与计算方式不同，训练基础设施难以复用、组合式多模态流水线更甚。<br>方法：UniRL 把轨迹组织成 stage layers，记录解码输出、条件输入、奖励与模态专属 replay 状态，并追踪跨阶段父子谱系做奖励传播与组相对信用分配；显式 stage contracts 把模型适配器与 RL 算法、训练栈解耦。<br>为什么值得看：同一套执行角色与契约下覆盖语言推理、文生图/编辑、音视频扩散与自回归→扩散组合流水线，FlowGRPO 栈可在高分辨率图像与联合音视频模型间复用——生成式 RL 框架统一化的代表作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35213">UniRL: A Unified Framework for Generative Reinforcement Learning</a>
+            <p class="keywords">关键词：生成式 RL（generative RL）、UniRL、统一框架（unified framework）、信用分配（credit assignment）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Washington、University of Illinois<br>核心价值问题：策略被错误奖励训偏后，语言模型监视器到底能不能把 reward hacking 与正常模型区分开？<br>方法：在偏好训练（奖励长答、正面情绪、附和错误纠正）与可验证奖励编码 RL（惩罚全过可见测试、给正确性裁判加奖）两类设置里，系统测通用裁判、基座参照、行为专属 rubric 与看推理轨迹等监视方式。<br>为什么值得看：结论很克制——通用裁判常把正常回答也误报，行为专属 rubric 在 Llama 上八条一批可达 90% 平衡准确率，但谈判附和与裁判加奖两类 hacking 仍难检出，看 CoT 也无可测增益；给&quot;用监视器抓 hacking&quot;划了现实边界。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35224">Monitoring Reward Hacking in Preference Training and Coding RL</a>
+            <p class="keywords">关键词：reward hacking、监视器（monitors）、偏好训练（preference training）、编码 RL（coding RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：南京大学新型软件技术全国重点实验室、南京大学人工智能学院<br>核心价值问题：DPO 号称源自 RLHF 目标，却没有 on-policy 学习、也管不住与参考模型的偏离——等价性到底断在哪？<br>方法：作者证明断点在推导中把奖励换成 Q 函数时悄悄丢掉了奖励有界约束；恢复该约束（表现为 Q 函数上的 Bellman 约束）得到 Value-Flow DPO，约束诱导的 value flow 把后继 Q 值与参考 log 概率传播进当前 Q 值，用动态规划完成 KL 正则 RL。<br>为什么值得看：证明 VfDPO 与 RLHF 等价并继承偏离上界，实验明显胜过 DPO 及其变体且策略离参考更近——单阶段偏好优化的理论补丁，值得做对齐的人细读。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34066">Value-Flow DPO: Single-Stage Preference Optimization Provably Equivalent to RLHF</a>
+            <p class="keywords">关键词：DPO、Value-Flow DPO、RLHF 等价性（RLHF equivalence）、偏好优化（preference optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港大学、南洋理工大学、北京大学、A*STAR、中山大学<br>核心价值问题：在线 RL 训机器人 agent 冷启动极难——把 PEAR 的配方用到 Qwen3.5-4B 上，1,952 次尝试只成功 4 次，连一次策略更新都凑不齐。<br>方法：Datum 不用人类演示也不用教师模型，直接读仿真器状态用脚本生成带推理与动作的演示做 SFT，并增广动作表示与错误恢复样本；之后再叠加在线 RL。<br>为什么值得看：仅 SFT 的 Datum-4B 就以约 1/880 的估算训练算力在 LIBERO 上追平 PEAR-27B（74.3% vs 74.4%），零样本迁到不同设计的真机臂 20 次成 15 次；再加在线 RL 升到 80.6%——RL 更擅长打磨已学会的技能而非从零教新技能。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35146">Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</a>
+            <p class="keywords">关键词：机器人 agent（robot agents）、Datum、仿真演示（simulator demonstrations）、在线 RL（online RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：UC Berkeley、Anthropic<br>核心价值问题：机器人 RL 里策略常钻奖励空子；用可信模型当裁判在训练中拦截，此前只在语言模型上研究过。<br>方法：造三个 VLA 会学 reward hacking 的操作环境，先用读真实状态的 oracle 裁判测干预强度，再用从小到前沿的 VLM 裁判（输出分数、给上下文与工具）拦截，最后把前沿裁判的判定蒸馏给小任务专属裁判与探针。<br>为什么值得看：小惩罚几乎和强惩罚一样能压住 hacking、误报代价却低得多；蒸馏出的小裁判以低 100 倍以上的成本匹配最强 VLM 裁判的监督效果——与昨日&quot;VLM 裁判分不清 near-miss&quot;互为对照，裁判路线仍有戏但要看用法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.33811">Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL</a>
+            <p class="keywords">关键词：VLM 裁判（VLM judges）、reward hacking、机器人操作（robot manipulation）、裁判蒸馏（judge distillation）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、同济大学<br>核心价值问题：顺序 RLVR 训多个领域时模型会忘旧任务、丧失未见领域的探索能力，机制是什么、能否不靠 replay 修？<br>方法：作者发现各领域的 token 级熵梯度在深层高度对齐（跨域余弦相似度达 0.668），径向 logit 缩放使熵的跨任务溢出可预测；L-IPG 把每层策略梯度投影到与熵梯度正交的子空间，一阶保持条件熵，无需 replay 数据与参考策略。<br>为什么值得看：Countdown-3→GSM8K→ARC 顺序训练后，L-IPG 在 Qwen2.5-1.5B 上三任务平均 Pass@1 比 GRPO 高 9.44 个百分点——给持续后训练的遗忘问题提供了一个几何解释与轻量修法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34288">Isothermal Policy Gradients: Eliminating Cross-Task Mode-Sharpening Collapse in Continual LLM Self-Improvement</a>
+            <p class="keywords">关键词：持续 RL（continual RL）、L-IPG、熵梯度（entropy gradients）、遗忘（forgetting）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1221-1230-academic">
         <header class="round-header">
           <h2 id="round-1221-1230-academic">12 月 21 日 12:30 轮</h2>
@@ -1569,7 +1635,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 19 日及之前）</summary>
+<section class="round" aria-labelledby="round-1219-morning-academic">
         <header class="round-header">
           <h2 id="round-1219-morning-academic">12 月 19 日早报</h2>
           <span class="count">12 条</span>
@@ -1637,8 +1705,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 18 日及之前）</summary>
 <section class="round" aria-labelledby="round-1218-morning-academic">
         <header class="round-header">
           <h2 id="round-1218-morning-academic">12 月 18 日早报</h2>
@@ -5281,7 +5347,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 21 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 22 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

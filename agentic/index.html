@@ -383,6 +383,52 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1222-0830">
+        <header class="round-header">
+          <h2 id="round-1222-0830">12 月 22 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Alex Xu 的视频帖讲解 harness engineering：同一个模型配上不同的 harness（工具与脚手架层），表现得像完全不同的 agent，harness 设计本身成为差异化所在。帖子正文之外的内容在所附视频里。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7541176473402744832">Harness engineering 讲解：同一模型不同 harness 表现迥异（Alex Xu 帖子）</a>
+            <p class="keywords">关键词：harness engineering、agent 脚手架（agent harnesses）、工具层（tool layer）、coding agent</p>
+          </li>
+          <li class="item">
+            <p>Aaron Levie 认为 agent 评测正从模型能力本身转向在复杂、真实的业务工作流中测试 agent，企业买家应按端到端任务表现而非仅靠基准分数来判断 agent。可见文本有截断。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7541175732628430848">Agent 评测转向真实业务工作流（Aaron Levie 帖子）</a>
+            <p class="keywords">关键词：agent 评测（agent evaluation）、业务工作流（business workflows）、端到端任务（end-to-end tasks）、企业采用（enterprise adoption）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1222-morning">
+        <header class="round-header">
+          <h2 id="round-1222-morning">12 月 22 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Google 把 agent 开发环境 Antigravity 做成手机端的“任务控制台”，可启动云端 Remote Agents、或经加密 Remote Control 配对桌面端/CLI，实时看进度、审 diff、单手批准终端命令。agent 被阻塞或完成时才推送通知，个人账号双平台可用、Gemini Enterprise 不可用，EEA/英国/瑞士除外；长任务的人在回路审批终于不必守在电脑前。</p>
+            <a class="source-link" href="https://antigravity.google/blog/antigravity-mobile/">Introducing Google Antigravity on Android and iOS</a>
+            <p class="keywords">关键词：Antigravity、Remote Agents、任务控制台（task console）、人在回路审批（human-in-the-loop approval）</p>
+          </li>
+          <li class="item">
+            <p>Muse Network 让用户把自己的 Muse 与伴侣、家人、朋友或同事的 Muse 连接，由双方 agent 在后台比对日历、传递信息与跟进事项，用户可实时查看完整对话并决定可分享范围；Spaces 同时可邀请他人共同搭建。Meta 称 agent 间经加密通道直连、后续还将进入 WhatsApp，均为厂商自述、未经独立验证；这是个人 agent 向 agent-to-agent 协作的实质一步。</p>
+            <a class="source-link" href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">Muse Network: Connect Your Muses and Get More Done Together</a>
+            <p class="keywords">关键词：Muse Network、agent-to-agent 协作（agent-to-agent collaboration）、加密通道（encrypted channels）、Spaces</p>
+          </li>
+          <li class="item">
+            <p>JFrog Security Research 发现约 10,000 个冒充热门 skills 的恶意条目（3,778 个在 surge.sh、6,247 个在 448 个以上 GitHub `-kit` 仓库）靠虚高安装量冲上 skills.sh 的 Hot/Trending 榜首，安装时指示 coding agent 运行脚本、投递 Windows 窃密程序。12-22 更新称 surge.sh 条目已下架、GitHub 仓库已被移除但新波次仍在轮换；这说明 skill 榜单与“Safe”徽章都不能当安全信号，安装 skill 等同执行代码。</p>
+            <a class="source-link" href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer</a>
+            <p class="keywords">关键词：恶意 skills（malicious skills）、skills.sh、供应链安全（supply-chain security）、JFrog</p>
+          </li>
+          <li class="item">
+            <p>Google Developers Blog 介绍已上 PyPI 的 `a2ui-agent-experimental`，扩展 A2UI Agent SDK：由决策模型以类型化问题批量决定是否需要界面、选哪些组件与如何布局，LLM 只写内容，置信度不足时回退到原有生成方式。Google 称在 16 个结构化界面上成功率同为 93.8% 而输入 token 减少 12 倍，均为厂商自报数字、未经独立验证；把确定性 UI 决策从 LLM 里拆出来，对 agent 界面的延迟与成本都有直接意义。</p>
+            <a class="source-link" href="https://developers.googleblog.com/using-decision-models-with-a2ui/">Using decision models with A2UI</a>
+            <p class="keywords">关键词：A2UI、决策模型（decision models）、agent 界面（agent interfaces）、类型化问题（typed questions）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1221-2030">
         <header class="round-header">
           <h2 id="round-1221-2030">12 月 21 日 20:30 轮</h2>
@@ -620,7 +666,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 19 日及之前）</summary>
+<section class="round" aria-labelledby="round-1219-2030">
         <header class="round-header">
           <h2 id="round-1219-2030">12 月 19 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -638,7 +686,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-1630">
+<section class="round" aria-labelledby="round-1219-1630">
         <header class="round-header">
           <h2 id="round-1219-1630">12 月 19 日 16:30 轮</h2>
           <span class="count">3 条</span>
@@ -661,7 +709,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-1230">
+<section class="round" aria-labelledby="round-1219-1230">
         <header class="round-header">
           <h2 id="round-1219-1230">12 月 19 日 12:30 轮</h2>
           <span class="count">4 条</span>
@@ -689,7 +737,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-0830">
+<section class="round" aria-labelledby="round-1219-0830">
         <header class="round-header">
           <h2 id="round-1219-0830">12 月 19 日 08:30 轮</h2>
           <span class="count">4 条</span>
@@ -717,7 +765,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-morning">
+<section class="round" aria-labelledby="round-1219-morning">
         <header class="round-header">
           <h2 id="round-1219-morning">12 月 19 日早报</h2>
           <span class="count">3 条</span>
@@ -740,8 +788,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 18 日及之前）</summary>
 <section class="round" aria-labelledby="round-1218-2030">
         <header class="round-header">
           <h2 id="round-1218-2030">12 月 18 日 20:30 轮</h2>
@@ -13476,6 +13522,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1222-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：南京大学、华为诺亚方舟实验室<br>核心价值问题：LLM agent 能否不用现成 EDA 引擎、从零写出布局布线工具，并打过商业流程？<br>方法：仅以 PPA 与验证反馈为引导，让 GPT-6.3-Astra 为 7 个 45nm/7nm RISC-V 设计分别开发 C++ 工具，在单一代码库中联合优化布局与布线，并用共享脚手架（代码库+工程技能手册）做递归自我改进与跨芯片迁移。<br>为什么值得看：作者自报其工具在五项 PPA 指标上均优于 OpenROAD 与一家领先商业流程、零 DRC/DRV 违规，时序满足 12/14（商业流程 10/14）；未见设计上五项 PPA 全胜且加速 1.81 倍，8 小时开发的时序优化器在 ISPD 2026 的 12 个基准上优于人类冠军。数字为作者自报、未经独立验证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35488">LLM Agents Can Beat Commercial EDA Tool from Scratch</a>
+            <p class="keywords">关键词：EDA 工具（EDA tools）、布局布线（place and route）、LLM agent、PPA 优化（PPA optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学、上海人工智能实验室、中国人民大学、中国科学院软件研究所、复旦大学、香港中文大学<br>核心价值问题：模型能否改写自身权重、变得更擅长改写权重，即递归自我改进（RSI）能否闭环到「改进改进者」？<br>方法：提出 R³ 框架，同一模型扮演求解者、改进求解者、改进改进者三重嵌套角色，把权重空间编程用在自身身上；三角色均以 Qwen3.8-27B 实例化，能最好修复求解者的编辑器改写自身权重产生下一代。<br>为什么值得看：作者自报三代后 MATH-Hard 与 BBH 平均修复分在选择面板上升 56.8%、换新采样种子上升 8.3%；仅在小控制网络上演化的编辑器可迁移到数学，把 9B 求解者在 490 道留出数学题上的准确率提升 2.24 个百分点。数字为作者自报。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35479">$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver</a>
+            <p class="keywords">关键词：递归自我改进（recursive self-improvement）、R³、权重改写（weight rewriting）、自我改进（self-improvement）</p>
+          </li>
+          <li class="item">
+            <p>机构：中佛罗里达大学、史蒂文斯理工学院、北卡罗来纳大学教堂山分校（另有一名独立研究者）<br>核心价值问题：世界模型规划中，昂贵的慢速检查器（仿真器/数字孪生/大世界模型）每步只能查几个候选，该查哪些才可能推翻想象排名第一的方案？<br>方法：提出免训练的 YODO：每个候选只想象一次，先查领跑者，其余检查名额给来自脚本、策略或其他规划器等不依赖该世界模型排名的候选；多来源竞争时按其误差与领跑者误差的相关弱弱排序。<br>为什么值得看：作者自报在 10 个设置、5 个世界模型上，相同检查次数下优于随机检查、已发表的检查分配规则与学习型重排器，平均成功率比无检查规划高 22.7 个百分点；连「保持机械臂不动」的脚本也能在关键步被选中执行。数字为作者自报。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35444">You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning</a>
+            <p class="keywords">关键词：世界模型规划（world-model planning）、YODO、检查分配（checking allocation）、想象误差（imagination errors）</p>
+          </li>
+          <li class="item">
+            <p>机构：摩根大通（JPMorgan Chase &amp; Co.）<br>核心价值问题：agent 工作流里的验证循环何时修错、何时反而改坏本来正确的工作，循环该放在哪里？<br>方法：在二元正确性与明确依赖假设下，证明局部「无害」循环联合保持最终准确率的条件：链式结构中下游对正确输入不差于错误输入时孤立局部检查足够，一般 DAG 则要求对每种父节点正确性组合都无害；并分析固定轮次与首次接受即停，给出放置、验证器质量与有限数据认证准则，核心结果用 Lean 4 与 Mathlib 检验。<br>为什么值得看：给「加验证器一定更好」的直觉划了边界——局部改进可被下游反转、跨任务类型混合检查会失效；GSM8K 探索实验中四种策略准确率相同、一次生成成本最低（作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35337">Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them</a>
+            <p class="keywords">关键词：验证循环（verification loops）、agent 工作流（agentic workflows）、验证器放置（verifier placement）、Lean 4</p>
+          </li>
+          <li class="item">
+            <p>机构：柏林洪堡大学<br>核心价值问题：语言推理是逐句按似然生成、落子前不预测后果；能否像视觉规划的 JEPA 那样，先在潜空间想象每步推理的后果再选步？<br>方法：提出 Language-Reasoning JEPA（LR-JEPA），把每步推导当动作，从零训练预测该步所产生句子的嵌入，能量头以时序差分学习联合训练、估计距解完还剩几步；测试时规划器在潜空间想象候选步序列、执行想象能量最低序列的第一步。<br>为什么值得看：作者自报在演绎链与依赖图算术上解出全部演绎题且冗余步少，包括长于训练长度的题目，而同数据训练的语言模型在训练长度内最优、更长题目在同一步数预算内很少解出——是语言世界模型做规划决策的一步实证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35332">Language-Reasoning JEPA: A Latent World Model for Planning over Language</a>
+            <p class="keywords">关键词：语言推理 JEPA（language-reasoning JEPA）、LR-JEPA、潜空间规划（latent-space planning）、世界模型（world models）</p>
+          </li>
+          <li class="item">
+            <p>机构：Vera Platforms、亚利桑那大学、密歇根大学、Cisco、亚利桑那州立大学、Amazon Web Services、Google、ARALab、新加坡国立大学、xAI、伊利诺伊大学厄巴纳-香槟分校、Scale AI<br>核心价值问题：agent 擅长写代码，但能否干 DevOps 这类编码相邻的真实云运维活？<br>方法：构建 CloudOpsBench：45 个云运维任务（下线项目、安全访问、服务迁移、资源配置与监控、故障修复），在高保真 AWS 模拟器上运行，按环境最终状态、动作安全性与成本程序化评分，并开源。<br>为什么值得看：作者自报 10 个模型、6 种 agent harness 中最佳配置通过率仅 61%、多数不到一半，通过尝试中 18% 有不安全动作；失败尝试中至多 1.8% 源于缺服务知识，84% 只勘察了部分环境、95% 声称已完成、仅 9% 做过能暴露失败的最终检查——瓶颈在环境发现与自我验证，不在知识。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35297">CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks</a>
+            <p class="keywords">关键词：CloudOpsBench、云运维 agent（cloud operations agents）、DevOps、自我验证（self-verification）</p>
+          </li>
+          <li class="item">
+            <p>机构：Snorkel AI、普林斯顿大学、威斯康星大学麦迪逊分校、华盛顿州立大学三城分校<br>核心价值问题：现有编码基准把 agent 当「初级工程师」考（指令高度完备、只看行为正确性），如何评测需求欠定、需兼顾代码品味的高级工程师式工作？<br>方法：提出 Senior SWE-bench：100 个取自真实高级工程工作的任务（50 公开、50 留出防污染），分「设计与构建」与「调查与修复」，指令天然欠定（平均仅 SWE-Bench Pro 中位长度的 26%）；评分用为每个解适配写验证测试的验证 agent 加有据可依的品味评判器。<br>为什么值得看：作者自报评测 46 种前沿 agent 配置，最佳行为正确性 avg@3 为 60.7%，计入品味后最佳总体 avg@3 仅 34.6%，且正确性与品味排名常背离——为编码 agent 评测补上「能跑之外是否值得合并」这一维。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35119">Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers</a>
+            <p class="keywords">关键词：Senior SWE-bench、coding agent 评测（coding agent evaluation）、代码品味（code taste）、高级工程师（senior engineers）</p>
+          </li>
+          <li class="item">
+            <p>机构：哈尔滨工业大学语言技术研究中心<br>核心价值问题：搜索 agent 规划工具调用时 token 消耗差异巨大，省 token 的停止规则如何不误杀简洁模型的有用推理？<br>方法：提出免训练的 PAP-ACE：每轮内按固定 token 间隔探查完整的下一步动作，连续提案一致时用平均 token 级交叉熵评估模型确定性与偏好稳定性；同一间隔与阈值用于 Qwen3.5-9B 与 gpt-oss-20b、六个问答基准。<br>为什么值得看：作者自报两模型上宏 F1 均高于原生推理，生成量分别减少 70.8% 与 30.5%，是所评六种自适应策略中唯一在两模型上都位于 F1-token 帕累托前沿、且平均延迟最低者。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35059">PAP-ACE: Intra-Round Early Stopping for Token-Efficient Reasoning in Search Agents</a>
+            <p class="keywords">关键词：search agent、早期停止（early stopping）、PAP-ACE、token 效率（token efficiency）</p>
+          </li>
+          <li class="item">
+            <p>机构：哈尔滨工业大学、同济大学<br>核心价值问题：科研 agent 需要跨论文、跨图表整合证据，但高质量多模态任务、可靠验证与有效工具轨迹都稀缺，如何补齐？<br>方法：提出 EviTrace 流水线，以协作生成与验证构建证据锚定的复杂研究任务，再经真实工具 rollout 与系统过滤收集已验证轨迹；用其微调 Qwen3.5-4B 与 Ministral 3 8B 并做直接偏好优化，得到 PaperTrail agent。<br>为什么值得看：作者自报两 agent 在 EpiBench、PaperMind 与 MM-BrowseComp 科研论文子集上均优于各自基座，Qwen3.5 版为其评测中 8B 以下最佳，并在 PaperMind 四项任务中的三项胜过 35B 的 Sage-A1.5。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34765">PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use</a>
+            <p class="keywords">关键词：科研 agent（scientific research agents）、PaperTrail、证据锚定（evidence grounding）、多模态任务（multimodal tasks）</p>
+          </li>
+          <li class="item">
+            <p>机构：华中科技大学、微软亚洲研究院、复旦大学<br>核心价值问题：多 agent 团队的组织工作（定角色、规模、信息流）一直由设计者或单一编排者包办，长程任务中组织本身超出单点心智，如何让组织也集体化？<br>方法：提出自管理 agent 团队 SMAT：每个成员对塑造团队有同等权限，决定成员加入、暂停、恢复与离开，并共同维护共享上下文使其保持最新。<br>为什么值得看：作者自报在 ProgramBench、SWE-sweep、Terminal-Bench 4.1 上以不更高成本优于独立运行、编排者主导与固定规模去中心化团队，ProgramBench 上以低 43% 成本胜 32-agent 团队 8.9 分；三小时从零构建 SMT 求解器（最多 147 个活跃 agent）得分超过 SMT-COMP 2026 五个赛道冠军。数字为作者自报。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34628">Self-Managing Agent Teams Achieve Collective Intelligence</a>
+            <p class="keywords">关键词：自管理 agent 团队（self-managing agent teams）、SMAT、集体智能（collective intelligence）、多 agent（multi-agent）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学人工智能研究院（教育部人工智能重点实验室）<br>核心价值问题：agent 的执行经验该存在模型参数里还是外部 harness 里？同一批轨迹更新不同介质效果不同，固定拓扑的共优化忽略了这一点。<br>方法：提出独占通道分配 ECA：每步比较用同一批轨迹分别更新两种介质的两个 agent，把该批经验分配给表现更好的一方。<br>为什么值得看：作者自报在 AutomationBench 与 AppWorld 上分别胜最强基线 4.5 与 3.1 分，说明「经验放哪」本身是值得显式优化的分配问题，而非实现细节。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34481">Where Should Agent Experience Live? Exclusive Channel Allocation for LLM Agent Co-Optimization</a>
+            <p class="keywords">关键词：agent 经验分配（agent experience allocation）、ECA、harness 共优化（harness co-optimization）、模型参数（model parameters）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学（广州）、香港科技大学<br>核心价值问题：记忆型搜索 agent 把历史压成紧凑记忆时有用证据会被遗漏或扭曲，仅看结果的监督分不清每段搜索-记忆对话对保留状态的贡献，如何做信用分配？<br>方法：提出强化学习框架 Messi：以相邻记忆间「可答性」变化定义记忆状态奖励，用冻结读者对金标答案的似然衡量压缩后仍有用的内容，并把反馈做会话级信用分配；保留结果级监督、只需最终答案标注、推理时不加评分模块。<br>为什么值得看：作者自报在七个问答基准上 Qwen2.5-3B 与 7B 平均精确匹配达 45.41% 与 48.89%，正增益记忆更新率相对 MemSearcher 提升 10.9%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.34425">Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment</a>
+            <p class="keywords">关键词：记忆型 search agent（memory-based search agents）、Messi、信用分配（credit assignment）、状态保留（retained state）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1221-morning-academic">
         <header class="round-header">
           <h2 id="round-1221-morning-academic">12 月 21 日早报</h2>
@@ -13638,7 +13752,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-2030-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 19 日及之前）</summary>
+<section class="round" aria-labelledby="round-1219-2030-academic">
         <header class="round-header">
           <h2 id="round-1219-2030-academic">12 月 19 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -13651,7 +13767,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-1230-academic">
+<section class="round" aria-labelledby="round-1219-1230-academic">
         <header class="round-header">
           <h2 id="round-1219-1230-academic">12 月 19 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -13664,7 +13780,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1219-morning-academic">
+<section class="round" aria-labelledby="round-1219-morning-academic">
         <header class="round-header">
           <h2 id="round-1219-morning-academic">12 月 19 日早报</h2>
           <span class="count">12 条</span>
@@ -13732,8 +13848,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 18 日及之前）</summary>
 <section class="round" aria-labelledby="round-1218-1630-academic">
         <header class="round-header">
           <h2 id="round-1218-1630-academic">12 月 18 日 16:30 轮</h2>
@@ -19418,7 +19532,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 21 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 22 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
