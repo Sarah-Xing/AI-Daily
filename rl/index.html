@@ -458,7 +458,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-1230">
+                  <details class="archive">
+        <summary>历史归档（12 月 20 日及之前）</summary>
+<section class="round" aria-labelledby="round-1220-1230">
         <header class="round-header">
           <h2 id="round-1220-1230">12 月 20 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -471,7 +473,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-morning">
+<section class="round" aria-labelledby="round-1220-morning">
         <header class="round-header">
           <h2 id="round-1220-morning">12 月 20 日早报</h2>
           <span class="count">1 条</span>
@@ -484,8 +486,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 19 日及之前）</summary>
 <section class="round" aria-labelledby="round-1219-morning">
         <header class="round-header">
           <h2 id="round-1219-morning">12 月 19 日早报</h2>
@@ -1508,6 +1508,54 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1223-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：浙江大学、新加坡国立大学、Microsoft、中国人民大学<br>核心价值问题：长程 agent 的 GRPO 把同一条轨迹级 advantage 分给所有动作，但真正决定成败的只是少数动作，信用分配严重错位。<br>方法：FocalRL 先用 LLM 定位失败轨迹里的关键错误并生成修复 rubric，再恢复到错误前的状态做有界局部续跑、按 rubric 打分，把局部组与全轨迹组一起优化；作者从策略梯度角度指出错位来自历史价值偏移与后续交互随机性。<br>为什么值得看：同等 rollout 预算下在 BrowseComp、GAIA、SWE-bench Verified 上胜过 GRPO 及多数同类方法，Qwen3.5-9B 的深度研究 agent 在 BrowseComp 达 57.9%——长程信用分配从“全轨迹广播”走向“关键步局部修复”的代表作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37570">Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning</a>
+            <p class="keywords">关键词：长程 agent RL（long-horizon agentic RL）、FocalRL、信用分配（credit assignment）、GRPO</p>
+          </li>
+          <li class="item">
+            <p>机构：Technical University of Munich、Munich Center for Machine Learning、Imperial College London<br>核心价值问题：RLVR 只有序列级奖励，信用分配粗；用正确答案似然做前缀信号又会混入上下文与答案句法的伪相关。<br>方法：CIPS 用同一 rollout 组里似真错误答案的似然作对照，前缀只有在相对错误答案抬高正确答案似然时才算进展；把它当作前缀相关的 baseline 替代组均值，不需要奖励模型也不需要额外 rollout。<br>为什么值得看：多个模型规模、两个模型家族、多类推理任务上一致胜过纯结果训练与先前稠密信用方法，步时基本不变、达到 Dr. GRPO 最终性能的训练时间短约 25%，且已开源代码——便宜的稠密信号又多一条路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36549">CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards</a>
+            <p class="keywords">关键词：RLVR、CIPS、前缀信用（prefix credit）、稠密信号（dense signals）</p>
+          </li>
+          <li class="item">
+            <p>机构：字节跳动 Seed（ByteDance Seed）、南京大学<br>核心价值问题：在世界模型里做 RL 能否规模化、并真正提升机器人策略对未见真实任务的泛化，此前缺系统的 scaling 证据。<br>方法：把统一多模态模型 Omni 微调成可闭环 rollout 的世界模型，用 agent 驱动的任务构建流水线从机器人视频里批量造任务，在世界模型里并行采样、以 VLM 奖励模型反馈用 PPO 优化 VLA 策略，任务数从 16 扩到 1,024、初始场景 16,384 个。<br>为什么值得看：228 个未见真实机器人任务上成功率从 RL 前 41.58% 升到 70.70%，且指令跟随与执行速度同步改善——世界模型 RL 的 scaling law 式证据，对具身后训练路线很有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35592">Scaling Reinforcement Learning in World Models for Generalist Embodied Agents</a>
+            <p class="keywords">关键词：世界模型 RL（world-model RL）、具身 agent（embodied agents）、scaling、机器人泛化（robot generalization）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学、Southern Illinois University-Edwardsville 等<br>核心价值问题：给预训练 VLA 做真机 RL 时，纯视觉的动作噪声 steering 抓不住接触力动态，高维噪声探索低效，低频动作块又跟不上高频接触变化。<br>方法：ForceSteer 把近期力/力矩历史与视觉、本体感知一起决定噪声初始化，用自回归方式把高维潜噪声拆成连续低维块生成，执行时以高频力反馈做自适应柔顺控制，并用惩罚过大力与力波动的力感知奖励。<br>为什么值得看：把“力”显式引入 VLA 的 RL 探索与执行回路，正对接触丰富操作（插拔、装配类）最痛的三个工程问题；真机 RL 从视觉 steering 走向力觉闭环的一个具体样本。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37085">ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning</a>
+            <p class="keywords">关键词：VLA 强化学习（VLA reinforcement learning）、ForceSteer、力引导探索（force-guided exploration）、真机 RL（real-robot RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：Stanford University、Rovo Labs<br>核心价值问题：人形机器人每个新任务都要录人类演示太贵；用视频模型生成演示时，3D 重建与重定向误差会让手偏离演示中的接触点，策略只能重新摸索抓取。<br>方法：KIT 显式表示生成演示中身体与物体、地面接触的时机与位置，同一套接触信息同时指导 3D 人体重建、向灵巧手人形机器人的重定向，以及经可微世界模型的策略学习；三个多物体任务各只用一条生成视频学习。<br>为什么值得看：三任务成功率 83.8–92.5%、每策略平均 2.7 GPU 小时，同等仿真步数下 PPO 一次交付都完不成；行李箱任务上两种方法交付率同为 98.1%，但复现演示抓取的比例是 92.5% 对 17.2%——只看成功率会掩盖抓取保真度的巨大差异。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37691">Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、接触保持（contact preservation）、视频生成演示（video-generated demonstrations）、loco-manipulation</p>
+          </li>
+          <li class="item">
+            <p>机构：LIX, École Polytechnique, CNRS, IPP（巴黎综合理工学院）<br>核心价值问题：双人近距离协作需要主动接触、避免穿透、彼此实时适应，但只有部分自我中心观测，且没有双人交互数据可用。<br>方法：把问题建模为去中心化多智能体控制：两个虚拟人共用一个策略与一个从单人动作数据学到的共享潜动作空间，在联合潜空间里用集中式轨迹优化合成交互演示，再用这些演示 bootstrap 在线多智能体 RL。<br>为什么值得看：九个任务上两接触任务成功率从纯在线 RL 的 40% 升到 82%、四接触从 20% 升到 69%——无双人数据学接触协作，潜空间合成演示+在线 RL 的组合值得多智能体与具身方向借鉴。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37736">Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction</a>
+            <p class="keywords">关键词：去中心化多智能体（decentralized multi-agent）、双人协作（two-person collaboration）、潜动作空间（latent action space）、接触交互（contact-rich interaction）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学<br>核心价值问题：视觉奖励/价值模型的好坏通常用离线时间相关性与轨迹排序来评，但离线高分是否真的能带来策略学习收益，一直没被直接检验。<br>方法：作者在仿真与真机上做 RL 实验对照：构造受控变换使奖励的排序分数完全相同、学习结果却大相径庭，并比较按离线分数选奖励模型与随机选的差别。<br>为什么值得看：结论很硬——离线高分不稳定地转化为学习增益，加了高分奖励甚至会拖累学习，按离线分数选模型不比随机选好；以后凡声称奖励模型改进策略学习的，都应要求直接的 RL 证据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36350">Same Rankings, Different Learning Outcomes: Evaluating Visual Rewards for Robot Learning</a>
+            <p class="keywords">关键词：视觉奖励（visual rewards）、机器人学习（robot learning）、离线评测（offline evaluation）、奖励模型选择（reward model selection）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Oxford（OATML）、Federal University of Rio Grande do Sul、University of Alberta、Amii<br>核心价值问题：LLM 规划能力的提升常归功于 RL 后训练，但该训单域专家、多域通才，还是先训专家再蒸馏成通才，公开证据很少。<br>方法：在 IPC 2023 Learning Track 的规划域上，用 Gemma 4 E4B 与 Ministral 3 3B Reasoning 两个开放权重模型系统比较三种 GRPO 后训练配方：单域专家、多域通才、多教师 on-policy 蒸馏。<br>为什么值得看：通才与蒸馏模型在全部对照中都胜过专家（包括归一化训练预算后）——对“多域 RL 该怎么组织训练”给了一个干净的实证答案，与多任务后训练的直觉一致但此前缺对照。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36734">Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning</a>
+            <p class="keywords">关键词：RL 后训练（RL post-training）、规划能力（planning）、专家与通才（experts vs generalists）、蒸馏（distillation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1222-morning-academic">
         <header class="round-header">
           <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
@@ -1612,7 +1660,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-1630-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 20 日及之前）</summary>
+<section class="round" aria-labelledby="round-1220-1630-academic">
         <header class="round-header">
           <h2 id="round-1220-1630-academic">12 月 20 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -1625,7 +1675,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-1230-academic">
+<section class="round" aria-labelledby="round-1220-1230-academic">
         <header class="round-header">
           <h2 id="round-1220-1230-academic">12 月 20 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -1638,7 +1688,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-morning-academic">
+<section class="round" aria-labelledby="round-1220-morning-academic">
         <header class="round-header">
           <h2 id="round-1220-morning-academic">12 月 20 日早报</h2>
           <span class="count">4 条</span>
@@ -1666,8 +1716,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 19 日及之前）</summary>
 <section class="round" aria-labelledby="round-1219-morning-academic">
         <header class="round-header">
           <h2 id="round-1219-morning-academic">12 月 19 日早报</h2>
@@ -5378,7 +5426,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 22 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 23 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
