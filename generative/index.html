@@ -383,6 +383,44 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1223-morning">
+        <header class="round-header">
+          <h2 id="round-1223-morning">12 月 23 日早报</h2>
+          <span class="count">6 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Picsart 推出自研 AI 视频模型 Firegoat 1.0 及更快更便宜的 Turbo 版，两版均可由文本、首尾帧或最多 15 个图/视频/音频参考生成 5–15 秒带原生声音的 480p–1080p 片段，已上线 AI Playground、Flow、视频编辑器与 API 平台。厂商自报计价为 Turbo 每秒 1–2 credits、标准版 1–4 credits，低于其平台内其他第三方模型，并限时给新 Pro/Ultra 网页订阅者 30 天无限生成；架构与基准未公布，质量说法未经独立验证。</p>
+            <a class="source-link" href="https://picsart.com/blog/introducing-firegoat-ai-video-model/">Introducing Firegoat 1.0: Picsart&#x27;s Own AI Video Model</a>
+            <p class="keywords">关键词：AI 视频模型（AI video models）、Firegoat 1.0、Picsart、原生声音（native audio）</p>
+          </li>
+          <li class="item">
+            <p>Ideogram 发布 4.6 Layerize，可把一张成品图（海报、广告、封面，无需原始设计文件）拆成补全背景、透明前景对象层与可改写的文字层，API 返回每层位置与叠放顺序，适合广告多市场改价、翻译标题等批量适配。厂商自报 2K 图约 37 秒、API $0.04/图加 $0.03/前景层（上限 $0.94），并引 Rapidata 人类评测称其在七个分层模型中居首（厂商引用口径，非独立复核）；被遮挡背景为模型重建猜测，发布前需人工检查。</p>
+            <a class="source-link" href="https://ideogram.ai/models/ideogram-4.6-layerize/">Ideogram 4.6 Layerize 官方模型页：把成品图拆成可编辑图层与文字</a>
+            <p class="keywords">关键词：图像分层（image layerization）、Ideogram Layerize、可编辑图层（editable layers）、文字层（text layers）</p>
+          </li>
+          <li class="item">
+            <p>BFL 发布视频超分工具 V2，单次处理上限由 20 秒升至 60 秒、保留源帧率至 30fps，Creative 模式最高 5 倍放大（480p 一次到 4K），Precise 模式最高 3 倍、厂商称速度约为 V1 两倍。注意 Creative 会重绘细节、可能改变人脸/产品/文字，保真场景应选 Precise；厂商自报盲测偏好（胜过 Topaz Astra 2 等）未公布方法，未经独立验证。</p>
+            <a class="source-link" href="https://docs.bfl.ai/api-reference/models/upscale-a-video-with-flux-3">Black Forest Labs 官方 API 文档：Upscale a video with FLUX 3（V2 规格）</a>
+            <p class="keywords">关键词：视频超分（video upscaling）、FLUX 3、Black Forest Labs、4K 放大（4K upscaling）</p>
+          </li>
+          <li class="item">
+            <p>阿里实时交互开放世界模型 HappyOyster 1.5 的 Adventure 模式（happyoyster-1.5-adventure）已上架阿里云百炼/Model Studio API：由文本加首帧图实时生成可探索的数字世界，支持 480p/720p、最长 600 秒会话，并新增探索中用自由文本指令改场景/指挥角色。值得看的是世界模型从演示走向按秒计费的开发者 API（据二手核价，北京区 720p 约 ¥0.30/秒、无免费额度）；模型本体 12 月 15 日已发布，本窗口的新进展是 API 上架与官方推广，延迟与一致性数字为厂商口径。</p>
+            <a class="source-link" href="https://help.aliyun.cn/en/model-studio/happyoyster-overview">阿里云 Model Studio 官方文档：HappyOyster Overview（Adventure 1.5 规格）</a>
+            <p class="keywords">关键词：实时世界模型（real-time world models）、HappyOyster、可探索世界（explorable worlds）、阿里云 Model Studio</p>
+          </li>
+          <li class="item">
+            <p>Z.ai 将 11 月 23 日发布的旗舰模型 GLM-5.4 开放权重（zai-org/GLM-5.4），约 754B 参数的 Loop Transformer（28 层共享权重循环两遍）、1M 上下文、支持文本/图像/视频输入，权重约 780GB、属多卡服务器规模，附 vLLM/SGLang/TokenSpeed/Transformers 部署支持。许可证近 MIT，但年营收超 100 亿美元的 MaaS 业务需先过 Z.ai 安全审查；「智能 comparable to 2T–3T 模型」为厂商自报，模型卡未公布旗舰基准分数。</p>
+            <a class="source-link" href="https://x.com/Zai_org/status/2135764857261838341">Z.ai 官方 X 发布帖：GLM-5.4 开放权重</a>
+            <p class="keywords">关键词：开放权重（open weights）、GLM-5.4、Loop Transformer、1M 上下文（1M context）</p>
+          </li>
+          <li class="item">
+            <p>Suno 宣布网页版可直接使用 HappyWan、Seedance 2.5、Seedance 2.6、Kling 4.5 与 Muse Video 2 五款视频模型，不再必须经 MCP 连接 AI 助手，音乐生成与 MV 画面可在同一工作流完成。生态信号在于音频平台正变成视频模型聚合入口；官方帖未公布各模型在 Suno 内的价格与限额，生成前需看账号内 credits 消耗。（未取得 Suno 官方 X 原帖直链，链的是逐字转引其原帖的二手页面。）</p>
+            <a class="source-link" href="https://dibdab.com/news/2026/12/23/suno-video-models-on-web">Suno 官方 X 原帖转述：五款视频模型直连 Suno 网页版</a>
+            <p class="keywords">关键词：视频模型聚合（video model aggregation）、Suno、Seedance、音乐视频工作流（music video workflow）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1222-1630">
         <header class="round-header">
           <h2 id="round-1222-1630">12 月 22 日 16:30 轮</h2>
@@ -537,7 +575,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-0830">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 20 日及之前）</summary>
+<section class="round" aria-labelledby="round-1220-0830">
         <header class="round-header">
           <h2 id="round-1220-0830">12 月 20 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -550,7 +590,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-morning">
+<section class="round" aria-labelledby="round-1220-morning">
         <header class="round-header">
           <h2 id="round-1220-morning">12 月 20 日早报</h2>
           <span class="count">4 条</span>
@@ -578,8 +618,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 19 日及之前）</summary>
 <section class="round" aria-labelledby="round-1219-0830">
         <header class="round-header">
           <h2 id="round-1219-0830">12 月 19 日 08:30 轮</h2>
@@ -5777,6 +5815,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1223-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：首尔国立大学、NVIDIA<br>核心价值问题：第一人称视频里佩戴者的动作同时决定相机轨迹与所见画面，能否用一个模型把视频、头部相机轨迹和全身动作统一建模、互相生成？<br>方法：EgoUniVerse 把相机与身体姿态表示成类视频的二维图（含视野外身体的 canonical body map），用 embodied tower 与预训练视频 Transformer 耦合，并在相机/身体姿态流形上做 flow matching；同一模型可由首帧+文本联合生成三路信号、由视频恢复相机与身体动作、或按给定相机与身体动作合成视频。<br>为什么值得看：作者自报在 NymeriaPlus 与 Ego-Exo4D 上重建与模拟均超过专用估计器和视频生成器，且生成的视频、相机与身体动作彼此一致；这是把具身世界模型从“只生成像素”推向“像素—轨迹—身体”闭环的一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37754">EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations</a>
+            <p class="keywords">关键词：第一人称世界模型（egocentric world modeling）、EgoUniVerse、相机轨迹（camera trajectories）、全身动作（full-body motion）</p>
+          </li>
+          <li class="item">
+            <p>机构：Amazon Prime Video、耶路撒冷希伯来大学<br>核心价值问题：相机可控视频扩散模型沿多条轨迹分别重渲染同一动态场景时，输入视频没拍到的区域在各视角间互相矛盾，能否不训练、不估深度就让多视角一致？<br>方法：Camsistency 利用冻结相机可控模型注意力中隐含的几何对应：用 grounding gate 检出新视角的未观测 token，再以跨视角注意力路由只把这部分内容对齐到先前生成的视角，已观测区域保持忠于输入视频。<br>为什么值得看：作者自报在两个模型家族的三个骨干上，未观测区域跨视角匹配像素比最高提升 2.8 倍、该区域 4D 重建留出 PSNR 最高提升 4.2 dB，并超过显式几何一致性方法；免训练即插即用，对多机位重渲染很实用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37715">Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing</a>
+            <p class="keywords">关键词：多轨迹视频重渲染（multi-trajectory video re-rendering）、Camsistency、注意力路由（attention routing）、视角一致性（view consistency）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学<br>核心价值问题：交互式世界模型难以同时做到无界空间持久、忠实编辑、离屏自主演化和无漂移观测，因为记忆、物理与外观被纠缠在有界 rollout 里，能否用显式 3D 状态解耦？<br>方法：VoxWM 以无界的显式 Global Voxel Map 作为跨模块、跨帧的唯一状态接口，确定性外部存储负责空间寻址与用户交互，三个只经离散体素读写通信的神经算子分别做邻域条件空间扩展（VoxGen）、带静态保持门控的离屏物理演化（VoxEvolve）和无状态单帧渲染（Vox2Pix）。<br>为什么值得看：作者自报闭环端到端基准上长时程重访 LPIPS 降低 76%–81%、长时间漫游后实时结构编辑保留率 100%、离屏动态演化 IoU 提升 3.4–4.4 倍；“显式外部 3D 状态+模块化算子”是与纯视频世界模型路线对照鲜明的另一条路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37697">VoxWM: A Self-Evolving Voxel World Model</a>
+            <p class="keywords">关键词：体素世界模型（voxel world models）、VoxWM、显式 3D 状态（explicit 3D state）、无界空间（unbounded space）</p>
+          </li>
+          <li class="item">
+            <p>机构：Rhine AI Lab、巴塞尔大学<br>核心价值问题：扩散语言模型能并行、任意顺序解码，但强推理模型要么是自回归、要么训练极贵，能否用小得多的算力从零训出会做数学/代码/科学推理的扩散语言模型？<br>方法：Basil 1B 是 10 亿参数块扩散语言模型：32-token 块内 uniform-state 扩散、中间层循环的扩散 Transformer、去噪遍间 self-conditioning；SFT 后做 RL 后训练，训三个领域专家再合并并缩放更新；配 self-speculative 解码器与专用推理引擎一次提交多个 token。<br>为什么值得看：作者自报预训练+微调约 89B token、单节点 1500 H200 GPU 小时、全流程约 2×10^21 FLOPs，四个推理基准上追平训练算力多 55–185 倍的 1.7B–8B 扩散模型并超过同规模自回归模型，单 H200 最佳精度约 900 token/秒、FP8 超 1400 token/秒；完整配方与各阶段成本都公开，复现价值高。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37545">Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、Basil 1B、推理训练（reasoning training）、块扩散（block diffusion）</p>
+          </li>
+          <li class="item">
+            <p>机构：深圳大学、吉林大学、香港理工大学<br>核心价值问题：检索增强长视频生成要在有限上下文预算里找回相关历史帧，现有学习式检索多用帧级表征、丢细粒度时空信息且依赖任务监督，能否免训练地构造更好的检索查询？<br>方法：POT-RAG 用 patch 级最优传输（OT）做免训练检索：以近期窗口最早帧为空间锚点，按时间顺序以时间调制 OT 逐步建立 patch 对应，强匹配 patch 经负载归一化聚合更新演化中的虚拟帧，低置信残差 patch 作为新视觉证据直接保留，最后与锚点拼接、均值池化后经冻结检索自编码器投影成查询。<br>为什么值得看：作者自报在 MovieGenBench 128 条提示、三个自回归骨干上取得强的长时程视频生成表现（具体指标见原文）；把检索粒度从帧降到 patch 且零训练，是长视频一致性的一条轻量路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37429">POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation</a>
+            <p class="keywords">关键词：长视频生成（long video generation）、POT-RAG、最优传输检索（optimal transport retrieval）、patch 级表征（patch-level representations）</p>
+          </li>
+          <li class="item">
+            <p>机构：南京理工大学<br>核心价值问题：文本引导图像编辑中，无反演方法可直接编辑却常误改无关内容，反演方法保结构却牺牲编辑自由度，能否兼得两者？<br>方法：DriftRect 保留原生的源—目标速度差作为编辑驱动力，用源图反演提供辅助参照；比较源条件与目标条件的响应来判定何处该鼓励改变、何处该保护源图，以外部速度阻尼与有界源参照修正抑制漂移，再用通道—时间释放与改变 token 补偿支撑目标编辑，并以 Block-wise Weight Reuse 减少权重搬运。<br>为什么值得看：作者自报在 PIE-Bench 上相对 FlowEdit 把 LPIPS-I 与背景 LPIPS 分别降低 2.46% 与 3.02%，4 GiB 权重流式加载下 BWR 使同控制器缓存执行加速 1.741 倍且保持所测 BF16 输出；编辑忠实度与低显存部署同时受益。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37181">DriftRect: Selective Trajectory Rectification for Faithful Flow-Based Image Editing</a>
+            <p class="keywords">关键词：流式图像编辑（flow-based image editing）、DriftRect、轨迹矫正（trajectory rectification）、保真编辑（faithful editing）</p>
+          </li>
+          <li class="item">
+            <p>机构：山东大学软件学院<br>核心价值问题：TRELLIS.2 等潜在流 3D 生成模型能生成任意拓扑，却常产生非流形结构，下游简化与切片受损，能否不改表示就把拓扑修规整？<br>方法：TopoFT 是拓扑感知的在线后训练：诊断出 Stage-2 shape-SLat 生成是拓扑不规整的主要来源，把网格级 group-relative advantage 分解为可加的 token 归因（求和等于网格级 advantage），再用锚定双分支目标强化有利的局部轨迹、稳定抑制不利轨迹。<br>为什么值得看：作者自报四个未见基准上非流形边/顶点与边界边一致减少且几何保真无系统性退化，激进 QEM 简化下达标率从 52.7%–91.0% 升到 95.8%–99.4%，下游切片 open-wall 比从 15.7%–22.9% 降到 8.0%–14.5%；3D 生成从“好看”走向“可用”的关键一环。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36843">Taming TRELLIS.2: Topology-Aware Online Post-Training for 3D Mesh Generation</a>
+            <p class="keywords">关键词：3D 网格生成（3D mesh generation）、TRELLIS.2、拓扑感知后训练（topology-aware post-training）、非流形结构（non-manifold structures）</p>
+          </li>
+          <li class="item">
+            <p>机构：特拉维夫大学、Google DeepMind、内盖夫本-古里安大学 INSIGHT Lab<br>核心价值问题：视频世界模型走远再回到旧地点时必须找回很久以前的视觉信息，全历史塞进上下文不可扩展，固定状态、增长档案或显式 3D 重建各有取舍，能否学一个紧凑可检索的空间记忆？<br>方法：提出 learned spatial memory codec：每个视频块压缩成少量条目，每条配一个紧凑索引 landmark（概括条目并记录观测位置与时间）；reader 先按位姿分层选出固定数量最相关 landmark，再只读对应条目构成生成上下文。<br>为什么值得看：作者自报该记忆在紧凑存储、高效检索与一致生成间取得平衡，能处理视角变化与完整掉头的重访，并演示从近两小时观测中检索（远超训练时程）；图示口径为朴素历史 12.6 GiB/小时、朴素检索 19 ms/查询的对照（作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36761">Learning a Spatial Memory Codec for Video World Models</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、空间记忆 codec（spatial memory codec）、可检索记忆（retrievable memory）、长程一致性（long-term consistency）</p>
+          </li>
+          <li class="item">
+            <p>机构：阿里巴巴集团高德（AMAP）<br>核心价值问题：像素空间扩散模型复兴但训练效率不及潜在空间模型，现有表示一致性预训练依赖对比学习与手工增强、预设不变性会妨碍向分布差异大的下游迁移，能否无增强地预训练？<br>方法：Masked Pixel-space Generative Pretraining（MPG）基于掩码图像建模：训编码器恢复被掩码的图像区域，并把预测在不同噪声水平间对齐，不用任何现成（off-the-shelf）语义编码器、不用手工增强。<br>为什么值得看：作者自报在相同架构与微调设置下，七个下游数据集上生成表现都更好，ImageNet-256 上保持有竞争力，且对手工增强的不变性更弱、微调后更能保留预训练表示几何；为像素扩散提供了一条可迁移的预训练路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36664">Masked Generative Pretraining Improves Cross-Dataset Transfer in Pixel-Space Diffusion</a>
+            <p class="keywords">关键词：像素空间扩散（pixel-space diffusion）、掩码生成预训练（masked generative pretraining）、跨数据集迁移（cross-dataset transfer）、无增强预训练（augmentation-free pretraining）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院大学<br>核心价值问题：潜在扩散生成的 latent 与真实数据编码出的 latent 之间有差距，重建保真与生成建模互相拉扯，能否让去噪器与解码器共享骨干、互相适配？<br>方法：Denoise-decode Joint Transformer（DJT）联合学习去噪与图像重建：共享骨干被两个目标共同塑造，各任务头专精自身任务；推理时模型如递归 Transformer，先作去噪器迭代产出最终 latent，再作解码器把 latent 映射成图像。<br>为什么值得看：作者自报 ImageNet 上 DJT-XL 达到 gFID=0.97、参数比对照流水线少 30%，且联合训练增强去噪与解码表示的对齐；代码与模型已公开，是对“VAE+扩散两段式”范式的简洁挑战。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36551">Unifying Latent Denoiser with Decoder Makes Robust Image Generation</a>
+            <p class="keywords">关键词：潜在扩散（latent diffusion）、去噪解码联合（denoise-decode joint）、DJT、图像生成（image generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Netflix、斯坦福大学、伊利诺伊大学厄巴纳-香槟分校<br>核心价值问题：视频运动控制要同时规定平移与旋转，但训练旋转控制需要真实素材没有的逐帧六自由度标注，仿真/机器人数据又有域偏移，能否只用真实视频学会 6-DoF 运动控制？<br>方法：Swivel 利用 3D 基础模型的输出自动提出片段的刚性部件并测量每个部件的 6-DoF 运动、无需人工标注，把普通素材变成带 6-DoF 轨迹的大规模语料；再以屏幕空间旋转立方体为条件信号训练视频扩散模型做稀疏而精确的 6-DoF 控制，支持图生视频与修复式视频编辑。<br>为什么值得看：作者自报其 6-DoF 运动跟随比先前运动控制更准、720p 生成质量高于基线、人类评测大幅偏好 Swivel；把“无标注真实视频”变成运动控制监督信号，数据路线很有启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36404">Swivel: Learning Rotation-Aware Video Motion Control from Real-World Videos</a>
+            <p class="keywords">关键词：视频运动控制（video motion control）、Swivel、6-DoF 旋转（6-DoF rotation）、真实视频学习（real-world video learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学圣克鲁兹分校、Adobe Research<br>核心价值问题：生成式图像编辑靠文本（至多加掩码）难以精确操控物体，稀疏点既直观又带精确空间信息，但缺带点对应的训练数据、拖拽类方法处理不了插入等常见编辑，怎么办？<br>方法：PointEdit 以稀疏点控制编辑：每个点是一个 token、由扩散 Transformer 的旋转位置编码放到自身坐标处；用精确对应已知的合成渲染数据训练，借预训练编辑器的强生成先验，仅靠合成数据就学会移动、旋转、缩放、关节活动、移除与插入等点控编辑，并新建 PointEdit-Render 与 PointEdit-Real 两个基准。<br>为什么值得看：作者自报编辑精度相对 FLUX.2 骨干大幅提升并超过通用商业基线；点控是比文本+掩码更贴合设计师手势的编辑接口，合成数据即可教会这一点值得注意。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35856">PointEdit: Precise and Intuitive Image Editing with Sparse Control Points</a>
+            <p class="keywords">关键词：稀疏点控制编辑（sparse point-controlled editing）、PointEdit、扩散编辑（diffusion editing）、精确操控（precise manipulation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1222-2030-academic">
         <header class="round-header">
           <h2 id="round-1222-2030-academic">12 月 22 日 20:30 轮</h2>
@@ -5962,7 +6068,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-2030-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 20 日及之前）</summary>
+<section class="round" aria-labelledby="round-1220-2030-academic">
         <header class="round-header">
           <h2 id="round-1220-2030-academic">12 月 20 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -5980,7 +6088,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-1230-academic">
+<section class="round" aria-labelledby="round-1220-1230-academic">
         <header class="round-header">
           <h2 id="round-1220-1230-academic">12 月 20 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -5993,7 +6101,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-morning-academic">
+<section class="round" aria-labelledby="round-1220-morning-academic">
         <header class="round-header">
           <h2 id="round-1220-morning-academic">12 月 20 日早报</h2>
           <span class="count">12 条</span>
@@ -6061,8 +6169,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 19 日及之前）</summary>
 <section class="round" aria-labelledby="round-1219-2030-academic">
         <header class="round-header">
           <h2 id="round-1219-2030-academic">12 月 19 日 20:30 轮</h2>
@@ -10197,7 +10303,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 22 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 23 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

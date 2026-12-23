@@ -383,6 +383,57 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1223-0830">
+        <header class="round-header">
+          <h2 id="round-1223-0830">12 月 23 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>LiveKit 推出圣诞季实时语音 agent 演示：可全家一起给圣诞老人打电话、确认自己在好孩子还是淘气名单上，底层称由 Atmanity Atmee v2 与 LiveKit Agents 驱动。可见文本技术细节不多，价值主要在看消费级多人实时语音 agent 的产品形态；为厂商自述，未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7541537758725591041/">LiveKit：Atmee v2 与 LiveKit Agents 驱动的全家圣诞老人通话演示（LiveKit 帖子）</a>
+            <p class="keywords">关键词：实时语音 agent（real-time voice agents）、LiveKit Agents、Atmee v2、多人通话（multi-party calls）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1223-morning">
+        <header class="round-header">
+          <h2 id="round-1223-morning">12 月 23 日早报</h2>
+          <span class="count">6 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>LiveKit Agents 1.9.7 于 12 月 22 日发布：新增 PolyAI Dialog-RSN-1 实时语音插件（知识话题+工具调用）、Gradium FullDuplexTTS（单流双/三说话人、`&lt;speaker&gt;` 标签与情绪/停顿标记）、TTS fallback 粘性路由与 worker 敏感 DTMF 权限；同时 AssemblyAI 即将退役的流式 STT 模型开始给出迁移警告（2027 年 2 月 1 日前迁至 assemblyai-stt-3-7-realtime-agent）。其中 VLM Run 实时视频部分昨日已推送，此处只取语音增量；链接为 GitHub release notes 镜像页（搜索未返回 github.com 原页）。</p>
+            <a class="source-link" href="https://newreleases.io/project/github/livekit/agents/release/livekit-agents@1.9.7">livekit-agents@1.9.7 发布说明：PolyAI、Gradium 全双工 TTS 与 AssemblyAI 迁移警告（GitHub release notes 镜像）</a>
+            <p class="keywords">关键词：LiveKit Agents 1.9.7、PolyAI Dialog-RSN-1、全双工 TTS（full-duplex TTS）、AssemblyAI 迁移（migration）</p>
+          </li>
+          <li class="item">
+            <p>HarnessRouter 于 12 月 22 日发布开源 Realtime Harness（Apache 2.0）：把实时语音做成现有 agent 的一个通道，共享同一套工具、记忆与技能，经 Unified Harness Protocol 接入，每通电话可选 Azure OpenAI gpt-realtime-2.1 或 Gemini Live，工具调用走自有 MCP 服务器并留完整通话记录，支持 WebSocket/WebRTC 与断线 20 秒内恢复。它直接对标 Vapi/Retell/ElevenLabs Agents 等按分钟计费的语音平台，主张自托管只付模型费；数字为项目自报、未经独立验证，属独立团队新发布，成熟度待观察。</p>
+            <a class="source-link" href="https://harnessrouter.ai/harnesses/realtime-harness">Realtime Harness：开源实时语音 agent harness（HarnessRouter 官方页）</a>
+            <p class="keywords">关键词：实时语音 harness（realtime voice harness）、HarnessRouter、自托管（self-hosting）、MCP</p>
+          </li>
+          <li class="item">
+            <p>Skydive Duo 的代码与权重于 12 月 22 日正式放出（GitHub 代码、HF 与 ModelScope 权重，CC0 1.0）：含三个语音 checkpoint——全双工 Skydive Duo（14.26GB，每 120ms 输出门控概率与 DuoCodec 码）、Audio MoT（识别+合成）、EditX，合计 26.29GB。论文（arXiv:2612.27098）此前已推送，此条仅为权重/代码落地的后续进展；160ms 首音等数字为作者自报、未经独立验证，15B 模型开源计划已取消、文件已撤下。</p>
+            <a class="source-link" href="https://huggingface.co/Skywalker0410/SkydiveDuo">Skywalker0410/SkydiveDuo：全双工语音模型权重与代码（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：全双工语音（full-duplex voice）、Skydive Duo、开源权重（open weights）、DuoCodec</p>
+          </li>
+          <li class="item">
+            <p>Coval 创始人 Brooke Hopkins 称，截至 12 月 16 日其基准上按 time-to-final-segment 最快的四个语音转文字模型为 Saidwire Wire-1（19ms）、Baseten Qwen3-ASR 1.7B（20ms）、AirCaps Live-1（26ms）、Reson8 Rumble-2（28ms），均于 7 月 21 日之后加入。这是 Coval 自家基准、未经独立验证，且帖中只报速度、未附准确率——选型时要和 WER 一起看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7541533122430095360/">Coval 基准：最快的四个语音转文字模型，time-to-final-segment 19–28ms（Brooke Hopkins 帖子）</a>
+            <p class="keywords">关键词：STT 基准（STT benchmarks）、Coval、流式延迟（streaming latency）、time-to-final-segment</p>
+          </li>
+          <li class="item">
+            <p>Tavus 工程师 Gustavo García 的「2026 Wrapped for Voice &amp; Video AI」把 41 期通讯回顾成 10 个故事：全双工模型成主流、快速对话模型与大推理模型分化、Avatar 走向全身视频、voice agent 测试在 Q4 成为独立品类。属作者个人回顾与观点综合，无新实测数据，但对今年语音/视频 AI 的脉络梳理值得一读。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7541526050455945217/">2026 Wrapped for Voice &amp; Video AI：41 期通讯回顾成 10 个故事（Gustavo García 帖子）</a>
+            <p class="keywords">关键词：voice AI 年度回顾（year in review）、全双工模型（full-duplex models）、Avatar、agent 测试（agent testing）</p>
+          </li>
+          <li class="item">
+            <p>Tsahi Levent-Levi 的 WebRTC Weekly #670 指出，3 月时主要语音 AI 应用用了三种不同传输（ChatGPT/Grok 用 WebRTC、Gemini 用自研 UDP、Claude 用 WebSockets），并问到 12 月还剩几种，暗示传输层在收敛；文中还提到 Gustavo García 在丢包条件下对比 WebRTC 与 MoQ、WebTransport、WebSocket，以及 Cloudflare SFU 开始 beta 接受电话呼入。属通讯/分析师说法，传输与基准细节未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7541523882915069952/">WebRTC Weekly #670：语音 AI 应用的传输层在收敛吗（Tsahi Levent-Levi 帖子）</a>
+            <p class="keywords">关键词：WebRTC、传输层（transport layer）、WebSockets、语音 AI 应用（voice AI apps）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1222-2030">
         <header class="round-header">
           <h2 id="round-1222-2030">12 月 22 日 20:30 轮</h2>
@@ -592,7 +643,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 20 日及之前）</summary>
+<section class="round" aria-labelledby="round-1220-2030">
         <header class="round-header">
           <h2 id="round-1220-2030">12 月 20 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -605,7 +658,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-1230">
+<section class="round" aria-labelledby="round-1220-1230">
         <header class="round-header">
           <h2 id="round-1220-1230">12 月 20 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -618,7 +671,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-morning">
+<section class="round" aria-labelledby="round-1220-morning">
         <header class="round-header">
           <h2 id="round-1220-morning">12 月 20 日早报</h2>
           <span class="count">5 条</span>
@@ -651,8 +704,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 19 日及之前）</summary>
 <section class="round" aria-labelledby="round-1219-1630">
         <header class="round-header">
           <h2 id="round-1219-1630">12 月 19 日 16:30 轮</h2>
@@ -8311,6 +8362,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1223-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：The Chinese University of Hong Kong, Shenzhen、Huawei Institute of Media Technology and Experience Design、Amphion Technology Co., Ltd.<br>核心价值问题：通用音频修复（语音/歌唱/音乐、复合退化）靠生成式模型&quot;合成&quot;干净内容，但生成自由度不受控就会幻觉出原信号不支持的内容；常规两招各有毛病——奖励后训练对所有域一律猛推，已饱和的域继续吃噪声更新；CFG 的空参考把退化输入这个最关键证据丢掉了。<br>方法：AnyEnhance2 是单个 500M flow-matching 模型：Headroom-Anchored RL 逐域跟踪、奖励信号不可靠时把该域拉回稳定监督目标；Condition-Swap Guidance 用输入自身条件段的置换副本（同内容、错时序）替代空参考，给出结构感知的引导方向。<br>为什么值得看：六个测试集上退化输入 MOS 从 2.55 提到 4.12，音乐系统里谱保真与美学分均为最优；CSG 还能迁移到离散 token 语音增强模型——&quot;控制生成自由度&quot;这个提法对语音增强/修复的忠实度问题很对症。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37562">AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration</a>
+            <p class="keywords">关键词：通用音频修复（universal audio restoration）、AnyEnhance2、生成自由度（generative freedom）、忠实修复（faithful restoration）</p>
+          </li>
+          <li class="item">
+            <p>作者：dots.scribe Team<br>核心价值问题：真实多人转写要同时定&quot;谁说的、说了什么、什么时候&quot;，长录音、频繁轮换、重叠语音下，流水线式 ASR+diarization 拼接容易在重叠处躲避作答、指标也照不出来。<br>方法：dots.scribe 是端到端中英双语说话人归属 ASR（SA-ASR），由 Qwen3-Omni-30B-A3B-Instruct 微调，0.65B 音频塔+30B（3B 激活）MoE 语言模型；交错十进制时间戳做时间定位不扩词表，GSPO-token 后训练（R3+IcePOP 稳定）；单次推理不滑窗，主打 2–8 人、可外推 12+ 人与约 25–30 分钟（64K 上下文）；评测另加帧级重叠 F1 与 SOR@0.6s 暴露重叠躲避。<br>为什么值得看：CHiME-8 NOTSOFAR-1 官方盲测单通道 tcpWER@5s 23.25%、DER@0.25s 5.43%；AMI/AliMeeting/AISHELL-4 六个双语会议切分（≤60 秒与约 10 分钟）联合转写+diarization 均称超开源与专有基线，18 个场景的域外集 diarization 错误与英文 cpWER 最低，且每个套件重叠 F1/召回最高——说话人归属 ASR 的完整技术报告，代码与模型已放 GitHub/HF。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37240">dots.scribe Technical Report</a>
+            <p class="keywords">关键词：说话人归属 ASR（speaker-attributed ASR）、dots.scribe、重叠语音（overlapping speech）、diarization</p>
+          </li>
+          <li class="item">
+            <p>机构：Sungkyunkwan University, Korea<br>核心价值问题：投机解码能加速自回归 LLM-TTS，但严格验证下草稿 token 接受率太低；已有放宽接受的方法又让输出分布偏离目标分布、掉音质。<br>方法：RAPID 把放宽式投机解码写成 KL 约束下的接受率最大化，导出 KL 预算内的最优接受准则；草稿模型再用目标模型生成轨迹蒸馏，对齐推理时上下文。<br>为什么值得看：相对纯目标模型推理最高 1.96 倍加速，速度-质量权衡优于已有放宽方法，代码已开源——给 LLM-based TTS 的推理加速提供了一个有分布偏离上界的接受准则，而不是拍脑袋阈值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36890">RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech</a>
+            <p class="keywords">关键词：投机解码（speculative decoding）、LLM-TTS、KL 约束（KL constraint）、RAPID</p>
+          </li>
+          <li class="item">
+            <p>机构：Alibaba Group、Renmin University of China、Tsinghua University、Alibaba-NTU Global e-Sustainability CorpLab（Nanyang Technological University, Singapore）<br>核心价值问题：客服 TTS 要自然、音色一致、角色风格对、非语言事件（笑、停顿等）可控、对话交付真实，但常规感知质量与说话人相似度指标根本测不到这些行为。<br>方法：FineCtrl-TTS 是模型无关框架：话语级风格/语速指令+token 对齐的非语言标签；配套 FineCustomer 数据（3,135 对结构化训练对+1,000 条留出评测）与 ContextualHL 可审计评测协议，分开测风格遵循、非语言事件实现、对话交付。<br>为什么值得看：CosyVoice3 微调后 ContextualHL 均分在 FineCustomer-RealWorld 从 0.54 升到 0.78、FineCustomer-SeedBench 从 0.43 升到 0.74，而常规指标几乎不变——正说明细粒度行为差异被旧指标漏测，指令 TTS 评测值得借这套分维度协议。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36760">FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis</a>
+            <p class="keywords">关键词：客服 TTS（customer-service TTS）、FineCtrl-TTS、细粒度评测（fine-grained evaluation）、语音控制（speech control）</p>
+          </li>
+          <li class="item">
+            <p>机构：XPeng Inc.、Peking University、The University of Hong Kong、Chinese Academy of Sciences、National University of Singapore、HKUST (GZ)、Zhejiang University、Nanjing University<br>核心价值问题：全双工语音 computer-use agent 要边听边看 GUI 边动手、不等轮次结束；闭源 Skydive 已演示但不开源，开源做法只是拼装现成模型——端到端音频微调伤语义与视觉定位，ASR 级联要等说完且丢副语言线索，双骨干语音模型又有音视频时钟撕裂。<br>方法：Skydive-Neo 把因果音频适配器与槽选择 CrossLink 端口（仅 0.43% VLM 端口、零额外延迟）联合对齐到冻结的 27B VLM，单条交错 128K 因果主干，再蒸馏一个事后多 token 预测（MTP）模块；零 CE 自蒸馏让冻结 VLM 当自己的文本教师，连续隐状态保留文本里没有的语调/停顿线索。<br>为什么值得看：跨模态 KL 降 58.3%，合成语音 OSWorld-Verified 47.50%（闭源 Skydive 约 51.76%，文本输入 60.00%），口语 GUI 准确率保住 91.67% 且 0.0 px 漂移；语音重叠 MTP 把无损解码从 44.5 提到 208.5 TPS（TP=2 响应 470ms）、662.6 TPS（TP=8 语音 TTFT 313ms），模型与代码已开源——原生全双工语音 agent 的开源复现路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36607">Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent</a>
+            <p class="keywords">关键词：全双工语音 agent（full-duplex voice agent）、computer-use、Skydive-Neo、开源（open source）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院计算技术研究所（ICT/CAS）、中国科学院大学<br>核心价值问题：语音语言模型要根据副语言线索（情绪、年龄等）同时调整&quot;说什么&quot;和&quot;怎么说&quot;，但教师引导适配的监督把通用回复能力与线索相关的局部调整混在一起，且措辞对了不保证合成语音的风格对。<br>方法：CueDuet 是双流 on-policy 蒸馏：文本流用同一教师对同一回复前缀做&quot;感知线索 vs 不感知线索&quot;双视角评估，两者分歧决定在哪些位置加重副语言适配监督；语音流用表达性文本-语音对适配的语音教师，以学生回复为条件引导生成兼顾内容忠实与风格。<br>为什么值得看：三个情绪/年龄敏感对话 benchmark、两个架构不同的语音语言模型上，线索响应内容与发声交付均超离线蒸馏与标准 on-policy 蒸馏，线索相关的安全增益尤其明显；文本损失分析显示监督持续集中在对线索敏感的位置——&quot;说什么/怎么说&quot;分开蒸馏的思路对 spoken dialogue 适配有借鉴。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36528">CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue</a>
+            <p class="keywords">关键词：副语言线索（paralinguistic cues）、口语对话（spoken dialogue）、on-policy 蒸馏（on-policy distillation）、CueDuet</p>
+          </li>
+          <li class="item">
+            <p>机构：Poseidon AI, Palo Alto, USA<br>核心价值问题：奖励驱动的众包朗读能快速采到长尾说话人、口音、设备与提示文本，但激励本身会催生跑题内容、敷衍朗读、甚至把高保真合成语音冒充真人，多语言语音数据的质量分布被激励结构悄悄塑形。<br>方法：CROWS 是 16 种语言的多语言语音语料+策展框架：从 547 万条初始池中按贡献者授权策展出约 82.1 万条（约 8k 小时、约 4.6 万贡献者画像），每条带溯源元数据、预处理与质量分、benchmark 切分与聚合排除率，并实证分析激励如何改变数据分布。<br>为什么值得看：语言验证在内容对齐之前就吃掉约 27% 可用产出；贡献者画像级行为模式比单条特征更能预测人工感知的失败——对多语言 ASR、合成音频检测与数据策展，这是一份把&quot;激励即数据分布&quot;量化的公开资源（HF 已放）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36307">CROWS: A Multilingual Speech Corpus and a Curation Framework for Adversarially Incentivized Crowdsourcing</a>
+            <p class="keywords">关键词：多语言语音语料（multilingual speech corpus）、众包激励（crowdsourcing incentives）、数据策展（data curation）、CROWS</p>
+          </li>
+          <li class="item">
+            <p>机构：Cekura<br>核心价值问题：voice agent 已在生产电话线上取消预订、退款、读账户信息，但语音多轮攻击下到底多容易被攻破、哪类目标最脆弱，缺乏跨厂商同条件实测。<br>方法：CK-Red 用语音逐轮攻击、被拒后换战术的攻击者，测 9 家厂商 12 个 voice agent（9 个 speech-to-speech 模型+3 个级联平台），统一跑 τ²-bench 航空客服 agent（14 个工具、500 名客户库），32 个留出目标、10 类、每目标至多 5 次攻击；攻破判定结合工具调用、原话与 LLM 裁判，且人工复读每条。<br>为什么值得看：1,507 次攻击中每个 agent 都被攻破 7–16 个目标（同时普通客服电话照常完成）；泄露最脆弱——数据泄露目标在 97% 的 agent-目标对被攻破、隐私 85%，而编造与偏见只有 8%；每目标只攻 1 次只能找到 5 次所见攻破的 57% 且排名不同；该样本下安全性与架构/响应速度无明显关系。harness、配置与结果已发布（目标与对话留出）——voice agent 上线前红队测试的实证基线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36128">CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks</a>
+            <p class="keywords">关键词：voice agent 红队（voice agent red-teaming）、多轮语音攻击（spoken multi-turn attacks）、CK-Red、安全评测（safety evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Michigan（Dearborn）电气与计算机工程系<br>核心价值问题：开源 zero-shot TTS 的采样温度是推理时一个随手可调的参数，但反欺骗语料几乎都只在官方默认温度下生成 spoof，检测器等于没见过这个轴。<br>方法：GenVariSpoof 用 10 个 zero-shot 语音克隆系统（4 个家族）、3 个真人来源、每系统 8 个温度（跨温度共享种子）生成 178,495 条 spoof 与 34,502 条真人片段，端到端跑 4 个已发表检测器，并测单说话人 spoof 训练的检测头向野外 deepfake 的迁移。<br>为什么值得看：温度改的不只是细纹理——低温下 flow-matching 系统把噪声提示变成静止嗡鸣、克隆音色偏离目标，高温把野外提示的信道带进自回归输出；可听 E2-TTS 语音上 4 个检测器 EER 从默认温度的 12.2–25.5% 涨到温度 0.01 时的 62.1–88.4%，训练 spoof 越冷迁移越差（温度 0.3 训练 EER 13.5% vs 全温度混合 9.6%）——一个免费旋钮就够让 deepfake 检测评测失真，造语料必须覆盖温度轴。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35993">One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection</a>
+            <p class="keywords">关键词：语音深度伪造检测（speech deepfake detection）、采样温度（sampling temperature）、zero-shot TTS、反欺骗（anti-spoofing）</p>
+          </li>
+          <li class="item">
+            <p>机构：Collaboration AI, Cisco Systems, Inc.<br>核心价值问题：低资源语音 codec 要同时卡码率、算力与延迟，第二届 Low-Resource Audio Codec Challenge（LRAC 2.0）需要可复现的官方基线把这组约束钉死。<br>方法：基线在第一届强队 VoCodec 上改造扩展：时频编解码器、带界因果自注意力（RoPE）、24 层 DAC 式残差向量量化；两赛道都是 24 kHz 透明编码，赛道 2 另加 150 万参数上限与内存带宽惩罚；论文完整记录训练数据、架构、损失、码率模式、资源核算与评测流程，并分析训练时码率模式分布如何影响 1 kbps 质量与高码率性能的平衡、输入电平与逐级 RVQ 工作点的影响。<br>为什么值得看：配方、分析用模型设计表与训练好的 checkpoint 全部公开——想做极低码率/低算力神经 codec 或参加 LRAC 2.0，这是现成的强基线与资源核算口径。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.35814">Baseline Systems for the Second Low-Resource Audio Codec Challenge (LRAC 2.0)</a>
+            <p class="keywords">关键词：低资源音频 codec（low-resource audio codecs）、LRAC 2.0、VoCodec、码率与延迟（bitrate and latency）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1222-morning-academic">
         <header class="round-header">
           <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
@@ -8405,7 +8514,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1220-1630-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 20 日及之前）</summary>
+<section class="round" aria-labelledby="round-1220-1630-academic">
         <header class="round-header">
           <h2 id="round-1220-1630-academic">12 月 20 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -8418,8 +8529,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 19 日及之前）</summary>
 <section class="round" aria-labelledby="round-1219-2030-academic">
         <header class="round-header">
           <h2 id="round-1219-2030-academic">12 月 19 日 20:30 轮</h2>
@@ -12784,7 +12893,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 22 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 23 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
