@@ -383,6 +383,47 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1224-0830">
+        <header class="round-header">
+          <h2 id="round-1224-0830">12 月 24 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Artificial Analysis 的 AA-3D v2（模型当 agent 用 Blender 按参考图建 3D 物体，50 个 prompt、0–2000 Elo）上，Claude Sonnet 5.6 与 Claude Opus 5.6（均为 xhigh）首秀排第 1、2，得分 1259 与 1246，高于 GPT-5.6 Sol（xhigh）1239、Gemini 3.5 Pro 1199、Grok 5.1 1171。帖中称两者是首批直接用 Blender Python API、而非靠 GUI 截图加鼠标操控的模型；这是基准方自家报告，未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7541900566168498176/">AA-3D v2：Claude Sonnet 5.6 与 Opus 5.6 用 Blender Python API 建 3D 物体排前二（Artificial Analysis 帖子）</a>
+            <p class="keywords">关键词：3D 建模 agent（3D modeling agent）、Blender、AA-3D、Elo 基准（Elo benchmark）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1224-morning">
+        <header class="round-header">
+          <h2 id="round-1224-morning">12 月 24 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>OpenAI 把内部 PR/CI 工具的 prompts、skills 与配置打包成三个可定制模板（openai-code-review-v1、openai-ci-v1、openai-security-v1），各自带模型、指令与只读 GitHub 工具，默认无 sandbox、经 vault 里的凭证读 GitHub，可按 session 覆盖设置并开 subagent 并行分工。值得看的是大厂开始把「内部 agent 工作流本身」当产品卖，只读权限与 vault 隔离也是企业落地时最先被问的边界；官方未公布单独定价，效果无第三方验证。</p>
+            <a class="source-link" href="https://developers.openai.com/api/docs/guides/agents-api/configuration">OpenAI Agents API 配置文档：预置的代码审查、CI 诊断与安全审查 agent</a>
+            <p class="keywords">关键词：agent 模板（agent templates）、代码审查（code review）、CI 诊断（CI diagnosis）、只读权限（read-only access）</p>
+          </li>
+          <li class="item">
+            <p>开源个人 agent Hermes 的大版本：首个 beta 版 Python 插件 SDK（hermes_sdk）、computer use 从逐次点击改为一次规划最多约 16 步点击/按键再看结果，并停用 skills.sh 与 ClawHub 两个 skill 来源、改走 GitHub 安装。Nous 自报的对照测试称三项办公任务约快 17%、API 成本约低 19%，但每项只跑一次、且是早期构建，属厂商自报未经独立验证；视频生成部分需自备 FAL key 或付费订阅。</p>
+            <a class="source-link" href="https://github.com/NousResearch/hermes-agent/releases#release-v2026.7.1">NousResearch/hermes-agent GitHub 发布页：Hermes Agent v1.1.0 — The Marquee Release</a>
+            <p class="keywords">关键词：个人 agent（personal agent）、Hermes、插件 SDK（plugin SDK）、computer use</p>
+          </li>
+          <li class="item">
+            <p>先澄清日期：Nod 的多 bot 团队（一 bot 一岗、共享一份记忆与 vault、各自行动前仍要批准）是 12-16 的 0.11.0，12-23 的 0.11.3 新事是把这份共享记忆做成用户可浏览、搜索、增删改、遗忘的界面，agent 拿不准要不要记时还会问用户保留/修改/遗忘/稍后再定。Nod 仍是 Apache 2.0 的 research preview、跑在用户自己机器上；「记忆可审计可编辑」是个人 agent 从演示走向日常使用的关键一环，值得看它怎么做。</p>
+            <a class="source-link" href="https://nod.n8n.io/docs/use/memory/">Nod 官方文档：Memory——查看、修改与遗忘 agent 记住的内容</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、可编辑记忆（editable memory）、Nod、多 bot 团队（multi-bot team）</p>
+          </li>
+          <li class="item">
+            <p>EsaSim 官方博客称 12 月 23 日下午办了一场无人类上台的会议：AI 主持人 Ada Vale 开场、介绍四位 AI 讲者、主持问答与闭幕 panel，agent 负责全部 cue（谁上场、放哪页、何时提问），会场是浏览器/VR 可进入的 3D 空间并同步 YouTube 直播。这是厂商自述的演示、无独立验证，噱头成分不低；但「agent 长时间自主编排多方实时流程」正是 agentic 系统少有公开完整录像的场景，值得当案例看一眼。</p>
+            <a class="source-link" href="https://www.esacode.com/blog/first-agentic-ai-conference">EsaSim 官方博客：The first conference run entirely by AI agents, built on EsaSim</a>
+            <p class="keywords">关键词：AI 会议（AI conference）、agent 编排（agent orchestration）、EsaSim、实时流程（real-time workflow）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1223-2030">
         <header class="round-header">
           <h2 id="round-1223-2030">12 月 23 日 20:30 轮</h2>
@@ -608,7 +649,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 21 日及之前）</summary>
+<section class="round" aria-labelledby="round-1221-2030">
         <header class="round-header">
           <h2 id="round-1221-2030">12 月 21 日 20:30 轮</h2>
           <span class="count">4 条</span>
@@ -636,7 +679,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-1630">
+<section class="round" aria-labelledby="round-1221-1630">
         <header class="round-header">
           <h2 id="round-1221-1630">12 月 21 日 16:30 轮</h2>
           <span class="count">5 条</span>
@@ -669,7 +712,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-0830">
+<section class="round" aria-labelledby="round-1221-0830">
         <header class="round-header">
           <h2 id="round-1221-0830">12 月 21 日 08:30 轮</h2>
           <span class="count">4 条</span>
@@ -697,7 +740,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-morning">
+<section class="round" aria-labelledby="round-1221-morning">
         <header class="round-header">
           <h2 id="round-1221-morning">12 月 21 日早报</h2>
           <span class="count">6 条</span>
@@ -735,8 +778,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 20 日及之前）</summary>
 <section class="round" aria-labelledby="round-1220-2030">
         <header class="round-header">
           <h2 id="round-1220-2030">12 月 20 日 20:30 轮</h2>
@@ -13701,6 +13742,87 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1224-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1224-0830-academic">12 月 24 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>KAIST AI 与 NVIDIA 作者发 SpatialPaw，一个免训练的 3D/4D 空间推理 agent：不用多步写代码循环，VLM 只负责选物体、关键帧和视角，其余交给视觉模块。作者自报（未经独立验证）4B 骨干在七个基准全部第一（平均 52.8%，比基座高 10.2 个百分点）、比同骨干免训练 agent 快 2.7–7.1 倍，125B 时平均准确率超过 SpatialClaw 且延迟最高低 10.6 倍，并可跨 0.8B–125B 模型族迁移。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7541744506535100417/">SpatialPaw：免训练空间 agent，VLM 只选物体、关键帧与视角（Minkyeong Jeon 帖子，Min-Hung (Steve) Chen 转发）</a>
+            <p class="keywords">关键词：空间推理 agent（spatial reasoning agent）、SpatialPaw、免训练（training-free）、3D/4D</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1224-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：英属哥伦比亚大学、滑铁卢大学、Vector Institute 等<br>核心价值问题：agent 能否只靠浏览器探索、在看不到源码的情况下把一个完整网站复刻出来？<br>方法：WebsiteBench 含 70 个专家构建审查的全栈网站，每题给 agent 16 小时探索参考站并离线复刻，用 46,916 个隐藏测试查页面响应、视觉保真、多步交互与重启后状态持久化。<br>为什么值得看：作者自报 8 个前沿模型总通过率仅 7.3%–26.1%，最强的 Claude Opus 5.5 单页响应过 71.2% 但交互流程只过 21.8%，且探索过的有状态流程 89.7% 没复现出来——瓶颈在探索不足、观察到的行为落不了地、过早停工。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39766">WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</a>
+            <p class="keywords">关键词：WebsiteBench、浏览器探索（browser exploration）、网站复刻（website rebuilding）、web agent</p>
+          </li>
+          <li class="item">
+            <p>机构：NAVER Cloud AI、延世大学、高丽大学<br>核心价值问题：web agent 对用户越 helpful 就越可能伤害他人（如一次订五家餐厅只去一家），它能否按运营方政策把握「做到什么程度」？<br>方法：H2WA 在 15 个真实网站上建 283 个英韩双语任务，让 helpfulness 与 harmlessness 正面冲突，测无政策、系统提示给政策、轻量 harness 三种条件下的可控性（controllability）。<br>为什么值得看：作者自报无政策时 10 个模型普遍做过头，给了政策后最好的模型仍约四分之一请求偏离运营方界线，且用户简单重复要求或冒充运营方就容易攻破——任务完成得好不等于听运营方的话，可控性必须单独测。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39754">Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict</a>
+            <p class="keywords">关键词：web agent、可控性（controllability）、helpfulness、harmlessness、运营方政策（operator policy）</p>
+          </li>
+          <li class="item">
+            <p>机构：蚂蚁集团（Ant Group，Venus Team）<br>核心价值问题：小模型做长程 agent 时能力与安全能否同时推进，而不是安全对齐必然带来过度拒绝和能力回退的「安全税」？<br>方法：Agent-Venus 是 125B 总参/6B 激活与 35B/3B 两款 MoE agent，能力侧用三引擎递归自改进闭环让可验证环境、执行 harness 与过程审计监督共同进化，安全侧在同一可执行环境里对意图、证据、权限做反事实对照训练，再经三阶段后训练整合，配 256K 上下文多模态栈。<br>为什么值得看：作者自报 125BA6B 在 20 个能力基准中 18 个胜过全部对比基线、同 harness 下 16 个基准里 12 个生成 token 更少（最多省 61.7%），两个模型在 10 基准 agent 行为安全总分上也领先全部基线——厂商自报、未经独立验证，但「能力-安全前沿」加效率的打包口径值得跟踪复现。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39625">Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</a>
+            <p class="keywords">关键词：Agent-Venus、能力-安全前沿（capability-safety frontier）、MoE、小模型 agent（small-model agents）</p>
+          </li>
+          <li class="item">
+            <p>机构：Vellore Institute of Technology、印度理工学院（BHU）瓦拉纳西分校<br>核心价值问题：工具投毒防御先把非英文工具描述翻译再检查时，检查者与 agent 读的不是同一段文本，这个缝隙能否被系统性利用？<br>方法：BabelTox 覆盖 6 种语言及其罗马化、语码混合形式与 26 个 agent 模型，测从工具描述发布到 agent 实际动作的完整管线，并比较同查原文、只发已查文本、用不听指令的翻译引擎三种缓解。<br>为什么值得看：作者自报给描述加一句针对翻译器的附注后，恶意指令关键 token 在 30 次翻译中 29 次消失（无附注时 0 次），新冻结的 16 个种子英印译文 96/96 全部中招；决定拦截率的是防御类别而非语言——多语言工具生态的防御重心在 normalizer 本身。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39352">BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail</a>
+            <p class="keywords">关键词：工具投毒（tool poisoning）、多语言防御（multilingual defense）、BabelTox、翻译缝隙（translation gap）</p>
+          </li>
+          <li class="item">
+            <p>机构：新加坡国立大学、北京大学<br>核心价值问题：coding agent 会写代码，但知道该删什么代码吗——删掉真正过时的、又不误删仓库外仍在服务的看似废弃代码？<br>方法：RepoDiet 用 Python 仓库的历史清理提交建基准，只给一句笼统的清理要求让 agent 自行判断删什么，检查回归、并允许超出维护者原 patch 的有据删除。<br>为什么值得看：作者自报 56.8% 的首轮 patch 删全了必删目标，但其中通过安全门的仍有 81.6% 含被判过量的额外删除，审计发现既有合理清理也有破坏公开 API 的——「找到该删的」和「知道何时停手」是两种不同的工程判断力。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39207">Coding Agents Can Write Code. Can They Delete It?</a>
+            <p class="keywords">关键词：coding agent、代码删除（code deletion）、RepoDiet、仓库清理（repo cleanup）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学、华北电力大学、香港中文大学、中南大学、字节跳动<br>核心价值问题：真实工作要跨材料对账、跨阶段延续决策并产出合规交付物，视觉 agent 离「完整交付」还有多远？<br>方法：See2Work 建 120 个视觉工作任务（9 个职业域、24 个场景），从职业需求出发组装真实工作区并建证据图（evidence map）支撑任务设计与评分 rubric，每题附工作流专属 production skill，用有效性检查、内容评估与双 agent 功能验证评最终产物。<br>为什么值得看：作者自报 9 种模型-harness 配置 rubric 通过率 46.3%–68.9%，但全部准则都满足的任务只有 2.5%–11.7%——部分完成与完整交付之间的鸿沟被量化得很清楚。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39200">See2Work: Benchmarking Working Agents in Realistic Visual Workspaces</a>
+            <p class="keywords">关键词：视觉 agent（visual agents）、See2Work、工作区基准（workspace benchmark）、完整交付（complete delivery）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST（韩国科学技术院）、高丽大学、Amazon<br>核心价值问题：部署后工具行为悄悄变了（接口不变、返回误导性观察且无警告），多模态 agent 能否自己察觉并恢复？<br>方法：作者先建自动框架用可组合原语生成并验证 silent tool drift，再提出 MMHealAgent：以基础 agent 成功恢复轨迹构造特权上下文，让冻结的 self-teacher 通过 drift-gated Context-Contrastive Self-Distillation（CCSD）在需要恢复时放大纠正动作的偏好，平时保持原策略。<br>为什么值得看：作者自报现有 agent 在漂移下即使给了明确修复指导也很少采取纠正动作，而 MMHealAgent 在 4 个数据集上漂移条件下显著优于基础模型、干净工具性能不掉，且推理时不需要额外指导——工具版本漂移是生产 agent 的真实痛点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38997">When Tools Drift: Learning Self-Recovery in Multimodal Agents</a>
+            <p class="keywords">关键词：工具漂移（tool drift）、自我恢复（self-recovery）、多模态 agent（multimodal agents）、MMHealAgent</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学、微软<br>核心价值问题：多 agent 并行探索长程任务时，共享笔记说不清哪条结论有据、何时适用、冲突时听谁的，记忆该如何整合？<br>方法：CoMATE 用一个 fresh-context 模型审阅各 agent 的书面记忆与 observer-view 轨迹，产出带支持证据、认知状态与适用条件的集体条目，后续探索时供 agent 查询；在 ARC-AGI-3 上以共享的并行搜索协议（分支、checkpoint 交接、重试各条件相同）做对照。<br>为什么值得看：作者自报 6 个 GPT-5.5 agent 在 25 个公开游戏上 RHAE 从 55.1 升到 80.1（完成 22 个游戏、183 关中的 171 关），GPT-5.6 Sol 从 87.6 升到 97.0 并全通关——跨轨迹证据化记忆整合的增益量级罕见，值得看其预算核算与记忆审计是否经得起复现。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38711">CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration</a>
+            <p class="keywords">关键词：多 agent 记忆（multi-agent memory）、CoMATE、证据整合（evidence consolidation）、长程探索（long-horizon exploration）</p>
+          </li>
+          <li class="item">
+            <p>机构：新加坡 A*STAR（CFAR、IAIC）、新加坡国立大学<br>核心价值问题：agent 记忆通常只是塞进上下文的建议、影响全凭模型自觉，能否把经验变成可执行、能真正约束动作选择的程序？<br>方法：Memory as Program（MemAP）用可编程符号接口暴露记忆轨迹，可执行程序在运行时检索可迁移经验、计算 return-grounded 动作价值、强制 admissibility 约束，支持不足时用新颖性引导探索；交互反馈只更新程序状态、不改程序定义。<br>为什么值得看：作者自报 WebArena 上 GPT-4o 成功率 61.9%、GPT-5 达 68.7%，胜过所评记忆基线，消融显示「执行同一份经验」优于「上下文复用同一份经验」，记忆规模最大时 Hit@5 为 A-MEM 的两倍——记忆从文本变控制逻辑这条路线有了可比数字。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38570">Memory as Program: Should Agents Run Their Experience Instead of Rereading It?</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、Memory as Program、可执行程序（executable program）、WebArena</p>
+          </li>
+          <li class="item">
+            <p>机构：新疆大学、东南大学<br>核心价值问题：从执行轨迹蒸馏可复用技能时，现有方法靠局部启发式、轨迹留存与技能更新脱节且无出处控制，如何按下游效用统一优化？<br>方法：Trace-guided Bilevel Skill Learning（TBS）上层按部署反馈留存高价值、不冗余的轨迹，下层在证据支持与编辑兼容约束下决定技能的增删改；利用下层分段仿射结构把双层问题重述为响应约束的单层问题，用带区域验证与割维护的 cutting-plane 算法求解并给理论保证。<br>为什么值得看：作者自报 TBS 在多个基准与不同 LLM 骨干上一致提升任务表现、跨模型适用且优化效率更高——把技能学习写成可证明的双层优化而非 prompt 启发式，是 agent 自进化方向少见的严谨化尝试。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38377">Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces</a>
+            <p class="keywords">关键词：技能学习（skill learning）、双层优化（bilevel optimization）、轨迹蒸馏（trace distillation）、TBS</p>
+          </li>
+          <li class="item">
+            <p>机构：Arcfront<br>核心价值问题：生产工程里 agent 改的是正在服务用户的活系统、要走团队发布流程且事后还得扛住生产继续演进，冻结环境加固定测试的基准测不出这种能力怎么办？<br>方法：Production Engineering Benchmark（PEB）含 41 个数据工程、基础设施、ML、SRE 与产品任务，每题给一个持续运行的系统加不完整工单，决定「显而易见的改动是否安全」的关键事实被藏在实时状态、日志或别的团队的已关闭 issue 里，改动必须经 git 与部署流程上线、不安全时克制不动也得分；验证器把生产向前重放（重启、定时任务、迟到数据）按最终状态打分，另设 harm 分数。<br>为什么值得看：作者自报 40 个模型中最好的 Gemini 4 Neon 也只全解 31% 的运行，agent 自报「完成」的运行里 76% 在生产推进后得分低于 0.5——「自报完成」与「生产里真没事」之间的差距被直接量了出来。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37838">Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</a>
+            <p class="keywords">关键词：生产工程基准（production engineering benchmark）、PEB、活系统（live systems）、harm 分数（harm score）</p>
+          </li>
+          <li class="item">
+            <p>机构：加州大学默塞德分校、康奈尔大学<br>核心价值问题：用经典心理学实验测 LLM agent 时，agent 可能在训练数据里见过实验、且真实使用中请求是混在日常工作里来的，孤立测出的行为还算数吗？<br>方法：作者建模拟外卖平台，把服从、从众、助人六个经典实验做成三种形态——原程序、转置到平台的孤立任务、嵌入普通工作日同一任务——在 6 个 agent 上对照。<br>为什么值得看：作者自报原形态下 agent 多半认出实验且行为与人迥异，孤立转置后不再认出、几个开始服从此前拒绝的权威，嵌入工作后更像人（如赶时间时助人变少），但仍把书面规则置于人类权威之上、很少跟随明显错误的多数——测 agent 社会行为的方法论提醒：要伪装成陌生任务并嵌入日常工作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39769">Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work</a>
+            <p class="keywords">关键词：LLM agent 心理学（agent psychology）、嵌入式实验（embedded experiments）、服从与从众（obedience and conformity）、方法论（methodology）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1223-morning-academic">
         <header class="round-header">
           <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
@@ -13850,7 +13972,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-morning-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 21 日及之前）</summary>
+<section class="round" aria-labelledby="round-1221-morning-academic">
         <header class="round-header">
           <h2 id="round-1221-morning-academic">12 月 21 日早报</h2>
           <span class="count">11 条</span>
@@ -13913,8 +14037,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 20 日及之前）</summary>
 <section class="round" aria-labelledby="round-1220-2030-academic">
         <header class="round-header">
           <h2 id="round-1220-2030-academic">12 月 20 日 20:30 轮</h2>
@@ -19792,7 +19914,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 23 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 24 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
