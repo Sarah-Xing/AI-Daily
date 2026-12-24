@@ -383,6 +383,24 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1224-1230">
+        <header class="round-header">
+          <h2 id="round-1224-1230">12 月 24 日 12:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>AdaL CEO Li Yin 发布「AdaL Taste」：一个 AI 视频 agent，声称能把任意视频的「taste（品味/风格）」蒸馏一次，之后任何人都能拿来 remix，多个 Taste 还能在一条 prompt 里组合。帖中只有 demo 视频，没有指标、模型或价格细节，属厂商自述、未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7541939728569421826">AdaL Taste 发布：AI 视频 agent 蒸馏视频「taste」供 remix 与组合（Li Yin 帖子）</a>
+            <p class="keywords">关键词：AI 视频 agent（AI video agent）、风格蒸馏（taste distillation）、视频 remix（video remix）、AdaL Taste</p>
+          </li>
+          <li class="item">
+            <p>Artificial Analysis 宣布 DeepRSI v1.1，Hillclimb 的私有递归自我改进（RSI）agent 基准：13 个源于真实进行中研究的私有任务，agent 拿到 starter code 和可测目标、每题最多跑 48 小时，按改进幅度的头对头 Elo 排名。基准方自报（未经独立验证）Claude Opus 5.6（max）以 1987 Elo 领先 GPT-6.3 Astra（max）的 1794，且每题成本 $150 对 $790。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7541927784017981440">DeepRSI v1.1：13 个真实研究任务测 RSI agent，Claude Opus 5.6 以 1987 Elo 领先（Artificial Analysis 帖子）</a>
+            <p class="keywords">关键词：递归自我改进（recursive self-improvement）、RSI 基准（RSI benchmark）、DeepRSI、Elo 排名（Elo ranking）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1224-0830">
         <header class="round-header">
           <h2 id="round-1224-0830">12 月 24 日 08:30 轮</h2>
@@ -13742,6 +13760,24 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1224-1230-academic">
+        <header class="round-header">
+          <h2 id="round-1224-1230-academic">12 月 24 日 12:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Fidian Team<br>核心价值问题：前沿 agent 排行榜与优化管线都假设官方验证器能准确判定任务成败；若验证器本身系统性误判，排名和「优化收益」还可信吗？<br>方法：用带人工专家复核的参考 Oracle（约 94% 准确率）审计 20 个前沿 agent 基准、17 个模型、约 5 万次 rollout 的官方判分，分别量化静态排名与优化（Best-of-n 选择）两种场景下误判的影响。<br>为什么值得看：官方判分拒绝 31% 的有效解、接受的解中 20% 无效，20 个基准只有 5 个同时过精度/召回/排名保真阈值，并造成 39 次显著的成对排名反转；DeepSWE 1.1 上 Best-of-32 把官方通过率从 68% 推到 97%、真实准确率只从 12% 升到 15%——刷榜与 test-time scaling 的收益可能大半是验证器幻觉。作者自报，未经独立验证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39507">The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains</a>
+            <p class="keywords">关键词：agent 基准（agent benchmarks）、验证器误判（verifier errors）、古德哈特效应（Goodhart effect）、排名反转（ranking reversals）</p>
+          </li>
+          <li class="item">
+            <p>Harpreet S. 转述北航与 SynapX 的 DR-JEPA：一个 30.5M 参数的 JEPA 世界模型，在相机帧之间用 dead-reckoning 推演信念状态（多步预测最多跨 6 个 execution chunk），掉帧时机器人策略还能继续执行。转述数字（未经独立验证）：LIBERO 四套件闭环 85.6%、每 50 步一张照片时 75.7%、10% 随机掉帧时 74.8%、3.0 ms/step，腐败套件 83.8%；帖中自陈局限为仅仿真、单固定相机、无本体感觉，LIBERO-Plus 掉到 43.4%，且未给出 arXiv 链接。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7541933397644873728">DR-JEPA：30.5M JEPA 世界模型在掉帧时推演信念状态保机器人策略执行（Harpreet S. 帖子）</a>
+            <p class="keywords">关键词：JEPA 世界模型（JEPA world model）、机器人策略（robot policy）、掉帧鲁棒性（frame-drop robustness）、DR-JEPA</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1224-0830-academic">
         <header class="round-header">
           <h2 id="round-1224-0830-academic">12 月 24 日 08:30 轮</h2>
