@@ -383,6 +383,39 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1224-morning">
+        <header class="round-header">
+          <h2 id="round-1224-morning">12 月 24 日早报</h2>
+          <span class="count">5 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>OpenAI 于 12 月 23 日在 ChatGPT 与 Codex 上线声音生成：用专门的声音生成模型生成并叠加音效、环境声、器乐与语音，输出高保真立体声，官方称桌面与网页端所有付费 ChatGPT 套餐可用；其员工帖演示 Codex 给 NASA Artemis I 发射画面生成全部 41 个声音。语音只是其中一类输出，并非实时语音对话或 TTS API 更新，暂无独立 API 的说法仅见二手报道、以官方公告口径为准。</p>
+            <a class="source-link" href="https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015">Sound generation in ChatGPT and Codex（OpenAI 官方公告）</a>
+            <p class="keywords">关键词：声音生成（sound generation）、音效（sound effects）、ChatGPT、Codex</p>
+          </li>
+          <li class="item">
+            <p>WIZ.AI 于新加坡时间 12 月 23 日上午（美西 12-22 傍晚，昨日早报未收）发布 Unison：端到端实时 speech-to-speech 语音模型，主打可本地/私有化部署、通话数据不出境，面向银行、保险、电信与政府等受监管行业；首发 Unison Manila 支持菲律宾语、Taglish 与英语，已在菲律宾选定客户试点、2027 年初扩大。厂商自测称 783 通真实通话中位回复起始约 1.19 秒、τ-Voice 2.0 完成率 76.0%，均为自跑数字、未上公开排行榜，未经独立验证。</p>
+            <a class="source-link" href="https://www.wiz.ai/unison/?utm_source=techinasia&amp;utm_medium=press_release&amp;utm_campaign=unison_manila">Introducing Unison: an end-to-end real-time voice model for regulated industries（WIZ.AI 官方页）</a>
+            <p class="keywords">关键词：speech-to-speech、实时语音模型（real-time voice model）、私有化部署（private deployment）、Unison</p>
+          </li>
+          <li class="item">
+            <p>Olewave 的 Olign 强制对齐 MCP server 已上线：Claude、ChatGPT 与语音 AI agent 可从录音拿到词级与音素级时间戳，有无转写文本均可，也能在 Claude Code/Codex 等 MCP 应用里用，LiveKit agent 有现成 livekit-plugin；新账号送 100 分钟免费额度（绑卡后 1,000 分钟）。把强制对齐做成 MCP 工具供 agent 直接调用，是字幕、配音质检与语音数据管线里很实用的一步；精度数字帖中未给，效果待自测。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/voiceai-aiagents-mcp-share-7541818010949505024-rl32/">Olign MCP server 上线：词级与音素级强制对齐时间戳，含 LiveKit plugin（Olewave 帖子）</a>
+            <p class="keywords">关键词：强制对齐（forced alignment）、MCP、词级时间戳（word-level timestamps）、LiveKit</p>
+          </li>
+          <li class="item">
+            <p>LAION 于 12 月 23 日在 Hugging Face 放出 Humaneness Voice 1.8 Streaming Full-FT Experimental：4.13B 全量微调 checkpoint，探索文本输入与音频输出同时交错的真流式 TTS，48kHz、英/德/法/西/荷 5 语，CC BY 4.0。模型卡自报 H100 稳态 TTFB 64ms，并明确标注实验性研究预览、尚未生产就绪；价值主要在“边喂文本边出声”的流式交错路线可直接下载复现，延迟数字未经独立验证。</p>
+            <a class="source-link" href="https://huggingface.co/laion/Humaneness-Voice-1.8-Streaming-FullFT-Experimental">laion/Humaneness-Voice-1.8-Streaming-FullFT-Experimental（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：流式 TTS（streaming TTS）、交错生成（interleaved generation）、Humaneness Voice、开源权重（open weights）</p>
+          </li>
+          <li class="item">
+            <p>Gradium 用其 Voice Design 按狄更斯在《圣诞颂歌》里的原著描写造了 Scrooge 与圣诞过去之灵两个声音，再用 Full-Duplex TTS 让两者对话，可在 studio.gradium.ai 试听。属节日演示级内容、无指标，价值在看文本描写直接设计音色加全双工对话的组合效果。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/every-december-we-go-back-to-the-magical-ugcPost-7541884354881425409-9nsS/">Gradium 用 Voice Design 按原著描写造 Scrooge 与圣诞过去之灵并全双工对话（Gradium 帖子）</a>
+            <p class="keywords">关键词：声音设计（voice design）、全双工 TTS（full-duplex TTS）、Gradium、音色设计（timbre design）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1223-2030">
         <header class="round-header">
           <h2 id="round-1223-2030">12 月 23 日 20:30 轮</h2>
@@ -631,7 +664,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-1630">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 21 日及之前）</summary>
+<section class="round" aria-labelledby="round-1221-1630">
         <header class="round-header">
           <h2 id="round-1221-1630">12 月 21 日 16:30 轮</h2>
           <span class="count">4 条</span>
@@ -659,7 +694,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-1230">
+<section class="round" aria-labelledby="round-1221-1230">
         <header class="round-header">
           <h2 id="round-1221-1230">12 月 21 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -672,7 +707,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-morning">
+<section class="round" aria-labelledby="round-1221-morning">
         <header class="round-header">
           <h2 id="round-1221-morning">12 月 21 日早报</h2>
           <span class="count">7 条</span>
@@ -715,8 +750,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 20 日及之前）</summary>
 <section class="round" aria-labelledby="round-1220-2030">
         <header class="round-header">
           <h2 id="round-1220-2030">12 月 20 日 20:30 轮</h2>
@@ -8434,6 +8467,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1224-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Microsoft、独立研究者<br>核心价值问题：零样本 TTS 能否摆脱离散 codec、mel 谱加外部 vocoder 这套有损中间表示，让预训练文本 LLM 直接在原始波形空间说话，同时保留因果自回归的 KV-cache 与动态停止？<br>方法：VOX 在 Qwen3-4B 上以 1024 采样点大 patch（24 kHz、24 Hz 帧率）直接建模原始波形：chunk 间因果自回归（2 秒 chunk 跨段 KV-cache），chunk 内双向 x-prediction flow matching；用双分辨率层级（24 Hz 语义骨干到 96 Hz 谐波细化器）分离语义规划与高频合成，再以早期 WavLM 表征对齐锚定发音、晚期说话人监督保音色；Emilia 10 万小时训练，无离散音频词表、无时长预测器、无独立 vocoder。<br>为什么值得看：这是把视觉侧「像素空间生成去 VAE」的路线搬到语音、且与自回归多模态 LLM 兼容的第一批实证：Seed-TTS-Eval 英文 WER 2.59%、SIM-O 0.66、UTMOS 3.89（32 NFE，作者自报）。若成立，统一语音大模型可以省掉 codec 这一层有损瓶颈，值得盯后续的流式延迟与多语种扩展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38633">VOX: Language Models Speak in Waveforms</a>
+            <p class="keywords">关键词：波形生成（waveform generation）、VOX、零样本 TTS（zero-shot TTS）、flow matching</p>
+          </li>
+          <li class="item">
+            <p>机构：Alibaba Token Hub（阿里巴巴）、中国科学技术大学、上海交通大学<br>核心价值问题：ASR 转写大体准确却总错在新兴与长尾实体上，静态参数知识和预置热词库都覆盖不了——能否让语音 agent 在识别时自主上网查证实体？<br>方法：Search-ASR 训练语音 agent 用声学线索加上下文自主查询网页搜索引擎，检索候选实体名与语义信息再结合音频出转写；多阶段后训练（SFT 加强化学习）加多 agent 数据合成，专门压制冗余搜索与不必要的改写。<br>为什么值得看：相对初始化模型 Qwen3-Omni，英文 WER 相对降 53.1%、中文 CER 相对降 25.5%，双语实体召回都提升，超过所评全部开源基线、与闭源系统可比（作者自报）。这是「ASR + 工具调用」从热词检索走向 agentic 搜索的代表作，实体密集的会议/客服转写场景可直接借鉴其训练配方。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38649">Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition</a>
+            <p class="keywords">关键词：Search-ASR、实体识别（entity-aware ASR）、语音 agent（speech agent）、工具调用（tool use）</p>
+          </li>
+          <li class="item">
+            <p>机构：Amazon AGI<br>核心价值问题：连续音频的流式说话人归属 ASR 要同时回答「谁在何时说了什么」：处理重叠语音、逐词归属、且在无固定终点的长录音里保持说话人标签一致，还要低延迟——现有系统多假设离线短片段，流式系统则不扩展或牺牲精度。<br>方法：SPARC 端到端流式框架以固定 chunk 消费音频（chunk 长度即精度-延迟旋钮），滑动上下文窗口加在线 enrollment 维持任意长录音的标签一致性，不用外部说话人模型、聚类或离线对齐；大规模合成多说话人语料多任务训练，再用 DPO 在自身连续推理输出上精修。<br>为什么值得看：全长 AMI 低延迟下 cpWER 31.9%（IHM-Mix）/44.7%（SDM），比此前端到端流式系统降一半以上，短形式 utterance-group AMI 亦刷新最优（12.3%/17.9%，作者自报）。会议转写加 diarization 一体化流式落地的一条清晰路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38703">End-to-end Streaming Speaker-Attributed ASR for Continuous Audio</a>
+            <p class="keywords">关键词：流式说话人归属（streaming speaker-attributed ASR）、SPARC、diarization、重叠语音（overlapping speech）</p>
+          </li>
+          <li class="item">
+            <p>作者：NextDuplex Team<br>核心价值问题：中文电话客服 agent 跑在窄带信道上，有旁观者人声、句中停顿、重叠轮次和严格实时延迟预算；单模块测试测不出跨模块实时交互，自适应多轮仿真又因 agent 回应不同而发散、无法做同条件逐轮对比——真实全双工客服 agent 该怎么测？<br>方法：NextDuplex 三层基准：P1 九个单任务（目标说话人 VAD、ASR、因果立体声轮次控制、音频与文本知识库检索、工具调用、通话后表单抽取与处置分类）；P2 用 300 个固定前缀双轨音频探针（停顿与轮次结束、重叠与插话、工具与知识库 grounding），统一 1.5 秒实时电话预算下同上下文比实时决策；P3 120 个多轮 episode（五领域乘六原型乘四压力变体），呼叫者模拟器加虚拟用户电话加四门验证（状态、安全、流、语音），覆盖级联、端到端语音与专用全双工三类 agent。<br>为什么值得看：30 多个 P1 模型、3240 次 P2/P3 实时试验，P1 去标识划分与 oracle 验证的 P2/P3 套件均已公开（代码与数据集链接在论文首页），把电话场景的延迟-可靠性-全双工权衡做成了可复现的对照实验。做中文语音 agent 评测可直接拿来用；注意是团队自建基准，结论口径以其任务设计为准。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39541">NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents</a>
+            <p class="keywords">关键词：语音 agent 基准（voice agent benchmark）、NextDuplex、全双工（full-duplex）、电话客服（contact center）</p>
+          </li>
+          <li class="item">
+            <p>机构：Alibaba Token Foundry（阿里巴巴）、清华大学深圳国际研究生院<br>核心价值问题：用 RL 后训练对齐 TTS 表现力，缺一个可靠的自动裁判：人工表现力偏好标注贵且少，能否自动构造偏好对扩增标注，并把裁判当奖励模型真正推进生成质量？<br>方法：ExpCritic 先用双向合成管线把平淡句重合成表现力句、反之亦然（保文本与音色），构造干净对照偏好对扩增人工标注，再以成对建模微调音频大模型为表现力裁判；随后把裁判作奖励模型对 CosyVoice 3 做 GRPO。<br>为什么值得看：裁判在 ExpCritic-Eval 上 AUC 82.25%，比最强基线高 7.14 个百分点；作奖励后 CosyVoice 3 在 SeedTTS-Eval 的人工表现力胜率 59.2%–76.5%，内容准确与音色保持相当（作者自报），代码与 checkpoint 已开源。「合成偏好扩增加裁判奖励」是 TTS 表现力对齐可复用的配方。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38581">ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation</a>
+            <p class="keywords">关键词：TTS 表现力（speech expressiveness）、ExpCritic、奖励模型（reward model）、GRPO</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院声学研究所语音声学与内容理解重点实验室<br>核心价值问题：实时零样本 TTS 要保住未见说话人的音色、又要快到能连续播放，小模型上音色相似度与实时率往往不可兼得。<br>方法：LeanTTS 58M 参数，中英双语流式合成：chunkwise flow matching 以目标文本、短参考录音和已生成 chunk 为条件生成声学 latent，每 chunk 解码完立即释放；再以四步 distribution matching 蒸馏压步数。<br>为什么值得看：8 步采样 RTF 0.669，低于四个紧凑基线，Seed-TTS 中英子集音色相似度均高于四基线，英文 WER 2.86%、中文 CER 2.74%；四步蒸馏再把 RTF 降 59%、首音延迟中位数减 268 ms，质量小幅下降（作者自报）。端侧/低成本实时语音 agent 的 TTS 选型可参考这个量级。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38755">LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming</a>
+            <p class="keywords">关键词：零样本 TTS（zero-shot TTS）、LeanTTS、流式合成（streaming synthesis）、低延迟（low latency）</p>
+          </li>
+          <li class="item">
+            <p>机构：Ishiki Labs Inc.、Purdue University<br>核心价值问题：Transformer/Conformer ASR 编码器逐层传递时，远场、噪声下关键的细粒度声学特征在最后一层反而更难还原——深层块能否重新「看见」浅层特征？<br>方法：Deep Cross-Layer Attention（DCA）让后层块直接注意前层语音特征，Looping 则在模型不确定时重复最后几个编码器块；方法套到八个开放权重模型（Whisper-v3-Turbo、Parakeet-TDT-0.6B、Qwen3-ASR-0.6B 等），在 HF OpenASR 十个公开测试集上评估。<br>为什么值得看：七个标准集上经挑选的配置让八个模型中六个的平均 WER 降 0.14–2.66 个百分点；Treble10 远场加 5 dB 噪声下八个模型全降、平均降 2.72 个百分点（作者自报，注意配置经挑选）。对已有 ASR 模型做结构小手术换远场鲁棒性，思路可迁移到自有编码器。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39586">Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping</a>
+            <p class="keywords">关键词：ASR 编码器（ASR encoder）、跨层注意力（cross-layer attention）、远场语音（far-field speech）、鲁棒性（robustness）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Bonn、Lamarr Institute for Machine Learning and Artificial Intelligence、Fraunhofer IAIS<br>核心价值问题：开放 TTS 已支持阿拉伯方言标签却仍难听懂；没有方言语音数据时，只靠方言文本加一个现成 ASR 当验证器做自训练，能补多少、又补不了什么？<br>方法：模型只读方言文本生成多条候选，ASR 每句保留四条中最好的一条，再用自留样本微调；覆盖埃及、沙特、海湾、摩洛哥、突尼斯五种方言、掩码离散 token 与 flow-matching 两种架构、多语种与方言专用两类基座，并做验证器替换的对照实验。<br>为什么值得看：所有设置 WER 都降（8 个中 5 个显著），且不伤预测质量与方言身份，连已用方言语音微调过的模型也受益，两个未参与训练的识别器在多数设置下确认了下降；但换方言 ASR、掩码错词、音素识别器选样都不再有帮助，受控实验显示音素识别器与带音符 ASR 都听不准词首元音——结论很硬：正确元音必须来自基座里的真实方言语音，ASR 过滤自训练补不出来。低资源方言 TTS 的数据策略可直接引用这个边界。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38800">Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot</a>
+            <p class="keywords">关键词：阿拉伯方言 TTS（Arabic dialect TTS）、自训练（self-training）、ASR 验证器（ASR verifier）、低资源语言（low-resource languages）</p>
+          </li>
+          <li class="item">
+            <p>机构：Manifestro<br>核心价值问题：先从对话音频学说话、再学认字的会话式 TTS，迁移到哈萨克语、俄语及哈俄混说时，能否不改架构只换文本侧，并保住停顿、语气词这类会话感？<br>方法：西里尔词给独立 BPE token、西里尔字母充当音素符号、语言标签打头，从英文权重微调 2003.8 小时语音（其中 697.9 小时哈萨克语播客对话），约 18.1 GPU 小时；1.3 版再加 93.8 小时表演式情感语音；代码与权重 Apache-2.0 开源。<br>为什么值得看：混说文本 CER 0.015，G.711 电话信道损失与真实语音相当；母语者给 1.2 版哈萨克语 3.59/5（作者自报对照 ElevenLabs 3.99、OpenAI 1.92），但俄语仅 2.26、英语 2.08，且自动指标没暴露这个落差——这篇的价值一半在方法、一半在诚实报告迁移的副作用与可控维度（文本引导砍填充词、停顿标签有效等），做多语种会话 TTS 值得细读其评测部分。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38790">Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech</a>
+            <p class="keywords">关键词：会话式 TTS（conversational TTS）、哈萨克语（Kazakh）、语码混说（code-switching）、Caesura</p>
+          </li>
+          <li class="item">
+            <p>机构：Duke Kunshan University、Université de Lorraine（CNRS、Inria、LORIA）、National Institute of Informatics、EURECOM、Singapore Institute of Technology、University of Stuttgart<br>核心价值问题：语音匿名化要在抹掉说话人身份的同时保住内容与情感，多语种场景下隐私与效用到底谁做到了什么程度，评测本身又有哪些盲区？<br>方法：VoicePrivacy 2026 挑战赛总结：英文赛道加新增多语种赛道（英、法、德、西），13 支队伍 23 个系统，组织方在更强的领域感知说话人验证攻击者下复现评测，隐私与效用分别以说话人验证、ASR、语音情感识别衡量。<br>为什么值得看：两赛道中 ASR 加 TTS 级联系统普遍隐私保护最强，但情感保持差异悬殊，「悲伤」情感对多个系统最难保；跨语言对比还暴露攻击者训练资源不均衡的混杂，以及隐私与情感分语料评测的局限。做语音隐私/匿名化选型或评测设计，这份组织方复现结果比单篇系统论文更可信。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38528">The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization</a>
+            <p class="keywords">关键词：语音匿名化（voice anonymization）、VoicePrivacy、隐私评测（privacy evaluation）、多语种（multilingual）</p>
+          </li>
+          <li class="item">
+            <p>作者：David Rowe<br>核心价值问题：极窄带、低延迟的 HF 短波语音通信里，神经 codec 能否把信道均衡、帧同步、定时与频偏补偿这些经典 DSP 也一并吸收，连导频符号都不用预先插入？<br>方法：RADE V2 编码器把 vocoder 特征（短时谱、音高、清浊）映射为 QAM 符号经 OFDM 收发，解码端还原 vocoder 特征合成语音；训练目标含峰均功率比最小化（压到 3.5 dB），帧长仅 40 ms，占用带宽 820 Hz；设计时不插入同步符号，但训练后波形中出现类导频符号并被用作相位参考。<br>为什么值得看：模拟与真实 HF 信道上输出可懂度比模拟电台高 10 dB、比其 RADE V1 神经 codec 高 3 dB（作者自报），820 Hz 带宽约为模拟 SSB 的三分之一。「涌现导频」是端到端学习物理层的一个漂亮案例，对极低码率语音 codec 与实时通信的端到端化有启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38097">A Narrowband, Low-Delay Radio Autoencoder for Speech over HF Radio with Emergent Pilots</a>
+            <p class="keywords">关键词：神经 codec（neural codec）、HF 短波（HF radio）、极低码率（ultra-low bitrate）、RADE V2</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1223-morning-academic">
         <header class="round-header">
           <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
@@ -8535,7 +8631,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-2030-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 21 日及之前）</summary>
+<section class="round" aria-labelledby="round-1221-2030-academic">
         <header class="round-header">
           <h2 id="round-1221-2030-academic">12 月 21 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -8548,7 +8646,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1221-morning-academic">
+<section class="round" aria-labelledby="round-1221-morning-academic">
         <header class="round-header">
           <h2 id="round-1221-morning-academic">12 月 21 日早报</h2>
           <span class="count">6 条</span>
@@ -8586,8 +8684,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 20 日及之前）</summary>
 <section class="round" aria-labelledby="round-1220-1630-academic">
         <header class="round-header">
           <h2 id="round-1220-1630-academic">12 月 20 日 16:30 轮</h2>
@@ -12965,7 +13061,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 23 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 24 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
