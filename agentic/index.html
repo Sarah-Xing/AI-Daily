@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1225-1230">
+        <header class="round-header">
+          <h2 id="round-1225-1230">12 月 25 日 12:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>LangChain 转发 Sydney Runkle 汇总的五篇工程博客，讲五家公司怎么做生产环境里的持久化 agent：Stripe 的 Kai、Sierra 的 Pinecone、Ramp 的 Glass、Shopify 的 River 与 DoorDash 的 Flux。五篇都是一线团队的落地复盘而非厂商宣传，想看 agent 记忆与长期运行怎么在真实系统里做，这组值得收藏逐篇读。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7542313039388217344">五家公司生产环境持久化 agent 工程博客汇总：Stripe Kai、Sierra Pinecone、Ramp Glass、Shopify River、DoorDash Flux（LangChain 转发 Sydney Runkle 帖子）</a>
+            <p class="keywords">关键词：持久化 agent（persistent agents）、agent 记忆（agent memory）、生产环境（production）、工程博客（engineering blogs）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-0830">
         <header class="round-header">
           <h2 id="round-1225-0830">12 月 25 日 08:30 轮</h2>
@@ -13809,6 +13822,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1225-1230-academic">
+        <header class="round-header">
+          <h2 id="round-1225-1230-academic">12 月 25 日 12:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：ETH Zurich、Microsoft Spatial AI Lab、University of Bonn<br>核心价值问题：室内机器人在半静态环境里既要探索找没见过的目标、又要凭记忆回到见过的位置，现有做法把稠密 3D 地图（探索）与持久场景图（回忆）分成两套表示，构建贵、物体被挪动后还要修图，能否只用图像把两者统一？<br>方法：MemFrontier 在探索时被动存下带位姿的 RGB-D 关键帧与视觉 frontier（未探索方向书签），两者以 SigLIP 2 嵌入放进同一可查询视觉记忆；新查询用统一 retrieve-and-verify 流水线以 VLM 同时评估两类条目——关键帧命中就 grounding 成 3D 目标直达，未命中就激活与目标一致的 frontier 继续探索，到达后验证目标是否还在并更新记忆。无需稠密重建、无需任务微调。<br>为什么值得看：GOAT-Bench Val Unseen 上零样本 55.2% SR / 34.7% SPL（GPT-4o），构建仅 0.78 分钟、2.25GB 内存，对比 MSGNav 的 20.63 分钟 / 26.38GB；Isaac Sim 半静态场景 Known 75.0%、Novel 70.0%。代价也写得明白：先去旧位置核查会拉低 Moved SPL（34.7% vs WDILMG 43.0%）。对做具身 agent 记忆的人，这是“记忆即图像库”路线的一份完整实证。数字为论文自报。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.26544">MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation</a>
+            <p class="keywords">关键词：具身导航（embodied navigation）、视觉记忆（visual memory）、MemFrontier、机器人探索（robot exploration）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-morning-academic">
         <header class="round-header">
           <h2 id="round-1225-morning-academic">12 月 25 日早报</h2>
