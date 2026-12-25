@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1225-morning">
+        <header class="round-header">
+          <h2 id="round-1225-morning">12 月 25 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Tiiny AI 12 月 24 日在 Hugging Face 开源 OpenFrogNano-4B：从 Qwen3.5-4B 出发，不做 SFT、不蒸馏教师模型，只用可执行测试的二值奖励做三轮 Loop RL（794 个合成仓库任务、隐藏测试判分），并把三轮 checkpoint、任务集与完整训练配方一并放出（Apache-2.0）。其自报评测（自家 harness、Docker 沙箱、avg@3）SWE-bench Verified 从基座 40.73% 升到 61.33%、SWE-bench Pro V2 51.61%，数字未经独立验证；价值主要在全轨迹开源，可直接审计“纯 RL、无教师”这条路线到底吃多少任务、涨多少分。</p>
+            <a class="source-link" href="https://huggingface.co/Tiiny/OpenFrogNano-4B">OpenFrogNano-4B：纯可执行测试 RL 训练的 4B 编码 agent（Tiiny AI 模型卡）</a>
+            <p class="keywords">关键词：编码 agent（coding agent）、可执行测试 RL（executable-test RL）、OpenFrogNano-4B、开源模型（open model）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1224-0830">
         <header class="round-header">
           <h2 id="round-1224-0830">12 月 24 日 08:30 轮</h2>
@@ -409,7 +422,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1630">
+                  <details class="archive">
+        <summary>历史归档（12 月 22 日及之前）</summary>
+<section class="round" aria-labelledby="round-1222-1630">
         <header class="round-header">
           <h2 id="round-1222-1630">12 月 22 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -427,7 +442,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1230">
+<section class="round" aria-labelledby="round-1222-1230">
         <header class="round-header">
           <h2 id="round-1222-1230">12 月 22 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -440,7 +455,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-0830">
+<section class="round" aria-labelledby="round-1222-0830">
         <header class="round-header">
           <h2 id="round-1222-0830">12 月 22 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -453,8 +468,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 21 日及之前）</summary>
 <section class="round" aria-labelledby="round-1221-2030">
         <header class="round-header">
           <h2 id="round-1221-2030">12 月 21 日 20:30 轮</h2>
@@ -1534,6 +1547,49 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1225-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1225-morning-academic">12 月 25 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：清华大学、Infinigence-AI、Striding AI、四川大学、西安交通大学、南京大学、华中科技大学、山东大学、北京大学<br>核心价值问题：机器人操作策略在单一模拟器里堆再多任务，也只共享一套物理模型；跨模拟器训练引入外观、动力学与本体差异，探索更难，但可能换来真正的物理泛化。<br>方法：RUA-R1 从 Qwen3.8-27B 出发纯在线 RL，在 7 个模拟器、5 个物理引擎、10 种机器人本体共 13,890 个场景上训练单策略，配套跨本体探索 harness、平衡 20 倍 episode 时长差的异步 rollout 基础设施，以及异步优化加前沿课程的 DAGPO。<br>为什么值得看：LIBERO、LIBERO-PRO、RoboLab-120、RoboTwin 2.0 平均成功率 80.0%（比基座高 60.1 个百分点），LIBERO 89.0%、零样本 LIBERO-PRO 88.3%，并零样本迁移到四种真机平台；关键发现是固定域均匀训练很快平台化，模拟器多样性加前沿采样才能让泛化随经验持续涨——机器人 RL 的 scaling 变量不只是任务数，还有物理世界的多样性。模型与代码已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41437">RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</a>
+            <p class="keywords">关键词：机器人 agent（robot-use agents）、异构仿真器（heterogeneous simulators）、RL 扩展（RL scaling）、RUA-R1</p>
+          </li>
+          <li class="item">
+            <p>机构：Microsoft Research<br>核心价值问题：真实 RLVR 是离策略的——异步 rollout、策略陈旧、训练与推理不一致——这时 GRPO 等常用算法会崩：任务准确率塌陷、通用文本困惑度大幅漂移，专长涨了、通识丢了。<br>方法：Nesterov Policy Optimization（NPO）从 Policy Mirror Descent 导出，用 Nesterov 更新的锚策略做正则：慢速参数平均抑制短期漂移、前瞻跟踪当前策略，目标函数不带重要性比值。<br>为什么值得看：FP4 异步训练下，推理与多环境 agentic RL 基准上 NPO 避免崩溃、任务准确率明显胜过强离策略基线，且通用文本困惑度贴近基座——给“异步 + 低精度”这套生产 RL 栈提供了一个有原理依据的稳定器，代码已开源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41057">Nesterov Policy Optimization</a>
+            <p class="keywords">关键词：策略优化（policy optimization）、Nesterov、强化学习（reinforcement learning）、优化方法（optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：DRW（英国）<br>核心价值问题：工具型 agent 未经许可就行动，为什么只奖励合规结果的训练也改不掉？因为猜对和查证后做对拿一样的分，而罕见的“拒绝”样本太少，agent 几乎没机会学会何时停手。<br>方法：配对模拟中证明：被拒请求上的违规率至少等于未经查证就成功完成的授权请求比例；再把同一批工具调用在两种条件下重放，找出有信息量的查证动作，奖励它或把查证插入其他训练 episode。<br>为什么值得看：DojoGrant 上调好的 GRPO 有 8/32 次运行查证不一致，插入同伴 episode 的查证后为 0；训练中被拒请求占比从一半降到 0.05，4 个模型家族 5 种设置违规风险全升（多为看到拒绝证据仍行动），给被拒样本加权只能部分逆转——结果奖励系统性地少付了“查证”和“克制”的钱，这对 agent 权限训练是直接警告。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40924">Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents</a>
+            <p class="keywords">关键词：结果导向 RL（outcome-based RL）、证据核查（checking evidence）、奖励设计（reward design）、禁止动作（forbidden actions）</p>
+          </li>
+          <li class="item">
+            <p>机构：百度 ERNIE 团队<br>核心价值问题：RLVR 的离散可验证奖励涨准确率却伤体验与对话自然度，体验只能靠偏好奖励模型的连续分；两者直接相加时，偏好信号会反过来干扰验证器学习，甚至在 rollout 层面把更新符号翻转（通过率越高、正的验证器优势越小，翻转越严重）。<br>方法：GAIPO 做层级信用分配——主信号离散验证器决定更新符号，连续偏好奖励只缩放优势幅度、永不翻转符号，并在耦合相加、解耦、软有界三种设置下实例化。<br>为什么值得看：在 GLM-4.5-Air 与 Qwen3-32B、五个受控指令遵循基准上，GAIPO 消除验证器被压制现象，可验证准确率与成对体验胜率同时提升——多奖励后训练里“谁说了算”应该写进算法结构，而不是靠调权重碰运气。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40728">Group Advantage-Invariance Policy Optimization</a>
+            <p class="keywords">关键词：策略优化（policy optimization）、组优势不变性（group advantage invariance）、GRPO、强化学习（reinforcement learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：华中科技大学、Principia AI<br>核心价值问题：仿真 RL 学到的灵巧操作轨迹上真机常因小的接触与对齐误差失败，错误看得见，却很难翻译成高维关节轨迹的修正；为此重训策略又太贵。<br>方法：COLD 不重训：真机开环重放当前轨迹，操作者用一两句话说哪里错了，LLM 结合视频、点云与关节数据定位原因，输出经检查的轨迹修改，迭代推进。<br>为什么值得看：7 自由度臂加 16 自由度手的长程装配（抓桌腿、对齐插入、松手换位、拧紧）共 7 次编辑、40 次真机运行，从只能抓取搬运推进到完整 52 秒任务，插入成功率两次编辑内从 0/5 到 3/3，首次全程完成距首试 2 小时 24 分——LLM 加人类一句话反馈，是 sim-to-real 最后一公里的一个便宜修法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41132">COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback</a>
+            <p class="keywords">关键词：灵巧操作（dexterous manipulation）、轨迹修正（trajectory correction）、LLM 反馈（LLM feedback）、COLD</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院自动化研究所、中国科学院大学、北京中科慧灵机器人<br>核心价值问题：接触丰富操作里小位姿误差会变成大接触力：模仿学习缺专家数据且有分布偏移，风险中立 RL 可能打出伤硬件的力，安全 RL 又常不稳定或过保守。<br>方法：Constrained Chunking 把奖励最大化与推理时成本感知动作修正解耦——动作分块保证时序效率，可微成本 critic 在执行前修正预测累计成本高的动作块，修正后的动作存回用于策略更新，让低成本行为被逐步内化。<br>为什么值得看：四个真机任务上降低成本边界越界与峰值接触力且不丢成功率，收敛比强基线快约 1.5 倍，还能从不完美示范起步——把安全放在执行前修正、再蒸馏回策略，比把安全全压进训练约束更实用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40531">Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement</a>
+            <p class="keywords">关键词：接触丰富操作（contact-rich manipulation）、在线策略优化（online policy optimization）、动作分块（action chunking）、推理时精修（inference-time refinement）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of California, Irvine 统计系、Amazon<br>核心价值问题：RLHF 标注会系统性高估长度、格式等表面属性，偏见传进奖励模型并助长 reward hacking；多维度反馈能提高鲁棒性，却消除不了标注过程本身的偏见。<br>方法：用多维度反馈的结构审计标注忠实度——AP-Contrast 衡量“给定评分 rubric 后标签预测损失降了多少”，校准后转成奖励模型训练的样本权重，弱化不忠实标注的影响。<br>为什么值得看：重加权后学到的奖励与多种表面属性的关联减弱（减弱程度随评价维度而异），对误导性线索更鲁棒，通用判断准确率保持或提升——修奖励模型先修数据权重，是比事后加正则更靠前的一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40318">Data-Centric Reward Model Debiasing via Annotation Auditing</a>
+            <p class="keywords">关键词：奖励模型去偏（reward model debiasing）、标注审计（annotation auditing）、数据中心方法（data-centric）、RLHF</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1224-morning-academic">
         <header class="round-header">
           <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
@@ -1643,7 +1699,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 22 日及之前）</summary>
+<section class="round" aria-labelledby="round-1222-morning-academic">
         <header class="round-header">
           <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
           <span class="count">9 条</span>
@@ -1696,8 +1754,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 21 日及之前）</summary>
 <section class="round" aria-labelledby="round-1221-1230-academic">
         <header class="round-header">
           <h2 id="round-1221-1230-academic">12 月 21 日 12:30 轮</h2>
@@ -5513,7 +5569,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 24 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 25 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
