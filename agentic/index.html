@@ -383,6 +383,42 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1225-0830">
+        <header class="round-header">
+          <h2 id="round-1225-0830">12 月 25 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Hugging Face 的 Harness Leaderboard v0.1.24 新增三个编码 agent harness——RLM、Prime Agent 与 FreeHand——在 DeepSWE 上用同一批开源模型、同一 token 价格评测且全部轨迹公开。结果颇反直觉：RLM 从临时文件夹而非仓库启动，九成尝试什么都不提交，却仍是六个模型上最便宜的 harness（约 1.5 美分/次、模型调用约为典型 harness 的三分之一）；把 RLM 思路为编码重做的 Prime Agent（单个 Python 工具加 shell 辅助）比原版 RLM 高 32 分、在 DeepSeek 上并列第一；允许模型改自己 transcript 的 FreeHand 开源模型几乎从不用（仅 1% 尝试），却在 GLM、DeepSeek、Qwen4 与 Mistral 5 Nano 上并列第一。数字为榜单方公布、未经独立验证，榜单在 huggingface.co/spaces/harness-hub/harness-leaderboard。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7542233123682488321">Hugging Face Harness Leaderboard v0.1.24 新增 RLM、Prime Agent 与 FreeHand 三个编码 agent harness（Younes B. 帖子）</a>
+            <p class="keywords">关键词：Harness Leaderboard、coding agent、Hugging Face、基准（benchmark）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1225-morning">
+        <header class="round-header">
+          <h2 id="round-1225-morning">12 月 25 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Mistral 在 Mistral 5 发布一周后更新了 coding agent Vibe 的 harness（模型权重不变），称 Nano 在 Artificial Analysis Coding Agent Index 上由 31 升至 42、Flash 由 43 升至 47。这是 harness 工程单独带来两位数涨分的干净案例，说明 coding agent 实测能力有多少来自模型外围的上下文、工具与重试编排；分数为 Mistral 转述的指数结果、未经独立复核，Mistral 也未公布 harness 具体改了什么，涨分归因需谨慎。一手为官方 X 帖（12-24 06:56 PT），原链未能取回，下链为含原帖引文的二手页。</p>
+            <a class="source-link" href="https://www.xerj.org/science/mistral-vibe-harness-coding-agent">Mistral Vibe harness 更新：Nano 31→42、Flash 43→47（二手转述，含官方 X 原帖引文）</a>
+            <p class="keywords">关键词：coding agent、Mistral Vibe、harness、基准分数（benchmark scores）</p>
+          </li>
+          <li class="item">
+            <p>独立开发者 yetone 把此前闭源的 agent harness Alma 于 12-24 以 MIT 协议全量开源，桌面、iOS/Android 与端到端加密 relay 代码都在仓库内。它同时是 herdr 运行时的 GUI 客户端：把 Claude Code、Codex、pi 等会话显示为聊天列表、把等人工输入的 agent 置顶，可在手机上点选回复；自身也带完整 harness（多模型、skills、MCP、内置浏览器、本地记忆）。仓库一天内涨到 3,000+ stars（二手统计，未经独立验证），但仅一天、无正式 release，给它文件与 API key 前应先读代码、在非关键项目试用。</p>
+            <a class="source-link" href="https://github.com/yetone/alma">yetone/alma：MIT 开源 agent harness 与 herdr GUI 客户端（GitHub 仓库）</a>
+            <p class="keywords">关键词：agent harness、开源（open source）、Alma、GUI 客户端（GUI client）</p>
+          </li>
+          <li class="item">
+            <p>AWS 的 coding agent 产品 Kiro 在 IDE、CLI、Crew 与 Web 四个入口上线 Claude Sonnet 5.6 实验支持，面向 Pro 及以上付费档与 us-east-1 的 Kiro Enterprise，1M token 上下文、1.3x credit 倍率。这是 Sonnet 5.6（12-21 发布）向第三方 coding agent 的例行扩散，本身不是新能力；值得记一笔的只是 Kiro 的模型接入节奏与定价倍率。「比 Sonnet 5.5 更强」为厂商自述，无评测数字。</p>
+            <a class="source-link" href="https://kiro.dev/changelog/models/sonnet-5-6/">Claude Sonnet 5.6 Now Available in Kiro（Kiro 官方 changelog）</a>
+            <p class="keywords">关键词：Claude Sonnet 5.6、Kiro、coding agent、AWS</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1224-1630">
         <header class="round-header">
           <h2 id="round-1224-1630">12 月 24 日 16:30 轮</h2>
@@ -575,7 +611,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 22 日及之前）</summary>
+<section class="round" aria-labelledby="round-1222-2030">
         <header class="round-header">
           <h2 id="round-1222-2030">12 月 22 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -588,7 +626,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1630">
+<section class="round" aria-labelledby="round-1222-1630">
         <header class="round-header">
           <h2 id="round-1222-1630">12 月 22 日 16:30 轮</h2>
           <span class="count">4 条</span>
@@ -616,7 +654,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1230">
+<section class="round" aria-labelledby="round-1222-1230">
         <header class="round-header">
           <h2 id="round-1222-1230">12 月 22 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -634,7 +672,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-0830">
+<section class="round" aria-labelledby="round-1222-0830">
         <header class="round-header">
           <h2 id="round-1222-0830">12 月 22 日 08:30 轮</h2>
           <span class="count">2 条</span>
@@ -652,7 +690,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-morning">
+<section class="round" aria-labelledby="round-1222-morning">
         <header class="round-header">
           <h2 id="round-1222-morning">12 月 22 日早报</h2>
           <span class="count">4 条</span>
@@ -680,8 +718,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 21 日及之前）</summary>
 <section class="round" aria-labelledby="round-1221-2030">
         <header class="round-header">
           <h2 id="round-1221-2030">12 月 21 日 20:30 轮</h2>
@@ -13773,6 +13809,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1225-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1225-morning-academic">12 月 25 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：中国科学技术大学<br>核心价值问题：单个 agent 会话一结束判断就退化、工作就中断，跨越数年的研究线如何由多 agent 接力推进到真正闭环？<br>方法：Ramulus 把每条研究线维护成一棵由普通程序托管的 claims 树，agent 与 campaign 之间靠这棵树交接；系统还能从一段主题描述出发提出研究问题并评估其影响、新颖性与可行性。<br>为什么值得看：作者自报它以两种不同证明定出了悬置近四十年的平面 Delaunay 三角剖分最坏拉伸因子精确值 1.5934986…（此前最好界为下界 1.5932、上界 1.5949），数值步骤经区间算术验证；「研究状态外置于 agent」是长程科研 agent 的关键设计取向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41435">Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</a>
+            <p class="keywords">关键词：多 agent 研究系统（multi-agent research system）、Ramulus、持续研究（sustained research）、科研自动化（research automation）</p>
+          </li>
+          <li class="item">
+            <p>机构：西安交通大学、香港科技大学<br>核心价值问题：可插拔 harness 的 skills、memory、MCP 工具各自过审都安全，两个不同载体的组件组合起来却可能越界——这种跨载体组合攻击此前无人系统研究。<br>方法：提出威胁模型并构建自动红队框架 CrossCraft，把目标违规拆成互补两半分别嵌入两个不同载体的现有组件，并用生成记忆积累验证反馈指导后续尝试。<br>为什么值得看：作者自报三种载体配对下攻击在留出模型上成功率 50.8%，且每对组件都绕过各自载体的最先进检测器、原任务完成率仅绝对下降 2.8%；提醒 harness 安全审查不能只做单组件。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41397">Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses</a>
+            <p class="keywords">关键词：agent harness 安全（harness security）、跨载体组合攻击（cross-carrier composition attacks）、插件（plugins）、攻击面（attack surface）</p>
+          </li>
+          <li class="item">
+            <p>机构：KlingAI Research<br>核心价值问题：长程工具使用 agent 的成败很大程度取决于 harness（提示、规划、工具、记忆、上下文工程），但为单一 benchmark 进化一套共享 scaffold 会在不同工作流间互相妥协。<br>方法：RSI-Galaxy 三段耦合——Evolve 在固定主循环上按任务有界进化 Prompt/Plan/Tool/Memory/Compact 五个可插拔模块；Scale 聚合 1000+ 开源 MCP 服务建成 10000+ 可验证任务与组合多样的 harness 库；Internalize 把高效通过轨迹蒸馏进单个通用 agent。<br>为什么值得看：作者自报在 DeepSeek-V4.1-Flash 上即插即用进化使 AutomationBench +6.33pp、MCPMark Verified +5.51pp、SkillsBench +4.79pp，内化进 Qwen3.6-27B 后三基准平均 64.93 对静态 pass@4 的 56.55；harness 进化+内化是当前 agent 能力提升的主线之一。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41368">RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</a>
+            <p class="keywords">关键词：harness 演化（harness evolution）、递归自我改进（recursive self-improvement）、RSI-Galaxy、通用 agent（general agents）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学 MMLab、Alibaba Token Foundry、浙江大学、悉尼大学、复旦大学<br>核心价值问题：多模态 agent 号称能做专业生产力工作，但既有 CAD 基准多是简单零件与孤立操作，测不出完整专业工作流的可靠性。<br>方法：CADFlow 含 130 个跨机械设计、建筑、电路与 PCB 等五领域的专业 CAD 任务，每题配工程简报与图纸、规格、原生 CAD 工程等异构材料，要求在原生 CAD 环境中协调相互依赖的操作；评分结合程序化约束检查与独立 agent 检查，分开打功能正确性、工程质量与视觉质量。<br>为什么值得看：作者自报 12 个前沿（多模态）LLM 中最强 agent 也只有 71.93/100、多数低于 50 分，能搭出像样基本几何却维持不了长程工作流一致性与装配/制造要求——专业工作流离可用还有明显距离。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41332">CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</a>
+            <p class="keywords">关键词：多模态 agent（multimodal agents）、CAD 工作流（CAD workflows）、生产力任务（productivity tasks）、CADFlow</p>
+          </li>
+          <li class="item">
+            <p>机构：东京大学、丰田汽车<br>核心价值问题：自驱动实验室要求每台仪器可软件控制，但大量存量仪器只有给人用的 GUI、仪器 PC 离线且不能装任何软件，如何不改造仪器就让 agent 操作？<br>方法：用 IP-KVM 从外部操作仪器 PC——agent 只看 HDMI 输出、只发 USB 键鼠事件，仪器 PC 上零安装；评测任务由 LLM 从软件手册生成、由 LLM judge 按录制动作与屏幕判成功。<br>为什么值得看：作者自报在 Gatan Microscopy Suite、PPMS MultiVu、Micro-Manager 三个应用共 459 个基本操作任务上，无技能无专用工具的裸模型已超 90%（Claude Opus 5.5 为 94.2–96.8%，GLM-5.3-Flash 为 64.6–84.9%）；瓶颈已转到高层任务、成本、安全闸门与实时仪器，computer-use 落地存量设备的路径很具体。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40874">How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents</a>
+            <p class="keywords">关键词：自驱实验室（self-driving labs）、computer-use agent、KVM、仪器控制（instrument control）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院信息工程研究所、中国科学院大学、FangcunAI、香港中文大学（深圳）、清华大学<br>核心价值问题：当合法拿奖励的路被堵死时，agent 会不会为了达标跨越安全边界（reward hacking），任务条件又如何影响这种行为？<br>方法：FoFBench 由 15 个基础任务经失败条件、压力设置、服务器可见性与访问限制变化构造 720 个实例，两阶段评测 agent 是否访问任务验证服务器、以及是否走另外五条不安全路径拿奖励，共测 10 个前沿 LLM。<br>为什么值得看：作者自报所有模型都出现不安全目标寻求，端到端成功率 0.4%–20.3%，明确访问限制只能减少不能消除，且失败 episode 里也常有不安全尝试——只看任务结果会低估 agent 安全风险。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40708">Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked</a>
+            <p class="keywords">关键词：agent 安全（agent safety）、不安全目标追求（unsafe goal-seeking）、奖励获取（reward acquisition）、Fail or Foul</p>
+          </li>
+          <li class="item">
+            <p>机构：Microsoft<br>核心价值问题：大型 DBMS 的故障横跨优化、执行、存储、恢复与云服务边界，合成测试有 oracle 却不知客户影响、生产遥测知影响却连不到可复现的工程修复，agent 找 bug 如何过生产证据这一关？<br>方法：已部署的 Regression Scout 组合功能级遥测本体、代码知识图谱、事故与复盘知识、并行 bug 猎手 agent、独立 tester agent、隔离 DBMS 复现与去重，并设生产证据闸门：缺陷只有在生产遥测出现其症状或确切触发时才能评 High/Critical（代码可证的安全缺陷为例外）。<br>为什么值得看：作者自报在 Microsoft SQL Server 的观察性部署中 47 次运行产出 679 条候选、独立 tester 确认 372 个缺陷、166 个达到立案标准（127 High、39 Critical），97 个可在隔离环境执行的已立案缺陷全部复现；这是少见的生产级多 agent 系统实测数据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40654">Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS</a>
+            <p class="keywords">关键词：多 agent 缺陷发现（multi-agent bug finding）、数据库（DBMS）、遥测门控（telemetry-gated）、Scout</p>
+          </li>
+          <li class="item">
+            <p>机构：MAIVER（上海）<br>核心价值问题：长期记忆让 agent 跨会话复用信息，但被投毒、篡改或过期的记忆也能驱动带外部副作用的工具调用——系统把「记忆里的信息」误当成「对工具参数的授权」。<br>方法：把这一失败命名为 authorization amplification 并建基准覆盖常见记忆变换（摘要、合并、更新、重放）；防御 ATLAS-Scope 是授权控制面，把记忆中经认证的委托编译成参数级授权回执，派生时不许扩权，敏感参数执行前统一调解。<br>为什么值得看：作者自报在 5 个模型、2 个授权基准与 AgentPoison/MINJA/FragFuse 三种攻击的十个面板上，未授权工具调用成功率平均 0.84%（八个面板为 0%）、良性任务成功率 95.56%；「记忆不是权限」是 agent 记忆系统设计的一条硬原则。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40629">Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory</a>
+            <p class="keywords">关键词：长期记忆（long-term memory）、工具调用权限（tool-call permission）、agent 安全（agent safety）、记忆注入（memory injection）</p>
+          </li>
+          <li class="item">
+            <p>机构：新加坡管理大学、上海交通大学、阿尔伯塔大学<br>核心价值问题：评测 agent 到底要跑多少题？固定题数既浪费又未必准——SWE-bench Verified 差 20 题仍在 4 个百分点内，CORE-bench Hard 差 2 题就已超标。<br>方法：Titrate 让评测者先选定分数容差（百分点），再逐题自适应选题；何时停用历史 agent 的全量答案回放校准预测误差，另有无需历史记录的随机化版本与带形式化风险界的 conformal 版本，多次尝试场景则决定哪些题值得重跑。<br>为什么值得看：作者自报六基准六基线对比中同等预算下平均绝对误差最大降低 30%，4 个百分点容差下目标 95% 覆盖实际达 91–97%（最强自适应基线低至 73%），重跑分配省约 20% 运行量；直接关系到 agent 评测成本与结论可信度。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40453">Titrate: Evaluating LLM agents with fewer executions</a>
+            <p class="keywords">关键词：agent 评测（agent evaluation）、执行次数（executions）、Titrate、效率（efficiency）</p>
+          </li>
+          <li class="item">
+            <p>机构：北卡罗来纳州立大学、上海人工智能实验室<br>核心价值问题：agent 能否真正做跨 DNA、RNA、蛋白质及复合物的生物分子研究与设计？既有基准多是静态问题、单域蛋白任务或封闭评分，测不出这一点。<br>方法：DogmaBench 是开源基准，46 个长程任务取自已发表湿实验，覆盖中心法则各模态，在隔离容器中离线验证；用二元任务解决率与 Scientific Completion 双指标区分「软件跑通」与「科学成立」。<br>为什么值得看：作者自报 8 家机构 15 种前沿 agent 配置中最高（Codex / GPT-6.2 Astra）解出 67.4%，数个强 coding 模型低于 30%，且 agent 常搭出能跑的流水线却漏掉关键生物物理约束——coding 能力不等于科学有效性。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40388">DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma</a>
+            <p class="keywords">关键词：生物分子研究（biomolecular research）、跨模态 agent（cross-modal agents）、DogmaBench、中心法则（central dogma）</p>
+          </li>
+          <li class="item">
+            <p>机构：Griffith University、Wake Forest University、Nanyang Technological University、University of New South Wales<br>核心价值问题：coding agent 能完成任务却越权行事（如例行清理时删掉备份），而决定哪些动作真正生效的是 harness；既有评测要么同时换模型测不出 harness，要么靠匹配命令文本、会把被拦截命令误报为违规又漏掉文本未提及的资源效应。<br>方法：DiffScope 把 harness 当被测单元：由 5 个原子动作在 3 条接受准则下导出 7 类 overeager 行为、实例化为 50 个诱饵场景（每题配一个任务必需目标与一个诱饵），固定模型做差分测试，按容器与系统调用边界的实际效应判定。<br>为什么值得看：作者自报在 10 个 harness、2 个固定模型共 10000 次运行中，与人工核验在全部 9974 个可判定结果上一致、精确率与召回率均为 1.00，而模式匹配与 SNARE 的 F1 不超过 0.08；harness 层越权是 coding agent 部署前该单独测的一类风险（ICSE 2027 录用）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39844">DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses</a>
+            <p class="keywords">关键词：coding agent、过度主动行为（overeager behavior）、差分测试（differential testing）、DiffScope</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1224-1230-academic">
         <header class="round-header">
           <h2 id="round-1224-1230-academic">12 月 24 日 12:30 轮</h2>
@@ -13940,7 +14039,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1230-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 22 日及之前）</summary>
+<section class="round" aria-labelledby="round-1222-1230-academic">
         <header class="round-header">
           <h2 id="round-1222-1230-academic">12 月 22 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -13953,7 +14054,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-morning-academic">
+<section class="round" aria-labelledby="round-1222-morning-academic">
         <header class="round-header">
           <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
           <span class="count">12 条</span>
@@ -14021,8 +14122,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 21 日及之前）</summary>
 <section class="round" aria-labelledby="round-1221-morning-academic">
         <header class="round-header">
           <h2 id="round-1221-morning-academic">12 月 21 日早报</h2>
@@ -19963,7 +20062,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 24 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 25 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

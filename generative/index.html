@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1225-morning">
+        <header class="round-header">
+          <h2 id="round-1225-morning">12 月 25 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Luma 在其画布应用市场 Luma Build（beta）里上线 Motion Studio：把静图里要动的部分抠出来，既可让 agent 按自然语言指令动画，也可手动用关键帧、时间线和曲线编辑器精细控制 timing/easing。值得看的点是生成式视频工具开始把确定性关键帧控制与 agent 自动化并列为一等公民，补纯 prompt 生视频帧级可控性差的短板；目前仅向 eligible paid plans 逐步开放，免费计划评估中。发布时刻据二手转述官方 X 帖（12-24 12:45 PST），下链为 Luma 官方 Build 页。</p>
+            <a class="source-link" href="https://lumalabs.ai/build">Luma Build 官方页（Motion Studio 所在平台）</a>
+            <p class="keywords">关键词：Motion Studio、Luma Build、画布应用（canvas apps）、视频生成（video generation）</p>
+          </li>
+          <li class="item">
+            <p>UCSD Hao AI Lab 的开源视频生成推理/后训练框架 FastVideo 发布 0.2.5（距 0.2.1 约四个月，270 个 PR）：新增 PAN 2/FastPAN2、Kandinsky 6、LTX-2.5、Qwen-Image-2.1、Wan2.2 S2V/Animate、Pika H3 Flex、蒸馏版 Cosmos Predict2.5 等 12 个模型，单 GPU server 可按请求 load/unload 切换模型、OpenAI 兼容 API 新增图像生成；同时移除 DreamX World、GLM-Image、Z-Image 等 6 个模型家族，升级前须查 breaking changes。各模型许可证不一：Pika H3 Flex 沿用 MiniMax H3 Community License，排除美国、欧盟、英国、韩国，LTX-2.5 年收入 1000 万美元以上需付费商用协议；提速数字为项目自测、未经独立验证。官方 changelog 只标 December 2026，12-24 日期据二手转述。</p>
+            <a class="source-link" href="https://haoailab.com/FastVideo/changelog/0-2-5/">FastVideo 0.2.5 官方 changelog（Hao AI Lab）</a>
+            <p class="keywords">关键词：视频生成推理（video generation inference）、FastVideo、开源框架（open-source framework）、后训练（post-training）</p>
+          </li>
+          <li class="item">
+            <p>Voyager（非微软）发布基于微软 TRELLIS.2-4B 的 Turbo 权重（MIT）：512/1024 形状流蒸馏到 4 步 CFG-free，配其 VoyagerFastExport 节点后，厂商自测 ComfyUI 全流程 1024 分辨率带纹理 GLB 在 H100 上 47.20s→10.37s（约 4.55×，未经独立验证）；但只换权重、用原版 ComfyUI 导出则无单件加速（导出占大头）。权重 MIT 可商用，但推理必需的 DINOv3 图像编码器不在包内、受 Meta 自有许可证约束，商用前需单独核。</p>
+            <a class="source-link" href="https://huggingface.co/voyager-so/TRELLIS.2-Turbo">voyager-so/TRELLIS.2-Turbo Hugging Face 模型卡</a>
+            <p class="keywords">关键词：3D 生成（3D generation）、TRELLIS.2-Turbo、加速推理（accelerated inference）、Hugging Face</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1224-1630">
         <header class="round-header">
           <h2 id="round-1224-1630">12 月 24 日 16:30 轮</h2>
@@ -493,7 +516,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1630">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 22 日及之前）</summary>
+<section class="round" aria-labelledby="round-1222-1630">
         <header class="round-header">
           <h2 id="round-1222-1630">12 月 22 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -506,7 +531,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1230">
+<section class="round" aria-labelledby="round-1222-1230">
         <header class="round-header">
           <h2 id="round-1222-1230">12 月 22 日 12:30 轮</h2>
           <span class="count">4 条</span>
@@ -534,7 +559,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-morning">
+<section class="round" aria-labelledby="round-1222-morning">
         <header class="round-header">
           <h2 id="round-1222-morning">12 月 22 日早报</h2>
           <span class="count">1 条</span>
@@ -547,8 +572,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 21 日及之前）</summary>
 <section class="round" aria-labelledby="round-1221-2030">
         <header class="round-header">
           <h2 id="round-1221-2030">12 月 21 日 20:30 轮</h2>
@@ -5887,6 +5910,74 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1225-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1225-morning-academic">12 月 25 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Virginia Tech<br>核心价值问题：自回归世界模型能让用户控制探索方向，却改不了已经生成的内容；现有编辑要么需专门训练，要么是打断交互生成的离线流水线。<br>方法：WorldShop 把模型的上下文记忆当编辑接口：将重叠的记忆观测投影成统一全景图、施加编辑、再把改动同步回存储的潜历史，后续生成经模型原有自回归检索机制自然延续编辑，无需额外训练或改架构，支持文本/参考图引导的替换、插入、移除与风格化。<br>为什么值得看：作者自报局部/全局编辑成功率 97.0%/99.0%，最强基线仅 80.0%/38.0%；“改记忆而非改模型”是交互式世界模型走向可编辑产品的一条低成本路径。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41455">WorldShop: Training-Free Scene Editing for Interactive World Models</a>
+            <p class="keywords">关键词：世界模型（world models）、场景编辑（scene editing）、免训练（training-free）、WorldShop</p>
+          </li>
+          <li class="item">
+            <p>机构：Gaash Research Lab、National Institute of Technology Srinagar、Johns Hopkins University<br>核心价值问题：视频生成/编辑基准都逐条孤立打分，但许多指令定义的是关系——无操作应不变、重复编辑应无增量、撤销应还原、不同对象的编辑应可交换；模型是否守这些“代数律”此前没人测。<br>方法：VideoGEAR 用六条代数律（Identity、Idempotence、Inverse、Commutativity、Non-commutativity、Last-write-wins）×六类任务、1080 条人工策展样本（其中 360 条只差操作顺序）做关系式评测，两阶段裁判先答中性问题再由代码套律判定，与盲评人工一致性 Cohen&#x27;s κ=0.65（直接提问基线 0.29）。<br>为什么值得看：结果很刺眼——10 个开源模型人工通过率仅 10.8%，Identity 之外无一条律超过 6.4%，视觉质量 0.713 而操作准确率仅 0.252；闭源 Gemini Omni 1.2 Flash 在 72 条子集上也只过 44%（作者自报）。它把“画面好看”和“听懂指令”明确拆开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41416">VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?</a>
+            <p class="keywords">关键词：视频生成与编辑（video generation and editing）、指令代数（instruction algebra）、VideoGEAR、组合性（compositionality）</p>
+          </li>
+          <li class="item">
+            <p>机构：南京大学、腾讯 Online Video BU、香港科技大学<br>核心价值问题：视频人物替换要保留动作、光照、旁观者与唇同步，现有方法多只能做 5–10 秒短片，双向注意力贵、长视频配对数据稀缺、自回归生成还有曝光偏差。<br>方法：DaCapo 用单个 DiT + 一套统一 IC-LoRA 做稀疏锚定与流式合成：参考图在关键帧建立身份锚点，源视频流逐块传播编辑，配合任务专属 3D RoPE、反向配对真实监督、历史损坏与周期性锚点刷新桥接短片训练与长时推理，再以四步 DMD 与波前调度做到 768p 实时生成（作者自报），全程免 mask、免姿态骨架。<br>为什么值得看：把人物替换从短片 demo 推到分钟级实时，是视频编辑走向直播/影视流水线的关键门槛；短训长推的配方（历史损坏+锚点刷新）对其他长视频自回归任务也有借鉴。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41409">DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos</a>
+            <p class="keywords">关键词：角色替换（character replacement）、实时视频编辑（real-time video editing）、DaCapo、长视频（minute-scale video）</p>
+          </li>
+          <li class="item">
+            <p>机构：Polyadic Research Group、北京大学、小红书 Dots Studio、香港中文大学（深圳）、清华大学<br>核心价值问题：连续扩散语言模型（CDLM）并行去噪生成文本，但采样器即使精确积分概率流 ODE，也会拼出各自合理、组合却不兼容的 token，因为模型低估了位置间依赖。<br>方法：CDLM-Solver 是免训练采样器：外推模型预测的变化量来强化位置间反馈，让未决位置互相“投票”锁定兼容组合，并把网络评估集中到测得的窄噪声“承诺窗口”；两 token 玩具模型上给出了反馈选择兼容对的机理说明。<br>为什么值得看：作者自报在 LangFlow-OpenWebText 上 16 次函数评估生成 1024 token，比 1024 步原生采样快 45 倍、生成困惑度降一半以上且熵更高，盲评 LLM 打分亦胜出，并可迁移到 FLM 等其他 CDLM；说明扩散语言模型的瓶颈可能在采样而非模型本身。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41338">CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps</a>
+            <p class="keywords">关键词：连续扩散语言模型（continuous diffusion language models）、CDLM-Solver、快速采样（fast sampling）、文本生成（text generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：合肥工业大学、南京信息工程大学、南洋理工大学、Moxin Technology、新加坡国立大学、同济大学<br>核心价值问题：用可执行 3D 场景程序（几何、运动、相机轨迹）控制视频合成时，细结构（招牌文字、手部指形）容易被生成模型改掉，回到旧场景时外观也对不上。<br>方法：WorldGPT 配了 2.4 万+样本的数据集套件（文本保持、手部保持、外观一致性），用区域感知 flow-matching 监督强调小而关键的结构区域，用几何寻址的外观记忆（已知几何+持久表面对应+有效性过滤）对齐历史外观，无需从生成图重估几何；还支持经场景控制的局部文本/物体编辑。<br>为什么值得看：作者自报相对原 Wan 控制模型，手部关键点 PCK 与文本精确匹配分别 +21.27 与 +10.35 个百分点，跨段 RGB 平均绝对误差在静态/动态场景降 64.9%/62.0%；“先建世界、再拍视频”的工作流离可用又近一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41293">WorldGPT: Geometry-Grounded Video Synthesis with Revisit Consistency and Input Fidelity</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、几何接地（geometry-grounded）、重访一致性（revisit consistency）、WorldGPT</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、北京林业大学、北京邮电大学<br>核心价值问题：大小 DiT 协作生成视频时，现有方法只按去噪阶段切换模型、整段视频一视同仁，但大小模型的能力差在时间段和空间区域上同样高度不均匀。<br>方法：EcoVideo++ 先刻画步/时间/空间三维能力边界，再做免训练分层算力编排：小模型给全局预测，大模型只精修困难区域，保留时空上下文并平滑融合预测。<br>为什么值得看：作者自报在 Wan2.1、Wan2.2、CogVideoX 上端到端加速 2.29–2.93 倍，VBench 仅降 0.0015–0.0027；免训练、跨模型家族可用，是视频生成降本的即插即用方案。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41193">EcoVideo++: Characterizing and Exploiting Tri-dimensional Capability Boundaries for Collaborative Video Diffusion</a>
+            <p class="keywords">关键词：协同视频扩散（collaborative video diffusion）、能力边界（capability boundaries）、EcoVideo++、视频生成（video generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、阿里巴巴集团、南洋理工大学<br>核心价值问题：文生视频的 prompt 常把布局与运动说得太含糊；让多模态大模型先“规划”再生成时，高维视觉特征做 oracle 指导很强、但从文本预测时收益大打折扣，量化与二次编码还会再损耗。<br>方法：Prax 让 MLLM 自回归预测连续视觉 token 直接条件化视频扩散 Transformer，学一个紧凑通道瓶颈换可预测性，用 History-Adaptive Supervision 处理训练/推理历史不一致（目标随上一组残差平移），加 Temporal Semantic Alignment 耦合采样噪声与时间位置，最后以合成视频奖励后训练。<br>为什么值得看：作者自报 5B 合成器在 VBench 达 Semantic Score 82.83、Overall Consistency 27.93，指令视频编辑 OpenVE-Bench 3.26，与若干更大统一模型可比；“在可预测的空间里规划”是对 MLLM+扩散拼接路线的清醒修正。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41068">Plan Where You Can Predict: Continuous Visual Semantics for Video Generation</a>
+            <p class="keywords">关键词：视频生成（video generation）、视觉语义（visual semantics）、规划（planning）、可预测性（predictability）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、北京大学、中国科学技术大学等<br>核心价值问题：文生图 prompt 扩写通常先把详细描述解码成文本、再重新编码喂给图像生成器，绕一圈既慢又丢信息。<br>方法：DRAFT 直接在冻结文本编码器的连续空间里用 flow 生成详细描述潜变量，与原 prompt 一起喂给像素空间图像 flow，单骨干 956M 可训参数同时做连续描述生成、并行文本读出与像素合成，无外部语言模型、无 VAE；在 2300 万+ prompt–描述–图像三元组上训 40 万步，DRAFT-R 分支用在线采样描述做图像训练以适配少步采样。<br>为什么值得看：作者自报 DRAFT-R 仅 8 个文本步即达 DPG-Bench 84.57、GenEval 69.02，单卡 A800 端到端延迟降 32%，且连续描述可读出为文本供用户检视编辑再合成；连续文本潜变量作为统一生成接口值得跟踪。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40975">DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation</a>
+            <p class="keywords">关键词：图像生成（image generation）、连续文本潜变量（continuous text latents）、flow 生成（flow-generated）、DRAFT</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学人工智能学院<br>核心价值问题：视觉生成模型的 VAE 互不兼容，解码器、超分、编辑器与扩散 Transformer 被锁死在各自 tokenizer 的孤岛里，跨模型互通要两两搭桥。<br>方法：UniLatent 建一个典范空间 O(N) 潜变量枢纽：13 个 2D/3D VAE 只需与锚点配对即可接入（解析相位核、对称嫁接、离线谱拉回），每 codec 的 LoRA 折叠进单一冻结骨干；未见 tokenizer 也能锚点式上线。<br>为什么值得看：作者自报骨干存储降 3.14 倍、两跳路由在未见视频上追平全预算两两桥、编辑领先 +7.59 dB，NPU 上视频加速最高 4.12 倍；若成立，生成生态的组件复用方式会被改写，但数字均为作者自报、无第三方复现。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40750">UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs</a>
+            <p class="keywords">关键词：潜空间对齐（latent alignment）、VAE、图像与视频（image and video）、UniLatent</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学、香港中文大学、上海交通大学、上海期智研究院、清华大学<br>核心价值问题：手-物交互的 4D 预测受遮挡与标注稀缺所限，学不到宽泛交互先验；大视频生成模型有丰富运动规律，但 2D 视频潜变量与显式 3D 交互状态之间隔着表示鸿沟。<br>方法：HOI-World 在预训练潜视频扩散模型上加一条点云潜分支，在统一潜空间里同时去噪视频与几何：几何表示为规范化 4D 点云（每点带当前位、首帧位与手/物身份标记），自带时间对应，后处理再恢复刚体物体运动与 MANO 手参数。<br>为什么值得看：作者自报接触一致性与穿透指标优于先前 HOI 运动生成器，且同一首帧换 prompt 能生成不同的视频+3D 未来；这是把视频生成先验“接”到可计算几何上的代表作，具身数据合成可能受益。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40471">HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction</a>
+            <p class="keywords">关键词：手物交互（hand-object interaction）、4D 几何（4D geometry）、视频生成（video generation）、HOI-World</p>
+          </li>
+          <li class="item">
+            <p>机构：Polyadic Research Group、北京大学、香港中文大学（深圳）、KAUST、UCLA、小红书 Dots Studio<br>核心价值问题：连续扩散语言模型一次联合去噪一整块 token，与自回归 GPT 逐 token 生成是两条路线；此前扩散模型要在智能任务上追平同规模 AR，通常得靠 next-token 验证兜底。<br>方法：FloMoT 把预训练 Qwen3-0.6B 改造成双流 Flow Mixture-of-Transformers（因果前缀编码器 + 专用去噪 Transformer，逐层干净 K/V 桥接），推理用 Intrinsic Adaptive Commitment 按去噪轨迹置信度决定一次提交多少前导 token，全程无 NTP 验证；与同日 CDLM-Solver（2612.41338）同团队，前者改采样、这篇改模型与解码。<br>为什么值得看：作者自报 HumanEval pass@1 52.44%、GSM8K 78.85%，超过同 checkpoint 同数据 SFT 的 AR 基线 Qwen-SFT（50.61%/78.01%），且块宽 64 时平均每提议接受 15.97/13.98 个草稿 token；规模仅 0.6B、结论需更大规模验证，但“扩散语言模型可独立胜 AR”的受控对照值得看。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40371">Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks</a>
+            <p class="keywords">关键词：连续扩散语言模型（continuous diffusion language models）、智能任务（intelligence tasks）、语言模型（language models）、推理（reasoning）</p>
+          </li>
+          <li class="item">
+            <p>机构：Johns Hopkins University、The University of Hong Kong<br>核心价值问题：交互式视频世界模型长 rollout 后重访旧区域时外观漂移；现有记忆方法只是把检索到的历史当条件输入，目标潜变量仍从噪声起步，旧布局照样能被重生成一遍。<br>方法：MemAnchor 把重投影历史当作目标视角的部分观测：用深度与相机位姿把源帧重投影成目标对齐的潜记忆画布，缺失处以 3D 点库的 patch 级记忆补齐，覆盖 patch 按当前去噪水平加噪后直接混入正在去噪的潜变量，锚定强度在早期去噪中退火到零；以自生成记忆微调，不改架构、不加上下文 token。<br>为什么值得看：作者自报在第一/第三人称 MIND 上记忆一致性最佳，PSNR 较最强已发表基线 +3.69 dB/+1.05 dB；“把记忆锚进潜变量而非只做条件”与 WorldShop 的改记忆编辑互为印证，是世界模型一致性的两条新路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40151">MemAnchor: Memory-Anchored Denoising for Video World Models</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、记忆锚定去噪（memory-anchored denoising）、MemAnchor、长程一致性（long-term consistency）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1224-morning-academic">
         <header class="round-header">
           <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
@@ -6036,7 +6127,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-2030-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 22 日及之前）</summary>
+<section class="round" aria-labelledby="round-1222-2030-academic">
         <header class="round-header">
           <h2 id="round-1222-2030-academic">12 月 22 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -6054,7 +6147,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1630-academic">
+<section class="round" aria-labelledby="round-1222-1630-academic">
         <header class="round-header">
           <h2 id="round-1222-1630-academic">12 月 22 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -6072,7 +6165,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-1230-academic">
+<section class="round" aria-labelledby="round-1222-1230-academic">
         <header class="round-header">
           <h2 id="round-1222-1230-academic">12 月 22 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -6085,7 +6178,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1222-morning-academic">
+<section class="round" aria-labelledby="round-1222-morning-academic">
         <header class="round-header">
           <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
           <span class="count">12 条</span>
@@ -6153,8 +6246,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 21 日及之前）</summary>
 <section class="round" aria-labelledby="round-1221-morning-academic">
         <header class="round-header">
           <h2 id="round-1221-morning-academic">12 月 21 日早报</h2>
@@ -10456,7 +10547,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 24 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 25 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
