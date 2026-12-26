@@ -383,6 +383,25 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1226-morning">
+        <header class="round-header">
+          <h2 id="round-1226-morning">12 月 26 日早报</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>OpenMOSS 据报道 12 月 26 日在 Hugging Face 开源 ETA-RL-27B：27B 多模态具身 agent，从 Qwen3.8-27B 出发做端到端可验证强化学习（RLVR），放出 RL step 436 的完整 BF16 checkpoint（Apache-2.0），经 Clean MCP 接口控制机器人；配套的 OpenETA-RL 训练/评测/真机控制框架 12 月 25 日已在 GitHub 开源（含 mean-only GRPO、PEAR Top-K 等 RLVR 核心与多基准仿真）。其自报仿真结果 438 任务总成功率 79.27%、分布外 VLABench 五赛道 76.00%（基座 23.89%），模型卡明说全是仿真数字、不保证真机表现，未经独立验证；价值在模型与训练栈一起开源、可审计复现。</p>
+            <a class="source-link" href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B">OpenMOSS-Team/ETA-RL-27B：端到端可验证强化学习训练的 27B 具身 agent（Hugging Face 模型卡）</a>
+            <a class="source-link" href="https://github.com/OpenMOSS/OpenETA">OpenMOSS/OpenETA：具身任务 agent 与 OpenETA-RL 强化学习训练框架（GitHub 仓库）</a>
+            <p class="keywords">关键词：具身 agent（embodied agents）、RLVR、ETA-RL-27B、开源 checkpoint（open checkpoint）</p>
+          </li>
+          <li class="item">
+            <p>日本国立情报学研究所（NII）12 月 25 日发布 LLM-jp-4.2 首个模型 8b-thinking（约 8.6B、Apache-2.0）：与上一代共用同一预训练基座，增量全在后训练——首次引入强化学习，分别训数学、竞赛编程、软件修 bug 三个专家，再经模型合并与多教师在策略蒸馏合成一个模型，并公开可发布的 SFT/DPO/RL 数据集。其自报五类评测总分 55.45→67.14、超过自家上一代 33B（65.16），未经独立验证，官方定位为研发模型、不建议直接上生产。</p>
+            <a class="source-link" href="https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking">llm-jp/llm-jp-4.2-8b-thinking：NII 引入分领域强化学习专家后训练的 8B 推理模型（Hugging Face 模型卡）</a>
+            <p class="keywords">关键词：后训练（post-training）、强化学习专家（RL experts）、模型合并（model merging）、LLM-jp-4.2</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-morning">
         <header class="round-header">
           <h2 id="round-1225-morning">12 月 25 日早报</h2>
@@ -423,7 +442,7 @@
         </ol>
       </section>
                   <details class="archive">
-        <summary>历史归档（12 月 22 日及之前）</summary>
+        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-1630">
         <header class="round-header">
           <h2 id="round-1222-1630">12 月 22 日 16:30 轮</h2>
@@ -1547,6 +1566,59 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1226-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
+          <span class="count">9 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：休斯顿大学、约翰斯·霍普金斯大学<br>核心价值问题：分布鲁棒离线 RL 的不确定集若用矩形假设，会拼出不可能共存的局部最坏转移，过于悲观；Φ 散度忽略支撑几何、Wasserstein 集在高维连续场景又难算。<br>方法：GURO-RL 用 flow 模型构造生成式不确定集，生成多样且合理的轨迹，以共享参数刻画时间耦合的动力学偏移，并用可解的 flow-matching 约束保证与离线数据一致（隐含 Wasserstein 界），在此基础上做价值评估与对抗优化。<br>为什么值得看：把&quot;鲁棒集怎么设计&quot;从几何假设推进到生成模型，多个应用上在多样分布偏移下都提升了策略鲁棒性，是离线 RL 鲁棒性方向少见的完整框架。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41298">Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning</a>
+            <p class="keywords">关键词：离线 RL（offline RL）、分布鲁棒性（distributional robustness）、GURO-RL、生成式不确定集（generative uncertainty sets）</p>
+          </li>
+          <li class="item">
+            <p>机构：中山大学深圳校区、中国科学技术大学、南洋理工大学<br>核心价值问题：持续 RL 中智能体学新任务的能力会逐渐衰退（可塑性丧失），已有正交正则化在&quot;保正交&quot;与&quot;适应新任务&quot;之间存在权衡。<br>方法：COET 先分析发现正则化目标奇异值取随机初始化也能保可塑性、且各层更新幅度一致有帮助；据此用正交等价变换作用于隐藏层权重两侧，保住初始奇异值而不往任务损失加谱惩罚，并给出指数映射、Cayley 变换、极分解三种构造的高效近似与误差界。<br>为什么值得看：先拆解已有方法为什么有效、再给出无惩罚项的替代机制，MetaWorld、DeepMind Control Suite、Procgen 三个基准验证，是持续学习可塑性问题的扎实推进。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41191">Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation</a>
+            <p class="keywords">关键词：持续 RL（continual RL）、可塑性（plasticity）、COET、正交变换（orthogonal transformation）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院自动化研究所、GigaAI、香港科技大学（广州）、中国科学院大学、清华大学<br>核心价值问题：flow 型 VLA 的后训练多针对单个操作任务，难以扩展到多任务；on-policy 蒸馏（OPD）能从学生自身轨迹持续改进，但如何适配 flow 策略一直未解决。<br>方法：MF-OPD 把确定性 flow 采样重构为随机过程，导出连续动作块上的逐步 on-policy 蒸馏目标；用离线观测缓冲积累学生 rollout 观测、免去昂贵的在线教师交互，再以教师置信度加权抑制分布外观测下的不可靠监督。<br>为什么值得看：自称首个面向 flow VLA 的 OPD 框架，多任务操作基准上仿真平均提升 19.3%、真实任务提升 36.7%（作者自报），且已在物理机器人上部署验证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41128">MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs</a>
+            <p class="keywords">关键词：VLA、on-policy 蒸馏（on-policy distillation）、MF-OPD、多任务操作（multi-task manipulation）</p>
+          </li>
+          <li class="item">
+            <p>机构：华南理工大学、香港科技大学（广州）、腾讯<br>核心价值问题：扩散策略能表达多模态联合动作分布，适合合作式多智能体 RL，但现有方法只监督最终执行的动作，中间去噪步无引导，各智能体独立去噪导致协调差。<br>方法：DiMAC 提出去噪过程 critic（DPC），评估中间去噪状态对最终协调联合动作的预期贡献，再用联盟价值分解把集中式过程价值拆成各智能体及成对的引导信号，并按可靠性加权强调更稳定的去噪步，保持 CTDE 范式。<br>为什么值得看：把协调监督从&quot;动作终点&quot;提前到&quot;生成过程&quot;，MPE 与 SMAC 基准上显著优于先前离线 MARL 与扩散类方法（作者自报），思路可迁移到其他扩散策略场景。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40912">Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning</a>
+            <p class="keywords">关键词：多智能体 RL（multi-agent RL）、扩散策略（diffusion policies）、DiMAC、去噪协调（denoising coordination）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学、哈尔滨工业大学（深圳）、ACE Robotics<br>核心价值问题：从单目人类视频学灵巧操作时，手-物位姿估计必然带噪、精修后仍有残差，盲目跟踪参考会让 RL 学坏。<br>方法：DexTrust 发现关键误差随接触阶段变化——接触前整手误差拖慢学习、接触后手指误差破坏抓握；据此用触觉接触门切换奖励信任对象（接触前跟手-物距离、接触后跟参考物体运动），在线校正参考偏差，并从已到达的接触前状态重启回合。<br>为什么值得看：DexYCB 与 TACO 上在三种灵巧手上均优于已有方法，参考质量下降时仍鲁棒，且单卡约半小时训一个策略，实用性强。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40788">DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos</a>
+            <p class="keywords">关键词：灵巧操作（dexterous manipulation）、单目视频（monocular video）、DexTrust、触觉门控（tactile gating）</p>
+          </li>
+          <li class="item">
+            <p>机构：Litchi AI Team、清华大学<br>核心价值问题：仿真里学到的策略能否上真机，取决于模拟器是否刻画了任务真正依赖的物理与传感机制，通用引擎难以预先备齐每种组合。<br>方法：LitchiCore 采用任务导向物理——逐任务识别所需物理机制、复用已有求解器、只补缺失部分；每个模型都走 real-to-sim-to-real 闭环，用人类示范与传感记录校准场景/接触/传感模型，真机测试暴露的差距反过来指导建模，全程可追溯复现。<br>为什么值得看：75 个任务上需要新求解器的比例从 68% 降到 24%，六个任务 120 次留出真机试验成功 99 次（作者自报），且已向社区开放，是 sim-to-real 基础设施层面的重要尝试。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40699">LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning</a>
+            <p class="keywords">关键词：sim-to-real、物理引擎（physics engine）、LitchiCore、机器人学习（robot learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学、阿里巴巴集团<br>核心价值问题：RLVR 驱动了数学推理进步，但自演化方法自己出题、没有参考答案，只能靠 Solver 多数投票当伪标签，难题上会把共享错误一起训进去。<br>方法：ACE（Anchored Co-Evolution）用冻结的 Coder 为每道生成题写程序，以确定性代码执行而非模型共识锚定自演化：执行共识给出可验证真值、特权步重加权引导中间推理、代码嵌入促进课程多样性，三者共用同一产物、零额外查询成本。<br>为什么值得看：四个骨干模型上在七个数学基准与三个通用推理基准取得最高平均准确率、多轮持续提升且无训练崩溃（作者自报），直击自演化 RL 的标签可信度痛点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40227">Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution</a>
+            <p class="keywords">关键词：RLVR、自演化推理（self-evolving reasoning）、代码执行锚定（code execution anchoring）、ACE</p>
+          </li>
+          <li class="item">
+            <p>机构：RMIT University<br>核心价值问题：off-policy 多智能体 RL 需要各智能体重要性比率连乘的联合比率，团队越大典型联合比率越小，Joint Retrace 会过度衰减多步修正。<br>方法：SJIWC 提出有界单调的平滑联合重要性权重裁剪变换，系数强度可调并有自适应规则控制其相对 Joint Retrace 的增幅；理论上建立目标策略不动点、收缩充分条件，并分析评估与策略改进的误差传播。<br>为什么值得看：SMAC 上相对 Joint Retrace 学习曲线 AUC 提升 10.35 个百分点、末段胜率提升 8.70 个百分点（作者自报），连续动作任务与集成到已有 MARL 方法时也有收益，理论与实验兼备。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40390">Smooth Joint Importance Weight Clipping for Off-Policy Multi-Agent Reinforcement Learning</a>
+            <p class="keywords">关键词：多智能体 RL（multi-agent RL）、重要性权重裁剪（importance weight clipping）、SJIWC、off-policy</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学<br>核心价值问题：腿式机器人一阶 RL 需要穿过硬接触事件的准确梯度，但触地时速度与接触力跳变、摩擦启停也跳变，时间步进模拟器隐藏了事件时刻的偏移，actor 与 critic 的梯度都不可靠。<br>方法：DiffTau 精确求解每个接触事件的时刻及其对状态的导数，用 saltation 矩阵把梯度跨事件传递，一次反向传播同时给出 actor 与 critic 的精确梯度，并用梯度监督拟合 critic。<br>为什么值得看：HalfCheetah 上梯度与有限差分中位相对误差低于 1e-7；一百万样本后回报 8114，高于 SAC 的 7478 与 PPO 的 6283，达到 PPO 最终回报所需样本少 12 倍、时间仅 35%（作者自报），可微仿真方向的硬核进展。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40433">DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic</a>
+            <p class="keywords">关键词：可微仿真（differentiable simulation）、接触梯度（contact gradients）、DiffTau、腿式机器人（legged robots）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-2030-academic">
         <header class="round-header">
           <h2 id="round-1225-2030-academic">12 月 25 日 20:30 轮</h2>
@@ -1651,7 +1723,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-1630-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 23 日及之前）</summary>
+<section class="round" aria-labelledby="round-1223-1630-academic">
         <header class="round-header">
           <h2 id="round-1223-1630-academic">12 月 23 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -1664,7 +1738,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-morning-academic">
+<section class="round" aria-labelledby="round-1223-morning-academic">
         <header class="round-header">
           <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
           <span class="count">8 条</span>
@@ -1712,8 +1786,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 22 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-morning-academic">
         <header class="round-header">
           <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
@@ -5582,7 +5654,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 25 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 26 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
