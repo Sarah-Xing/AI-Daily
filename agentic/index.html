@@ -13894,6 +13894,20 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1226-1230-academic">
+        <header class="round-header">
+          <h2 id="round-1226-1230-academic">12 月 26 日 12:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：中山大学计算机学院、广东省大数据分析与处理重点实验室<br>核心价值问题：无人机图像目标导航中，现有世界模型规划把想象终点画面与目标图的差异压成一个标量分数，只知道“差多少”、不知道“往哪修”，只能靠多采样候选轨迹补偿，计算重、延迟高。<br>方法：IC2 把规划改成差异引导的轨迹修正：冻结 UA-NWM 的 115M 确定性 DINOv3 世界模型想象单条轨迹终点，轻量 comparator 在隐空间逐 patch 比较想象终点与目标图，直接回归位置与航向修正，迭代 1-2 次（Harpreet S. 在 LinkedIn 分享）。<br>为什么值得看：AirGoal-10k 与 300 集 AirSim 闭环仿真中，每步 rollout 从 96 降到 2（少 48 倍）、延迟 261ms 降到 54ms，闭环成功率 26.0% 对 UA-NWM 的 9.3%（作者自报、仿真结果）；把世界模型从“打分器”变成“纠偏器”的思路可迁移到其他具身规划。局限帖中也明说：无停止检测器、无显式避障。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38689">IC²: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation</a>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7542658163980939265">Harpreet S. 关于 IC2 的 LinkedIn 帖子</a>
+            <p class="keywords">关键词：世界模型规划（world model planning）、无人机图像目标导航（aerial image-goal navigation）、差异引导轨迹修正（difference-guided trajectory correction）、IC²</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-morning-academic">
         <header class="round-header">
           <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
