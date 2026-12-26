@@ -383,6 +383,34 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1226-morning">
+        <header class="round-header">
+          <h2 id="round-1226-morning">12 月 26 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>蚂蚁集团 inclusionAI 于 12 月 25 日在 Hugging Face 发布 Ling-3.3-flash，原生多模态 MoE 模型，总参数 560B、每 token 激活 25B，支持文本/图像/视频输入、1M token 上下文，权重以 MIT 许可开放。厂商自报 Artificial Analysis Intelligence Index v5.1.1 得分 41（上一代同规模为 30），未经独立验证；自托管门槛高，权重约 567GB、官方 1M 上下文服务方案需 8 张 141GB 级 GPU。圣诞假期窗口内少有的大模型开源发布，值得关注其混合线性注意力架构与开放许可。</p>
+            <a class="source-link" href="https://huggingface.co/inclusionAI/Ling-3.3-flash">inclusionAI Ling-3.3-flash 多模态 MoE 模型卡（Hugging Face）</a>
+            <p class="keywords">关键词：多模态大模型（multimodal LLM）、MoE、开源权重（open weights）、Ling-3.3-flash</p>
+          </li>
+          <li class="item">
+            <p>PixRenderer 于 12 月 25 日公开 Apache-2.0 代码与权重：基于 Wan2.2-TI2V-5B 的 5B 流式生成式渲染器，推理时完全不用 VAE，把灰盒、深度图、骨骼等结构视频逐块（首块 9 帧、后续每块 12 帧）渲染成 1280×704 成品帧，流式版需 24GB CUDA 显存、离线版 32GB，附 ComfyUI 节点与浏览器 demo。注意论文宣称的 25.65 FPS 来自未随本次发布的双卡 8-bit 引擎，下载到的版本不能复现该实时数字。它把&quot;先搭结构、再生成画面&quot;的可控视频工作流做成了可直接下载的开放权重，值得试。</p>
+            <a class="source-link" href="https://huggingface.co/Enderfga/PixRenderer">PixRenderer 无 VAE 流式生成式渲染器权重（Hugging Face）</a>
+            <p class="keywords">关键词：生成式渲染（generative rendering）、流式视频生成（streaming video generation）、无 VAE（VAE-free）、PixRenderer</p>
+          </li>
+          <li class="item">
+            <p>中科院自动化所与腾讯混元的 WorldVerse 于 12 月 25 日放出 Apache-2.0 推理代码与 WorldVerse / WorldVerse-AR 两套权重：基于 Wan2.1-I2V-14B 的约 17B 视频扩散世界模型，从单张带位姿图像或稀疏视角按任意相机轨迹生成几何一致的遍历视频，AR 版为 4 步自回归流式生成。作者自报 Orbia v1.1 基准总分 77.41（开源第一、总榜第二），未经独立验证；权重每套约 78GiB、实际运行以 80GB 级数据中心 GPU 为主，低显存单卡推理仍在路线图上。世界模型方向少有的完整开放权重+代码发布，值得关注。</p>
+            <a class="source-link" href="https://github.com/YuxueYang1204/WorldVerse">WorldVerse 世界模型官方代码仓库（GitHub）</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、相机轨迹控制（camera trajectory control）、开源权重（open weights）、WorldVerse</p>
+          </li>
+          <li class="item">
+            <p>EverWorld 于 12 月 25 日为 EverWorld-Omni-1.0 宣布 Compose2VA 模式：单个 33B 模型（MiniMax-H3 微调）在同一次请求里同时接受首帧/首尾关键帧与图像、视频、音频参考，生成 24fps 视频加 32kHz 立体声，解决原 MiniMax-H3 关键帧与参考需分两个模型的问题；本次是 SDK/文档更新、无新权重。须注意权重许可排除欧盟、英国、韩国和美国，下载即确认身处适用地区，美国用户不可用。它展示了&quot;关键帧定构图、参考定角色与声音&quot;的统一条件生成路线，值得看其设计而非直接上手。</p>
+            <a class="source-link" href="https://huggingface.co/EverWorld/EverWorld-Omni-1.0">EverWorld-Omni-1.0 Compose2VA 模型卡（Hugging Face）</a>
+            <p class="keywords">关键词：全模态视频生成（omni video generation）、关键帧条件（keyframe conditioning）、音视频联合生成（joint audio-video generation）、Compose2VA</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-1630">
         <header class="round-header">
           <h2 id="round-1225-1630">12 月 25 日 16:30 轮</h2>
@@ -491,7 +519,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-1230">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 23 日及之前）</summary>
+<section class="round" aria-labelledby="round-1223-1230">
         <header class="round-header">
           <h2 id="round-1223-1230">12 月 23 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -504,7 +534,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-morning">
+<section class="round" aria-labelledby="round-1223-morning">
         <header class="round-header">
           <h2 id="round-1223-morning">12 月 23 日早报</h2>
           <span class="count">6 条</span>
@@ -542,8 +572,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 22 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-1630">
         <header class="round-header">
           <h2 id="round-1222-1630">12 月 22 日 16:30 轮</h2>
@@ -5936,6 +5964,77 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1226-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1226-0830-academic">12 月 26 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Yann LeCun 分享 The Turing Post 的视频回顾，梳理 JEPA 从 2023 年提出到近来热度回升的脉络，LeCun 本人称其为对最新 JEPA 热潮的良好回顾。JEPA 是世界模型路线里与生成式像素预测相对的表征预测方案，关心世界模型架构之争的人值得看这条时间线。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7542611308811247616/">Why Everyone Suddenly Cares About Yann LeCun&#x27;s JEPA (2023 to 2027)（Yann LeCun 分享的 The Turing Post 视频回顾）</a>
+            <p class="keywords">关键词：JEPA、世界模型（world models）、表征预测（representation prediction）、Yann LeCun</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1226-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Stanford University、MBZUAI Institute of Foundation Models、香港中文大学<br>核心价值问题：视频世界模型里语言大多只是浅层 prompt 或整段视频写一次的计划，但场景推进的因果关系用文本表达往往比像素更有效；rollout 漂移与记忆仍是世界模型的两大难题。<br>方法：把&quot;语言中心性&quot;拆成粒度（每帧文本 token 数与更新频率）与整合度（语言模型与视频生成器协作紧密度）两维并同时拉满：每隔几帧语言模型自回归写一段细粒度&quot;稠密状态&quot;（平均约 190 token 对应 0.2 秒 4 帧视频，最高约 47 token/帧、每秒更新 5 次），flow-matching 视频生成器只渲染文本未说清的部分，两者在交错历史上共享注意力并联合训练。<br>为什么值得看：作者自报与六个降低粒度或整合度的对照模型相比，稠密状态+联合训练显著改善 rollout 稳定性（低/零历史噪声下测漂移）与记忆（尤其动态记忆用户改动过的内容）；这是&quot;让语言当世界状态、视频只当渲染器&quot;的强主张，与昨日 WorldShop/MemAnchor 的记忆路线形成对照。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41447">Strongly Language-Centric Causal World Models</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、语言中心性（language centricity）、稠密状态（dense state）、rollout 稳定性（rollout stability）</p>
+          </li>
+          <li class="item">
+            <p>机构：Westlake AGI Lab（西湖大学）<br>核心价值问题：视频世界模型生成动态世界却留不住持久状态与因果一致性；代码世界模型用可执行代码与显式 3D 代理守住状态，但代理做得太细会把视频模型压成被动渲染器，复杂动力学建模成本也高。<br>方法：World2Code 反过来走：从真实、粗条件或自由生成的单目视频出发，经几何重建、语义推理与物理验证逆向恢复可执行代码世界（可编辑物理属性、交互规则与自主 agent 策略）；演化时用粗粒度事件代理让视频模型合成复杂运动与次级效应，生成内容再递归逆建模转成可控状态。<br>为什么值得看：证据目前是多场景定性演示（无定量基准），但&quot;视频负责创造与事件、代码负责状态与因果&quot;的分工把生成自由度与可控性拆开，是世界模型从&quot;生成视频&quot;走向&quot;生成可干预世界&quot;的代表路线，值得跟踪其定量验证与代码释放。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41084">World2Code: Rethinking the Role of Video Diffusion in Code World Models</a>
+            <p class="keywords">关键词：代码世界模型（code world models）、可执行世界（executable worlds）、World2Code、物理仿真（physics simulation）</p>
+          </li>
+          <li class="item">
+            <p>机构：KlingAI Research<br>核心价值问题：全模态视频生成（文本/参考图/参考视频/音频合成多镜头）的统一评测面临双重非平稳：生成器迭代让缺陷模式不断漂移，下游应用又不断改评测规则；逐标准训奖励模型标注贵且易过时，prompt 工作流受冻结多模态大模型感知上限所限。<br>方法：OneCritic 是 harness 与可验证 RL 双向飞轮的自演化评测系统：harness 侧用 agent 化上下文抽取、分区路由、全局时序召回、工具辅助验证与策略解耦裁决，统一到一份可审计证据格式，双沙箱受控递归自改进按首个失败步归因演化拓扑与工具；RL 侧用证据集匹配做统一可验证 RL，语义与时空联合验证拦截&quot;结论对但证据漂移&quot;的 reward hacking。<br>为什么值得看：作者自报在 21 项生产级视觉与音频标准上免训练即缩小跨骨干差距（11 项视觉 F1 上 Gemini-4-Argon 与 Qwen-3.8-Flash 的差距从 5.2 缩到 2.3 分），RL 后自家模型在 7 项视觉标准上超过闭源前沿骨干，且已在 KlingAI 数据与评测流水线规模化运行；生成评测本身成为产品级系统，是视频生成工业化的信号。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40984">OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL</a>
+            <p class="keywords">关键词：视频生成评测（video generation evaluation）、自演化 harness（self-evolving harness）、可验证 RL（verifiable RL）、OneCritic</p>
+          </li>
+          <li class="item">
+            <p>机构：Bar-Ilan University<br>核心价值问题：文生图扩散/flow 模型常把算力花在生成完才被质量筛掉的图上；早期质量预测能省算力，但预测准不等于保留下来的图有统计保证，跨 prompt 过滤与单 prompt 选种子是两种不同的风险。<br>方法：从早期干净图估计预测最终质量分（每个生成模型×评测指标只训一个轻量预测器，可跨任务与可靠性目标复用），再用两种校准程序给保证：learn-then-test 控制跨 prompt 过滤的&quot;保留中坏图率&quot;，conformal risk control 控制单 prompt 选种子时漏掉最优种子的概率。<br>为什么值得看：作者自报在 4 个文生图模型、3 个质量指标上，过滤使每张好图的去噪步数降 24.8%–49.8%、墙钟时间最多降 39.9%，且坏图率在 98.1%–99.5% 的重复留出评测中守住目标；选种子在 18 组对照中全胜专用早期选择方法，FLUX.1-schnell 上 10 个种子只完成约 2 个、省 57.7%–60.7% 去噪步数。把&quot;早停筛图&quot;从启发式变成带保证的决策，生产侧可直接用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41004">Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees</a>
+            <p class="keywords">关键词：文生图（text-to-image）、扩散模型（diffusion models）、conformal 保证（conformal guarantees）、早期筛选（early filtering）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Bayreuth AI Responsibility Centre、Fraunhofer FIT、Technical University of Munich、FIM Research Center<br>核心价值问题：不确定性的来源决定该怎么回应——prompt 含糊该追问、缺知识该检索或弃答、多答案皆可该直接答；自回归模型单次生成只暴露逐位置分布，来源要多次采样才看得见。<br>方法：扩散语言模型每步去噪都给出所有位置的分布，作者问这条去噪轨迹是否泄露不确定性来源：先建 SOUL 基准（16,224 条 prompt、7 个语料加自著集、四类来源标签），再用轨迹的统计信号在 4 个扩散语言模型上识别来源，并与同 tokenizer 的自回归模型对照，最后用卷积探针读完整位置×时间轨迹看信号是否够用。<br>为什么值得看：作者自报轨迹信号识别来源远高于随机，在任务未指明（task underspecification）上比自回归同信号高 0.08–0.22 F1，控制语料与答案长度后仍成立、能迁移到留出语料，卷积探针与统计信号只差 0.03 F1 以内；这是扩散语言模型相对自回归的一个结构性优势——单次生成自带&quot;该问、该查还是该答&quot;的线索（ICLR 2027 已接收）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40478">Does the Denoising Trajectory Reveal the Source of Uncertainty in Diffusion Language Models?</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、不确定性来源（uncertainty sources）、SOUL、去噪轨迹（denoising trajectory）</p>
+          </li>
+          <li class="item">
+            <p>机构：MIT<br>核心价值问题：最大的开源扩散语言模型是 MoE，专家张量占绝大部分权重（DiffusionGemma-26B-A4B 中占文本参数 90.4%、50.5GB 中的 45.7GB），是显存瓶颈；但扩散模型一步呈现整幅画布，量化到多低才还有加速收益与自回归完全不同。<br>方法：先用 roofline 算出值得量化的位宽下限（该模型 2.07 bit，是自回归解码的 26 倍），再发现 GLU 专家的两个矩阵读相反的激活几何：gate_up 读全层专家共享子空间，down_proj 读每专家私有子空间，私有方向存储成本是共享的 3 倍；GLUQuant 给两矩阵各配适合其几何的基，残差用无边信息的 E8 嵌套格编码。<br>为什么值得看：作者自报 2.02 bit、免微调把专家压 7.91 倍、整模型降到 10.6GB、专家路径比 bf16 快 1.76 倍，8 项任务全胜 2-bit GPTQ 与专家级混合精度，GSM8K 距稠密模型 0.9% 以内，换校准语料只动 0.15 分（GPTQ 动 11.15 分）；&quot;扩散 MoE 的量化目标是 2 bit 而非亚 1 bit&quot;是可迁移的判断。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40315">GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs</a>
+            <p class="keywords">关键词：扩散 MoE（diffusion MoE）、2-bit 量化（2-bit quantization）、GLUQuant、专家几何（expert geometry）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学数学系<br>核心价值问题：少步扩散采样时 ODE 与 SDE 落在不同的质量-覆盖工作点，加随机性不必然提升 Recall；问题不是要不要加随机性，而是驱动噪声的什么性质能让随机修正贡献扩散又不失有限步控制。<br>方法：用快慢系统分解证明权衡由两个驱动量决定：渐近协方差 Q 定 ODE 到 SDE 谱上的有效扩散强度，Poisson 解范数 C_χ 定有限步余项；高斯驱动 C_χ=∞、余项不受同一界一致控制。由此形式化&quot;有界结构化驱动+中等扩散强度&quot;的有利区间，并实例化为 Fast-Driver Sampler（FDS，shuffled-Lorenz 驱动）。<br>为什么值得看：作者自报固定 NFE 下 FDS 在 DiT-XL/2 与 EDM2 上相对 ODE 分别降 FID 最高 17.5% 与 15.4%，且胜过 ODE 与 SDE 基线、免训练（NeurIPS 2026 poster）；给&quot;少步采样加多少、加什么噪声&quot;一个可筛选驱动的理论判据，而非逐模型调参。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41046">A Favorable Regime Between ODE and SDE for Few-Step Diffusion Sampling</a>
+            <p class="keywords">关键词：少步扩散采样（few-step diffusion sampling）、ODE、SDE、Fast-Driver Sampler</p>
+          </li>
+          <li class="item">
+            <p>作者：Yingzhen Zhang<br>核心价值问题：把噪声与数据耦合（reflow、minibatch OT）能拉直 flow matching 路径，却改变了随机采样所需的漂移；常用的速度转 score 公式在耦合下可能不再保持流的边际分布，采样会系统性跑偏。<br>方法：对高斯噪声线性插值，精确刻画标准速度-to-score 转换何时保持边际：相对独立配对的均方配对成本只要严格降低就违反判据；再从流的尺度矩导出免训练修正 PAIRADD，每样本只多一次速度评估即可估计修正项。<br>为什么值得看：作者自报在两个耦合 Swiss roll 模型上 PAIRADD 恢复数值 score transport 所降平方 MMD 的 72%–77%，在公开 512×512 文生图 reflow 模型上用 257 次速度评估把 4,329 个 COCO 样本的 FID 从 54.86 降到 26.49；这是个容易被忽视的坑——用耦合训出的 flow 模型做随机采样（探索、RL 等场景）前必须先修正漂移。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40989">Correcting Stochastic Sampling in Coupled Flow Matching</a>
+            <p class="keywords">关键词：flow matching、耦合采样修正（coupled sampling correction）、PAIRADD、reflow</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学、香港科技大学、腾讯 Hunyuan Team<br>核心价值问题：视频扩散的自注意力成本随序列长度平方增长，稀疏注意力在实际视频长度下难以做到极高稀疏，局部窗口又引入网格伪影且分辨率外推时质量大跌。<br>方法：AXEL 是双分支注意力：WHT 分支把三维自注意力沿宽、高、时间三轴依次做一维 softmax 注意力实现全视频信息传播，并行 Centered Linear 分支提供直接的低秩全局交互补偿轴分解的表达力，复杂度降到近线性；另加 Short-Rollout Distillation，在学生短 rollout 访问到的状态上对齐师生预测，为 DMD 提供更强初始化。<br>为什么值得看：作者自报相对 50 步稠密注意力基线端到端去噪加速最高 92 倍，单卡 H800 上 Wan 2.1-14B-480p 视频去噪不到 5 秒，相对三步稠密 DMD 在三个 Wan 模型上加速 2.22–2.79 倍且 VBench 胜过现有高效注意力方法、未见分辨率下质量稳定；数字为作者自报，92 倍含少步蒸馏贡献、与纯注意力加速需分开看。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41284">AXEL: Axial Attention with Centered Linear Compensation for Efficient Video Diffusion</a>
+            <p class="keywords">关键词：视频扩散（video diffusion）、稀疏注意力（sparse attention）、AXEL、推理加速（inference acceleration）</p>
+          </li>
+          <li class="item">
+            <p>机构：复旦大学、上海人工智能实验室、同济大学、中国科学技术大学、香港大学、上海交通大学、浙江大学、上海创新研究院<br>核心价值问题：3D 生成的资产大多是静态的，进不了物理仿真与具身学习；可仿真的铰接资产除几何外观外还要说清部件组织、运动方式与物理属性，现有方法要么生成几何后再恢复铰接，要么把几何部件与运动学连杆放在同一粒度，细节与结构紧凑不可兼得。<br>方法：自底向上自回归框架把细粒度几何部件与刚性运动学连杆建成两个相连层级，统一生成几何、铰接与含关节动力学（阻尼、刚度）的仿真物理属性；配套 Mobility-PhyX 数据管线，用约 43 万部件感知几何与 3 万可仿真资产异构共训补标注稀缺。<br>为什么值得看：作者自报几何保真、铰接准确与仿真可执行性均达最优，生成资产可直接导出 USD/URDF 进 Isaac Sim，在生成资产上采轨迹训的操作策略成功迁移到真实物体（ICLR 2027）；3D 生成从&quot;好看的模型&quot;走向&quot;可仿真的资产&quot;，是具身数据供给的一条新路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39800">From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets</a>
+            <p class="keywords">关键词：3D 生成（3D generation）、可仿真资产（sim-ready assets）、铰接物体（articulated objects）、具身学习（embodied learning）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-morning-academic">
         <header class="round-header">
           <h2 id="round-1225-morning-academic">12 月 25 日早报</h2>
@@ -6072,7 +6171,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-1630-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 23 日及之前）</summary>
+<section class="round" aria-labelledby="round-1223-1630-academic">
         <header class="round-header">
           <h2 id="round-1223-1630-academic">12 月 23 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -6085,7 +6186,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-morning-academic">
+<section class="round" aria-labelledby="round-1223-morning-academic">
         <header class="round-header">
           <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
           <span class="count">12 条</span>
@@ -6153,8 +6254,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 22 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-2030-academic">
         <header class="round-header">
           <h2 id="round-1222-2030-academic">12 月 22 日 20:30 轮</h2>
@@ -10573,7 +10672,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 25 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 26 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

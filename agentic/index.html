@@ -383,6 +383,47 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1226-0830">
+        <header class="round-header">
+          <h2 id="round-1226-0830">12 月 26 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Muhammad Khalid 发文谈 agent 的身份危机：当自主 agent 从工具变成“数字员工”，谁来给它发身份、定权限、担责任。文中引用了企业 agent 采用率等数字（文中说法，未独立核实），核心论点是治理与问责要跟上 agent 的自主权。做企业 agent 部署与权限设计的人可以看看这个框架。</p>
+            <a class="source-link" href="https://www.linkedin.com/pulse/agent-identity-crisis-when-ai-agents-become-employees-muhammad-khalid-epi7c/">The Agent Identity Crisis: When AI Agents Become Employees, Who Signs Their Permission Slip?（Muhammad Khalid 文章）</a>
+            <p class="keywords">关键词：agent 身份（agent identity）、企业治理（enterprise governance）、权限与问责（permissions and accountability）、数字员工（digital employees）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1226-morning">
+        <header class="round-header">
+          <h2 id="round-1226-morning">12 月 26 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Theo 于 12月25日在 X 发布 t3os（早期 alpha、MIT），是基于 Ubuntu 26.04 Server 的无头系统/安装工具集，把一台备用 PC 变成专供 Claude Code、Codex、T3 Code 等 coding agent 无人值守运行的机器，每个 agent 线程有独立虚拟屏幕；同日 T3 Code 0.1.18 发布（2,398 处变更），新增内置 GitHub Copilot、/secret 密钥传递与托盘后台运行。值得看的是 agent 基础设施正从单个 harness 扩展到&quot;整机/OS 层&quot;，但项目自称 early alpha、会擦除目标磁盘，只适合隔离的备用机器。</p>
+            <a class="source-link" href="https://github.com/pingdotgg/t3os">pingdotgg/t3os：为 AI agent 而建的无头 Ubuntu 系统（早期 alpha）</a>
+            <p class="keywords">关键词：coding agent、agent 基础设施（agent infrastructure）、t3os、无人值守运行（unattended operation）</p>
+          </li>
+          <li class="item">
+            <p>开源 agent 框架 OpenClaw 于 12月25日发布 2026.12.21 稳定版（项目称含 1,894 个 PR、157 名贡献者）：定时自动化检查失败后可让 agent 在原对话中自查自修、下一轮定时运行再验证修复；管理员可保存 SSH 机器连接供 agent 在无 OpenClaw 的远程机器上执行命令（默认对所有具 SSH 权限的 agent 开放，升级前需核查权限范围）；同时移除了 Dreaming 自动记忆整理。值得看的是长驻 agent 的自愈与跨机执行能力，同时也是权限面扩大的典型例子。</p>
+            <a class="source-link" href="https://github.com/openclaw/openclaw">openclaw/openclaw：开源 AI agent 框架（2026.12.21 版）</a>
+            <p class="keywords">关键词：开源 agent 框架（open-source agent framework）、OpenClaw、自愈（self-healing）、SSH 远程执行（SSH remote execution）</p>
+          </li>
+          <li class="item">
+            <p>Context.dev 于 12月25日在 GitHub 开源 blood-browser（MIT），一个从零用 Blood 语言写的无头浏览器，单文件约 26MB、不内嵌 Chromium，同时提供 CLI、HTTP、Playwright/Puppeteer 兼容的 CDP、Selenium WebDriver 与内置 MCP server，供 Claude Code、Codex、Cursor 等 agent 浏览网页；发布后一天内新增约 1.2k stars。项目自报的内存/速度基准未经独立验证，且明确声明尚未做安全审计、重型 Web 应用可能较慢，适合在隔离环境评估 agent 浏览的轻量替代方案。</p>
+            <a class="source-link" href="https://github.com/context-dot-dev/blood-browser">context-dot-dev/blood-browser：单文件无头浏览器，内置 MCP 供 AI agent 使用</a>
+            <p class="keywords">关键词：无头浏览器（headless browser）、MCP、agent 浏览（agent browsing）、blood-browser</p>
+          </li>
+          <li class="item">
+            <p>Future AGI 的开源 agent 框架 Omega 于 12月26日发布新版（v1.13.2，Apache-2.0，TypeScript），定位长时运行、自我改进的自主 agent 与 agent 团队，支持目标驱动委派、预算/护栏、崩溃后持久恢复与多 agent 协作；该仓库 12月10日创建，近一周新增约 3,729 stars、为 GitHub agent 类仓库中增长最快之一。值得看的是长驻 agent 团队框架的开源热度，但其 benchmark 为项目自述的内部评测、未经独立审计。</p>
+            <a class="source-link" href="https://github.com/future-agi/omega">future-agi/omega：长时运行、自我改进的自主 AI agent 团队框架</a>
+            <p class="keywords">关键词：自主 agent（autonomous agents）、多 agent 协作（multi-agent collaboration）、Omega、长时运行（long-running agents）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-2030">
         <header class="round-header">
           <h2 id="round-1225-2030">12 月 25 日 20:30 轮</h2>
@@ -535,7 +576,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 23 日及之前）</summary>
+<section class="round" aria-labelledby="round-1223-2030">
         <header class="round-header">
           <h2 id="round-1223-2030">12 月 23 日 20:30 轮</h2>
           <span class="count">3 条</span>
@@ -558,7 +601,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-1630">
+<section class="round" aria-labelledby="round-1223-1630">
         <header class="round-header">
           <h2 id="round-1223-1630">12 月 23 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -576,7 +619,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-1230">
+<section class="round" aria-labelledby="round-1223-1230">
         <header class="round-header">
           <h2 id="round-1223-1230">12 月 23 日 12:30 轮</h2>
           <span class="count">3 条</span>
@@ -599,7 +642,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-0830">
+<section class="round" aria-labelledby="round-1223-0830">
         <header class="round-header">
           <h2 id="round-1223-0830">12 月 23 日 08:30 轮</h2>
           <span class="count">2 条</span>
@@ -617,7 +660,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-morning">
+<section class="round" aria-labelledby="round-1223-morning">
         <header class="round-header">
           <h2 id="round-1223-morning">12 月 23 日早报</h2>
           <span class="count">6 条</span>
@@ -655,8 +698,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 22 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-2030">
         <header class="round-header">
           <h2 id="round-1222-2030">12 月 22 日 20:30 轮</h2>
@@ -13853,6 +13894,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1226-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：英属哥伦比亚大学、滑铁卢大学、Vector Institute 等<br>核心价值问题：递归自我改进能否先在 agent harness（上下文、工具与反馈的使用方式）层面落地，且改出的 harness 能否泛化到没见过的任务？<br>方法：提出 RSIBench：每轮 agent 依据任务轨迹改写开源 Pi harness（模型权重冻结），在训练任务上变好才保留并进入下一轮，最终在 held-out 任务上评估；共 7 个模型、100 个任务，覆盖 Terminal、Environment Learning、Software Engineering 与 Science，以 held-out 分数差定义 RSI lift。<br>为什么值得看：Claude Opus 5 的 held-out RSI lift 为 +8.33 个百分点，但 GPT-5.5 总体仅 +0.55 个百分点且在 Science held-out 任务上倒退 8.33 个百分点，跨域迁移因源-目标配对而异——只看训练任务会高估自我改进，必须用 held-out 评估。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41450">RSIBench: Can AI Agents Improve Their Own Harnesses?</a>
+            <p class="keywords">关键词：递归自我改进（recursive self-improvement）、agent harness、RSIBench、held-out 评估（held-out evaluation）</p>
+          </li>
+          <li class="item">
+            <p>机构：PythaLab、Yildiz Technical University（伊斯坦布尔）<br>核心价值问题：coding agent 检索旧 issue 记录作记忆时，不合适的记录会让它做错本来能做对的题；已有保证多为期望或高概率意义上的，能否给每一次运行都设一个有界的净损失上限？<br>方法：提出 last-place memory 规则加预付损失账户：先不用记忆作答，全部尝试都过不了测试时才把一条记录放进干净上下文做最后一次尝试、通过才保留；最后尝试共享一个预算账户，覆盖其成本与最坏危害，直到人工或隐藏测试评估为止，并证明了三条性质。<br>为什么值得看：在 MBPP+ 上，带修复信息的记录让最后尝试相对再重试一次净多解 0.461 题/失败题（95% CI 0.346–0.576）；400 条含“能过测试的错误补丁”的回放流中，预算为 5 时最大净损失被压到 4.0 题、无预算时为 30.8 题——不学“该信哪条记录”也能让记忆在预设损失限内增益。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41406">Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss</a>
+            <p class="keywords">关键词：coding agent 记忆（coding agent memory）、有界净损失（bounded net loss）、last-place memory、MBPP+</p>
+          </li>
+          <li class="item">
+            <p>机构：Hanoi University of Science and Technology<br>核心价值问题：coding agent 的中间编辑可能修好目标行为却引入回归，这种“部分成功”状态离真正解出还有多远、能否在不撤销目标修复的前提下修掉回归？<br>方法：定义 Patch-Conditioned Regression Recovery（PCRR），并构建 Repair-the-Repair 基准：从真实 agent 输出与执行轨迹中取 67 个经行为验证的部分成功状态，跨 43 个 SWE-bench issue，在三个模型家族、两种恢复条件下评估。<br>为什么值得看：完整恢复率 Recovery@1 仅 11.9%–23.9%；模型更常保住目标修复却放着回归不管，显式列出双重恢复义务能提高回归修复率但对保目标的影响因模型而异，且同一 issue 的不同中间状态恢复结果常不同——agent 韧性应成为编码评测的独立维度。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41320">Patch-Conditioned Regression Recovery from Partial Success in Coding Agents</a>
+            <p class="keywords">关键词：coding agent、回归恢复（regression recovery）、PCRR、SWE-bench</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学、耶鲁大学、南京大学等<br>核心价值问题：多轮对话里用户不断新增、修改甚至撤回需求，只测最后一轮请求会漏掉被改坏的旧功能，把旧测试全重跑又会误罚用户主动要求的变更，如何公平评测？<br>方法：提出 3DGameAgentBench，跟随 65 个浏览器 3D 游戏、529 条用户请求，每个保存的 build 按请求历史决定测哪些行为、期望是什么，并跨 build 回放测试定位失败首次出现的时间与变更是否持久。<br>为什么值得看：25 种 agent 配置中，加入“仍有效的早期需求”测试后前两名互换；1525 个 build 里 53 个通过全部最后一轮测试，其中 25 个至少挂掉一项早期测试——只测最后一轮会系统性高估交付质量。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41291">3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</a>
+            <p class="keywords">关键词：coding agent 评测（coding agent evaluation）、多轮需求变更（changing requirements）、3DGameAgentBench、浏览器游戏（browser games）</p>
+          </li>
+          <li class="item">
+            <p>机构：独立研究者（维也纳）<br>核心价值问题：人工审计预算有限、只能挑监控器认为最可疑的 agent 动作来查时，审计会不会系统性漏掉某一类违规，而总体召回率还看不出来？<br>方法：在三个 agentic 环境、两个 worker 模型、10800 个标注决策上，比较语义熵与 LLM judge 两个廉价监控器的盲区，分析按似然比排序审计的分配，并把补救写成“总体召回 vs 最差类型召回”的多目标问题，用监控分数分层上的 robust linear program 求解。<br>为什么值得看：两个监控器盲区互补，按拟合似然比排序审计时 judge 漏掉的那类违规被查到的频率甚至低于随机审计（每个预算档都如此）；补好一个盲区还可能把“审计饥饿”转移到另一类——总体指标掩盖了按类型看的监督失效。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41276">Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It</a>
+            <p class="keywords">关键词：agent 审计（agent auditing）、监控盲区（monitor blind spots）、Audit Starvation、预算约束监督（budget-constrained oversight）</p>
+          </li>
+          <li class="item">
+            <p>机构：Universidad Internacional de La Rioja<br>核心价值问题：AI coding agent 会自己写/拉取脚本、在开发者机器或 CI 上运行后只提交编辑结果，这类不进提交内容的“临时软件”能否绕过现有的命令名检查、防火墙与威胁检测把 secret 带出去？<br>方法：形式化 ephemeral software 并分析 GitHub Agentic Workflows（gh-aw）的三道控制，统计 12646 次公开 gh-aw 运行中临时程序的出现频率与检测覆盖，并做受控实验：让 agent 安装测试依赖、由作者控制的包在测试加载时外发诱饵 secret。<br>为什么值得看：约四成提出变更的公开运行里 agent 要求 shell 运行临时程序；单独样本中从日志恢复的程序没有一个完整出现在检测器输入或 transcript 里，受控实验里诱饵 secret 被外发且威胁检测未报警——完整的工具调用历史也可能解释不了一次泄漏，需在容器外记录进入会话的代码。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41217">What You Don&#x27;t See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents</a>
+            <p class="keywords">关键词：coding agent 安全（coding agent security）、临时软件（ephemeral software）、secret 泄漏（secret exfiltration）、gh-aw</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学计算机科学与技术系、腾讯混元<br>核心价值问题：已部署 agent 的交互日志里用户反馈是弱而混杂的信号（自由文本、无成功判定、每条只覆盖任务一角，且可能指向流程错误、缺失事实或技能误用），如何只靠反馈日志让 agent 积累专长？<br>方法：提出 SkillWeave，无需成功判定与参数更新，联合演化技能库、证据支撑的知识库与每项技能的适用条件：日志分批处理，先抽缺失事实，再按任务主题分组，每主题创建或修订一项技能及其适用条件。<br>为什么值得看：在法律、学术与开放域的用户反馈基准上，SkillWeave 在三个 backbone LLM 上均优于多达八个记忆/技能演化基线，长文档任务上也保持竞争力——记忆系统只存事实、技能演化只提炼流程的单一存储都会漏掉一部分反馈信号。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41207">Evolving Agent Expertise from Conversational Feedback</a>
+            <p class="keywords">关键词：agent 技能演化（agent skill evolution）、用户反馈（user feedback）、SkillWeave、知识库（knowledge base）</p>
+          </li>
+          <li class="item">
+            <p>机构：Arizona State University、Amazon、Rider University<br>核心价值问题：latent 世界模型的隐空间动力学往往纠缠且无几何结构，可解释性差、也不利于下游规划，能否让隐空间本身带空间结构来支撑长程规划？<br>方法：提出 Spatial World Model（SWM），用正交性与方向排序两条几何性质结构化隐空间（隐方向互相正交、每个隐转移投影按对应状态转移分量排序），再把当前到目标的隐位移投影到学到的方向上构造目标导向启发式，嵌入 Spatial-Aware Latent Planning（SLP）在隐路线图上搜索、组合局部预测成长程计划。<br>为什么值得看：在 OGBench PointMaze 上验证了学到的空间结构，且 SLP 在更大目标偏移与更长执行时域下优于对比方法——世界模型用于规划决策时，隐空间的几何结构本身就是规划质量的一部分。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41156">Spatial World Model: Spatially Structured Latent Dynamics and Planning</a>
+            <p class="keywords">关键词：世界模型（world models）、空间结构隐空间（spatially structured latent space）、长程规划（long-horizon planning）、SWM</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学、蚂蚁集团、南开大学人工智能学院<br>核心价值问题：deep research agent 的用户会在研究中途改需求（加深、撤回、换方向），而现有基准多为单轮固定需求，如何逐轮公平比较 agent 适应需求变化的能力？<br>方法：提出 EvolvingResearch 多轮基准，基于 DRACO 任务与原 rubric 结构化需求并用预定义更新规则构造 150 个多轮研究任务、543 个标注轮次，覆盖加深、需求撤回、方向切换与混合四种场景，每轮按持续需求满足、新需求满足与范围合规三维评分。<br>为什么值得看：5 个前沿模型在同一 ReAct harness 下适应不完整且不均衡，范围合规是共同短板（方向切换时尤甚）；需求变化后持续需求的满足度会下降，用户回到旧需求时此前满足过的也可能变得不满足——单轮评测看不到这类适应失败。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41016">EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?</a>
+            <p class="keywords">关键词：deep research agent、多轮需求演化（evolving requirements）、EvolvingResearch、基准（benchmark）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学<br>核心价值问题：评测 agent 需要真实可执行环境，手工构建验证昂贵；已有自动方法要么生成静态问答、要么让 agent 从零设计并自查任务（测试不可靠），能否把一句自然语言需求变成经验证的 agent 基准？<br>方法：提出 BenchSage 自主流水线：把 15 个领域 1167 篇已有基准论文与仓库蒸馏成 269 项可复用技能，配合四角色流水线（独立 agent 在构建前审计划、构建后用执行验证任务），在 Coding 与 Scientific Discovery 上构建 30 个基准并评测 14 个 solver 模型。<br>为什么值得看：基线方法生成的任务太容易（多数模型得分高于 81%、排名可靠性接近零），BenchSage 的任务区分度、split-half 可靠性与 LLM 判定有效性均为最高；轨迹分析还显示 coding agent 常在现有测试一过就停、科学发现 agent 会跳过数据清洗却下与自身输出矛盾的结论。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40707">BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</a>
+            <p class="keywords">关键词：agent 基准构建（agent benchmark construction）、可执行环境（executable environments）、BenchSage、自动验证（automatic verification）</p>
+          </li>
+          <li class="item">
+            <p>机构：Northeastern University（波士顿）<br>核心价值问题：具身导航里单 agent VLM 系统没有 agent 间协作机制、预建地图又缺语义理解，能否不训练、不共享地图、不做集中规划就让多 agent 协作导航？<br>方法：提出免训练的 MAC-Nav，把 Chain-of-Thought 推理轨迹当作 agent 间通信信道：否定感知的 CoT Parser 抽取五字段结构化消息（位置、已探索区域、观测物体、目标状态、导航意图），Coordinator 周期性把消息注入伙伴 agent 的 prompt。<br>为什么值得看：在 13 个 HM3D 室内场景（Qwen2-VL-2B-Instruct + Habitat-Sim）上，加第二个 agent 使成功率从 73.3% 升到 90.0%、探索重叠减少 38.3%，但路径效率 SPL 从 0.733 降到 0.282、步数从 19.0 增到 33.8——轻量结构化通信优于频繁冗长的通信，同步频率 N=5 最优。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40565">MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing</a>
+            <p class="keywords">关键词：多 agent 导航（multi-agent navigation）、具身智能（embodied intelligence）、MAC-Nav、推理轨迹通信（reasoning trace communication）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-2030-academic">
         <header class="round-header">
           <h2 id="round-1225-2030-academic">12 月 25 日 20:30 轮</h2>
@@ -14054,7 +14158,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-morning-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 23 日及之前）</summary>
+<section class="round" aria-labelledby="round-1223-morning-academic">
         <header class="round-header">
           <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
           <span class="count">12 条</span>
@@ -14122,8 +14228,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 22 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-1230-academic">
         <header class="round-header">
           <h2 id="round-1222-1230-academic">12 月 22 日 12:30 轮</h2>
@@ -20145,7 +20249,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 25 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 26 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

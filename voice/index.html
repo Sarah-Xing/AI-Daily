@@ -383,6 +383,51 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1226-morning">
+        <header class="round-header">
+          <h2 id="round-1226-morning">12 月 26 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>日本国立情报学研究所（NII）12 月 25 日以 Apache 2.0 公开日语全双工语音对话模型 LLM-jp-Live：以 LLM-jp-4 8B Instruct 为基座（冻结），配 Whisper large-v3 语音编码器与 Moshi 的语音生成模块，80 毫秒步长边听边说，能附和、被打断停下、对方沉默后接话。训练用了约 5 万小时合成语音对话数据加强化学习调发话时机；NII 自报真人对话主观评价优于 LLM-jp-Moshi、J-Moshi-ext、Haru-4B（未经独立验证），并明说固有名词与数字听辨弱、属研究原型，本地运行需 24GB 以上显存的 NVIDIA GPU。</p>
+            <a class="source-link" href="https://www.nii.ac.jp/news/release/2026/1225-2.html">同时双方向音声対話モデル「LLM-jp-Live」の公開（国立情報学研究所新闻稿）</a>
+            <p class="keywords">关键词：全双工语音对话（full-duplex spoken dialogue）、LLM-jp-Live、日语语音模型（Japanese speech model）、边听边说（listen-while-speaking）</p>
+          </li>
+          <li class="item">
+            <p>阿里 12 月 25 日发布音乐生成模型 HappyShrimp 2.0（快乐虾米）：可模仿参考录音中歌手的音色、唱法与口音（厂商自报，未经独立验证），最多融合 3 段参考音频分别取旋律/人声/曲风，支持按句、按秒局部改词改旋律，单次生成最长 10 分钟、44.1kHz 立体声。已在中国区 PC 网页、安卓 App 与阿里云百炼 API 上线，API 仅北京区，按首计价（无参考音频 0.2 元/首、带参考音频 0.4 元/首）。</p>
+            <a class="source-link" href="https://www.qianwenai.com/models/happyshrimp-2.0">HappyShrimp 2.0 模型页（千问 AI 平台）</a>
+            <p class="keywords">关键词：音乐生成（music generation）、音色克隆（voice cloning）、HappyShrimp 2.0、参考音频融合（reference audio fusion）</p>
+          </li>
+          <li class="item">
+            <p>社区团队 Luoke Labs 12 月 25 日发布 Qwen3-ASR-0.6B 的 Apple Neural Engine 移植版：643MB 完整包（音频编码器+文本解码器均跑在 ANE 上），macOS 27 / iOS 27、Apache 2.0。作者自报中文等测试集准确率与原版差距在约 0.1–0.6 个百分点内、整段音频中位耗时 218ms（自报数据，未经独立验证）；属研究发布、无支持保证，对端侧 ASR 部署有参考价值。</p>
+            <a class="source-link" href="https://huggingface.co/luokelabs/Qwen3-ASR-0.6B-CoreAI-ANE">luokelabs/Qwen3-ASR-0.6B-CoreAI-ANE（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：ASR、端侧部署（on-device deployment）、Apple Neural Engine、Qwen3-ASR</p>
+          </li>
+          <li class="item">
+            <p>社区项目 Doosha 12 月 25 日上架 Hugging Face：基于 Kyutai Pocket TTS 的 48kHz 零样本声音克隆 TTS，约 79MB、纯 C 零依赖引擎，可在手机 CPU、树莓派与浏览器（WASM）本地运行，作者自报手机上约 5 倍实时。权重 CC-BY 4.0、引擎代码 Apache 2.0；小体积高采样率的端侧克隆路线值得一瞥，音质与速度均为作者自报。</p>
+            <a class="source-link" href="https://huggingface.co/spizganed/doosha">spizganed/doosha（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：TTS、零样本声音克隆（zero-shot voice cloning）、端侧推理（on-device inference）、Doosha</p>
+          </li>
+          <li class="item">
+            <p>Voice Code Bench 是给语音/ASR 模型出的新基准：让模型听人口述代码、看转录是否保得住变量名、符号与结构——口述编程是语音输入里符号密度最高、最容易翻车的场景，这个基准把这件事量化了（Sergio Cuellar 在 LinkedIn 分享）。</p>
+            <a class="source-link" href="https://huggingface.co/blog/voice-code-bench">Voice Code Bench（Hugging Face 博客）</a>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7542449132981121024/">Sergio Cuellar 的 LinkedIn 帖子</a>
+            <p class="keywords">关键词：ASR 基准（ASR benchmark）、口述编程（dictated code）、Voice Code Bench、语音输入（voice input）</p>
+          </li>
+          <li class="item">
+            <p>NorfBay 发布 Riku v4：macOS 端侧 ASR，模型仅 63MB、完全离线，作者自报 LibriSpeech test-clean WER 7.07%（未经独立验证）。小模型全离线路线对隐私敏感的桌面听写有参考价值。</p>
+            <a class="source-link" href="https://norfbay.ai/riku">Riku v4 端侧 ASR（NorfBay 官网）</a>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7542408375247241216/">NorfBay Software &amp; Games 的 LinkedIn 帖子</a>
+            <p class="keywords">关键词：端侧 ASR（on-device ASR）、离线听写（offline dictation）、Riku v4、WER</p>
+          </li>
+          <li class="item">
+            <p>Harshit Bhalla 分享用合成语音训练 ASR 的研究（帖内附论文链接）：合成数据补真实标注数据的老问题，值得看其合成策略与增益口径。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7542537026466746368/">Harshit Bhalla 关于合成语音训练 ASR 的 LinkedIn 帖子</a>
+            <p class="keywords">关键词：合成语音（synthetic speech）、ASR 训练数据（ASR training data）、数据合成（data synthesis）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-1630">
         <header class="round-header">
           <h2 id="round-1225-1630">12 月 25 日 16:30 轮</h2>
@@ -465,7 +510,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 23 日及之前）</summary>
+<section class="round" aria-labelledby="round-1223-2030">
         <header class="round-header">
           <h2 id="round-1223-2030">12 月 23 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -478,7 +525,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-supplement">
+<section class="round" aria-labelledby="round-1223-supplement">
         <header class="round-header">
           <h2 id="round-1223-supplement">12 月 23 日补推</h2>
           <span class="count">1 条</span>
@@ -491,7 +538,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-1630">
+<section class="round" aria-labelledby="round-1223-1630">
         <header class="round-header">
           <h2 id="round-1223-1630">12 月 23 日 16:30 轮</h2>
           <span class="count">4 条</span>
@@ -519,7 +566,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-1230">
+<section class="round" aria-labelledby="round-1223-1230">
         <header class="round-header">
           <h2 id="round-1223-1230">12 月 23 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -537,7 +584,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-0830">
+<section class="round" aria-labelledby="round-1223-0830">
         <header class="round-header">
           <h2 id="round-1223-0830">12 月 23 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -550,7 +597,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-morning">
+<section class="round" aria-labelledby="round-1223-morning">
         <header class="round-header">
           <h2 id="round-1223-morning">12 月 23 日早报</h2>
           <span class="count">6 条</span>
@@ -588,8 +635,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 22 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-2030">
         <header class="round-header">
           <h2 id="round-1222-2030">12 月 22 日 20:30 轮</h2>
@@ -8516,6 +8561,32 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1226-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1226-0830-academic">12 月 26 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Minje Kim 点赞带入、Alexander Lerch 转发了 Georgia Tech Music Informatics Group 的 2026 年度回顾，一口气列了 8 项工作加学生成果：超椭球查询做音乐源分离（ICASSP 2026）、F1AUDIO 引擎音频数据集（DCASE 2026）、FoleySet 人工标注 Foley 数据集与音效数据集统一（DAFx 2026），还有生成式音乐的 post-leaderboard 评测与音乐大模型评测论文。声音分离、音频数据集、生成式音乐评测三条线在一帖里集齐，做音频分离与音乐生成的人值得按图索骥。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7542612430003134464/">Georgia Tech Music Informatics Group 2026 年度回顾：音乐源分离、Foley 数据集与生成式音乐评测（Alexander Lerch 转发）</a>
+            <p class="keywords">关键词：音乐源分离（music source separation）、声音分离（sound separation）、音频数据集（audio datasets）、生成式音乐评测（generative music evaluation）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1226-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>课程一条（入门级，仅供参考）：Jadavpur University SEMCE 与 SynergiaPrep 合办的 Applied Dialogue and Speech AI 证书课 12 月 24 日公布大纲，6 个月 48 节直播课，从 NLP、对话系统、ASR（Whisper 微调）、TTS 一路到 LLM agent 与实时语音 agent 部署，每阶段一个项目。已打开页面验质量：大纲具体、师资背景可查、无粗制滥造迹象；但内容偏入门，对语音方向从业者价值有限。</p>
+            <a class="source-link" href="https://www.synergiaprep.com/blog/what-you-will-learn-in-this-6-months-course-generative-ai-course-dialogue-speech-ai-jadavpur-university-6b2cc724ecbf05654f672820">What You Will Learn in the Applied Dialogue and Speech AI Course（Jadavpur University SEMCE 与 SynergiaPrep 合办课程大纲）</a>
+            <p class="keywords">关键词：语音 AI 课程（speech AI course）、对话系统（dialogue systems）、ASR、TTS</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1225-1630-academic">
         <header class="round-header">
           <h2 id="round-1225-1630-academic">12 月 25 日 16:30 轮</h2>
@@ -8658,7 +8729,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1223-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 23 日及之前）</summary>
+<section class="round" aria-labelledby="round-1223-morning-academic">
         <header class="round-header">
           <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
           <span class="count">10 条</span>
@@ -8716,8 +8789,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 22 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-morning-academic">
         <header class="round-header">
           <h2 id="round-1222-morning-academic">12 月 22 日早报</h2>
@@ -13189,7 +13260,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 25 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 26 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
