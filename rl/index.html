@@ -429,7 +429,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-0830">
+                  <details class="archive">
+        <summary>历史归档（12 月 24 日及之前）</summary>
+<section class="round" aria-labelledby="round-1224-0830">
         <header class="round-header">
           <h2 id="round-1224-0830">12 月 24 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -442,7 +444,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-morning">
+<section class="round" aria-labelledby="round-1224-morning">
         <header class="round-header">
           <h2 id="round-1224-morning">12 月 24 日早报</h2>
           <span class="count">1 条</span>
@@ -455,8 +457,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1222-1630">
         <header class="round-header">
           <h2 id="round-1222-1630">12 月 22 日 16:30 轮</h2>
@@ -1580,6 +1580,49 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1227-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>AAMAS 2027（2027 年 5 月 3–7 日，河内）的 Demonstrations track 今天（12 月 27 日 23:59 AOE）截稿，面向 agent 软件与机器人系统演示、OpenReview 投稿；做多智能体/机器人演示的可以赶最后一班。</p>
+            <a class="source-link" href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/calls/call-for-demonstrations">AAMAS 2027 Call for Demonstrations（今日截稿）</a>
+            <p class="keywords">关键词：多智能体系统（multi-agent systems）、AAMAS 2027、演示征稿（call for demonstrations）、机器人演示（robot demonstrations）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学、中央音乐学院（2026-12-24 提交）<br>核心价值问题：音乐生成质量是随时间展开的过程量，但现有后训练只用整首曲子的粗粒度结果奖励，无法定位哪一段出了问题、也无法做局部修正。<br>方法：借鉴围棋 TD 学习，提出过程奖励模型 MusicGo，把&quot;前缀能否续成高质量完整作品&quot;的概率作为稠密时序奖励，用稀疏的整曲偏好标签训练、无需大量逐帧人工标注；同时发布首个音乐过程奖励数据集 MusPR，并提出乐段级 GRPO 变体 PassGRPO 做段落粒度的策略更新，在离线与在线 RL 设置下验证。<br>为什么值得看：把过程奖励模型（PRM）从数学/代码推理推广到开放式音频生成，帧级奖励诊断+乐段级梯度更新为局部重写、inpainting 和交互编辑提供了可迁移的范式，对语音/音频生成的细粒度对齐也有直接借鉴。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41009">Creating Music as a Go Player: a Process Reward Model of Music Generation</a>
+            <p class="keywords">关键词：音乐生成（music generation）、过程奖励模型（process reward model）、GRPO、MusicGo</p>
+          </li>
+          <li class="item">
+            <p>机构：西北工业大学计算机学院（2026-12-24 提交）<br>核心价值问题：Text-to-SQL 生成的查询常出现&quot;拓扑幻觉&quot;（编造不存在的表/列、连接 schema 不支持的 join 路径），现有治理方法要么需要每道题的 gold SQL，要么需要实际执行候选 SQL，成本高且不便。<br>方法：提出 RM-DPO（Risk-Margin DPO），只凭 schema 本身计算候选查询的结构风险，据此构造同题候选间的偏好对（含只差一处拓扑幻觉的最小编辑对），再用无参考模型、按幻觉严重度与确定性动态校准间隔的偏好目标训练，全程不用 gold SQL、不执行 SQL。<br>为什么值得看：在 BIRD、Spider 及三个 Spider 变体、多个 backbone 上减少结构幻觉并提升执行准确率，甚至超过需要 gold SQL 的 DPO 方法；&quot;用可计算的结构风险替代 gold 标签构造偏好对&quot;的思路对其他结构化生成任务的偏好优化同样适用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40621">Taming Topological Hallucinations in Text-to-SQL via Structural Risk Preference Optimization</a>
+            <p class="keywords">关键词：Text-to-SQL、拓扑幻觉（topological hallucinations）、RM-DPO、偏好优化（preference optimization）</p>
+          </li>
+          <li class="item">
+            <p>机构：UC Berkeley、清华大学、Stanford University（2026-12-24 提交）<br>核心价值问题：把人类演示转成物理可行的灵巧手操作数据（physics-based retargeting）被做得越来越复杂——动力学课程、各种接触监督层层叠加，但这些机制是否真的必要从未被系统检验。<br>方法：指出难点中两部分可在 RL 之前解决：跨本体保持手-物空间关系（运动学参考）和算出跟踪该运动所需的动作（执行器感知动作参考）；LeanRetarget 只保留这两类精心设计的参考、去掉课程与接触监督，让 RL 专注于接触交互与反馈修正。<br>为什么值得看：在 DexRetargetBench 的 50 条高难度手-物交互序列上达到 100% 成功率，跟踪精度与动作质量显著优于现有方法且快 10 倍；结论对 RL 实践很有启发——改善学习的起点（状态/动作空间参考）可能比给学习过程本身加复杂度更有效。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40583">LeanRetarget: Are We Overcomplicating Physics-Based Dexterous Retargeting?</a>
+            <p class="keywords">关键词：灵巧手操作（dexterous manipulation）、retargeting、LeanRetarget、机器人学习（robot learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：UX Factory, Inc.（韩国）（2026-12-24 提交）<br>核心价值问题：GRPO 靠同组样本的奖励差异学习，但医学图像分割中同一概率图采样出的 mask 像素不同、奖励却几乎相同，相对学习信号太弱；把不同视角的候选混成一组又会因视角难度不同而扭曲相对评价。<br>方法：提出 WithinGRPO——从图像的多个旋转视角采样候选 mask 以制造奖励差异，优势在每个视角内部独立计算，并按奖励离散度自适应降权低离散组（其策略梯度方向一致性更差）；不改模型架构、不增加推理成本。<br>为什么值得看：分组内计算降低了策略梯度估计方差、提高方向一致性，七种分割架构上 ACDC 与 ISIC 2018 平均 Dice 分别提升 0.81 和 0.94 个百分点；&quot;在固定采样预算下，选谁和谁比、信多少相对奖励&quot;决定 GRPO 成败的洞察，对 LLM 之外的稠密预测 RL 也有普适价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40407">WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation</a>
+            <p class="keywords">关键词：GRPO、医学图像分割（medical image segmentation）、WithinGRPO、过程奖励（process rewards）</p>
+          </li>
+          <li class="item">
+            <p>机构：James Cook University、Western Sydney University、福州大学、南京理工大学、CSIRO / Adelaide University、北京师范大学-香港浸会大学联合国际学院（2026-12-24 提交）<br>核心价值问题：深度强化学习智能体对环境/对抗噪声脆弱，经验鲁棒性只对测过的攻击有效；可认证鲁棒性（certified robustness）能给出扰动界内全覆盖的理论保证，但现有综述要么一笔带过、要么与经验鲁棒性混为一谈，领域缺乏专门的分类体系。<br>方法：首篇专论 DRL 可认证鲁棒性的综述，提出两套系统分类——按认证机制划分的策略分类（及各自特点、局限与适用性）和按严格程度与认证对象划分的判据分类，并梳理五大挑战与五条未来方向。<br>为什么值得看：为 RL 安全/鲁棒方向提供了一张可查的地图，选方法、选判据时能直接对照严格程度与代价的权衡；对关心 RL 部署可靠性的读者是很好的入口文献。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40271">Certified Robustness for Deep Reinforcement Learning: A Survey</a>
+            <p class="keywords">关键词：深度强化学习（deep reinforcement learning）、可认证鲁棒性（certified robustness）、综述（survey）</p>
+          </li>
+          <li class="item">
+            <p>作者：Shree Murthy、Rohan Pandey（2026-12-24 提交）<br>核心价值问题：连续时间 RL 中 critic 要用相隔几毫秒的两次价值估计之差推算价值变化率，低精度下两个值会舍入成同一个数，差值信号直接消失甚至被放大成尖峰。<br>方法：比较两种避开相减的估计——用价值函数在初始状态的斜率（切线/JVP）和用计算式 divided differencing 把整个变化量逐层传播（割线/secant）；在模拟 7-bit 小数精度下，切线在 512Hz LQR 上提升归一化回报 0.241、却在定价任务上降低 0.640（价格跳变使初始斜率失效），割线保留了 LQR 增益并把定价回报从 0.292 拉回 0.894。<br>为什么值得看：把&quot;低精度+高频控制&quot;下 critic 目标构造的数值问题讲透了，结论具体可操作（如目标构造时价值网络用单精度在 7-bit 下也够用），对做实时/嵌入式 RL 和低比特训练的人有直接参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40149">When Value Differences Lose Precision in Continuous-Time Reinforcement Learning</a>
+            <p class="keywords">关键词：连续时间 RL（continuous-time RL）、低精度计算（low-precision arithmetic）、critic、数值精度（numerical precision）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-morning-academic">
         <header class="round-header">
           <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
@@ -1689,7 +1732,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 24 日及之前）</summary>
+<section class="round" aria-labelledby="round-1224-morning-academic">
         <header class="round-header">
           <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
           <span class="count">8 条</span>
@@ -1737,8 +1782,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1223-1630-academic">
         <header class="round-header">
           <h2 id="round-1223-1630-academic">12 月 23 日 16:30 轮</h2>
@@ -5668,7 +5711,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 26 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 27 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

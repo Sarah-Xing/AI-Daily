@@ -383,6 +383,24 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1227-morning">
+        <header class="round-header">
+          <h2 id="round-1227-morning">12 月 27 日早报</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>独立项目 MiniMaxH3-Studio 于 12 月 26 日发布 1.5.0（Apache-2.0，非 MiniMax 官方项目），把 MiniMax H3 的长视频生成与剪辑装进 ComfyUI 侧边栏：新版可从已有视频的结尾续写长视频、在两段素材之间生成带声音的过渡片段，并把 Clip 编辑器与长视频拼接、成片渲染扩展到 Linux x86-64/ARM64。值得看的是本地长视频工作流正从单次生成走向可编辑的剪辑台，但续写只读取原片末尾约 1.6 秒、原片本身不进成片，Linux 上还需自备指定版本的 FFmpeg 媒体工具，ARM64 长视频生成作者称尚未测试。</p>
+            <a class="source-link" href="https://github.com/rookiestar28/MiniMaxH3-Studio/releases/tag/v1.5.0">rookiestar28/MiniMaxH3-Studio 1.5.0：ComfyUI 内续写与生成过渡的 MiniMax H3 长视频工作台</a>
+            <p class="keywords">关键词：长视频生成（long video generation）、ComfyUI、MiniMax H3、视频续写（video continuation）</p>
+          </li>
+          <li class="item">
+            <p>本地 AI 音乐工作室 Yeufonic 于 12 月 26 日发布 v0.1.0（12 月 27 日登上 Show HN）：基于开放音乐模型 YuE2 在本地 GPU 上生成带可编辑乐谱的完整歌曲，支持翻唱自己的录音、风格 LoRA 与分轨，并可选下载 LTX-2.5（约 40GB、需 NVIDIA 显卡与 ComfyUI 引擎）为歌曲生成口型同步的音乐视频。值得看的是本地生成从一键出歌走向可改乐谱、可配画面的完整创作台；须注意其许可为个人、非商业用途，商用受限。</p>
+            <a class="source-link" href="https://github.com/yeufonic/yeufonic/releases/tag/v0.1.0">yeufonic/yeufonic v0.1.0：本地可编辑乐谱的 AI 音乐工作室（可选 LTX-2.5 音乐视频）</a>
+            <p class="keywords">关键词：AI 音乐生成（AI music generation）、本地生成（local generation）、可编辑乐谱（editable scores）、Yeufonic</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-1630">
         <header class="round-header">
           <h2 id="round-1226-1630">12 月 26 日 16:30 轮</h2>
@@ -473,7 +491,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-1630">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 24 日及之前）</summary>
+<section class="round" aria-labelledby="round-1224-1630">
         <header class="round-header">
           <h2 id="round-1224-1630">12 月 24 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -486,7 +506,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-1230">
+<section class="round" aria-labelledby="round-1224-1230">
         <header class="round-header">
           <h2 id="round-1224-1230">12 月 24 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -504,7 +524,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-morning">
+<section class="round" aria-labelledby="round-1224-morning">
         <header class="round-header">
           <h2 id="round-1224-morning">12 月 24 日早报</h2>
           <span class="count">4 条</span>
@@ -532,8 +552,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1223-1230">
         <header class="round-header">
           <h2 id="round-1223-1230">12 月 23 日 12:30 轮</h2>
@@ -5977,6 +5995,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1227-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：芝加哥大学、东北大学（Northeastern University）<br>核心价值问题：蒸馏出的图像生成器只按样本质量验收——但学生模型可能悄悄继承教师的一个&quot;休眠&quot;行为：蒸馏数据从未触发、自己的样本也从不显现。<br>方法：蒸馏一个&quot;无猫图里画蓝猫&quot;的教师，学生画正常猫；但放大其权重变化 θ₀+k(θ_S−θ₀) 到 k=3 时所有猫变蓝，叠加几个同胞学生的适配器（开源模型用户的常规操作）也能唤醒该性状。作者给出一阶分析与阈值定律 k*=τ/p，并提出放大扫描审计与两步移除。<br>为什么值得看：阈值定律预测 42 个学生的读出阈值（r=0.91），休眠转移出现在 0.6B–20B 的 6 个生成器、10 种性状及他人发布的 LoRA 上；盲扫能定位 36 个学生中 32 个的被篡改对象-属性对（自报）。对蒸馏模型与 LoRA 生态的安全审计是新课题。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40267">Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers&#x27; Hidden Behaviour</a>
+            <p class="keywords">关键词：图像生成蒸馏（generator distillation）、休眠性状（dormant traits）、LoRA、安全审计（safety auditing）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学、香港中文大学（深圳）、香港中文大学<br>核心价值问题：稀疏注意力加速视频扩散时，同样的精确块比例在不同注意力头、不同生成请求上误差差异巨大，固定分配浪费预算。<br>方法：Astra-Attn 是免训练方法，用最后一个稠密预热步估计每个头的投影误差随精确块分配的变化，据此按当前请求拟合预算分配（无需离线头表），并按池化注意力质量与沿查询方向的键变化对块排序。<br>为什么值得看：在约 85% 稀疏度下，Wan2.1-14B、HunyuanVideo-13B、LTX-2.3-22B 上相对稠密输出的 PSNR 比 Sol-Attn 高 0.30–2.48 dB，LPIPS 最低（自报）；按请求自适应分配是视频扩散推理加速的实用改进。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40216">Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers</a>
+            <p class="keywords">关键词：视频扩散（video diffusion）、稀疏注意力（sparse attention）、Astra-Attn、推理加速（inference acceleration）</p>
+          </li>
+          <li class="item">
+            <p>机构：PhysicsX（伦敦）<br>核心价值问题：预训练扩散模型是逆问题的好先验，但在非线性、甚至不可微的正向模型下做后验采样仍然困难。<br>方法：Diffusion Waltz 用 SDEdit 式加噪-去噪作为 MCMC 提议、经 Metropolis-Hastings 校正以精确采样后验，证明该机制严格推广了预条件 Crank-Nicolson（pCN）到学习先验、且无需评估先验密度；条件加噪把观测信息直接注入提议同时保持精确性。<br>为什么值得看：在一系列非线性逆问题（有无梯度均可）上重建精度与不确定性校准匹配或优于现有基线（自报）；给扩散先验后验采样补上了&quot;精确性&quot;这一理论与实践短板。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40150">Diffusion Waltz: MCMC Posterior Sampling with Diffusion Priors in Three Steps</a>
+            <p class="keywords">关键词：扩散模型（diffusion models）、后验采样（posterior sampling）、MCMC、逆问题（inverse problems）</p>
+          </li>
+          <li class="item">
+            <p>机构：亚利桑那州立大学<br>核心价值问题：文生图模型画&quot;弯月&quot;很容易，但&quot;像船的月亮&quot;这类视觉明喻常画成一条船、月亮旁一条船、或带桅杆帆的月亮——&quot;看起来像&quot;要迁移的属性随比较对象而变。<br>方法：形式化 Visual Simile Generation 任务（A 须为画面主体、只迁移 B 被暗示的属性、不字面渲染 B 的具体特征），构建 549 条明喻提示、13 种相似关系、4 个轴的 VSG-Bench，并提出分三项打分的 CanonScore 指标。<br>为什么值得看：评测 16 个近期文生图系统，无一能同时满足三项要求，且&quot;最能传达相似属性的系统也最爱把比较对象字面化&quot;（有人类评分佐证，自报）；揭示了文生图一个此前未被系统测量的组合泛化短板。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39991">&quot;Draw Me the Moon that Looks Like a Boat&quot;: Evaluating Visual Simile Canonicity in Text-to-Image Models</a>
+            <p class="keywords">关键词：文生图（text-to-image）、视觉明喻（visual simile）、VSG-Bench、组合泛化（compositional generalization）</p>
+          </li>
+          <li class="item">
+            <p>机构：麻省理工学院、西北大学<br>核心价值问题：掩码扩散语言模型靠并行生成 token 提速，remasking 自纠正能改善质量，但并行更新下其转移核会偏离目标采样动力学，理论根基不清。<br>方法：BReSC 是免训练的 remasking 采样器，基于 MCMC 视角识别两种偏差——不平衡转移造成的漂移偏差、耦合 token 用过期上下文同时更新造成的陈旧偏差——用满足逐坐标细致平衡的熵平衡 remasking 策略与在线优化抑制高干扰并行更新来纠正。<br>为什么值得看：在 OpenWebText 无条件生成与 LLaDA 下游任务上与现有基线对比（自报）；给离散扩散的并行推理补上了偏差分析与校正，对扩散语言模型的采样可靠性有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39913">MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language models）、remasking、MCMC、并行推理（parallel inference）</p>
+          </li>
+          <li class="item">
+            <p>机构：卡尔斯鲁厄理工学院、湖南大学、INSAIT（索非亚大学）、香港中文大学（深圳）<br>核心价值问题：文本引导的多人动作编辑既要遵循语言指令、又要保留与修改无关的源内容，但保留需求随时间、身体部位、参与者而变，且源动作与编辑动作常时间不对齐。<br>方法：DynaPreserve 用 DTW 引导的框架把&quot;保留&quot;表示为连续的单元级计划（保留什么、多强、源自哪个时刻），在轨迹/身体部位/交互单元上训练源-文本预测器，计划将源动作扭曲到输出时间线并通过特征级保留场、噪声空间软覆写与文本条件保留引导扩散；同时发布 DualEdit 数据（新增 10,410 条双人编辑三元组，总计 15,571 条）。<br>为什么值得看：两个数据集上源内容保留、目标对齐与动作质量均改善（自报）；&quot;保留计划&quot;这一显式表示对一切条件编辑任务都有借鉴意义。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39810">DynaPreserve: Temporally Aligned Dynamic Preservation for Text-Guided Multi-Human Motion Editing</a>
+            <p class="keywords">关键词：动作编辑（motion editing）、多人动作（multi-human motion）、DynaPreserve、文本引导（text-guided editing）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、Adobe Research<br>核心价值问题：长视频生成需要持久的世界状态：已发生的改变要保留，未被观测到的动态过程也要继续演化；关键帧记忆把主体状态与历史观测纠缠，全局参考又不吸收生成结果的更新。<br>方法：EverMem 是在线世界状态记忆框架，用图记忆组织角色与场景的视觉参考、文本状态及其关系，每生成一个新片段后在线选择性刷新或保留；同时用 Agent 引导的辅助视频 rollout 推进未被观测的画外世界，后续片段以融合可见状态与画外演化的世界状态为条件。另建 Revisit-Bench（64 个叙事、768 个镜头）评测重访一致性。<br>为什么值得看：在跨场景一致性与状态维护上优于其他基线（自报）；&quot;画外演化&quot;显式建模是长视频世界模型从&quot;记住画面&quot;走向&quot;记住世界&quot;的一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37775">EverMem: Online Updating and Evolving World States for Long Video Generation</a>
+            <p class="keywords">关键词：长视频生成（long video generation）、世界状态记忆（world-state memory）、EverMem、画外演化（off-screen evolution）</p>
+          </li>
+          <li class="item">
+            <p>机构：LynnReal AI、复旦大学、上海创智学院、上海交通大学、西安交通大学<br>核心价值问题：视频世界模型中，动态实体离开视野再返回时长期记忆常失效，且现有记忆指标会给不同的恢复失败打出相近分数，掩盖问题。<br>方法：提出阶段感知评测协议，分别测量实体再现、身份一致性与重入后时间稳定性；发现即使完整观测历史可访问恢复失败仍存在。ReentryMem 框架从噪声视频潜变量中经模型内部文本交叉注意力自定位实体区域，共享定位机制同时引导训练时的实体加权流匹配与推理时的局部过冲加重噪，无需额外记忆模块或架构改动。<br>为什么值得看：主评测上主体一致性从 0.8204 升到 0.8378、时间一致性匹配从 0.9154 升到 0.9318，块因果注意力下后者从 0.8506 升到 0.9116（自报）；&quot;出画再入画&quot;是视频世界模型记忆的硬骨头，评测协议本身也有价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37707">Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、实体重入（entity re-entry）、长期记忆（long-term memory）、ReentryMem</p>
+          </li>
+          <li class="item">
+            <p>机构：EPFL、Koç University、Hacettepe University<br>核心价值问题：预训练视觉 Transformer 的表示可经任务头解码为深度、相机位姿、3D 点图等结构化输出——这些表示本身能否被直接生成，从而把预训练 Transformer 变成生成模型？<br>方法：MIRAGE 用混合球面 VAE 学习预训练 ViT 特征的紧凑潜表示，用几何感知扩散 Transformer 以流形整流流生成这些潜变量，自表示对齐（self-REPA）对齐中间扩散特征与目标 ViT；长序列用时间压缩与逐帧流时间，可并行生成片段或滚动超出训练窗口，冻结的原任务头直接解码生成样本。<br>为什么值得看：在 4 个几何编码器上评测，相比直接在 PAGE-4D、Depth Anything V2、DUSt3R 特征上扩散，depth-FVD 在基线 1–6% 以内，潜变量小 16–64 倍、采样快 2 倍、峰值内存少 4–13 倍（自报）；&quot;在表示空间生成&quot;为几何/3D 生成开辟了省算力的路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.37440">MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers</a>
+            <p class="keywords">关键词：表示空间生成（representation-space generation）、扩散 Transformer（diffusion transformer）、MIRAGE、几何生成（geometry generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学<br>核心价值问题：长程视频生成中模型常遗忘先前观测的场景结构与外观，跨长时间轨迹与视角的一致性难以维持，显式场景表示又体积庞大。<br>方法：Code as Memory 是免训练框架，把持久场景状态表示为紧凑的场景代码（隐式世界记忆）：在线生成阶段增量构建/更新记忆（存结构、执行代码渲染结构代理视频、以代理为条件用冻结视频模型生成真实帧、把新发现结构写回），离线渲染阶段固定记忆沿任意目标轨迹合成高质量视频。<br>为什么值得看：1,361 帧长程重访评测中，场景表示平均仅 22.46 KiB，比基线小 2–4 个数量级（基线 14.74–355.68 MiB），重访自一致性 19.52 dB PSNR / 0.536 SSIM 且无需任务特定训练，代码形式还可读（自报）；借编码 Agent 思路做世界记忆，简洁而有启发性。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36366">Code as Memory: Succinct World Modeling for Long-Horizon Video Generation</a>
+            <p class="keywords">关键词：长程视频生成（long-horizon video generation）、场景记忆（scene memory）、Code as Memory、世界模型（world models）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-1630-academic">
         <header class="round-header">
           <h2 id="round-1226-1630-academic">12 月 26 日 16:30 轮</h2>
@@ -6129,7 +6205,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-morning-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 24 日及之前）</summary>
+<section class="round" aria-labelledby="round-1224-morning-academic">
         <header class="round-header">
           <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
           <span class="count">12 条</span>
@@ -6197,8 +6275,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1223-1630-academic">
         <header class="round-header">
           <h2 id="round-1223-1630-academic">12 月 23 日 16:30 轮</h2>
@@ -10698,7 +10774,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 26 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 27 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
