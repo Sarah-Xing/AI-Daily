@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1226-1630">
+        <header class="round-header">
+          <h2 id="round-1226-1630">12 月 26 日 16:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Jen W. 重读 Reflection AI 关于训练与评测「Beam」的长文，把它当作「AI 安全 vs 开源权重是零和」这一框架的反例：安全与能力可以 both/and，不必挤在同一条训练轨迹上；其早期实验里，把安全教师模型从 100B 放大到 501B 参数、其余设置不变，区分真正有害请求与良性但敏感请求的能力明显变好。她主张真正的安全需要开放、对抗式、独立的评测，并把政策合规（ISE）与边际系统级风险分开看（Reflection 原文链接在帖子评论区，本轮未打开）。关心开源模型安全评测的人值得看这个拆法。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7542715515266486272">Reflection AI 的 Beam：安全与开源权重不是零和（Jen W. 解读）</a>
+            <p class="keywords">关键词：开源权重安全（open-weight safety）、AI 安全评测（AI safety evaluation）、Reflection AI、安全教师模型（safety teacher model）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-morning">
         <header class="round-header">
           <h2 id="round-1226-morning">12 月 26 日早报</h2>
@@ -5964,6 +5977,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1226-1630-academic">
+        <header class="round-header">
+          <h2 id="round-1226-1630-academic">12 月 26 日 16:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Hao Hoang 发帖称 GLM-5.4 与即将发布的 Grok 4.8 都是 looped transformer：GLM-5.4 存 78 层、其中 28 层跑两遍，即每个 token 过 106 个层。帖中引 Technical University of Munich 研究者基于 116 次训练的估算：一层跑两遍约相当于 1.38 层、跑四遍约 1.89 层，410M 参数加 4 个 loop 能打平普通 580M，但训练成本相当于 1B 模型；结论是 loop 省权重、费算力，内存受限时最划算，并提醒那些是小模型从零训练、GLM-5.4 是在预训练模型上加 loop（帖子说法，未独立核实）。关心大模型架构与推理成本权衡的人值得看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7542731672149184512">GLM-5.4 与 Grok 4.8 的 looped transformer：省权重、费算力（Hao Hoang 帖子）</a>
+            <p class="keywords">关键词：looped transformer、GLM-5.4、权重与算力权衡（weight-compute tradeoff）、大模型架构（LLM architecture）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-0830-academic">
         <header class="round-header">
           <h2 id="round-1226-0830-academic">12 月 26 日 08:30 轮</h2>
