@@ -383,6 +383,34 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1227-morning">
+        <header class="round-header">
+          <h2 id="round-1227-morning">12 月 27 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>京都大学 MaAI（实时话轮/附和预测工具）12 月 26 日连续发布 v0.3.2 至 v0.3.4，补上英语 VAP v3 small 模型，串音消除支持原生 24/48 kHz，Transformer 注意力改用 PyTorch SDPA。项目自报英语测试三项平均 AUC 0.851（small mc 0.852、medium mc 0.870），高于此前英语 Mimi 模型的 0.836（自报数据，未经独立验证）；话轮预测是全双工语音 agent 的关键组件，这个开源实现值得跟进。</p>
+            <a class="source-link" href="https://github.com/MaAI-Kyoto/MaAI">MaAI-Kyoto/MaAI：实时话轮、附和与点头预测（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：话轮预测（turn-taking prediction）、附和预测（backchannel prediction）、MaAI、语音活动投影（voice activity projection）</p>
+          </li>
+          <li class="item">
+            <p>TinyZhTTS v0.2.0 于 12 月 26 日晚（PST）上架 Hugging Face：从 Kokoro-82M 中文版蒸馏出的普通话 TTS，仅 828,749 参数、体积不到 1 MB、24 kHz 输出，附纯 JS 零依赖的浏览器离线演示。极小体积中文 TTS 对嵌入式与网页端侧合成有参考价值；音质与性能为作者自报，未经独立验证。</p>
+            <a class="source-link" href="https://huggingface.co/zhangyvjing/tiny-zh-tts">zhangyvjing/tiny-zh-tts（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：TTS、中文语音合成（Mandarin TTS）、模型蒸馏（model distillation）、TinyZhTTS、端侧推理（on-device inference）</p>
+          </li>
+          <li class="item">
+            <p>Cohere 在 LinkedIn 汇总 Transcribe 2 的部署选项：Mac/MLX、Swift 加 FluidAudio 与 Core ML、React Native、Android LiteRT-LM、NVIDIA NVFP4/MXFP8 检查点、带 OpenAI 兼容端点的 vLLM，以及把 Pipecat 当语音 agent 的耳朵；另有 GGUF/llama.cpp、sherpa-onnx、ONNX Runtime Web/WebGPU、词级对齐与 Axolotl 微调等社区路线。端侧到服务器的 ASR 部署矩阵铺得很全，做语音 agent 选型的人可以按平台对号入座。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7541613912962818049">Cohere 关于 Transcribe 2 部署选项的 LinkedIn 帖子</a>
+            <p class="keywords">关键词：ASR、端侧部署（on-device deployment）、Cohere Transcribe 2、语音 agent（voice agents）</p>
+          </li>
+          <li class="item">
+            <p>Yonathan Cohen 追踪 Claude 内 1,310 个应用的用量，称 Wispr Flow 月活从 9 月中旬的 29.1 万涨到 12 月中旬的 84.5 万、排名从第 43 升到最高第 23（帖中数据，未独立核实）。他的解释是接上 Wispr 后 Claude 能读录下来的会议与通话、可跨多通销售电话提问——语音输入正从打字替代变成上下文入口，这个增长曲线值得留意。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7542718922052227072">Yonathan Cohen 关于 Wispr Flow 月活增长的 LinkedIn 帖子</a>
+            <p class="keywords">关键词：语音输入（voice input）、Wispr Flow、会议转录（meeting transcription）、上下文入口（context interface）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-morning">
         <header class="round-header">
           <h2 id="round-1226-morning">12 月 26 日早报</h2>
@@ -459,7 +487,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-2030">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 24 日及之前）</summary>
+<section class="round" aria-labelledby="round-1224-2030">
         <header class="round-header">
           <h2 id="round-1224-2030">12 月 24 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -477,7 +507,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-morning">
+<section class="round" aria-labelledby="round-1224-morning">
         <header class="round-header">
           <h2 id="round-1224-morning">12 月 24 日早报</h2>
           <span class="count">5 条</span>
@@ -510,8 +540,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1223-2030">
         <header class="round-header">
           <h2 id="round-1223-2030">12 月 23 日 20:30 轮</h2>
@@ -8561,6 +8589,19 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1227-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>arXiv 研究进展：0 篇（圣诞加周末停更，五分类最新提交均停在 12 月 24 日）。会议/课程：无新征稿或值得推的新课程。昨日回顾：12 月 26 日 16:30/20:30 扫描轮无语音条目，无回顾内容。</p>
+
+            <p class="keywords">关键词：语音 AI（speech AI）、arXiv、会议征稿（call for papers）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-0830-academic">
         <header class="round-header">
           <h2 id="round-1226-0830-academic">12 月 26 日 08:30 轮</h2>
@@ -8666,7 +8707,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 24 日及之前）</summary>
+<section class="round" aria-labelledby="round-1224-morning-academic">
         <header class="round-header">
           <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
           <span class="count">11 条</span>
@@ -8729,8 +8772,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1223-morning-academic">
         <header class="round-header">
           <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
@@ -13260,7 +13301,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 26 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 27 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

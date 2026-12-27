@@ -383,6 +383,52 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1227-0830">
+        <header class="round-header">
+          <h2 id="round-1227-0830">12 月 27 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>DAIR.AI 发布 12 月 21–27 日一周 AI 论文精选，卡片列出 7 篇：Skill2Env、The Harness、INTELLECT-4、Online Context Distillation、End-to-End Scaling Ladders、Decentralized Agent Swarms、Rubric-Guided Harness Evolution，主题集中在 agent harness、技能到环境、去中心化 agent 群体与上下文蒸馏。卡片本身没有给出各篇结论、数字或 arXiv/GitHub 链接，附件是 LinkedIn 文章卡；这条的价值是当本周 agent 训练与 harness 方向的论文索引，感兴趣的标题可再单独深挖。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7542987405490835456/">DAIR.AI 本周 AI 论文精选（12 月 21–27 日）：Skill2Env、The Harness、INTELLECT-4 等 7 篇</a>
+            <p class="keywords">关键词：agent harness、论文精选（paper digest）、DAIR.AI、上下文蒸馏（context distillation）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1227-morning">
+        <header class="round-header">
+          <h2 id="round-1227-morning">12 月 27 日早报</h2>
+          <span class="count">5 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>OpenMOSS（上海创新研究院团队）于 12 月 26 日在 Hugging Face 发布 ETA-RL-27B（注：仓库创建于 12-26 05:41 UTC，即美西 12-25 晚，略早于本窗口、昨日未推，补入）：27B 多模态具身 agent，由 Qwen3.8-27B 经端到端可验证奖励强化学习微调、不用人类示范，完整 BF16 权重（约 54.7GB）以 Apache-2.0 无门槛开放，另附投机解码 draft 模型。它读多视角 RGB/RGB-D 与机器人本体状态，经 Clean MCP 接口在 pi、Codex、OpenCode 等五个开源 coding harness 里控制机械臂；厂商自报仿真 Full-Bench 438 任务成功率 79.27%、域外 VLABench 五赛道 76.00%（基座 23.89%），均为仿真数字、未经独立验证，模型卡明确不保证真机表现。值得看的是&quot;通用多模态模型只靠仿真反馈学机器人控制&quot;的完整开放权重+训练框架组合，单张 80GB 卡可跑。</p>
+            <a class="source-link" href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B">OpenMOSS-Team/ETA-RL-27B 多模态具身 agent 模型卡（Hugging Face）</a>
+            <p class="keywords">关键词：具身 agent（embodied agents）、RLVR、ETA-RL-27B、开源权重（open weights）</p>
+          </li>
+          <li class="item">
+            <p>开源多 agent 框架 CrewAI 于 12 月 26 日 22:01 UTC 发布 v1.15.55（MIT）：新增 XLSXSearchTool 对 Excel 文件做语义搜索、支持 GPT-6 Luna 工具调用时的 reasoning_effort，并把 MCP SDK 换成自研 httpx/标准库客户端、OTLP 导出换成自研编码器，大幅瘦身默认依赖。安全侧修复了 SeleniumScrapingTool 的 SSRF 漏洞（CVE-2026-112308）、在 trace 与 checkpoint 中隐藏凭据与工具/MCP 密钥。值得看的是主流框架开始把 MCP 客户端收归自研并把凭据泄漏面当作发布级问题处理，升级前建议核对自有 MCP server 的兼容性。</p>
+            <a class="source-link" href="https://docs.crewai.com/edge/en/changelog">CrewAI 官方更新日志（v1.15.55）</a>
+            <p class="keywords">关键词：多 agent 框架（multi-agent framework）、CrewAI、MCP、SSRF</p>
+          </li>
+          <li class="item">
+            <p>Second Brain for AI 4.2 于 12 月 26 日在 Product Hunt 重新发布：一个跑在用户自己 Cloudflare 账号（Workers/D1/Vectorize）里的开源 MCP 记忆层，让 Claude、ChatGPT、Cursor、GitHub Copilot、Codex 等工具读写同一份持久记忆，数据不落在厂商服务器，免费、MIT 许可。4.2 新增聊天内 Memory Explorer 面板、每次记忆变更可撤销（14 天回收站）、以及事实随时间变化保留历史。值得看的是跨工具 agent 记忆的自托管路线，但代价是需自备 Cloudflare 账号并自行保管密码与免费额度。</p>
+            <a class="source-link" href="https://github.com/rahilp/second-brain-cloudflare">rahilp/second-brain-cloudflare：跨 AI 工具共享记忆层（GitHub 仓库）</a>
+            <p class="keywords">关键词：agent 记忆（agent memory）、MCP、自托管（self-hosting）、Second Brain</p>
+          </li>
+          <li class="item">
+            <p>开源 agent 工作台 LobeHub 于 12 月 26 日 04:31 UTC 发布 v2.3.12（注：美西 12-25 晚，略早于本窗口、昨日未推，补入）：工作台自身开始对外提供 MCP server（端点 /mcp，支持 API key 与 OAuth），外部 MCP 客户端可列出并运行其中 agent、读取话题/消息/文件；同时 Claude Code 可与工具执行设备分离、工具经 MCP 代理（Brain-Hand）。该版含 369 个合并 PR 并移除 Next.js 改由 Hono 服务，升级者须把外部客户端端点从 /api/v1/mcp 改到 /mcp。值得看的是 agent 工作台从&quot;消费 MCP&quot;转为&quot;被外部 agent 调用&quot;的方向反转。</p>
+            <a class="source-link" href="https://github.com/lobehub/lobehub/releases/tag/v2.3.12">lobehub/lobehub v2.3.12 发布页（GitHub）</a>
+            <p class="keywords">关键词：agent 工作台（agent workspace）、MCP server、LobeHub、OAuth</p>
+          </li>
+          <li class="item">
+            <p>会议与课程：Linux Foundation 的 AGNTCon + MCPCon North America（AI Agents 会议，2027 年 4 月 28–29 日旧金山 Moscone Center）CFP 正在开放，2027 年 1 月 18 日 23:59 PST 截稿，主题含 agentic engineering、MCP、evals 与可靠性、安全与身份、多 agent 系统，形式从 5 分钟闪电演讲到 90 分钟 workshop。假期窗口内无新的 agent 主题课程/tutorial 公告，此条为临近截稿提醒。</p>
+            <a class="source-link" href="https://events.linuxfoundation.org/agntcon-mcpcon-north-america/program/cfp/">AGNTCon + MCPCon North America 2027 CFP（Linux Foundation 官方页）</a>
+            <p class="keywords">关键词：agent 会议（agent conference）、MCPCon、征稿（call for papers）、AGNTCon</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-2030">
         <header class="round-header">
           <h2 id="round-1226-2030">12 月 26 日 20:30 轮</h2>
@@ -540,7 +586,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-1630">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 24 日及之前）</summary>
+<section class="round" aria-labelledby="round-1224-1630">
         <header class="round-header">
           <h2 id="round-1224-1630">12 月 24 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -553,7 +601,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-1230">
+<section class="round" aria-labelledby="round-1224-1230">
         <header class="round-header">
           <h2 id="round-1224-1230">12 月 24 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -571,7 +619,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-0830">
+<section class="round" aria-labelledby="round-1224-0830">
         <header class="round-header">
           <h2 id="round-1224-0830">12 月 24 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -584,7 +632,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-morning">
+<section class="round" aria-labelledby="round-1224-morning">
         <header class="round-header">
           <h2 id="round-1224-morning">12 月 24 日早报</h2>
           <span class="count">4 条</span>
@@ -612,8 +660,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1223-2030">
         <header class="round-header">
           <h2 id="round-1223-2030">12 月 23 日 20:30 轮</h2>
@@ -13930,6 +13976,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1227-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Anantha Lakshmi Institute of Technology &amp; Sciences（印度）、IBM（美国）<br>核心价值问题：Agent 断网离线、策略状态过期时，凭什么判断自己还有权调用工具——用缓存的旧判定会误放行，全部 fail-closed 又什么都干不了。<br>方法：提出 policy leases（有期限、由授权方强制执行的谓词承诺，区别于缓存判定），在灵活性下限约束下做预算化租约选择，最大化可认证的 ALLOW/DENY 决策；并用自适应通道分解推理（ACFI）对独立策略模块做精确推断。<br>为什么值得看：脚本化工具提议模拟（720 个提议）中，预算化租约认证了 92 个 ALLOW 与 183 个 DENY、零误授权，而过期缓存授权出现 136 次误放行；给离线/边缘 Agent 的授权设计提供了一个可认证的中间地带（合成与脚本环境结果，自报、未经独立验证）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41317">When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State</a>
+            <p class="keywords">关键词：agent 授权（agent authorization）、policy leases、离线 agent（disconnected agents）、安全弃权（safe abstention）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京航空航天大学、北京邮电大学等<br>核心价值问题：多智能体辩论的最终结论常被更流利、更自信的论述带偏，且错误埋在看似完整的推理轨迹里，难以定位是哪一步出了问题。<br>方法：GCL-MAD 把各角色 Agent 的输出拆成结构化的认识论组件节点（答案、假设、质疑点、边界条件），构建带冲突原因标注的认识论冲突图，只对冲突相关的边和组件做定向验证，而非整条轨迹重验。<br>为什么值得看：在 6 个推理基准、2 个骨干模型上一致提升推理表现并支持更可靠的答案纠正（自报）；把辩论从&quot;交换整段轨迹&quot;转成&quot;对可验证组件推理&quot;，对多 Agent 系统的可审计性有直接启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41017">GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate</a>
+            <p class="keywords">关键词：多智能体辩论（multi-agent debate）、冲突定位（conflict localization）、GCL-MAD、可审计性（auditability）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京航空航天大学、香港科技大学（广州）、OpenCSG 等<br>核心价值问题：Agent 自我进化时采样预算在每个决策步上平均分配，但各步动作对最终结果的贡献极不均匀，预算浪费在无关紧要的步上。<br>方法：A⁴ 把决策过程建模为树，将轨迹级方差分解到每一步的贡献，据此把采样预算自适应分配到高不确定性的决策点，并给出理论依据。<br>为什么值得看：三个交互环境中相对最强基线提升 11.7%（自报）；&quot;按步重要性分配探索预算&quot;对 Agent 训练数据采集的成本效率很关键。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40763">A⁴: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution</a>
+            <p class="keywords">关键词：agent 自我进化（agent self-evolution）、采样预算分配（sampling budget allocation）、A⁴、决策树（decision tree）</p>
+          </li>
+          <li class="item">
+            <p>机构：梨花女子大学（Ewha Womans University）人工智能与软件学部<br>核心价值问题：多模态工具使用 Agent 经 agentic 微调后，识别&quot;问题不可答&quot;的能力会急剧退化——作者称之为 refusal collapse（拒答崩塌），会硬编答案。<br>方法：Rotus 作为后训练校准阶段，用校准奖励与理由奖励给&quot;指出具体缺失证据的有效拒答&quot;记功，并用工具使用奖励惩罚超出最短成功轨迹的额外交互步；同时构建 HARD 与 HARD-X 两个需要工具的拒答基准。<br>为什么值得看：在 HARD-X、MoHoBench、VizWiz、POPE、MM-SafetyBench 零样本设置下同时提升拒答可靠性与可答题准确率（自报）；提醒做 Agent 后训练时要把&quot;知道自己不知道&quot;当一等指标。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40753">Calibrated Refusal Optimization for Multimodal Tool-Use Agents</a>
+            <p class="keywords">关键词：拒答校准（refusal calibration）、多模态工具使用（multimodal tool use）、Rotus、后训练（post-training）</p>
+          </li>
+          <li class="item">
+            <p>作者：Ziliang Zhang<br>核心价值问题：Agent 试了几个工具后宣称任务无解并拿满分——这种&quot;成功&quot;到底教会学习者什么？它可能根本没查那个能区分有解/无解的关键工具。<br>方法：在 24 个合成世界（8 个无解）中，用 47 条精选轨迹微调 Qwen3.5-9B 后，离线审计每条成功轨迹：改动一个未被查询的工具响应、保留所有已记录返回，枚举可行解重算判定，找出反事实见证。<br>为什么值得看：正确首次提交从 2 升到 15，但 15 条成功里有 6 条被审计标记（5 条拒答、1 条求解），每条都点名了本应查询的区分性问题；对 Agent 训练数据的质量审查提供了一个可操作的反事实审计方法（合成环境，自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40487">Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools</a>
+            <p class="keywords">关键词：agent 轨迹审计（trajectory auditing）、反事实工具（counterfactual tools）、训练数据质量（training data quality）</p>
+          </li>
+          <li class="item">
+            <p>机构：华为 Small &amp; Agile Commando<br>核心价值问题：训练可靠的工具使用 Agent 需要反映真实用户行为、可执行动作与可验证结果的交互数据，但任务可行性取决于环境状态与领域策略，合成难度高，且&quot;完成了&quot;不等于中间动作正确。<br>方法：TraceCraft 在可执行环境中组合场景（能力、用户画像、环境画像），联合生成任务与基于初始状态的成功规格，由自适应用户模拟器与可替换骨干的助手交互，质控结合规则检查、模型评估与策略/观测不变式。<br>为什么值得看：四个环境来源产出 8k+ 条轨迹、90k+ 可训练助手轮次，SFT 后 Qwen3-4B/8B 在四个基准上平均分提升、与现有数据集有竞争力（自报）；可执行环境+细粒度验证是 Agent 数据合成的一条扎实路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40269">TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments</a>
+            <p class="keywords">关键词：agent 数据合成（agent data synthesis）、可执行环境（executable environments）、TraceCraft、工具使用（tool use）</p>
+          </li>
+          <li class="item">
+            <p>机构：深圳大学<br>核心价值问题：Agent 之间（或同一 Agent 跨阶段）用自然语言交接工作状态时，交接文本会筛选、压缩、重组信息——原文一旦不可见，一方的解读就成了下一方行动的证据。<br>方法：在 6 个公开语料的 360 个任务上系统测量交接的过滤与扭曲，并用 15 种受控变体考察&quot;写作者传达什么&quot;与&quot;读者如何行动&quot;，包括结构化交接中突出未决问题的影响。<br>为什么值得看：16.8% 的单步交接出现无依据的论断状态漂移（如要求变建议、开放问题变结论）；即使所有被问主题都可恢复，Agent 仍会逆转 32.7% 的全记录决策（自报）。对多 Agent 协作与长任务续跑的交接设计是重要警示。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40097">State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</a>
+            <p class="keywords">关键词：agent 交接（agent handoffs）、状态传递（state transfer）、多 agent 协作（multi-agent collaboration）</p>
+          </li>
+          <li class="item">
+            <p>机构：汉堡大学、Embry-Riddle Aeronautical University 等<br>核心价值问题：多智能体系统易受 Agent 间交互攻击；基于内部激活的监督型监测器需要预先有攻击样本才能部署，无标签监测器又常靠对攻击的假设、效果不佳。<br>方法：Scout-and-Probe 是在线、无标签、自训练的监测方法：scout 高置信识别被攻陷的 Agent，probe 用其伪标签训练；只假设有一段正常行为校准窗口、且任一任务中多数 Agent 正常。<br>为什么值得看：12 个攻击场景、5 个开源权重模型上，一轮讨论后标记 94% 被攻陷的 Agent-任务，正常 Agent 误报占告警 3.3%，AUROC 0.996（接近真标签训练的 0.995，远高于已发表激活监测器的 0.59）；隔离被标记 Agent 后受攻击任务准确率从 73.4% 升到 84.3%（自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39801">Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems</a>
+            <p class="keywords">关键词：多智能体安全（multi-agent security）、激活监测（activation monitoring）、Scout-and-Probe、无标签检测（label-free detection）</p>
+          </li>
+          <li class="item">
+            <p>机构：宾夕法尼亚州立大学<br>核心价值问题：视觉规划的世界模型既要保留丰富状态信息以区分物理构型，又要高效预测成千上万个候选动作的效果——这两件事是否必须共用同一维度？<br>方法：反事实模拟器探针显示，动作引起的即时潜响应局部低维、且主导响应子空间随物理构型旋转；据此提出 L²WM，用残差连接保留完整潜状态，把每次转移分解为历史条件化的低秩更新子空间与动作相关的坐标混合器，候选动作可并行编码。<br>为什么值得看：4 个视觉控制基准上平均规划成功率 93.3%，比 LeWM 高 10.0 个百分点，平均规划延迟降为 1/9.66（自报）；&quot;状态高维、动作响应低维&quot;的几何洞察对快速世界模型规划有普遍意义。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39633">The Geometry of Action-Induced Change in World Models</a>
+            <p class="keywords">关键词：世界模型（world models）、低秩更新（low-rank updates）、视觉规划（visual planning）、L²WM</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、新加坡国立大学、国防科技大学、上海创智学院<br>核心价值问题：让现成语言模型 Agent 通过软件操作机器人（robot-use agent）无需机器人数据与训练，但机器人世界没有代码仓库那样的记忆与测试、也没有撤销，Agent 只能在真机上试错、每个任务近乎重学。<br>方法：WorldRUA 让 Agent 在行动中生长自己的世界模型：每个程序先在模型中预演、只把预演认证安全的步骤放到真机执行；建模粒度以&quot;计划充分性&quot;为准（接触点附近精细、其余粗糙），无法认证时主动移动相机去看，模型持久保留供后续任务复用。<br>为什么值得看：RoboTwin 2.0 成功率 90.6%（同 Agent 模型的最强 robot-use 基线 85.0%），每回合耗时少 37%；真双臂机器人 12 次多阶段试验完成 8 次（最佳先前方法 5 次），场景记忆让熟悉场景的后续任务快 1.7 倍（自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38306">WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model</a>
+            <p class="keywords">关键词：机器人 agent（robot-use agents）、世界模型（world models）、零样本（zero-shot）、WorldRUA</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1226-2030-academic">
         <header class="round-header">
           <h2 id="round-1226-2030-academic">12 月 26 日 20:30 轮</h2>
@@ -14136,7 +14240,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-1230-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 24 日及之前）</summary>
+<section class="round" aria-labelledby="round-1224-1230-academic">
         <header class="round-header">
           <h2 id="round-1224-1230-academic">12 月 24 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -14154,7 +14260,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-0830-academic">
+<section class="round" aria-labelledby="round-1224-0830-academic">
         <header class="round-header">
           <h2 id="round-1224-0830-academic">12 月 24 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -14167,7 +14273,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1224-morning-academic">
+<section class="round" aria-labelledby="round-1224-morning-academic">
         <header class="round-header">
           <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
           <span class="count">12 条</span>
@@ -14235,8 +14341,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 23 日及之前）</summary>
 <section class="round" aria-labelledby="round-1223-morning-academic">
         <header class="round-header">
           <h2 id="round-1223-morning-academic">12 月 23 日早报</h2>
@@ -20326,7 +20430,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 26 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 27 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
