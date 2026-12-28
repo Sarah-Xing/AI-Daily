@@ -383,6 +383,59 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1228-morning">
+        <header class="round-header">
+          <h2 id="round-1228-morning">12 月 28 日早报</h2>
+          <span class="count">9 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>QwenAudio 12 月 27 日发布 SenseVoice 2026.12.27：浏览器端新增立体声左右声道分别转写（[L]/[R] 标注、保留重叠时间）与字幕编辑、SRT/VTT 导出，音频不上传服务器。支持中/粤/英/日/韩五语，对双声道通话录音的离线转写很实用。</p>
+            <a class="source-link" href="https://github.com/QwenAudio/SenseVoice">QwenAudio SenseVoice 开源语音理解模型仓库（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：SenseVoice、立体声转写（stereo transcription）、字幕导出（subtitle export）、离线转写（offline transcription）</p>
+          </li>
+          <li class="item">
+            <p>Telegram 的 TinyASR 12 月 17 日上架 Hugging Face、12 月 27 日冲上热榜，此前未推过：每语言约 30–38 MiB 的 INT4 量化离线 ASR，38 个语言包覆盖 75 种语言/文字变体，Rust 库支持手机/桌面/浏览器 WASM，流式加二遍精修，GPL-3.0。作者基准称英文 FLEURS WER 7.77%（自报，未经独立验证）；GPL 对闭源商用不友好，选型时注意。</p>
+            <a class="source-link" href="https://huggingface.co/TelegramMessenger/TinyASR">TelegramMessenger/TinyASR：35 MB 离线 ASR、75 种语言（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：离线 ASR（offline ASR）、TinyASR、INT4 量化（INT4 quantization）、多语言（multilingual）</p>
+          </li>
+          <li class="item">
+            <p>Olaverse 12 月 27 日在 Hugging Face 发布 MIST-TTS-1.1：316M 参数、Apache 2.0，覆盖 30 种语言，其中 21 种为非洲语言加尼日利亚皮钦语，另含英法西葡德意荷波。低资源语言 TTS 的开源供给一直稀缺，这个语种组合值得留意（质量数字为作者自报）。</p>
+            <a class="source-link" href="https://huggingface.co/olaverse/MIST-TTS-1.1">olaverse/MIST-TTS-1.1（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：TTS、低资源语言（low-resource languages）、MIST-TTS、非洲语言（African languages）</p>
+          </li>
+          <li class="item">
+            <p>SemFence 12 月 27 日发布 Pingo English edge：203,014 参数、约 150 KiB 权重的英文 TTS，纯 C 无依赖，能在经典 ESP32（无 PSRAM）上快于实时合成 24 kHz 语音，桌面单核约 800× 实时（作者自测）。非商用免费、商用需书面许可；极端端侧 TTS 的尺寸下限又被压低一截。</p>
+            <a class="source-link" href="https://huggingface.co/semfence/pingo-en-edge">semfence/pingo-en-edge（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：端侧 TTS（on-device TTS）、ESP32、Pingo、极小模型（tiny models）</p>
+          </li>
+          <li class="item">
+            <p>ISSEN-EOT v1.3 12 月 27 日更新开源权重，做语音 agent 的轮次结束/打断检测：作者称噪声下 ROC-AUC 89.3%、LiveKit 基准 14 语言平均等待 598 ms 为开源模型最低（均为作者自报，未经独立验证）。turn detection 是实时语音 agent 的关键组件，值得跟踪。</p>
+            <a class="source-link" href="https://huggingface.co/isseninc/issen-eot">isseninc/issen-eot（Hugging Face 模型页）</a>
+            <p class="keywords">关键词：轮次检测（turn detection）、打断检测（interruption detection）、ISSEN-EOT、语音 agent（voice agents）</p>
+          </li>
+          <li class="item">
+            <p>James Zammit 介绍 Roark（YC W25）的 Autoimprove 新入口：可在 Roarky 对话或 Slack 里直接让它把语音 agent 回复变快、改善某个指标或修一个 open issue，它会生成目标卡，并用「What Roarky may change」面板让团队锁住 LLM 模型、声音等组件，避免自改进悄悄换件（厂商自述）。语音 agent 的自动调优开始带护栏，这个设计值得看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7543335411247521792/">James Zammit 介绍 Roark Autoimprove：从对话/Slack 启动语音 agent 自改进（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：语音 agent（voice agents）、自动调优（auto-improvement）、Roark、护栏（guardrails）</p>
+          </li>
+          <li class="item">
+            <p>Voice Arena 发布 2026 年回顾（11 页文档）：自称不到 8 个月建起覆盖语音识别、说话人分离、听写与合成的基准，定位独立评测平台，并称 2027 年要抬高全球评测门槛（公司自述）。语音评测赛道今年明显变挤，它和 SD-Bench、Real-Diarization Bench 的口径对照值得留意。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543327674786836480/">Voice Arena 2026 年回顾：识别/分离/听写/合成四类基准（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：语音评测（speech evaluation）、Voice Arena、说话人分离（speaker diarization）、基准（benchmarks）</p>
+          </li>
+          <li class="item">
+            <p>Davit Baghdasaryan 汇总语音 AI 融资数据（他本人整理口径）：2026 年达 82 亿美元，2025 年 39 亿、2024 年 11 亿、2023 年 5 亿，12 月为峰值月。数字未经独立核实，但量级变化说明资本今年明显加注语音赛道。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543248688039682048/">Davit Baghdasaryan 汇总语音 AI 融资：2026 年 82 亿美元（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：语音 AI 融资（speech AI funding）、风险投资（venture capital）、市场数据（market data）</p>
+          </li>
+          <li class="item">
+            <p>Wei Chu 预告 SD-Bench 说话人分离评测的正式发布规则：盲测、身份盲规则、模型名匿名、不挑结果、不用自家数据占便宜，结果/数据/代码将公开。这是 12 月 25 日已推 beta 榜的后续——正式版的防作弊口径比榜单本身更值得看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7543224398586068992/">Wei Chu 预告 SD-Bench 正式发布：盲测与匿名规则（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：说话人分离（speaker diarization）、SD-Bench、盲测（blind testing）、评测规则（evaluation rules）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1227-1630">
         <header class="round-header">
           <h2 id="round-1227-1630">12 月 27 日 16:30 轮</h2>
@@ -492,7 +545,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1630">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 25 日及之前）</summary>
+<section class="round" aria-labelledby="round-1225-1630">
         <header class="round-header">
           <h2 id="round-1225-1630">12 月 25 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -505,7 +560,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-morning">
+<section class="round" aria-labelledby="round-1225-morning">
         <header class="round-header">
           <h2 id="round-1225-morning">12 月 25 日早报</h2>
           <span class="count">2 条</span>
@@ -523,8 +578,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 24 日及之前）</summary>
 <section class="round" aria-labelledby="round-1224-2030">
         <header class="round-header">
           <h2 id="round-1224-2030">12 月 24 日 20:30 轮</h2>
@@ -8625,6 +8678,32 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1228-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1228-0830-academic">12 月 28 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：UCL、University of Roehampton、Royal Holloway<br>核心价值问题：克隆语音在噪声中比真人原声更易懂，此前证据主要来自单一商业系统；开源克隆系统上是否成立、说话人专属微调会帮忙还是帮倒忙？<br>方法：对比 4 个开源语音克隆系统、10 位说话人、4 个噪声水平，每系统内再对比 zero-shot 与说话人专属微调，用 ASR 做大规模可懂度评测（与真人听者数据高度一致）。<br>为什么值得看：克隆语音普遍比真人原声更易懂、原本越难懂的说话人增益越大，Fun-CosyVoice3 两种策略下增益最大（最高 16.2% 与 11.9%）；但大预训练系统微调后可懂度反而显著下降（Fish Audio、Fun-CosyVoice3 最高降 3.3%/4.6%），只有预训练数据最小的 XTTS-v2 微调显著提升（最高 8.3%）——对辅助沟通场景选 zero-shot 还是微调很有参考。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40385">From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems</a>
+            <p class="keywords">关键词：语音克隆（voice cloning）、噪声可懂度（speech-in-noise intelligibility）、zero-shot、微调（fine-tuning）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1228-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>arXiv 研究进展：0 篇（圣诞假期后尚未恢复，五分类最新提交均停在 12 月 24 日）。会议/课程：无新征稿或值得推的新课程。</p>
+
+            <p class="keywords">关键词：语音 AI（speech AI）、arXiv、会议征稿（call for papers）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
@@ -8664,7 +8743,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1630-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 25 日及之前）</summary>
+<section class="round" aria-labelledby="round-1225-1630-academic">
         <header class="round-header">
           <h2 id="round-1225-1630-academic">12 月 25 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -8677,7 +8758,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1230-academic">
+<section class="round" aria-labelledby="round-1225-1230-academic">
         <header class="round-header">
           <h2 id="round-1225-1230-academic">12 月 25 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -8690,7 +8771,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-morning-academic">
+<section class="round" aria-labelledby="round-1225-morning-academic">
         <header class="round-header">
           <h2 id="round-1225-morning-academic">12 月 25 日早报</h2>
           <span class="count">9 条</span>
@@ -8743,8 +8824,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 24 日及之前）</summary>
 <section class="round" aria-labelledby="round-1224-morning-academic">
         <header class="round-header">
           <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
@@ -13337,7 +13416,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 27 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 28 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

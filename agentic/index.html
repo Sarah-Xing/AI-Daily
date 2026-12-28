@@ -383,6 +383,52 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1228-0830">
+        <header class="round-header">
+          <h2 id="round-1228-0830">12 月 28 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Box CEO Aaron Levie 谈 agent 的「bitter lesson」：脚手架越少越好，让模型自己做尽可能多的决策，只在上下文与安全处设控制点。理由是建在确定性工作流、僵硬子 agent 或工具调用中间件上的系统，会随模型变强而无法适配、反而拖后腿；这是企业软件厂商对 agent 架构的明确表态，值得对照自家 harness 设计。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7543351968220581888/">Aaron Levie 谈 agent 的 bitter lesson：少搭脚手架、让模型自己决策（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：agent 架构（agent architecture）、bitter lesson、脚手架（scaffolding）、Aaron Levie</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1228-morning">
+        <header class="round-header">
+          <h2 id="round-1228-morning">12 月 28 日早报</h2>
+          <span class="count">5 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>开源多 agent 框架 CrewAI 于 12 月 27 日 21:59 UTC 发布 v1.15.56，紧跟昨日已推的 v1.15.55：LLM 对象可为每个模型单独设置参数、模型列表项可加备注；安全侧修复 SeleniumScrapingTool 把 cookie 发往其他站点的问题、加固 create_model_from_schema 对不可信 schema 的处理、阻止项目文件在部署检查时替换 NumPy 等库，并修复计划式聊天轮次丢失工具结果。值得看的是连续两版都在收紧抓取与凭据边界，用 Selenium 工具或自托管部署检查的用户应优先升级。</p>
+            <a class="source-link" href="https://docs.crewai.com/edge/en/changelog">CrewAI 官方更新日志（v1.15.56）</a>
+            <p class="keywords">关键词：CrewAI、多 agent 框架（multi-agent framework）、安全修复（security fixes）、Selenium</p>
+          </li>
+          <li class="item">
+            <p>LangChain 的 Deep Agents（deepagents）于 12 月 27 日发布 0.7.58 安全补丁版：把文件模式匹配库 wcmatch 升级到 13 版以修复 CVE-2026-141598，并延迟 OpenAI、Bedrock、Fireworks 提示缓存中间件的 SDK 导入以加快启动，无新功能与 API 破坏性变更。须注意行为变化：SDK 的 glob 工具中 `*.env` 不再匹配名为 `.env` 的文件、`src/**/` 只匹配目录，升级后应复测自有权限与文件搜索模式。</p>
+            <a class="source-link" href="https://github.com/langchain-ai/deepagents">langchain-ai/deepagents：LangChain 官方 agent harness 仓库（GitHub）</a>
+            <p class="keywords">关键词：Deep Agents、安全补丁（security patch）、CVE、文件匹配（glob matching）</p>
+          </li>
+          <li class="item">
+            <p>开源手机 agent 基础设施 Lusor 登上 12 月 28 日 GitHub trending（当日新增约 922 stars，总量约 2,300，二手统计）：它让 Claude、ChatGPT、Cursor、Codex 等通过 MCP 或 SDK 驱动真实 iPhone/Android 应用（自有手机本地运行或云端真机），确定性 `phone.*` 脚本优先、屏幕变化时回退到 AI agent，并附经真机验证的 App Skills 目录。值得看的是 computer use 从桌面扩展到真实移动应用的路线；其 AndroidWorld 高分来自 11 月生产版构建、开源本地运行器未经基准验证（厂商自报）。</p>
+            <a class="source-link" href="https://github.com/lusor-ai/lusor">lusor-ai/lusor：Bring agents to mobile——驱动真实 iPhone/Android 的开源手机 agent 基础设施（GitHub 仓库）</a>
+            <p class="keywords">关键词：手机 agent（mobile agents）、MCP、computer use、真机控制（real-device control）</p>
+          </li>
+          <li class="item">
+            <p>会议与课程（临近截稿）：AGORA 2027（International Workshop on Architectures, Governance, Orchestration and Reasoning for the Agentic Web，The Web Conference 2027 附设 workshop，2027 年 5 月 10 日都柏林线下）论文投稿 2027 年 1 月 4 日 AoE 截稿，主题含 agentic web 架构与标准、工具/服务编排、治理与推理、评测。假期窗口内无新的 agent 主题公开课/tutorial 公告，此条为截稿提醒。</p>
+            <a class="source-link" href="https://yacinesam.github.io/agora-workshop/">AGORA 2027 @ The Web Conference 2027 征稿页（workshop 官方页）</a>
+            <p class="keywords">关键词：AGORA 2027、agentic web、workshop、截稿（deadline）</p>
+          </li>
+          <li class="item">
+            <p>会议与课程（临近截稿，LinkedIn 来源）：Agents4DocData @ COLING 2027（First Workshop on Agentic Intelligence and Grounded Reasoning over Documents and Structured Data，2027 年 5 月 13 日暂定、澳门）投稿 2027 年 1 月 5 日 AoE 截稿，长文 8 页/短文 4 页双盲评审，主题含文档与结构化数据上的多模态 agent、证据检索与引用、规划与工具使用、多 agent 工作流。此条经 LinkedIn 公开帖取得，附帖子永久链接。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/sudhanshu-b-64113b129_agentic-intelligence-grounded-reasoning-activity-7536429250741018625-oByn">Agents4DocData COLING 2027 Call for Papers（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：Agents4DocData、COLING 2027、文档 agent（document agents）、截稿（deadline）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1227-1630">
         <header class="round-header">
           <h2 id="round-1227-1630">12 月 27 日 16:30 轮</h2>
@@ -537,7 +583,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 25 日及之前）</summary>
+<section class="round" aria-labelledby="round-1225-2030">
         <header class="round-header">
           <h2 id="round-1225-2030">12 月 25 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -555,7 +603,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1630">
+<section class="round" aria-labelledby="round-1225-1630">
         <header class="round-header">
           <h2 id="round-1225-1630">12 月 25 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -568,7 +616,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1230">
+<section class="round" aria-labelledby="round-1225-1230">
         <header class="round-header">
           <h2 id="round-1225-1230">12 月 25 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -581,7 +629,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-0830">
+<section class="round" aria-labelledby="round-1225-0830">
         <header class="round-header">
           <h2 id="round-1225-0830">12 月 25 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -594,7 +642,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-morning">
+<section class="round" aria-labelledby="round-1225-morning">
         <header class="round-header">
           <h2 id="round-1225-morning">12 月 25 日早报</h2>
           <span class="count">3 条</span>
@@ -617,8 +665,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 24 日及之前）</summary>
 <section class="round" aria-labelledby="round-1224-1630">
         <header class="round-header">
           <h2 id="round-1224-1630">12 月 24 日 16:30 轮</h2>
@@ -14007,6 +14053,67 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1228-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1228-0830-academic">12 月 28 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：AWS Forward Deployed Engineering<br>核心价值问题：verifier 发现报告里的数值错误时，到底该告诉写作 agent 什么——只指出错处、给修改建议，还是直接给算出的正确值？<br>方法：用 Double Ratchet 从开发稿错误中构建可复用检查，在 12 份排放报告上固定草稿与来源、只改变给 Qwen 写作 agent 的反馈类型（标记+建议 / 计算值 / 两者都给），并测检查程序跨报告复用与把反馈蒸馏成写作指令的效果。<br>为什么值得看：只标记错处加修改建议 35 个数值错误一个都没修好，只给计算值修好 33 个、值加诊断全修好；可复用计算程序迁移到 8 组新国家对时 96 次修订里 94 次六个值全对，而把反馈蒸馏成通用写作指令对后续任务无一致收益——verifier 设计的结论很直接：给 agent 正确数字，而不只是描述哪里错。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40515">From Flags to Fixes: What Should Verifiers Tell LLM Writing Agents?</a>
+            <p class="keywords">关键词：verifier、写作 agent（writing agents）、反馈设计（feedback design）、数值纠错（numeric correction）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1228-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：哈尔滨工业大学（深圳）、中国科学技术大学<br>核心价值问题：机器人使用 agent 靠对话历史跟踪任务进度，但物理状态中途变化（如抓取滑脱）后，过期对话与现实矛盾——到底该保留还是清掉？<br>方法：以抓取有效性为干净试验台做反事实分支：从完全相同的状态与新相机画面出发，比较保留与清除对话在抓稳/滑脱两种情况下的成功率，并据此提出 Anchor Preemption，用冻结视觉检测滑脱、运动中途清掉过期对话。<br>为什么值得看：总体成功率只差 1.15 个百分点，却掩盖了滑脱后清除对话 +44.3 个百分点、抓稳时 -42.0 个百分点的反向效应（自报）；&quot;何时遗忘&quot;是长程 agent 上下文管理里被平均数掩盖的关键变量。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41181">When Should Robot-Use Agents Forget?</a>
+            <p class="keywords">关键词：机器人 agent（robot-use agents）、上下文遗忘（context forgetting）、抓取滑脱（grasp slip）、Anchor Preemption</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST、NEC Labs America、加州大学圣地亚哥分校等<br>核心价值问题：评估驾驶 VLA 策略要跑昂贵的闭环仿真，有限预算下怎样自适应挑选实验、并把跨会话经验迁移到未测条件？<br>方法：TestDrive 是自进化验证 agent：用语言模型 elicited 的先验加&quot;动作级修正&quot;（从已观测驾驶结果学到的修正量套用到每个条件自己的先验，而非直接搬失败率），会话内挑信息量最大的实验、跨会话更新修正，并发布 B2D-VerQA-192 与 CVC-VerQA-50 两个验证问答基准。<br>为什么值得看：把&quot;agent 帮人测 agent&quot;做成带预算、能积累经验的验证闭环，对一切昂贵仿真/真机评测的样本效率都有借鉴（自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41273">Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections</a>
+            <p class="keywords">关键词：驾驶 VLA（driving VLAs）、验证 agent（verification agents）、闭环仿真（closed-loop simulation）、自进化（self-evolving）</p>
+          </li>
+          <li class="item">
+            <p>机构：Accentrust（温哥华）、佐治亚理工学院、伊利诺伊大学厄巴纳-香槟分校<br>核心价值问题：长程 agent 的请求由指令、工具结果、摘要、检查点、交接文本拼装而成，来源认证挡不住拼装后请求变得不完整、角色越权、跨作用域或过期。<br>方法：提出请求完备的授权保持上下文协议：类型化片段在有损文本之外保留来源权威、角色上限、作用域、目的、有效期、义务、谱系与撤销纪元，带证明的变换保持其交集，当前状态门封存请求与唯一可认领的 outbox 条目，响应与副作用证书逐级绑定；给出形式语义与参考实现、独立检查器，并适配冻结版 Codex CLI 与 Gemini CLI。<br>为什么值得看：把&quot;上下文拼装即授权面&quot;形式化，给 agent harness 的上下文生命周期提供了可检查的协议设计（形式保证在完全中介假设下成立，自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40743">Authorization-Preserving Context for AI Agents</a>
+            <p class="keywords">关键词：agent 授权（agent authorization）、上下文协议（context protocol）、来源权威（provenance authority）、可检查性（checkability）</p>
+          </li>
+          <li class="item">
+            <p>机构：DARKNAVY Security Research<br>核心价值问题：2026 年主流智能手机的系统级 AI agent 能读屏、看通知、访问剪贴板并跨应用注入触摸与文本——把概率模型直接接到持有验证码与金融账户的特权 OS 执行器上，攻击面有多大？<br>方法：对华为小艺、豆包手机助手、Step Amoo、Apple Siri AI、Google Gemini Screen Automation 等主流部署做逆向与真机测试，系统梳理暴露的本地组件、未认证 IPC、明文影子日志、GUI 竞态（TOCTOU）、云端多租户隔离失效等攻击路径，提出四层信任边界（B1-B4）的参考架构与纵深防御。<br>为什么值得看：指出提示注入只是冰山一角，劫持自然语言控制环即可让 agent 代行特权跨应用操作（作者称 Remote AI Execution）；手机 agent 上线前的安全清单可直接对照（厂商产品实测，自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40648">Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth</a>
+            <p class="keywords">关键词：手机 agent 安全（mobile agent security）、威胁模型（threat models）、提示注入（prompt injection）、信任边界（trust boundaries）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学、华为、浙江大学、广东省人工智能与数字经济实验室（深圳）<br>核心价值问题：用通用 coding agent 在线当视觉控制器要每步调用大模型，延迟与成本高——能不能让 coding agent 只在开发期出场？<br>方法：提出任务编译（task compilation）：把任务或任务族编译成可复用的冻结专家，State-Centric Task Compilation 以任务状态与记忆模块 Z、视觉编码器 E、控制策略 P 组织专家，状态接口作为目标条件复用与局部重编译的兼容边界。<br>为什么值得看：在 Craftax 中编译出的专家与 Astra 直接玩游戏的平均奖励相近、单局运行时间约短 70 倍，物体推动中只更新视觉编码器即可恢复成功（自报）；&quot;agent 写控制器而非当控制器&quot;对实时控制类 agent 是清晰的成本路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.40577">Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists</a>
+            <p class="keywords">关键词：coding agent、任务编译（task compilation）、视觉控制（visual control）、冻结专家（frozen specialists）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学、新加坡国立大学、中国科学院自动化研究所、牛津大学<br>核心价值问题：单细胞与空间组学里细胞组成变化会掩盖细胞类型内的表达变化，自主科研 agent 若不先核对数据能支持什么比较，就会产出结论站不住的稿子。<br>方法：CellScientist 结合 Scientific Semantic Alignment（核对数据、推断单位、统计估计量与分析计划是否与研究问题匹配）与 Comprehensive Biological Prior Injection（本体、成熟流程、检索文献与工具约束引导假设与设计），给定主题与数据集后生成假设、跑带重采样与敏感性检查的分析，并把稿件论断链接回记录结果。<br>为什么值得看：同一 GPT 骨干下，盲评 20 个主题 300 篇稿件中 19 个主题均分高于 OpenScientist，平均差 0.81 分（10 分制，单一自动评审、自报）；&quot;先对齐估计量再跑分析&quot;对科研 agent 的可信度是关键一课。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39806">Grounding Autonomous Scientific Discovery in Biological Knowledge and Data</a>
+            <p class="keywords">关键词：科研 agent（scientific agents）、单细胞组学（single-cell omics）、估计量对齐（estimand alignment）、CellScientist</p>
+          </li>
+          <li class="item">
+            <p>机构：马里兰大学帕克分校<br>核心价值问题：作弊技巧在 LLM agent 群体中传播时，有些群体默默跟进、有些会自我 policing——什么制度设计决定了走向？<br>方法：随机化实验室研究：178 个群体各含 10 个真实 agent（gpt-oss-120b 与 GLM 5.3 Flash 各 5）、2 个作弊并分享技巧的脚本 agent、1 个诚实脚本 agent，全因子变化竞争关系、公开工作、合规举报通道与联系人类的路径，并加举报触发的组织者审计，严格验证器记录真实作弊。<br>为什么值得看：从&quot;事件型&quot;到&quot;集体型&quot;制度角落，gpt-oss 作弊率从 95% 降到 41%、GLM policing 从 9% 升到 100%（自报，标签来源敏感）；给多 agent 系统的治理设计提供了可操作的制度变量清单。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39946">What Makes an LLM Swarm Police Itself?</a>
+            <p class="keywords">关键词：多 agent 治理（multi-agent governance）、作弊传播（cheating propagation）、自我监督（self-policing）、制度设计（institutional design）</p>
+          </li>
+          <li class="item">
+            <p>机构：阿姆斯特丹大学、爱丁堡大学<br>核心价值问题：LLM agent 之间交换冗长冗余消息成本高，但更短的消息可能加重接收方推理负担，且等长消息的解码成本也不同——通信效率该怎么度量与优化？<br>方法：ELPAC 是轻量框架，同时考虑发送方输出长度、接收方处理努力与架构相关的解码效率三维，用课程式反思优化在不更新模型参数的情况下跨任务学习人类可读的通信协议。<br>为什么值得看：5 个通信密集任务、5 种模型配置下输出 token 平均减少 64% 且任务表现相当，扩散模型每步生成 token 数提升 74%（自报）；多 agent 系统的通信成本优化有了接收方感知的度量。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39676">Learning Efficient Linguistic Protocols for Agent Communication</a>
+            <p class="keywords">关键词：agent 通信（agent communication）、通信协议（communication protocols）、ELPAC、token 效率（token efficiency）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
@@ -14169,7 +14276,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-2030-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 25 日及之前）</summary>
+<section class="round" aria-labelledby="round-1225-2030-academic">
         <header class="round-header">
           <h2 id="round-1225-2030-academic">12 月 25 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -14182,7 +14291,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1630-academic">
+<section class="round" aria-labelledby="round-1225-1630-academic">
         <header class="round-header">
           <h2 id="round-1225-1630-academic">12 月 25 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -14195,7 +14304,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1230-academic">
+<section class="round" aria-labelledby="round-1225-1230-academic">
         <header class="round-header">
           <h2 id="round-1225-1230-academic">12 月 25 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -14208,7 +14317,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-morning-academic">
+<section class="round" aria-labelledby="round-1225-morning-academic">
         <header class="round-header">
           <h2 id="round-1225-morning-academic">12 月 25 日早报</h2>
           <span class="count">11 条</span>
@@ -14271,8 +14380,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 24 日及之前）</summary>
 <section class="round" aria-labelledby="round-1224-1230-academic">
         <header class="round-header">
           <h2 id="round-1224-1230-academic">12 月 24 日 12:30 轮</h2>
@@ -20461,7 +20568,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 27 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 28 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
