@@ -383,6 +383,34 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1228-morning">
+        <header class="round-header">
+          <h2 id="round-1228-morning">12 月 28 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>蚂蚁 inclusionAI 的 Duo v1.2 权重按计划于 12 月 28 日在 Hugging Face 上架（distill/quant 仓库 12 月 27 日创建、28 日更新），含 causal base、四步蒸馏与 FP8 量化三版，流式推理代码已在 GitHub 开放。它是全双工音视频世界模型：一边持续看/听用户、一边实时生成虚拟角色的画面与声音，可被打断，厂商称可无限时长生成不退化（以单次三小时会话的四帧示意，未经独立验证）。须注意权重源自 MiniMax H3、受 MiniMax H3 Community License 约束（不覆盖美国、欧盟、英国、韩国），且流式配置需 8 张 NVIDIA GPU。</p>
+            <a class="source-link" href="https://github.com/inclusionAI/Duo">inclusionAI/Duo：全双工交互的互惠世界模型 v1.2（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：世界模型（world models）、全双工交互（full-duplex interaction）、Duo v1.2、音视频生成（audio-video generation）</p>
+          </li>
+          <li class="item">
+            <p>Higgsfield 于 12 月 27 日在 X 宣布 Genkai 与 MCP 3.0：Genkai 把 3–44 秒的已有视频等长重绘成动漫场景（可改机位、加冲击帧与速度线，数十种风格，也可经 MCP 在 Claude/ChatGPT 里以 /genkai 调用）；MCP 3.0 把 /anime、/3d、/use-roblox、/music、/sfx 五个命令打包进 Claude 对话。值得看的是视频生成入口从单次生成走向聊天内整项目制作；但官方未公布 MCP 3.0 的底层变更与定价，部分功能此前已上线，效果未经独立测试（以下为媒体消息，未取得官方发布页直链）。</p>
+            <a class="source-link" href="https://sloptvnews.com/higgsfield-genkai-video-to-anime/">Higgsfield Genkai 将任意片段重绘为动漫（媒体消息）</a>
+            <p class="keywords">关键词：视频转绘（video restyling）、动漫生成（anime generation）、Genkai、MCP</p>
+          </li>
+          <li class="item">
+            <p>LINs-lab 于美西 12 月 27 日晚在 Hugging Face 新建 NextGAN-Models 仓库，开放 NextGAN/NextGAN2.0 的一步图像生成与少步视频生成权重（含 Wan2.1 14B/1.3B 与 MiniMax-H3 音视频适配器）。其思路是借 flow matching 的速度回归训练 critic、推理时丢弃 critic；自报 Wan2.1 文生视频在 2 次生成调用时 VBench 总分 83.28（NextGAN2.0 14B），MiniMax-H3 适配器 2 步时视频总分 81.04%。须注意 H3 适配器受 MiniMax H3 许可地域限制，且 ComfyUI 适配器端到端生成作者称尚未验证。</p>
+            <a class="source-link" href="https://huggingface.co/LINs-lab/NextGAN-Models">LINs-lab/NextGAN-Models：一步图像与少步音视频生成权重（Hugging Face）</a>
+            <p class="keywords">关键词：一步生成（one-step generation）、少步视频生成（few-step video generation）、NextGAN、flow matching</p>
+          </li>
+          <li class="item">
+            <p>开源 ComfyUI 插件 ComfyUI-Majoor-OmniCam 于 12 月 27 日发布 v0.5.0（MIT，实验状态）：把相机/物体运动只编排一次、再按不同视频模型编译，新版改为经原生 ComfyUI 节点连接模型（不再自载模型），并内置 91 个 3D 资产与 HappyWan、Wan 3.0、MAGI-2、Meta Muse Video、LTX 2.5 的 Monitor 配置。值得看的是本地视频工作流的跨模型相机控制层正在成形；需 ComfyUI 0.31 以上，配置集仍可能变动。</p>
+            <a class="source-link" href="https://github.com/MajoorWaldi/ComfyUI-Majoor-OmniCam">MajoorWaldi/ComfyUI-Majoor-OmniCam：跨视频模型的相机编排工具（GitHub 仓库）</a>
+            <p class="keywords">关键词：相机控制（camera control）、ComfyUI、视频生成工作流（video generation workflows）、OmniCam</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1227-1630">
         <header class="round-header">
           <h2 id="round-1227-1630">12 月 27 日 16:30 轮</h2>
@@ -478,7 +506,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1630">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 25 日及之前）</summary>
+<section class="round" aria-labelledby="round-1225-1630">
         <header class="round-header">
           <h2 id="round-1225-1630">12 月 25 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -491,7 +521,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-1230">
+<section class="round" aria-labelledby="round-1225-1230">
         <header class="round-header">
           <h2 id="round-1225-1230">12 月 25 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -504,7 +534,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-morning">
+<section class="round" aria-labelledby="round-1225-morning">
         <header class="round-header">
           <h2 id="round-1225-morning">12 月 25 日早报</h2>
           <span class="count">3 条</span>
@@ -527,8 +557,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 24 日及之前）</summary>
 <section class="round" aria-labelledby="round-1224-1630">
         <header class="round-header">
           <h2 id="round-1224-1630">12 月 24 日 16:30 轮</h2>
@@ -6031,6 +6059,54 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1228-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：巴黎西岱大学 MAP5、巴黎萨克雷大学 Centre Borelli、庞培法布拉大学、法兰西大学研究院、赫瑞瓦特大学<br>核心价值问题：低帧率长曝光视频同时运动模糊、时间混叠、分辨率低，要恢复成高帧率高清锐利视频是严重病态问题，常规时空正则会让物体在帧间跳跃或消失。<br>方法：ARTIST 是首个一步生成式的联合运动去模糊与时空超分模型：用显式轨迹的加速度正则（前/后向光流加一致性项，无需训练）先在低分辨率网格上解时间问题，再用 LoRA 微调的一步视频扩散 Transformer 恢复空间细节。<br>为什么值得看：自报在 ×4/×8 时空超分上达到最先进水平、能泛化到训练未见的时间倍率，并把真实模糊视频转成 4 倍帧率的 4K 素材；轨迹加速度正则这一先验分析对视频恢复有普遍启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.41152">ARTIST: Acceleration-Regularized Trajectories for Joint Motion Deblurring and One-Step Generative Space-Time Video Super-Resolution</a>
+            <p class="keywords">关键词：视频超分（video super-resolution）、运动去模糊（motion deblurring）、ARTIST、轨迹正则（trajectory regularization）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学、腾讯混元<br>核心价值问题：扩散 Transformer 做 3D/视频生成时 token 序列很长，稠密注意力是推理瓶颈；免训练稀疏注意力要在选择成本与粒度间取舍，粗糙丢弃 token 又损失与查询相关的价值响应。<br>方法：TES-Attn 用空间 token 镶嵌（tessellation）做廉价的全局候选检索加细粒度选择，对未选 token 用键-值联合矩匹配构造每单元两个配对节点，在同一 softmax 中合并精确交互与紧凑近似，并跨去噪步复用所选 KV 索引。<br>为什么值得看：自报在 3D 与视频生成设置上保真度与延迟均优于对比的稀疏注意力方法，相对稠密注意力最高加速 1.61 倍，叠加块缓存达 3.31 倍、八卡并行达 17.82 倍（相对单卡稠密）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39026">TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching</a>
+            <p class="keywords">关键词：稀疏注意力（sparse attention）、扩散 Transformer（diffusion transformer）、TES-Attn、推理加速（inference acceleration）</p>
+          </li>
+          <li class="item">
+            <p>机构：台湾中央研究院信息科技创新研究中心、约翰斯·霍普金斯大学<br>核心价值问题：视频世界模型中场景被完全遮挡时，隐藏过程应继续演化，但现有生成器常冻结或重置它，过去观测的记忆也不说明过程该如何推进。<br>方法：MemReVeil 用预测式多模态记忆（文本状态 + 由最后可见帧编辑出的预测末帧）引导生成器走向预测状态，并以递归自我改进回路在推理时自动评估、诊断失败、修订提示/状态预测/末帧。<br>为什么值得看：自报在 30 个全遮挡 STEVO-Bench 任务上联合成功率 27%，高于最强基线 14% 与微调 ReMind 的 13%，用户研究亦偏好它；「画外演化」显式预测是视频世界模型记忆的硬骨头。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38307">MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、遮挡记忆（occlusion memory）、MemReVeil、画外演化（out-of-sight evolution）</p>
+          </li>
+          <li class="item">
+            <p>机构：成均馆大学、庆北大学、Secure Machines Lab<br>核心价值问题：文生图扩散普及后需要不可见、抗篡改的水印，但现有方法常在鲁棒性、不可感知性、可扩展性间取舍，还可能引入语义漂移。<br>方法：NullGuard 是免训练即插即用框架，把密码学密钥信号嵌入预训练扩散 Jacobian 的低敏方向（用户专属旋转），用带感知掩码的 Gauss-Newton 支点限制扰动，并以校准的密钥似然差检验做验证。<br>为什么值得看：自报在 MS-COCO 与 DiffusionDB 上对模糊、JPEG 等常见攻击检测率最高 99%，同时 PSNR ≥45 dB 且语义保真强；给生成图像溯源提供了一条不改模型的路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.38113">NullGuard: Null-Space Embedding for Driftless Invisible Image Watermarking</a>
+            <p class="keywords">关键词：图像水印（image watermarking）、扩散模型（diffusion models）、NullGuard、溯源（provenance）</p>
+          </li>
+          <li class="item">
+            <p>机构：阿卜杜拉国王科技大学（KAUST）、哈利法大学<br>核心价值问题：GAN 一步采样快，但训练昂贵；能稳定训练并与扩散竞争的 R3GAN，其零中心梯度惩罚让每次判别器更新都很贵，且仍需大量更新才收敛。<br>方法：在不换生成器/判别器骨干的前提下，懒惰且只在批次子集上评估梯度惩罚，并以 patch 白化初始化判别器输入层、将其中间特征与冻结 DINOv2 对齐以加速 FID 收敛。<br>为什么值得看：自报 FFHQ-64 上以 3.6 倍更快的墙钟时间达到原 R3GAN 的最终 FID，20 Mimg 时 FID 1.64（原报告 100 Mimg 时 1.95）；GAN 训练效率若持续改善，单步生成路线仍有竞争力。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36603">Accelerating R3GANs</a>
+            <p class="keywords">关键词：GAN、R3GAN、训练加速（training acceleration）、一步采样（one-step sampling）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学全球学院、上海人工智能实验室、伦敦国王学院<br>核心价值问题：扩散个性化服务要维护不断增长的 LoRA 适配器目录，但 GPU 显存限制常驻数量（A100 80GB 跑 FLUX.1-dev 约 150 个 rank-16 适配器）。<br>方法：LITHE 把每个适配器存为确定性 Hadamard 码本上的整数索引流，位打包后 80GB 内可放 10,000 个适配器槽，同一份索引支持逐图换适配器的索引常驻模式与编译解码模式。<br>为什么值得看：自报单适配器磁盘平均 3.23 MB（比稠密 bf16 LoRA 小 47–190 倍），暖解码 4.56 ms，编译模式在 1024² 时与优化 LoRA+compile 基线差 1% 以内；对多租户个性化生成服务的部署成本很关键。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36193">LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization</a>
+            <p class="keywords">关键词：LoRA、扩散个性化（diffusion personalization）、LITHE、适配器压缩（adapter compression）</p>
+          </li>
+          <li class="item">
+            <p>作者：Sihyeon Ha、Yo-Seb Jeon<br>核心价值问题：流匹配与蒸馏让扩散只需很少采样步，但步数增减一步就改变单请求计算的很大比例，靠步数做质量-延迟控制越来越粗。<br>方法：ElasticRank 用激活白化 SVD 构造嵌套低秩近似，可在请求间或采样轨迹内切换秩配置而无需额外因子传输，并在实测延迟预算下联合分配各模块与各采样步的秩以最小化轨迹误差代理，还给出最优性间隙界。<br>为什么值得看：自报在 FLUX.1-dev 上质量-延迟权衡优于只调步数的控制；给生成服务按截止时间细粒度调计算提供了一个可落地的旋钮（PDF 第一页未署单位信息，已核实）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.36351">Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers</a>
+            <p class="keywords">关键词：扩散 Transformer（diffusion transformer）、质量-延迟权衡（quality-latency tradeoff）、ElasticRank、低秩近似（low-rank approximation）</p>
+          </li>
+          <li class="item">
+            <p>作者：Zesheng Li、Chengchang Pan、Honggang Qi<br>核心价值问题：逐音符自回归生成音乐时，把旋律齐奏加倍会让解码步数翻倍却不增加新起音点，复调结构与自回归顺序天然冲突。<br>方法：ShiKuang 按起音点自回归规划、同一时刻的多个音符用掩码扩散并行生成；先由给定旋律或低音引导，后续遍次让已采样音符互相引导。<br>为什么值得看：自报四语料上一遍生成达 111.9 音符/秒、为 REMI 吞吐的 4.3 倍且直方图重叠更高，文本版在 500 条 MidiCaps 上 70.2% 包含全部指定乐器（对比 Amadeus-S 八遍 26.0%）；代码与音频演示已开放（PDF 第一页未署单位信息，已核实）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.39052">ShiKuang: Autoregressive in Time, Parallel in Polyphony</a>
+            <p class="keywords">关键词：音乐生成（music generation）、复调（polyphony）、掩码扩散（masked diffusion）、ShiKuang</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
@@ -6173,7 +6249,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1225-morning-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 25 日及之前）</summary>
+<section class="round" aria-labelledby="round-1225-morning-academic">
         <header class="round-header">
           <h2 id="round-1225-morning-academic">12 月 25 日早报</h2>
           <span class="count">12 条</span>
@@ -6241,8 +6319,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 24 日及之前）</summary>
 <section class="round" aria-labelledby="round-1224-morning-academic">
         <header class="round-header">
           <h2 id="round-1224-morning-academic">12 月 24 日早报</h2>
@@ -10810,7 +10886,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 27 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 28 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
