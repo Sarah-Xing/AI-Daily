@@ -383,6 +383,57 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1229-0830">
+        <header class="round-header">
+          <h2 id="round-1229-0830">12 月 29 日 08:30 轮</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Shen Sean Chen 提出，AI evals 将成为 2027 年业务与产品负责人眼中的“新数据分析”，并给出六步框架：Adopt、Optimize、Control（看清 agent 做了什么、什么绝不能做）、Verify（谁来检查评分者）、Improve、Decide。做 agent 产品评估体系的可以对照这套分工自查缺口。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543020735099949056/">Shen Sean Chen：AI evals 是 2027 年的新数据分析（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：AI evals、agent 评估（agent evaluation）、产品负责人（product leaders）、评估框架（evaluation framework）</p>
+          </li>
+          <li class="item">
+            <p>Morgan Stanley 发布与 Walmart 总裁兼 CEO John Furner 的访谈，谈 AI agent 如何重塑商品发现与购物方式，并帮助广告主连接消费者。技术深度有限，但这是大型零售商高层对 agentic commerce 的公开表态，可作行业信号看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543702370631720960/">Morgan Stanley 访谈 Walmart CEO John Furner：AI agent 如何重塑购物（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：agentic commerce、零售（retail）、Walmart、商品发现（product discovery）</p>
+          </li>
+          <li class="item">
+            <p>Haritha Nair 在 Slancha 播客上与 Paul Logan 聊 agents、evals 与 AI，并现场演示 agent 行为；Paul 的帖子提到一个 demo agent 在测试中拿到 100% 分数、却从未使用给它的工具。话题还包括 OpenAI 的 SWE-bench Pro 审计、为自家产品建 evals、每个成功任务的成本、自定义基准与读 reasoning traces，做 agent 评估的值得一听。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543697386053877760/">Haritha Nair 与 Paul Logan 聊 agents 与 evals：测试满分却不用工具的 demo（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：agent evals、播客（podcast）、工具使用（tool use）、SWE-bench Pro</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1229-morning">
+        <header class="round-header">
+          <h2 id="round-1229-morning">12 月 29 日早报</h2>
+          <span class="count">4 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>AWS 于 12 月 28 日预览 Amazon Bedrock Managed Agents for OpenAI：Bedrock 直接托管 OpenAI Codex 的 agent loop、会话状态、上下文压缩与并行子 agent，工具命令则在客户自有计算环境或 AgentCore Runtime 执行，请求用 IAM SigV4 签名而非 OpenAI API key。值得看的是云厂商开始把“harness 本身”做成托管服务；预览期不另收 harness 费，但仅 4 个区域、无 per-user 会话隔离、失败轮次不持久化，生产使用前须评估这些限制。</p>
+            <a class="source-link" href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/">Introducing Amazon Bedrock Managed Agents for OpenAI (preview)（AWS Machine Learning Blog 官方发布）</a>
+            <p class="keywords">关键词：托管 agent（managed agents）、Amazon Bedrock、Codex、harness</p>
+          </li>
+          <li class="item">
+            <p>OpenAI 于 12 月 28 日给 Codex Cloud 加上 iPhone/iPad 应用实时预览：用户在桌面或手机上描述想做的 iOS 应用，即可在聊天旁打开可交互预览并继续要求修改，无需先配置 Xcode。预览在浏览器中运行、只支持 SwiftUI 子集，真正构建、签名和安装到真机仍需要 Mac 与 Xcode；以下为媒体消息，未取得官方发布页直链（官方 @OpenAIDevs 当日在 X 宣布）。</p>
+            <a class="source-link" href="https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/">OpenAI&#x27;s Codex Cloud adds support for live app previews on iPhones and iPads（媒体消息）</a>
+            <p class="keywords">关键词：Codex Cloud、iOS 预览（iOS preview）、SwiftUI、coding agent</p>
+          </li>
+          <li class="item">
+            <p>vLLM Semantic Router 团队于 12 月 28 日在 Hugging Face 发布 MOBIUS-1 Flash（Apache-2.0，BF16/FP8/INT4 三版）：这是一个 9B 决策模型、不生成文本，给定文本/图片/视频/PDF 与一组结构化问题，一次返回带概率的选择、是非、评分、抽取等答案，定位是放在大模型之前的路由、护栏与分诊层。厂商自报 Decision Bench 93.1%、64 个问题约 222ms（FP8、AMD MI325X 数据中心卡实测），均为作者自测、未经独立验证；原生 vLLM/SGLang/Ollama 支持尚未就绪，当前需用其自有 runtime 或 trust_remote_code 加载。</p>
+            <a class="source-link" href="https://huggingface.co/vllm-sr/mobius-1-flash">vllm-sr/mobius-1-flash：不生成文本的 9B 决策模型（Hugging Face 官方仓库）</a>
+            <p class="keywords">关键词：决策模型（decision model）、模型路由（model routing）、护栏（guardrails）、MOBIUS-1</p>
+          </li>
+          <li class="item">
+            <p>NVIDIA 的开源 computer-use agent NOCA（NVIDIA Open Computer Agent）登上 12 月 29 日 GitHub trending，单日新增约 992 stars（二手统计）：它提供桌面、浏览器与终端工作流的 agent 与 CLI，强调在隔离的目标机器上执行。值得看的是大厂把 computer use 的执行层开源并主打隔离；其最新 release 为 12 月 23 日的 v0.0.2，本次是热度上升而非新版本发布。</p>
+            <a class="source-link" href="https://github.com/NVIDIA/NOCA">NVIDIA/NOCA：NVIDIA 开源 computer-use agent 与 CLI（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：computer use、开源 agent（open-source agent）、NVIDIA NOCA、隔离执行（isolated execution）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1228-2030">
         <header class="round-header">
           <h2 id="round-1228-2030">12 月 28 日 20:30 轮</h2>
@@ -575,7 +626,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 26 日及之前）</summary>
+<section class="round" aria-labelledby="round-1226-2030">
         <header class="round-header">
           <h2 id="round-1226-2030">12 月 26 日 20:30 轮</h2>
           <span class="count">2 条</span>
@@ -593,7 +646,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-1630">
+<section class="round" aria-labelledby="round-1226-1630">
         <header class="round-header">
           <h2 id="round-1226-1630">12 月 26 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -611,7 +664,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-0830">
+<section class="round" aria-labelledby="round-1226-0830">
         <header class="round-header">
           <h2 id="round-1226-0830">12 月 26 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -624,7 +677,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-morning">
+<section class="round" aria-labelledby="round-1226-morning">
         <header class="round-header">
           <h2 id="round-1226-morning">12 月 26 日早报</h2>
           <span class="count">4 条</span>
@@ -652,8 +705,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 25 日及之前）</summary>
 <section class="round" aria-labelledby="round-1225-2030">
         <header class="round-header">
           <h2 id="round-1225-2030">12 月 25 日 20:30 轮</h2>
@@ -14122,6 +14173,87 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1229-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1229-0830-academic">12 月 29 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>DAIR.AI 介绍论文 Memory Self-Play（MemSP，arXiv:2612.43997）：只用原始多轮对话训练自进化的长期记忆 agent，同一模型分饰 writer（在 token 预算内维护记忆）、proposer 与 answerer 三个角色，用强化学习联合训练、按彼此的影响互相奖励。帖中自报 Qwen3-4B 在 LoCoMo 上的 memory F1 从 29.98 升到 53.15、Qwen3-8B 从 42.11 升到 54.75，且只在 LoCoMo 上训练便在另外三个记忆基准上 zero-shot 提升；数字未经独立验证。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7543702386888994816/">Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：长期记忆（long-term memory）、记忆 agent（memory agents）、自进化（self-evolving）、MemSP</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1229-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1229-morning-academic">12 月 29 日早报</h2>
+          <span class="count">12 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：兰卡斯特大学计算与通信学院<br>核心价值问题：agent 的越界动作（工具调用在能力层面被允许、却违反任务级授权约束）常由策略守卫拦截，但守卫依赖的证据若由 agent 自己挑选，不完整或选择性呈现的证据会让正确写好的守卫也放行未授权动作。<br>方法：提出 AgentBounds——与模型无关、无 LLM 的入侵检测与防御系统，结合独立证据获取、任务条件化授权与不确定性感知执法，并首次实测“agent 自选授权证据”对运行时守卫安全性的影响。<br>为什么值得看：确认性研究中诚实客户会话里 36% 的退款调用未授权；依赖 agent 自选证据的 ToolGuard 式守卫不安全放行比例比 AgentBounds 高 13.3 个百分点，实时执法下未授权退款会话从 9/144 降到 0/144（自报）；“别让 agent 选证据”是 agent 安全架构里可直接落地的原则。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45306">Don&#x27;t Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions</a>
+            <p class="keywords">关键词：agent 安全（agent security）、授权证据（authorization evidence）、运行时守卫（runtime guard）、AgentBounds</p>
+          </li>
+          <li class="item">
+            <p>机构：马萨诸塞大学阿默斯特分校<br>核心价值问题：agent 自主做大量决策（批付款、改预订）且错误时没有信号——怎样让它自主行动的同时，高概率保证错误造成的总危害始终低于预算？<br>方法：理论分析表明：单一决策类型、错误率稳定且审查者永远正确时，开始时测一次即可；但错误可不可预测地变化时，即使完美战绩也不够，必须持续随机审计并留足够预算，作者给出该预算的下界与达到下界的简单规则。<br>为什么值得看：真实决策实验中固定 0.9 置信阈值在任务变难后 90% 以上运行击穿小预算，作者规则靠把更多决策送审把击穿率压到 5% 以下（自报）；给“agent 自主权”定价的审计预算公式对一切自动审批场景都有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45280">The Cost of Autonomy for AI Agents with Hidden Errors</a>
+            <p class="keywords">关键词：agent 自主权（agent autonomy）、随机审计（random auditing）、危害预算（harm budget）、隐藏错误（hidden errors）</p>
+          </li>
+          <li class="item">
+            <p>机构：哈佛大学、麻省理工学院、普渡大学<br>核心价值问题：自改进 AI 系统重写自己的 prompt、代码与 agent，但改进与部署共用同一总预算（模型调用数）——什么时候该停止改进、开始部署，没有原则性答案。<br>方法：分析数百次 prompt 优化器、GEPA 与 HyperAgents 的日志运行，证明版本随机到达时等待改进打不过最佳固定候选数；最优改进份额由准确率弹性决定，只知弹性范围时，无规则能在最坏情况下胜过一个常数份额规则。<br>为什么值得看：常数份额规则在花掉总调用 4% 时停止改进、不看分数，平均正确数在六个预算下均在事后最佳单一份额的 1% 以内，并胜过不改进、跑满与停滞触发规则（自报）；“改进只占 4%”是可直接试的停止准则。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45343">Constant Share: Compute-Optimal Recursive Self-Improvement</a>
+            <p class="keywords">关键词：自改进（self-improvement）、计算预算（compute budget）、停止准则（stopping rule）、Constant Share</p>
+          </li>
+          <li class="item">
+            <p>机构：麻省理工学院<br>核心价值问题：LLM agent 团队常胜过单 agent，但组织方式的最优解不明；自动设计多 agent 系统要在组织结构与 persona 上搜索，搜索空间不可处理且各设计选择的效果被掩盖。<br>方法：Decorum 转而进化 agent 间的通信规则：在 forum 式拓扑上，用一本可强制执行的运行时约束规则书做搜索空间，规则可演化。<br>为什么值得看：无演化版 Decorum 已在软件工程与分布式算法任务上胜过基线多 agent 拓扑，规则演化又胜过 prompt 演化（自报）；“可执行规则”比 persona 搜索更可处理、更可解释，是多 agent 组织设计的新切入点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45269">Decorum: Rule Evolution in Multi-Agent Forums</a>
+            <p class="keywords">关键词：多 agent（multi-agent）、通信规则（communication rules）、规则演化（rule evolution）、Decorum</p>
+          </li>
+          <li class="item">
+            <p>机构：孟加拉工程技术大学、莫纳什大学、卡塔尔计算研究所<br>核心价值问题：给 coding agent 更多步数或分支做 test-time scaling 并不总能改善修复——额外算力怎样用才真正转化为更高的解决率？<br>方法：SWE-Xplorer 是迭代树搜索框架：每轮探索替代路径、合并同代码状态路径的信息、选最有希望的路径进入下一轮，路径分数引导轮内探索，最后以锦标赛选出最佳补丁。<br>为什么值得看：SWE-bench Verified（gpt-5-mini）上迭代从 3 轮增至 5 轮，解决率 54.6%→61.4%（先前树搜索 SWE-Search 仅 54.2%→54.8%），且 API 成本低 64.9%、运行时间短 32.2%（自报）；“多轮迭代+跨路径合并”是 coding agent 算力扩展的有效用法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44936">SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search</a>
+            <p class="keywords">关键词：coding agent、树搜索（tree search）、test-time scaling、SWE-bench</p>
+          </li>
+          <li class="item">
+            <p>机构：北京理工大学、上海人工智能实验室<br>核心价值问题：可复用 skill 能增强 LLM agent，但多数方法在执行前全局注入、跟不上交互中变化的观测；逐步检索的方法又依赖相似度或不确定性等代理信号，而非 skill 对当前步的适用性，注入精度受限。<br>方法：SkillMonitor 做适用性驱动的动态 skill 注入：离线从失败轨迹挖掘 skill 并总结其适用上下文特征，合成带适用性信号的数据训练 0.6B cross-encoder monitor；在线由 monitor 逐步决定是否注入，LLM judge 复核。<br>为什么值得看：AppWorld、GAIA、BFCL-V3、τ²-bench 上，Qwen3.5-9B 宏平均完成率相对 progressive disclosure 提升 9.4%，同成本对比下 token 少 22–35%、时间少 48–59% 且完成率高 4.70 个百分点（自报）；skill 注入从“相关”走向“适用”是 agent 记忆/技能系统的关键细化。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44826">SkillMonitor: Applicability-Driven Dynamic Skill Injection for LLM Agents</a>
+            <p class="keywords">关键词：skill 注入（skill injection）、适用性（applicability）、agent 技能（agent skills）、SkillMonitor</p>
+          </li>
+          <li class="item">
+            <p>机构：名城大学经营学部<br>核心价值问题：世界模型要模拟干预下的“what if”未来，但标准基准只评事实轨迹——事实预测准、却误判未见外生干预的模型会被漏检，而规划恰恰依赖反事实判断。<br>方法：提出 checkpoint-forked Rung-2 CATE 审计：冻结预训练 agent 的环境状态、内部状态、观测上下文与随机种子，在步 t 分叉出外生干预 W∈{0,1} 的配对未来，拿 agent 自想象的效应与耦合不变的干预真值对照。<br>为什么值得看：30 个市场 POMDP 规划世界模型与 140 个符号 Crafter agent 上发现三类事实评测看不见的失败，包括悲观模型靠不作为掩盖 +1.97 latent regret、免费镐子干预下 120/120 agent 预测 ΔV 符号反转（自报）；用世界模型做规划决策前，反事实审计应成为标配。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44547">When Do World Models Get &quot;What If&quot; Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE</a>
+            <p class="keywords">关键词：世界模型（world models）、反事实审计（counterfactual audit）、干预（intervention）、CATE</p>
+          </li>
+          <li class="item">
+            <p>机构：南京大学新型软件技术全国重点实验室、南京大学人工智能学院、商汤科技<br>核心价值问题：coding agent 修 bug、加功能进步明显，但从零构建完整真实应用仍是开放难题；现有基准只测需求驱动生成与截图界面克隆，偏重视觉相似与模型判断，留有走捷径过评测的空间。<br>方法：webProgramBench 是首个执行式基准：agent 须黑盒探索一个在线参考应用、在无源码情况下重建其行为并交付可部署实现；跨层协议联合验证界面、服务与持久化行为，堵住纯前端 mock。基准含 40 个真实应用（六个领域）、自动生成的 14,302 个可执行测试。<br>为什么值得看：五个领先 LLM 无一在任何应用上达到 95% 测试通过率（近完整重建门槛，自报）；它把 coding agent 评测从“改仓库”推进到“闭环重建真实系统”，难度标尺明显抬高。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44359">webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</a>
+            <p class="keywords">关键词：coding agent、黑盒重建（black-box reconstruction）、执行式基准（execution-based benchmark）、webProgramBench</p>
+          </li>
+          <li class="item">
+            <p>机构：慕尼黑工业大学、达姆施塔特工业大学、伊尔梅瑙工业大学<br>核心价值问题：同事已经写下答案时，LLM agent 还会不会去查证据——如果证据在别人手里、要请求还要等？这与谄媚/知识冲突（证据已在 prompt 里）不同，测的是 agent 是否根本去取证据。<br>方法：配对实验设计把“取证据”与“评估证据”分开，在科学数据分析等多个领域、七个模型上，测同事的错误笔记如何改变 agent 的查证率，并考察推理强度与风险/成本提示的影响。<br>为什么值得看：团队政策允许引用存档结果时，同事的错误笔记把查证率从 97% 砍到 27%，无此许可时笔记本身也砍到 51%；跳过数据的运行几乎都重复错误（自报）；多 agent 分工的代价是“有人写了答案就没人查”，协作协议须显式设计查证义务。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.43858">Noted, Not Checked: A Colleague&#x27;s Answer Can End an LLM Agent&#x27;s Search for Evidence</a>
+            <p class="keywords">关键词：多 agent 协作（multi-agent collaboration）、证据查证（evidence checking）、错误笔记（incorrect notes）、谄媚（sycophancy）</p>
+          </li>
+          <li class="item">
+            <p>机构：维多利亚大学、范德堡大学<br>核心价值问题：多 agent 系统失败时，哪个 agent 造成的、 exactly 哪一步，仍是难题；现有方法多让 LLM 读日志指认，但日志本身回答不了“若某 agent 当时换个动作会怎样”的反事实。<br>方法：VERDICT 是确定性框架：从系统执行协议直接抽取结构因果模型（不从数据学图），用文本相似度、记录角色与步序对日志动作做结构化反事实打分，零生成式 LLM 调用，并给出分数分离与 bootstrap 区间等诊断。<br>为什么值得看：Who&amp;When 上 agent 级准确率 64.1%、精确步 29.3%，高于三种原始 prompting 方法的至多 53.2%/16.5%；其 top-5 短名单加 Qwen2.5-7B judge 达 71.2%/40.2%（自报，标注辅助设置）；多 agent 故障归因有了不用 LLM 猜的确定性路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.43098">VERDICT: Verification-based Diagnosis via Causal Topology for Multi-Agent Failure Attribution</a>
+            <p class="keywords">关键词：多 agent 故障归因（multi-agent failure attribution）、反事实（counterfactual）、因果模型（causal model）、VERDICT</p>
+          </li>
+          <li class="item">
+            <p>会议与课程（临近截稿）：CodeMates 2027（Next-Gen Code Development with Collaborative AI Agents，The Web Conference 2027 附设 workshop）投稿 2027 年 1 月 3 日截稿，主题含人机/多 agent 协作编码架构、交互模式与可靠可审计 agent 的评测方法；常规论文 6 页、立场论文 4 页、扩展摘要 2 页，单盲评审。</p>
+            <a class="source-link" href="https://sites.google.com/view/codemates2027">CodeMates 2027 workshop 官方页（征稿信息）</a>
+            <p class="keywords">关键词：CodeMates 2027、协作编码（collaborative coding）、workshop、截稿（deadline）</p>
+          </li>
+          <li class="item">
+            <p>会议与课程（LinkedIn 来源）：第 14 届 HotSoS Symposium（Hot Topics in the Science of Security，NSA 赞助，2027 年 4 月 13–15 日线上）非归档 workshop 论文 2027 年 1 月 17 日截稿，征集主题明确含 AI agent 的监督、prompt injection 与 guardrails，以及用 agent 做威胁检测与漏洞发现；短论文上限 4 页、双盲评审。此条经 LinkedIn 公开帖取得，附帖子永久链接（查找链：公开网页搜索命中帖子页并复制永久链接，未登录、未扫信息流）。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/erichson_working-at-the-intersection-of-ai-and-cybersecurity-activity-7539078300925808643-2xxY">HotSoS 2027 征稿帖：AI 与网络安全交叉主题、2027 年 1 月 17 日截稿（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：HotSoS 2027、agent 安全（agent security）、prompt injection、截稿（deadline）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1228-2030-academic">
         <header class="round-header">
           <h2 id="round-1228-2030-academic">12 月 28 日 20:30 轮</h2>
@@ -14254,7 +14386,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-2030-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 26 日及之前）</summary>
+<section class="round" aria-labelledby="round-1226-2030-academic">
         <header class="round-header">
           <h2 id="round-1226-2030-academic">12 月 26 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -14267,7 +14401,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-1630-academic">
+<section class="round" aria-labelledby="round-1226-1630-academic">
         <header class="round-header">
           <h2 id="round-1226-1630-academic">12 月 26 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -14281,7 +14415,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-1230-academic">
+<section class="round" aria-labelledby="round-1226-1230-academic">
         <header class="round-header">
           <h2 id="round-1226-1230-academic">12 月 26 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -14295,7 +14429,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-morning-academic">
+<section class="round" aria-labelledby="round-1226-morning-academic">
         <header class="round-header">
           <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
           <span class="count">11 条</span>
@@ -14358,8 +14492,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 25 日及之前）</summary>
 <section class="round" aria-labelledby="round-1225-2030-academic">
         <header class="round-header">
           <h2 id="round-1225-2030-academic">12 月 25 日 20:30 轮</h2>
@@ -20650,7 +20782,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 28 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 29 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
