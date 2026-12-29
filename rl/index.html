@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1229-morning">
+        <header class="round-header">
+          <h2 id="round-1229-morning">12 月 29 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>vLLM 团队发布 RL 训练框架 vime v0.4.0，把 fully asynchronous rollout 扩展到多节点，并加入在线训练的 DSpark/EAGLE3 speculative decoding、稀疏 delta 权重同步，以及原生华为 Ascend NPU 支持（AMD ROCm 继续改进）。据项目自报，Qwen3.5-35B-A3B 上 rollout 每步耗时降 15.15%、端到端吞吐升 19.22%，DSpark 使 rollout 加速 2.02×——数字为项目自测、未经独立验证。GRPO/PPO 大 MoE 训练的 rollout 与权重同步瓶颈正是其靶心，假期里少见的实质框架发布。</p>
+            <a class="source-link" href="https://vllm-project.github.io/2026/12/29/vime-v0-4-0.html">vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms</a>
+            <p class="keywords">关键词：RL 训练框架（RL training framework）、rollout、权重同步（weight synchronization）、vime</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1228-1630">
         <header class="round-header">
           <h2 id="round-1228-1630">12 月 28 日 16:30 轮</h2>
@@ -409,7 +422,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-1630">
+                  <details class="archive">
+        <summary>历史归档（12 月 26 日及之前）</summary>
+<section class="round" aria-labelledby="round-1226-1630">
         <header class="round-header">
           <h2 id="round-1226-1630">12 月 26 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -423,7 +438,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-morning">
+<section class="round" aria-labelledby="round-1226-morning">
         <header class="round-header">
           <h2 id="round-1226-morning">12 月 26 日早报</h2>
           <span class="count">2 条</span>
@@ -442,8 +457,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 25 日及之前）</summary>
 <section class="round" aria-labelledby="round-1225-morning">
         <header class="round-header">
           <h2 id="round-1225-morning">12 月 25 日早报</h2>
@@ -1606,6 +1619,67 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1229-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1229-0830-academic">12 月 29 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Harpreet S. 总结 LeanRetarget（作者含 Yihong Luo 等，帖中未给出 arXiv ID）：它不给灵巧手重定向叠加动力学课程与接触监督、再让强化学习在机器人动力学约束下找动作，而是直接把人手-物体演示转换成可行的机器人交互，省去 RL curricula。机器人操作里“演示到策略”的这一步若能绕开繁琐课程，训练管线会简单不少。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7543707435715387392/">Harpreet S. 介绍 LeanRetarget：不用 RL 课程的灵巧手重定向（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：灵巧手（dexterous hand）、重定向（retargeting）、机器人操作（robot manipulation）、LeanRetarget</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1229-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1229-morning-academic">12 月 29 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Aix-Marseille University、University College London<br>核心价值问题：开发者声称模型被奖励了什么，外界只能信任日志，而日志可能丢失、不全甚至造假——能否从 RL 训练中保存的 checkpoint 权重本身反推出真实奖励？<br>方法：相邻 checkpoint 的权重差混合了数千条训练响应，高于平均分的响应把其词推高、低于平均分的推低，据此可把响应逐条&quot;解混&quot;分离，还原每条实际得到的奖励信号。<br>为什么值得看：这是 RL 审计方向的突破性工作：四个 30B 模型、日志声称 12 项惩罚而实际全/无/半数执行，权重判断 48/48 全对；公开运行中盲读权重以 94% 准确率指出被奖励的响应，密封测试中揭穿 200 份伪造日志中的 194 份。结论克制而重要——权重能反驳日志，但不能证明日志。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45376">RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded</a>
+            <p class="keywords">关键词：RL 审计（RL auditing）、checkpoint、奖励反推（reward inference）、权重分析（weight analysis）</p>
+          </li>
+          <li class="item">
+            <p>机构：Shanghai Innovation Institute、复旦大学、南京大学、吉林大学、浙江大学（OpenETA Team）<br>核心价值问题：具身智能体能否不靠机器人演示数据、纯靠仿真 RL 就泛化到未见任务、未见仿真器和真实机器人？<br>方法：以 Qwen3.8-27B 为基座，把物理操作当作通用 agent 的原生领域，用可验证奖励的仿真 RLVR 训练 Robot-Use Agent，配透明的机器人环境、自动化轨迹与环境审计，让 RL 编排模型自带的推理、编码与控制先验，零人类演示。<br>为什么值得看：多仿真器成功率从 11.2% 提升到 79.3%，零样本泛化到扰动、未见编码框架、未见仿真器和真实机器人平台（含未见的双臂构型），还出现物理自调试的涌现行为，且空间推理与编码能力反超基座——&quot;仿真 RL 训练通用具身 agent&quot;路线的强证据。27B 权重已以 ETA-RL-27B 在 Hugging Face 开源（Apache 2.0，团队自报仿真成功率 79.27%，不保证真机表现）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45317">η₀-RL Towards General Embodied Intelligence</a>
+            <p class="keywords">关键词：具身智能（embodied intelligence）、仿真 RL（simulation RL）、VLA、零演示（zero demonstration）</p>
+          </li>
+          <li class="item">
+            <p>机构：中山大学、Snap Inc.<br>核心价值问题：扩散大语言模型（dLLM）的序列边际似然不可解，标准 policy gradient 做 RL 对齐要么不稳定要么算不起，怎么办？<br>方法：提出 Diffusion-Gibbs Alignment（DGA），把 dLLM 的 RL 改写为分布匹配问题：先用对比式能量排序学习能量函数刻画样本相对质量，再用能量加权的扩散对齐更新策略，全程绕开序列 log 概率计算。<br>为什么值得看：在 Sudoku、Countdown、GSM8K、MATH500、MBPP 上取得所评 dLLM RL 方法中最好的 Pass@1（较最强基线最高 +34.2 个百分点），训练墙钟时间还短于 Diffu-GRPO 和 d-TreeRPO，推理用直接采样——给非自回归模型的 RL 对齐提供了一个可落地的变分框架。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45238">Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment</a>
+            <p class="keywords">关键词：扩散大语言模型（diffusion LLMs）、RL 对齐（RL alignment）、能量模型（energy-based model）、DGA</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学<br>核心价值问题：递归自改进靠 RL 迭代更新权重，但 RL 中跨题梯度干扰让模型&quot;学新忘旧&quot;，遗忘抵消收益后性能平台化，如何突破？<br>方法：ReAscent 每轮从原始模型权重重新初始化学生，先用 on-policy 蒸馏继承上一代策略、回到&quot;习得率高于遗忘率&quot;的学习状态，再用 GRPO 独立探索新解，成为下一轮教师。<br>为什么值得看：在数学推理、代码生成、问答上突破单次 RL 的性能平台，多轮持续增益，且不需要额外训练数据或更大模型——对&quot;RL 后训练到顶怎么办&quot;给出了一个机制清晰、可复用的答案。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45062">ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus</a>
+            <p class="keywords">关键词：递归自改进（recursive self-improvement）、灾难性遗忘（catastrophic forgetting）、GRPO、ReAscent</p>
+          </li>
+          <li class="item">
+            <p>机构：复旦大学可信具身智能研究所、上海市多模态具身智能重点实验室、Neote AI<br>核心价值问题：真机上用人机回环 RL 适配 VLA 模型时，人类干预的纠正信号如何既支撑有信息量的价值学习，又能转化为对多步 flow 策略的有效更新？<br>方法：CAPO 耦合两部分：Corrective Value Learning 用人类纠正的实际结果学动作价值、并与被拒绝的策略提议做对比监督；Adjoint-based Policy Optimization 沿 VLA 原生 flow 轨迹传播动作价值梯度，转化为局部策略更新且不改变部署采样器。<br>为什么值得看：六个真机操作任务上平均自主成功率 93.3%（所评方法最高）、干预率最低——真机 RL 适配 VLA 的实用配方，人类纠正不再只是行为克隆数据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44465">CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization</a>
+            <p class="keywords">关键词：VLA、真机 RL（real-world RL）、人类干预（human intervention）、CAPO</p>
+          </li>
+          <li class="item">
+            <p>机构：Stanford University、University of Southern California、Northwestern University<br>核心价值问题：人形机器人全身 loco-manipulation 进展很快，却没有共同基准来衡量——现有大基准多面向桌面机械臂或轮式移动操作器。<br>方法：BEHAVIOR Humanoid 提供 5 个场景、50 个多阶段日常任务的仿真基准（任务用 BHDDL 定义、可配置域随机化），并附每任务 200 条、共约 160.5 小时的人类全身遥操作演示。<br>为什么值得看：评测结论泼冷水但有价值：多任务训练对所有模型都优于单任务，但最好的策略也只能完成约三分之一试次，未见物体/纹理/光照和 sim-to-real 下尤其脆弱——给人形全身智能立了一把可复现的尺子。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44088">BEHAVIOR Humanoid: A Large-scale Loco-manipulation Simulation Benchmark for Whole-body Intelligence</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、loco-manipulation、基准（benchmark）、BEHAVIOR Humanoid</p>
+          </li>
+          <li class="item">
+            <p>机构：KTH Royal Institute of Technology、Xi&#x27;an Jiaotong-Liverpool University、北京大学<br>核心价值问题：PPO 这类 on-policy actor-critic 中，critic 拟合的是刚被替换掉的旧策略的价值函数，actor 一更新真实价值就漂移，产生&quot;策略诱导的价值滞后&quot;，污染后续 advantage 估计。<br>方法：ISPO 指出 PPO 的更新幅度受限使价值漂移近似一阶、可直接从现有 rollout 估计：构造基于策略评估 PDE 的 PINN 式残差，用单步重要性比率重加权，校正 critic 目标，无需轨迹级累积权重（Retrace/V-trace）或额外参数（PeVFA）。<br>为什么值得看：在解析 LQR、MuJoCo 基准和具身操作任务上，零额外环境交互、零新增可学习参数，回报较 vanilla PPO 提升约 10%–100%——一个便宜、即插即用的 PPO 修正。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.43877">ISPO: Correcting Policy-Induced Value Lag in PPO via Importance-Sampled Policy Shifts</a>
+            <p class="keywords">关键词：PPO、actor-critic、价值滞后（value lag）、ISPO</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学<br>核心价值问题：RLVR 训练的推理模型把大量 token 花在错误答案上（1.5B 模型失败响应占训练 token 的 63.5%、长度近正确响应的 3 倍），但长度惩罚容易&quot;奖励投降&quot;——让模型学会最短地失败。<br>方法：CAPS 先审计真实 RLVR rollout，指出三种结构性失效（全罚奖励最短失败、组内 std 归一化抵消长度价格、只罚正确响应则失败尾巴无人买单），再提出一条规则&quot;概率可以离开失败、永不进入失败&quot;，将其形式化为最小 KL 投影下的有界零和算子，配自校准预算控制器。<br>为什么值得看：六个数学基准上 token 减少 53%，1.5B 准确率达 58.2%（该规模最高）、7B 与 Base 持平 68.5%，优势开销低于 0.1%，即插即用——RLVR 降本且不牺牲正确率的硬核工作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.43236">CAPS: Taming Failure Tails in RLVR Without Rewarding Surrender</a>
+            <p class="keywords">关键词：RLVR、token 效率（token efficiency）、长度惩罚（length penalty）、CAPS</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1228-morning-academic">
         <header class="round-header">
           <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
@@ -1710,7 +1784,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 26 日及之前）</summary>
+<section class="round" aria-labelledby="round-1226-morning-academic">
         <header class="round-header">
           <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
           <span class="count">9 条</span>
@@ -1763,8 +1839,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 25 日及之前）</summary>
 <section class="round" aria-labelledby="round-1225-2030-academic">
         <header class="round-header">
           <h2 id="round-1225-2030-academic">12 月 25 日 20:30 轮</h2>
@@ -5798,7 +5872,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 28 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 29 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

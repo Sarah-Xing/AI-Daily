@@ -383,6 +383,67 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1229-0830">
+        <header class="round-header">
+          <h2 id="round-1229-0830">12 月 29 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>NVIDIA 产品经理 Adi Margolin 转发 Voicelab.AI 的评测文章，称其为波兰语数据集的很好的评测：该文在 SpokesBiz 与 DiaBiz 两个波兰语数据集上评估 NVIDIA 的 Nemotron-3-Diarization 说话人分离模型。非英语场景的 diarization 落地效果少有公开数据，这篇可作参考。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7543709483458375681/">Voicelab.AI：Evaluating Nemotron-3-Diarization on SpokesBiz and DiaBiz（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：说话人分离（speaker diarization）、Nemotron、波兰语（Polish）、评测（evaluation）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1229-morning">
+        <header class="round-header">
+          <h2 id="round-1229-morning">12 月 29 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>adventists-ai 12 月 28 日在 Hugging Face 发布 Sophon-TTS 1.0.0，是其全双工语音模型 Sophon-Realtime 的说话部分单独拆出的流式 TTS，能真正“演”出笑声、咳嗽、叹息、呼吸等声音标签（作者自报英文标签命中率 70%、中文 71%）。350M talker + 1.7B 自回归 renderer，Apache-2.0，支持 10 种语言与 3–12 秒参考音频零样本克隆，作者自报单卡 H100 首音约 0.2 秒。</p>
+            <a class="source-link" href="https://huggingface.co/adventists-ai/Sophon-TTS">adventists-ai/Sophon-TTS — Streaming text-to-speech that performs sound tags, with zero-shot voice cloning in 10 languages</a>
+            <p class="keywords">关键词：流式 TTS（streaming TTS）、声音标签（sound tags）、零样本克隆（zero-shot voice cloning）、Sophon-TTS</p>
+          </li>
+          <li class="item">
+            <p>vLLM 宣布支持 MiniCPM-o 5.5：35B MoE 音频/全模态模型、约 3B 激活参数，支持全双工流式语音。帖中称 2×RTX 6000D 上 1,088 条英文 Seed-TTS 请求全部生成非静音音频，流式语音在 2×80GB H100（TP2）上完成 profiling，另支持 Ascend 910B2（均为项目方自报）；音频大模型的推理基础设施又多一个可跑的选项。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543702615315009536/">vLLM 支持 MiniCPM-o 5.5：35B MoE 全双工流式语音（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：vLLM、MiniCPM-o、全双工语音（full-duplex speech）、音频大模型（audio language model）</p>
+          </li>
+          <li class="item">
+            <p>Gradium 用其 Full-Duplex TTS 加 Modal 与 Pipecat 做了 Infinite Radio demo：两位 AI 主持人 Mo 与 Dal 进行 10 分钟访谈，两个声音在同一条流里生成并互相反应。全双工 TTS 从单人合成走向多说话人同流生成，这个 demo 值得听一下效果。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543696263804768256/">Gradium Infinite Radio：全双工 TTS 双主持同流生成访谈 demo（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：全双工 TTS（full-duplex TTS）、多说话人（multi-speaker）、Infinite Radio、Pipecat</p>
+          </li>
+          <li class="item">
+            <p>ElevenLabs 更新 Architect 使用数据（公司自报）：累计 70 万+ 对话、覆盖 93 种语言与 222 个国家，西班牙语使用量增长 15 倍，且文本增长快于语音。语音 agent 的实际使用正部分向文本倾斜，这个信号值得留意。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7543693381022142464/">ElevenLabs Architect 使用更新：70 万+ 对话、文本增长快于语音（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：语音 agent（voice agents）、ElevenLabs Architect、使用数据（usage data）、文本交互（text interaction）</p>
+          </li>
+          <li class="item">
+            <p>Izahat Ismayilov 宣布 Amon，一个 4B TTS 模型，声称支持 100 种语言、53+ 表现力标签与零样本语音克隆（作者自报，未经独立验证）。新开源 TTS 的声称越来越大，值得等独立评测再判断。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7543698260507389952/">Izahat Ismayilov 宣布 Amon：4B TTS、100 种语言与零样本克隆（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：TTS、多语言（multilingual）、零样本克隆（zero-shot voice cloning）、Amon</p>
+          </li>
+          <li class="item">
+            <p>Rishikesh (ऋषिकेश) 发布 Olmicro-275M 小型 TTS 的训练日志：3,837 小时语音、80k 步训练，65,536 token 上下文，单流自回归设计、零样本克隆、24kHz 输出，开放权重已发布（作者自报）。小模型 TTS 的完整训练记录对复现很有参考价值。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7543648590590832640/">Rishikesh (ऋषिकेश) 发布 Olmicro-275M：小型开源 TTS 训练日志（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：小型 TTS（small TTS）、开源权重（open weights）、训练日志（training log）、Olmicro-275M</p>
+          </li>
+          <li class="item">
+            <p>提醒：OpenAI 的 tts-1、tts-1-hd 与 gpt-4o-mini-tts 将于 2027 年 1 月 6 日停服（2026 年 10 月 1 日已公告），官方指定替代是 Realtime API 的 gpt-realtime-2.1-mini，独立 TTS 端点 /v1/audio/speech 无直接替代。还在用这几个模型的话，迁移窗口只剩约一周。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7543601712255868928/">Mohammed Younus S 提醒 OpenAI TTS 模型 2027 年 1 月 6 日停服（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：OpenAI TTS、模型停服（model deprecation）、Realtime API、迁移（migration）</p>
+          </li>
+          <li class="item">
+            <p>媒体本地化从业者 Semih Başar 分享实测 35 个 ASR 系统的体会（作者自报）：从本地开源权重到商业 API，即使最好的系统在重叠语音与音乐的电影对白上也难以 consistently 保持低 WER，一个听错的词就可能翻转语义，专业本地化里人工介入仍近乎不可避免。ASR 落地现实的冷水帖，值得对照自家场景。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7543433996706148353/">Semih Başar 实测 35 个 ASR 系统：电影对白仍需人工介入（LinkedIn 帖子）</a>
+            <p class="keywords">关键词：ASR、电影对白（film dialogue）、重叠语音（overlapping speech）、媒体本地化（media localization）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1228-1630">
         <header class="round-header">
           <h2 id="round-1228-1630">12 月 28 日 16:30 轮</h2>
@@ -536,7 +597,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-morning">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 26 日及之前）</summary>
+<section class="round" aria-labelledby="round-1226-morning">
         <header class="round-header">
           <h2 id="round-1226-morning">12 月 26 日早报</h2>
           <span class="count">7 条</span>
@@ -581,8 +644,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 25 日及之前）</summary>
 <section class="round" aria-labelledby="round-1225-1630">
         <header class="round-header">
           <h2 id="round-1225-1630">12 月 25 日 16:30 轮</h2>
@@ -8714,6 +8775,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1229-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1229-morning-academic">12 月 29 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：蚂蚁集团 Inclusion AI、AntAfu、Venus Team<br>核心价值问题：全双工语音对话要同时处理停顿、附和（backchannel）、打断，还要能把搜索、电脑操作等复杂任务委派出去后台执行，单靠轮流式语音模型做不到。<br>方法：LLaDA3.0-Live 开源全双工 speech-to-speech 模型：流式音频编码器 + 7.9B MoE 语言骨干 Thinker（激活 1.3B）+ 流式音频解码器 Talker，在统一因果时间线上对齐感知、生成与任务委派；Thinker 在同一骨干联合优化自回归与块扩散目标做自投机解码，Talker 首帧延迟约 10ms，可细粒度控制韵律、情绪、方言与副语言。<br>为什么值得看：作者自报在 Artificial Analysis 对话动态基准得 94.3 分（打断延迟 600ms、恢复 990ms）、Full-Duplex-Bench v3 得 53 分，流式语音合成质量超过 GPT-Realtime-2（未经独立验证）；开源全双工 + 任务委派的组合是当前 voice agent 的前沿形态。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44721">LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex</a>
+            <p class="keywords">关键词：全双工对话（full-duplex dialogue）、任务委派（task delegation）、LLaDA3.0-Live、speech-to-speech</p>
+          </li>
+          <li class="item">
+            <p>作者：RnD Wave Team<br>核心价值问题：俄语缺少开源的实时全双工全模态对话系统；把语言智能与语音交互绑死在同一模型里，升级智能就得重训语音模型。<br>方法：OMNIVIA 采用串联架构：外部语言模型 Thinker 负责准备回复、看视频、调工具，3B 全双工语音模型 Talker 同时听与说、发短附和、以 80ms 控制步响应打断，并支持样本语音克隆；训练用自然对话标注 + 合成全双工对话两条数据管线，并用帧级奖励的 GRPO 优化对话动态。<br>为什么值得看：INT8 量化后 Talker 可在单张消费级 RTX 3080（10GB 显存）实时运行，俄语版 Full-Duplex-Bench-v2 平均 4.48/5（作者自报）；Thinker/Talker 解耦是与 LLaDA3.0-Live 不同的全双工路线，值得对照。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45296">OMNIVIA Technical Report</a>
+            <p class="keywords">关键词：全双工语音（full-duplex speech）、Thinker-Talker、俄语（Russian）、OMNIVIA</p>
+          </li>
+          <li class="item">
+            <p>机构：碧桂园服务 AI Lab、同济大学、渥太华大学等<br>核心价值问题：以感知质量为目标的语音增强可能反而损害 ASR；8kHz 电话场景又缺配对干净参考与转写监督。<br>方法：REFRAIN 是流式增强方法：先备好多位风格不同的教师（通用预训练教师、三位以不同无参考质量奖励微调的教师、近恒等教师），对每条有转写的训练语音选 Qwen3-ASR 错误最低的教师、全部教师都不如原声的样本直接剔除，再用 on-policy velocity distillation 训单个流式学生；推理时不需要 ASR 也不需要选教师。<br>为什么值得看：真实普通话电话语音上，整句与流式两种模式的 micro-PER 均低于原声与全部五位教师，六个外部识别器也一致改善（作者自报）；“用识别结果反向筛选增强监督”是增强与 ASR 联合优化的实用思路。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44976">REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers</a>
+            <p class="keywords">关键词：语音增强（speech enhancement）、流式增强（streaming enhancement）、ASR 引导（recognition-guided）、REFRAIN</p>
+          </li>
+          <li class="item">
+            <p>机构：美团、浙江大学<br>核心价值问题：一步（one-pass）语音合成要一次协调数千个声学预测，既无自回归解码也无迭代修正；训练时同一文本的多种合法读法又让“哪个 codec token 读错了词”难以归因。<br>方法：PACT-TTS 用词对齐同时做并行生成与细粒度信用分配：预测词边界在帧与码本间建立共享时间线并定位读错的词，比较等大小的局部编辑、只从能唯一恢复目标词的替换中学习，再把修正后模型的迭代块预测蒸馏进一步模型。<br>为什么值得看：四个英语基准上在 19 个系统中延迟最低，4–5 分钟语音不到 1 秒合成、比自回归基线快最高 412 倍且可懂度与预测自然度保持竞争力（作者自报）；极致低延迟 TTS 的训练方法有参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.43749">PACT-TTS: Learning to Coordinate Parallel Decisions for One-Pass Speech Synthesis</a>
+            <p class="keywords">关键词：一步合成（one-pass synthesis）、并行生成（parallel generation）、低延迟 TTS（low-latency TTS）、PACT-TTS</p>
+          </li>
+          <li class="item">
+            <p>机构：南京大学现代声学重点实验室、NJU-Horizon 智能音频实验室（地平线机器人）<br>核心价值问题：语音分离（SS）与目标说话人提取（TSE）目标相通，但统一系统要么绑在声学分离骨干上、要么单流语言模型生成需对多人重复推理且无跨流协调。<br>方法：CoReSep 用预训练语音基础模型（SFM）做分离，以输入组合指定任务：复制混合语音表示形成多条联合解码流做 SS，前置 enrollment 表示锚定单流做 TSE，标准单流 SFM 无需改架构即成统一分离器；再用条件流匹配恢复声学细节、声码器重建波形。<br>为什么值得看：Libri2Mix 上 SS 的 dWER 为 0.85%/3.65%、TSE 为 1.22%/3.93%（Mix-Clean/Mix-Both），三/四说话人及带混响的 EchoSet 上亦领先（作者自报）；“用输入而非架构区分任务”的统一方式简洁且可迁移。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.43705">CoReSep: Input Composition for Unifying Speech Separation and Target Speaker Extraction with a Pretrained Speech Foundation Model</a>
+            <p class="keywords">关键词：语音分离（speech separation）、目标说话人提取（target speaker extraction）、语音基础模型（speech foundation model）、CoReSep</p>
+          </li>
+          <li class="item">
+            <p>机构：Analog Devices（亚德诺半导体）<br>核心价值问题：助听器与透传耳塞的语音增强延迟必须在几毫秒内，但对比的帧式增强器都在 20ms 以上；单窗分析/合成下缩短延迟必然牺牲频率分辨率。<br>方法：ASPEN 用非对称窗加权 overlap-add：长分析窗固定频率分辨率、合成窗单独决定延迟，同一前端可训 0、3.875、7.875ms 三档模型；每个延迟都用“扰动未来输入、要求更早输出逐比特不变”的方法验证，并对已发表基线做同样检验。<br>为什么值得看：7.875ms 的 1.40M 参数模型在 VoiceBank-DEMAND 上全面领先两个 32ms 基线，定点版可在 Alif Ensemble E8 微控制器上逐帧实时运行（作者自报）；延迟“可验证”对端侧/助听场景很有说服力。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44109">ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds</a>
+            <p class="keywords">关键词：语音增强（speech enhancement）、低延迟（low latency）、助听器（hearing aids）、ASPEN</p>
+          </li>
+          <li class="item">
+            <p>机构：阿姆斯特丹大学 ILLC、蒂尔堡大学 CSAI、爱丁堡大学 ILCC<br>核心价值问题：语音编码器要处理很长的音频帧序列，推理成本高；相邻帧冗余、且随层数加深表示上下文增强后原本有信息的帧也会变冗余。<br>方法：学习式渐进帧压缩：在预训练语音编码器内逐层缩短序列，剪枝单帧或合并相邻帧，决策与下游任务联合训练（稀疏目标 + 累积掩码使被删帧在后续层持续排除）。<br>为什么值得看：在 Whisper-small、Qwen3-ASR 的多语种识别与 Whisper-small 语音翻译上，两种策略都同时改善性能并降低延迟、优于削减编码器深度，学习式合并也稳定胜过相似度合并（作者自报）；分析还发现静音帧最早被压缩、辅音帧比元音帧删得更多，与直觉相反。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.43485">Learning Progressive Frame Compression in Speech Encoders</a>
+            <p class="keywords">关键词：语音编码器（speech encoders）、帧压缩（frame compression）、Whisper、推理加速（inference acceleration）</p>
+          </li>
+          <li class="item">
+            <p>机构：希腊 Athena 研究中心语言与语音处理研究所（Institute for Language and Speech Processing, Athena R.C.）<br>核心价值问题：高资源语言 TTS 质量已高，但其他语言缺评测基础设施，数字读法、缩略语、语码转换等语言现象无从系统衡量。<br>方法：AthenaTTS-Bench 是现代希腊语分层基准（5,040 条）：针对带性别一致的数字展开、缩略语读法歧义、标点、希英语码转换，评测 8 个开放权重系统、三种文本规范化条件，组合规范化感知 WER/CER、WhisperX/UTMOS/ECAPA 离线栈、LLM 音频评判与 30 人听测。<br>为什么值得看：结论可迁移到其他低资源语言：文本规范化显著降 WER 且确定性规则拿到大部分收益，语码转换最难，现象可分“无需处理/需规则/需上下文”三类；基准、评测代码与逐条输出均已释放。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44674">AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek</a>
+            <p class="keywords">关键词：TTS 基准（TTS benchmark）、希腊语（Greek）、文本规范化（text normalization）、AthenaTTS-Bench</p>
+          </li>
+          <li class="item">
+            <p>作者：Quan Wang<br>核心价值问题：说话人验证与 diarization 的数据摄入、骨干、池化、训练目标、打分校准与端侧部署分散在各工具中，难以统一复现与部署。<br>方法：FlaxSpeaker v0.9.0 是 JAX/Flax 开源框架：统一多语料与重叠扣除的 diarization 数据摄入、7 种 padding-mask 不变序列骨干、10 种时序池化头、10 种度量/角度间隔目标、4 种 trial scorer、多设备 pmap 训练、端到端谱聚类 diarization、零配置校准，以及 FP32/INT8 TFLite 与动态长度 ONNX 部署；并提出 SimAM-ERes2Conformer 等结构。<br>为什么值得看：一个框架覆盖干净朗读、访谈、中文多体裁、8kHz 电话、多方会议等场景与从训练到端侧的完整链路，对做说话人相关工程的人是可直接上手的开源选项（效果为作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45261">FlaxSpeaker: An Open-Source Speaker Verification Framework in JAX and Flax</a>
+            <p class="keywords">关键词：说话人验证（speaker verification）、diarization、JAX/Flax、FlaxSpeaker</p>
+          </li>
+          <li class="item">
+            <p>Interspeech 2027（2027 年 8 月 29 日–9 月 2 日，圣保罗）卫星活动提案 2027 年 1 月 8 日截止，是最近的语音会议截稿点；主论文投稿 1 月 19 日开放、2 月 9 日截止，tutorial 提案 2 月 5 日截止。过去 24 小时无新的征稿或值得推的新课程，此为临近截稿提醒。</p>
+            <a class="source-link" href="https://interspeech2027.org/calls/call_for_papers/">Interspeech 2027 Call for Papers</a>
+            <p class="keywords">关键词：Interspeech 2027、截稿（deadline）、征稿（call for papers）、卫星活动（satellite events）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1228-2030-academic">
         <header class="round-header">
           <h2 id="round-1228-2030-academic">12 月 28 日 20:30 轮</h2>
@@ -8766,7 +8885,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-0830-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 26 日及之前）</summary>
+<section class="round" aria-labelledby="round-1226-0830-academic">
         <header class="round-header">
           <h2 id="round-1226-0830-academic">12 月 26 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -8779,7 +8900,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1226-morning-academic">
+<section class="round" aria-labelledby="round-1226-morning-academic">
         <header class="round-header">
           <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
           <span class="count">1 条</span>
@@ -8792,8 +8913,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 25 日及之前）</summary>
 <section class="round" aria-labelledby="round-1225-1630-academic">
         <header class="round-header">
           <h2 id="round-1225-1630-academic">12 月 25 日 16:30 轮</h2>
@@ -13465,7 +13584,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 28 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 29 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
