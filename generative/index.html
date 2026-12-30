@@ -383,6 +383,44 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1230-morning">
+        <header class="round-header">
+          <h2 id="round-1230-morning">12 月 30 日早报</h2>
+          <span class="count">6 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>阿里 Qwen 团队 12 月 30 日发布 Qwen-Image-3.5，单模型统一文生图、图生图与多轮编辑，支持最多 10 张参考图、原生透明背景和数十种语言文字渲染，已上线阿里云 Model Studio 与 QwenCloud API（国际站输出 1K 0.012 美元/张、2K 0.024 美元/张），未宣布开放权重。官方称其可在 100 轮以上迭代编辑中保持未修改区域像素级一致，该一致性与榜单成绩为厂商自报、未经独立验证，值得看的是图像模型竞争正从单次生成转向长程编辑稳定性。</p>
+            <a class="source-link" href="https://qwen.ai/blog?id=qwen-image-3.5">Qwen-Image-3.5: From Generation to the 100th Edit（Qwen 官方博客）</a>
+            <p class="keywords">关键词：图像生成（image generation）、图像编辑（image editing）、Qwen-Image-3.5、多轮编辑（multi-turn editing）</p>
+          </li>
+          <li class="item">
+            <p>魔搭 DiffSynth-Studio 团队 12 月 29 日开源 Vidu-S3-VTuber，它是基于生数科技 Vidu-S3 Avatar-Mini 的姿态驱动 LoRA：输入一张角色立绘、一段真人动作视频和音频，角色即可跟随动作并由语音驱动口型，支持流式分段生成与动态提示词触发直播礼物动画。官方称 INT8 量化约 26–28GB 显存可运行、BF16 全精度加超分需 96GB，但未公布端到端延迟与能否稳定跑满 24fps，实时性为厂商自报、未经独立验证；权重继承 Vidu S3 社区许可，商用前须核对条款。</p>
+            <a class="source-link" href="https://huggingface.co/DiffSynth-Studio/Vidu-S3-VTuber">DiffSynth-Studio/Vidu-S3-VTuber 模型仓库（Hugging Face）</a>
+            <p class="keywords">关键词：VTuber、DiffSynth-Studio、Vidu-S3、模型仓库（model repository）</p>
+          </li>
+          <li class="item">
+            <p>Hugging Face 12 月 29 日发布 Diffusers 0.44.0，新增 Ideogram 4.6 dev 文生图与参考图编辑 pipeline（默认 12 步、snapback 可恢复未修改像素），并加入实验性 `diffusers serve` 命令，一条命令即可把 pipeline 暴露为 HTTP 服务（默认监听 127.0.0.1:8000、无内置鉴权，官方明确提醒只在可信网络使用）。该版还支持 Comfy/EntroPack 量化与张量+上下文混合并行，对本地部署图像/视频生成服务的团队是实用的基础设施更新。</p>
+            <a class="source-link" href="https://github.com/huggingface/diffusers/releases/tag/v0.44.0">Diffusers 0.44.0: Ideogram 4.6 dev, diffusers serve, quantization, and hybrid parallelism（GitHub 发布说明）</a>
+            <p class="keywords">关键词：Diffusers、量化（quantization）、混合并行（hybrid parallelism）、Ideogram</p>
+          </li>
+          <li class="item">
+            <p>vLLM 项目 12 月 30 日发布 vLLM-Omni 的 Cloud TPU 后端（vllm-omni-torchtpu 0.34.0），让其扩散 pipeline 与调度器无需改模型代码即可在 TPU v7x（Ironwood）上运行，首版验证了 FLUX、Qwen-Image、Wan、LTX-2 四个图像/视频生成模型家族，单机最多扩展到 8 个 TPU 设备。值得看的是开源生成式推理栈开始从 GPU 向 TPU 扩散，但多机服务尚不支持、部分模型仅有 nightly 测试覆盖，性能数字未经独立验证。</p>
+            <a class="source-link" href="https://vllm-project.github.io/2026/12/30/vllm-omni-torchtpu.html">Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation（vLLM 官方博客）</a>
+            <p class="keywords">关键词：Cloud TPU、vLLM-Omni、图像视频生成（image/video generation）、后端（backend）</p>
+          </li>
+          <li class="item">
+            <p>开源绘画插件 Krita AI Diffusion 12 月 29 日发布 2.1.0，正式接入 Krea 2 图像模型：AnyPaint 适配器进入 Fill/Expand 工具做无缝填充与扩图，并新增草图/线稿/分割、姿态、角色一致性三类控制层，本地托管安装会自动下载所需模型，也可走 Interstice 云端。维护者提醒这些控制模型叠加使用时配合不佳，且模型权重受 Krea 2 社区许可约束、与插件本身的 GPL-3.0 不同，商用前需单独核对。</p>
+            <a class="source-link" href="https://github.com/Acly/krita-ai-diffusion">Generative AI for Krita（Krita AI Diffusion）GitHub 仓库</a>
+            <p class="keywords">关键词：Krita、AI 绘画（AI painting）、生成式 AI（generative AI）、开源插件（open-source plugin）</p>
+          </li>
+          <li class="item">
+            <p>蚂蚁 inclusionAI 12 月 30 日在 Hugging Face 发布 LLaDA3.0-Air-Preview，这是一个 124B 总参数、5.5B 激活的 MoE 视觉语言模型，用块扩散并行起草 token、再以单次自回归前向验证的 Self-Spec 自投机解码生成文本，无需单独的草稿模型，权重为 MIT 许可。官方自报通用任务端到端加速 3.27 倍及多项基准分数，均未经独立验证；其看点在于把扩散式生成带进大语言模型解码、直面自回归的串行延迟瓶颈。（一手模型卡链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://tpsreport.news/news/llada3-0-air-preview-self-speculative-decoding">LLaDA3.0-Air-Preview: 124B-A5.5B VLM with Self-Spec Decoding（媒体报道）</a>
+            <p class="keywords">关键词：扩散语言模型（diffusion language model）、LLaDA3.0、VLM、自投机解码（self-speculative decoding）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1229-1630">
         <header class="round-header">
           <h2 id="round-1229-1630">12 月 29 日 16:30 轮</h2>
@@ -512,7 +550,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-1630">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1227-1630">
         <header class="round-header">
           <h2 id="round-1227-1630">12 月 27 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -530,7 +570,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-1230">
+<section class="round" aria-labelledby="round-1227-1230">
         <header class="round-header">
           <h2 id="round-1227-1230">12 月 27 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -548,7 +588,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-morning">
+<section class="round" aria-labelledby="round-1227-morning">
         <header class="round-header">
           <h2 id="round-1227-morning">12 月 27 日早报</h2>
           <span class="count">2 条</span>
@@ -566,8 +606,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-1630">
         <header class="round-header">
           <h2 id="round-1226-1630">12 月 26 日 16:30 轮</h2>
@@ -6160,6 +6198,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1230-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1230-morning-academic">12 月 30 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：香港中文大学 MMLab、Adobe Research、CPII under InnoHK<br>核心价值问题：统一多模态模型的理解塔有强视觉定位与规划能力，生成塔却接不住，多物体组合和精确空间操控等细粒度生成/编辑做不好。<br>方法：PreciseGen 用 Plan-and-Execute 框架，让理解塔先产出物体级边界框坐标与描述的显式计划；Region-Aware Routing Attention 把每个物体描述只路由到计划框内的视觉 token，Boundary-Aligned RoPE 把边界 token 的位置索引移到框边缘做子 token 级对齐，两者都不加可训练参数；另建 360K 规模的 PreciseGen360K 数据集提供逐物体框与描述。<br>为什么值得看：把&quot;理解侧的定位能力传给生成侧&quot;做成了无额外参数的注意力机制设计，是统一多模态模型可控生成的具体路线（效果为作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47191">PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models</a>
+            <p class="keywords">关键词：精确图像生成（precise image generation）、统一多模态模型（unified multimodal models）、PreciseGen、图像编辑（image editing）</p>
+          </li>
+          <li class="item">
+            <p>机构：西湖大学、香港大学、慕尼黑工业大学<br>核心价值问题：可探索 3D 场景生成在探索推进、新观测到来时需要修订已生成内容，逐帧视频式生成难以保持跨视角一致。<br>方法：GenFusion360 用一组不同相机中心的全景图构成可演进的全景记忆：前馈重建模型从无位姿照片初始化场景，扩散模型联合生成全景图，探索中联合修订相关全景并新增全景，新输入图像引导修订、保留记忆提供外观上下文，最后同一重建模型把全景记忆前馈转成可探索的 3D Gaussian 场景。<br>为什么值得看：把世界生成的记忆载体从视频帧换成可修订的全景图集合，新观测能纠正已生成内容（新视角质量与覆盖提升为作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47188">Imagine a World with an Evolving Panoramic Memory</a>
+            <p class="keywords">关键词：全景记忆（panoramic memory）、世界生成（world generation）、演化记忆（evolving memory）、空间一致性（spatial consistency）</p>
+          </li>
+          <li class="item">
+            <p>机构：华中科技大学、腾讯 IEG ARC Lab<br>核心价值问题：视频世界模型在视角变化与回访时需要持久记忆，显式 3D 记忆靠噪声 3D 邻近关联表面会误拆误合、原地覆盖，检索式记忆则缺 3D 表面对齐、会积累漂移的回访观测污染后续 rollout。<br>方法：WorldBind 用混合 surfel 锚定记忆耦合显式 3D surfel 几何与历史关键帧纹理：在 2D 空间跟踪表面对应、仅当多视角射线一致时才更新 surfel 几何，外观锚定到可信的早期关键帧并经 surfel 深度反向 warp 合成几何对齐的条件视图。<br>为什么值得看：直面长时漫游与多轮回访的闭环漂移问题，记忆一致性是视频世界模型从演示走向可用模拟器的关键瓶颈（优于显式 3D 与检索式基线为作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47186">WorldBind: Surfel-Anchored Memory for Persistent World Generation</a>
+            <p class="keywords">关键词：持久世界生成（persistent world generation）、记忆锚定（memory anchoring）、WorldBind、surfel</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学、字节跳动、西湖大学、浙江大学、香港中文大学（深圳）、东北大学、华南理工大学、加州大学圣地亚哥分校、科罗拉多州立大学、NVIDIA<br>核心价值问题：视频生成器画面真实但物理一致性差，3D 仿真与扩散渲染解耦的混合路线又会扭曲几何/材质、且扩散仍会改掉预设运动。<br>方法：PixelWorld 是免训练的&quot;像素编程&quot;框架：让 LLM 直接写并执行 Python 代码计算场景动力学、输出原始 RGB 帧，不用外部物理引擎、3D 渲染器或扩散模型。<br>为什么值得看：提出 LLM 直接在像素空间建模物理世界的范式，作者自报在 9 个物理/具身视频与图像基准上超过所比扩散与混合基线、生成成本低于商业视频 API，结论强度需独立验证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47147">PixelWorld: Physically Consistent Video Generation with Pixel Programming</a>
+            <p class="keywords">关键词：视频生成（video generation）、物理一致性（physical consistency）、像素编程（pixel programming）、PixelWorld</p>
+          </li>
+          <li class="item">
+            <p>机构：香港大学、KlingAI Research、剑桥大学<br>核心价值问题：交互式视频世界模型要同时支持键盘、鼠标、相机位姿、机械臂轨迹等异构动作，现有模型为每种动作训孤立模块、没有成对多动作监督就组合不起来。<br>方法：CompWorld 把异构动作流投影到与文本对齐的统一动作空间，以视频生成器预训练文本空间为共享接口先验，同时保留原始动作作精确输入；类型专用编码器产出动作 token，缺失槽位用学到的&quot;未提供&quot;占位，Action-to-Text Fusion 让文本 token 注意动作 token 后经冻结的融合文本交叉注意力条件化生成器。<br>为什么值得看：在键盘+相机位姿、机械臂+相机位姿两个训练中从未共现的组合基准上验证组合式动作跟随（优于 FrameInject、TokenConcat、GameFactory 为作者自报），对可控世界模拟器有直接参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46951">CompWorld: Compositional Action Control for Video World Models</a>
+            <p class="keywords">关键词：视频世界模型（video world models）、动作控制（action control）、组合控制（compositional control）、CompWorld</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学<br>核心价值问题：参考到视频（R2V）生成只能在开始前定死参考集的短片段里忠实渲染指定主体，真实拍摄中主体中途进出、用户要长时交互控制阵容的需求没被覆盖。<br>方法：StreamingR2V 把 R2V 扩展为流式参考到视频，生成中可增删参考；参考反射值门从参考重建每个历史 token 并减去可由参考解释的身份成分，虚拟 rollout 误差链用按 rollout 深度索引的历史误差库在每轮一次前向中近似误差积累。<br>为什么值得看：把 R2V 从短片段固定阵容推向长时交互阵容，作者自报在自建 SR2V 基准上长时一致性与交互服从性匹配或超过领先商业模型。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46912">StreamingR2V: Towards Long and Interactive Reference-to-Video Generation</a>
+            <p class="keywords">关键词：参考图生视频（reference-to-video）、流式生成（streaming generation）、交互视频（interactive video）、StreamingR2V</p>
+          </li>
+          <li class="item">
+            <p>机构：南开大学、复旦大学、上海交通大学、华东师范大学、厦门大学、中国科学技术大学<br>核心价值问题：文生图扩散模型能精确控制布局，却在提示词用人体解剖或有向物体相对方向时系统性失败，把主体内在参照系塌缩到相机参照系。<br>方法：作者用 2D 人体姿态关键点与 3D 朝向/深度构建多参照系训练数据与 FoR-Bench 基准，发现监督微调收益有限、方向词替换只改变约 0.1% 的全图去噪损失；提出参照系解耦对比式描述优化，在共享图像与噪声下每次只翻转一个参照系内的方向 token 构成难负例描述，在局部区域与高噪声时间步上施加软铰链边距损失。<br>为什么值得看：定位并量化了文生图一个隐蔽的系统性失败模式，作者自报 FoR-Bench Strict 准确率较监督微调提升 17.23 个百分点至 62.00%、塌缩率从 44.46% 降至 18.50%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47005">Frame-of-Reference Collapse: FoR-Aware Text-to-Image Generation via Frame-Decoupled Contrastive Caption Optimization</a>
+            <p class="keywords">关键词：文生图（text-to-image）、参考系崩塌（frame-of-reference collapse）、对比字幕（contrastive caption）、FoR</p>
+          </li>
+          <li class="item">
+            <p>机构：独立研究者、山东大学、香港科技大学<br>核心价值问题：时空金字塔自回归视频生成是新范式，但细粒度空间控制几乎未被探索，直接套用 2D 控制机制会遇到尺度-频率冲突与控制粒度不匹配。<br>方法：GuideStar 构建索引对齐的控制金字塔，为每个生成阶段的时间块与空间尺度提供匹配的控制特征；用零初始化逐 token 残差做日程一致的残差注入，不加额外时空掩码；轻量任务偏置区分深度、法线、Canny、素描、HED 等空间条件，单模型统一控制。<br>为什么值得看：为粗到细自回归视频生成提供了架构原生的空间控制设计，而非移植 2D 方案（控制精度提升为作者自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46257">GuideStar: Architecture-Native Spatial Guidance for Space-Time Autoregression Video Generation</a>
+            <p class="keywords">关键词：视频生成（video generation）、空间引导（spatial guidance）、时空自回归（space-time autoregression）、GuideStar</p>
+          </li>
+          <li class="item">
+            <p>机构：阿里巴巴集团高德（Amap）<br>核心价值问题：稀疏注意力能加速自回归视频扩散，但长 rollout 中重要 KV tile 难识别、选择误差会随后续块依赖前文而积累，在线 tile 选择与 KV 缓存压缩又会吃掉稀疏化省下的时间。<br>方法：作者在 LongLive 上追踪固定相对 KV tile 位置在长达 30 秒 rollout 中保留的注意力质量，发现许多注意力头覆盖率长期稳定、少数头后期骤降；据此对稳定头复用离线 tile 选择并剪除重叠的旧 tile 访问，对其余头离线校准逐查询 tile 预算、在线只选 tile 位置，构成免训练稀疏注意力。<br>为什么值得看：作者自报在 30 秒 LongLive 视频上扩散加速 1.74 倍、且在所比稀疏方法中与全注意力输出保真度最好，长视频生成的推理成本是实际部署瓶颈。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46189">Classifying Heads by Stability over Long Rollouts: Training-Free Sparse Attention for Autoregressive Video Diffusion</a>
+            <p class="keywords">关键词：稀疏注意力（sparse attention）、自回归视频扩散（autoregressive video diffusion）、训练免（training-free）、长程展开（long rollouts）</p>
+          </li>
+          <li class="item">
+            <p>机构：NVIDIA<br>核心价值问题：视频生成的扩散 Transformer 受长序列二次注意力瓶颈，注意力稀疏化与量化是两大加速手段，但在 Blackwell GPU 上天真叠加不产生复合加速，延迟转而被 softmax 开销与逐块 key 平滑的 I/O 主导。<br>方法：Sol-Attn2 把稀疏化与 4-bit 量化协同设计：一次在线 softmax 中片上粗分数把 key 块分流，未选块复用粗分数做质心近似，选中块跑 4-bit 注意力并把粗分数折回作 key 平滑补偿、零额外 HBM I/O；再把注意力分数经次正规映射编码直转 NVFP4 概率，绕开慢的特殊函数单元。<br>为什么值得看：作者自报在 NVIDIA B300 上 80% 稀疏度下 10 秒 MiniMax H3 视频生成注意力加速 8.3 倍、端到端免训练加速 1.62–2.05 倍，2K 视频精修加速 3.32 倍，是面向新硬件的推理系统级工作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45446">Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation</a>
+            <p class="keywords">关键词：注意力稀疏化（attention sparsification）、量化（quantization）、视频生成（video generation）、Sol-Attn2</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1229-2030-academic">
         <header class="round-header">
           <h2 id="round-1229-2030-academic">12 月 29 日 20:30 轮</h2>
@@ -6274,7 +6370,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-morning-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
           <span class="count">10 条</span>
@@ -6332,8 +6430,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-1630-academic">
         <header class="round-header">
           <h2 id="round-1226-1630-academic">12 月 26 日 16:30 轮</h2>
@@ -11053,7 +11149,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 29 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 30 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1230-morning">
+        <header class="round-header">
+          <h2 id="round-1230-morning">12 月 30 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>ThunderSync 是一个 GRPO/on-policy distillation 流式反向执行库：rollout 尚未全部完成时就开始反向传播，每条轨迹完成即可贡献梯度、不必等整组完成，附 C++/CUDA 内核。长尾 rollout 拖慢 agentic RL 训练是对症的工程问题，值得关注它与主流框架的结合方式。</p>
+            <a class="source-link" href="https://github.com/seilk/thundersync">seilk/thundersync: Streaming backward execution for GRPO and on-policy distillation</a>
+            <p class="keywords">关键词：GRPO、on-policy distillation、流式反向执行（streaming backward）、ThunderSync</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1229-morning">
         <header class="round-header">
           <h2 id="round-1229-morning">12 月 29 日早报</h2>
@@ -423,7 +436,7 @@
         </ol>
       </section>
                   <details class="archive">
-        <summary>历史归档（12 月 26 日及之前）</summary>
+        <summary>历史归档（12 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-1630">
         <header class="round-header">
           <h2 id="round-1226-1630">12 月 26 日 16:30 轮</h2>
@@ -1619,6 +1632,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1230-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1230-morning-academic">12 月 30 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：上海交通大学机械系统与振动全国重点实验室、上海创新研究院、香港大学、复旦大学等<br>核心价值问题：灵巧手自由度多、示范覆盖有限、真实世界 RL 昂贵，如何实现可靠的灵巧操作？<br>方法：SoftSkill——受人手关节协同与软组织顺应性启发的软手，支持基于运动基元（primitive）的多指控制；示范学习的策略负责任务执行，分阶段 RL 精修关键接触动作，在线适配。<br>为什么值得看：基元控制比逐关节控制少用 72% 抓取示范；在线适配后原环境抓取 30/30、六个新环境 180/180 全部成功（自报），还能完成带书签的翻页（30/30）与涉水食材冲洗，是真实世界在线 RL 落地的强实证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47051">Unlocking reliable dexterous manipulation from real-world online learning through a soft hand</a>
+            <p class="keywords">关键词：灵巧手（dexterous hand）、软手（soft hand）、真实世界 RL（real-world RL）、在线适配（online adaptation）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、Worldline Lab、中关村学院、上海科技大学、北京通用人工智能研究院、中国人民大学等<br>核心价值问题：前沿 VLM 已能选目标、生成末端位姿，但如何组织物理交互才能可靠执行并通过端到端 RL 持续改进？<br>方法：RoboX——面向端到端 RL 的机器人操作脚手架，把感知到动作的决策留在单个可训练 VLM 内，结合闭环规划、批量几何工具与反馈驱动技能，改善 RL 冷启动与 rollout 效率，长轨迹用 handoff 对齐分段训练。<br>为什么值得看：GPT-6-Astra 零样本成功率四模拟器 75.8%→90.0%、真机 60.0%→88.0%（自报）；端到端 RL 后同分布任务 +21.6 个百分点、未见类别 +7.4 个百分点，远超 Claude Code 脚手架的 +8.5/+2.9。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46910">RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents</a>
+            <p class="keywords">关键词：机器人操作（robot manipulation）、端到端 RL（end-to-end RL）、VLM、RoboX</p>
+          </li>
+          <li class="item">
+            <p>机构：阿里巴巴 Accio Team、北京理工大学计算机学院<br>核心价值问题：长程 agent 任务只有终端奖励时，PPO 的 critic 仅凭交互历史难以判断进展，价值估计不准拖累样本效率。<br>方法：Privileged PPO——只把任务已有的评分标准（grading rubrics、功能测试、验证脚本）喂给 critic，actor 只看交互历史；无需额外标注、rollout 或推理成本。<br>为什么值得看：Work General/Code/Terminal 三类任务、五个基准上比标准 PPO 高 0.76–3.37 分，达到相同训练奖励少用 10.4%–18.7% rollout（自报）；是“评测标准本就是现成特权信息”的低成本系统性实证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46772">A Deep Dive into Privileged Critics for Agentic RL</a>
+            <p class="keywords">关键词：PPO、特权 critic（privileged critic）、agentic RL、评分标准（rubrics）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST（韩国科学技术院）<br>核心价值问题：离线 RL 中多步 critic 学习价值估计更准，但多步离策略修正难做重要性采样，且 OOD 动作的 critic 误差贡献压不下去。<br>方法：Q-trace——用条件密度比估计器做多步离策略修正；同一估计器逐点识别 OOD 动作，做 critic 惩罚与拒绝采样；与 flow 策略结合成 Flow Q-trace（FQT）。<br>为什么值得看：把“修正”和“OOD 处理”统一到同一个密度比估计器上，指出只做修正不够的理论原因；在多样离线 RL 任务上表现强（自报，摘要未给具体数字）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46539">Multi-step Critic Learning with Density Ratio Based Off-Policy Correction and OOD Action Handling for Offline RL</a>
+            <p class="keywords">关键词：离线 RL（offline RL）、多步 critic（multi-step critic）、密度比（density ratio）、Q-trace</p>
+          </li>
+          <li class="item">
+            <p>机构：Persim Labs、卡内基梅隆大学<br>核心价值问题：sim-to-real 鸿沟源于策略钻模拟器的小误差，如何让模拟器与策略共同进化来闭合鸿沟？<br>方法：Recursive Sim-to-Real（RS2R）——策略空间在当前模拟器里用安全 RL 训残差策略，仿真空间固定已执行轨迹、把模拟器物理参数重拟合到真机表现，每轮从真机最佳行为重新锚定；双手 20-DoF 人形手（54 关节）学钢琴，MIDI 输出作可验证分数，LLM coding agent 操作闭环。<br>为什么值得看：莫扎特《土耳其进行曲》368 音符从首试 245 个错音降到零错音，《致爱丽丝》93 错音五轮迭代归零（自报）；直接在真机改轨迹的 code-as-policy 基线 22 个版本仍 ≥38 错音，对比鲜明。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46234">Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement</a>
+            <p class="keywords">关键词：sim-to-real、共同进化（co-evolution）、安全 RL（safe RL）、RS2R</p>
+          </li>
+          <li class="item">
+            <p>机构：南京理工大学<br>核心价值问题：多模态 RLVR 只有结果监督，中间推理缺可靠验证信号，幻觉沿推理链传播且信用分配错位。<br>方法：VISPO——训练能调用工具取证的 agentic verifier，按 support/insufficient/contradict 三种验证状态给信号并生成验证解释，区域级 advantage 重分配做状态感知信用分配；VISPO-R 再用 verifier 反馈做分层 advantage 分配迭代优化推理模型。<br>为什么值得看：Qwen3-VL 骨干上数学推理、通用推理、幻觉基准平均相对提升 13.6%、5.6%、10.3%（自报）；把“验证状态”引入信用分配是 RLVR 过程监督的一条新路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46157">VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning</a>
+            <p class="keywords">关键词：多模态 RLVR（multimodal RLVR）、agentic verifier、信用分配（credit assignment）、VISPO</p>
+          </li>
+          <li class="item">
+            <p>机构：中南大学<br>核心价值问题：agentic RL 用真实环境数据训练被认为免疫于知识崩塌，但环境只打分不示范，低置信长尾知识靠“偶然答对的稀有成功”强化——主流框架为稳定性做的重要性比掩码恰好删掉这些梯度。<br>方法：先做闭卷审计与理论分析定位伤害来源，再提出 Tail-Aware Masking（TAM）：当删除会锐化分布时改为封顶 token 权重而非删梯度。<br>为什么值得看：训练使最冷门已知事实准确率降 2.3 分、删除再多降 2.0 分（自报）；TAM 在任务分相当时把长尾知识损失削减 50%–68%，Qwen2.5-3B 搜索 agent 上 68% vs 最佳现有方法 DPPO 的 42%——对所有用 importance-ratio masking 的 agentic RL 训练都是直接警示。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45716">Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL</a>
+            <p class="keywords">关键词：agentic RL、重要性比率掩码（importance-ratio masking）、知识崩塌（knowledge collapse）、稀有成功（rare successes）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、上海创新研究院、清华大学智能产业研究院（AIR）、加州大学伯克利分校、浙江大学等<br>核心价值问题：人形全身动作跟踪要一个控制器覆盖十万级动作库，可微世界模型 RL 快但动力学代理误差导致闭环漂移，model-free RL 能否也进单 GPU  regime？<br>方法：FlashMimic——算法-系统协同设计：batch 无关残差策略 + 逐通道分布价值分解，配单进程双流 CUDA graphs 与零拷贝动作存储，直接在刚体物理里做 off-policy model-free RL。<br>为什么值得看：单张 H200 训 1.5 小时，129k 动作片段库 99.97% 无摔倒完成、局部误差亚厘米级，平均根部漂移比等预算世界模型低 58.9%（自报）；对“世界模型 vs model-free”的算力-精度之争给出硬数据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45543">FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL</a>
+            <p class="keywords">关键词：人形机器人（humanoid robots）、动作跟踪（motion tracking）、model-free RL、FlashMimic</p>
+          </li>
+          <li class="item">
+            <p>机构：北京大学软件与微电子学院<br>核心价值问题：RLVR 中答案对不等于过程对，含无效推理步的轨迹与严谨轨迹拿同样正奖励，训练效用却不同。<br>方法：Rubrics as Selectors（RaS）——用强外部 LLM judge + 显式 rubric 对验证正确的 rollout 按过程质量排序，在线下采样保留高分正确轨迹与匹配的错误轨迹，组成半量更新集；rubric 分只用于选择，二元验证奖励不变。<br>为什么值得看：两个基座模型、数学与代码任务上普遍优于全量更新 RLVR 及最大方差/随机下采样（自报）；actor 优化轨迹减半同时提升性能与端到端训练效率，是 RLVR 数据选择的新杠杆。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44752">Rubrics as Selectors: Quality-Aware Trajectory Downsampling for Reinforcement Learning with Verifiable Rewards</a>
+            <p class="keywords">关键词：RLVR、轨迹下采样（trajectory downsampling）、质量感知（quality-aware）、rubrics</p>
+          </li>
+          <li class="item">
+            <p>机构：南京大学新型软件技术全国重点实验室/人工智能学院、清华大学<br>核心价值问题：on-policy 蒸馏（OPD）中更强的教师反而教出更差的学生，原因何在、能否不换教师就修复？<br>方法：把教师 advantage 分解为符号与幅度做干预实验，定位到少数“关键位置”的符号分歧；提出用学生自身早期 RL checkpoint 作参照掩码符号冲突的更新。<br>为什么值得看：只交换两教师的符号就交换 OPD 结果；只保留幅度最大 20% 位置的符号、其余翻转仍保留几乎全部收益；替换关键位置冲突符号可闭合近 90% 性能差距（自报）——对 RL 后训练与蒸馏管线都是反直觉的重要诊断。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44503">A Few Advantage Signs Can Make or Break On-Policy Distillation</a>
+            <p class="keywords">关键词：on-policy distillation、优势符号（advantage signs）、蒸馏（distillation）、训练稳定性（training stability）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1229-0830-academic">
         <header class="round-header">
           <h2 id="round-1229-0830-academic">12 月 29 日 08:30 轮</h2>
@@ -1728,7 +1799,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-1230-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1227-1230-academic">
         <header class="round-header">
           <h2 id="round-1227-1230-academic">12 月 27 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -1741,7 +1814,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-morning-academic">
+<section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
           <span class="count">7 条</span>
@@ -1784,8 +1857,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-morning-academic">
         <header class="round-header">
           <h2 id="round-1226-morning-academic">12 月 26 日早报</h2>
@@ -5872,7 +5943,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 29 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 30 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

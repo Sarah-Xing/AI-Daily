@@ -383,6 +383,57 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1230-0830">
+        <header class="round-header">
+          <h2 id="round-1230-0830">12 月 30 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Craig Brown 发帖指出，多数 AI agent 在生产环境失败并非模型不行，而是可靠性与工程问题——评测薄弱、可观测性不足、护栏缺位。这与近期多位从业者把验证与可观测性当作 agent 落地瓶颈的判断一致，值得对照看。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7544073499334823936/">Craig Brown, PhD：多数 AI agent 在生产环境失败是可靠性与工程问题</a>
+            <p class="keywords">关键词：agent 可靠性（agent reliability）、可观测性（observability）、护栏（guardrails）、生产环境（production）</p>
+          </li>
+          <li class="item">
+            <p>Databricks 发帖推广 Genie 与 Context Engines，让财务团队用自然语言向数据提问，同时以受治理的上下文保证口径一致，定位为 agentic 的数据/财务工作流。企业数据 agent 的关键在治理上下文而非聊天界面，这条可看 Databricks 的打法（厂商自报口径，未经独立验证）。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7544069928924987392/">Databricks Genie / Context Engines：财务团队的自然语言数据提问与治理上下文</a>
+            <p class="keywords">关键词：Databricks、Genie、治理上下文（governed context）、财务数据 agent（finance data agent）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1230-morning">
+        <header class="round-header">
+          <h2 id="round-1230-morning">12 月 30 日早报</h2>
+          <span class="count">5 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Hindsight AI 于12月29日发布开源 Flywheel（MIT），让一支带持久记忆的 agent 团队围绕用户定义的业务结果/KPI 长期规划、执行、度量并修正计划，人保留目标/计划/新增 agent 的审批与工具权限、每日运行和花费上限。它不带模型，须自备 Claude Code 或 Codex CLI 的订阅/API key，token 成本自担；厂商称其记忆层下载超700万次，未经独立验证，且尚无客户成效的独立证据。</p>
+            <a class="source-link" href="https://www.globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html">Hindsight AI Launches Flywheel, an Open-Source Platform for Outcome-Driven Agent Teams（GlobeNewswire 厂商发布）</a>
+            <p class="keywords">关键词：agent 团队（agent teams）、持久记忆（persistent memory）、Flywheel、KPI</p>
+          </li>
+          <li class="item">
+            <p>Neuralis 于12月29日进入 public beta 并在 Product Hunt 发布，是自托管的多 agent、多人协作平台：agent 与人同在共享项目里占一个“席位”，受同一套角色权限、花费上限和审计日志约束，并支持双向 MCP、定时 workflow 与可由 agent 驱动的持久 Linux 桌面。值得看的是它把治理做进权限模型而非事后补丁，但项目自评 agent core 仍为 beta、桌面/macOS 更不成熟，成熟度数字为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://github.com/neuralisapp/neuralis">neuralisapp/neuralis：Self-hosted AI operating system for your team and agents（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：多 agent 协作（multi-agent collaboration）、自托管（self-hosted）、权限治理（governance）、MCP</p>
+          </li>
+          <li class="item">
+            <p>意大利生鲜电商平台 Everli 于12月29日宣布正在开发面向个人 AI agent 的自主买菜能力：agent 可在用户预算与规则内跨零售商建清单、比价、选配送时段并下单，拣货配送仍由其真人购物员网络完成。它计划同时支持 MCP、UCP、AP2 与 ACP 等 agentic commerce 协议，是“agent 下单+真人履约”分工的典型样本；目前仍在开发、试点时间未定，属厂商前瞻性声明、未经独立验证。</p>
+            <a class="source-link" href="https://www.globenewswire.com/news-release/2026/12/29/3428068/0/en/everli-is-building-autonomous-grocery-shopping-for-the-age-of-ai-agents.html">Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents（GlobeNewswire 厂商发布）</a>
+            <p class="keywords">关键词：agentic commerce、自主买菜（autonomous grocery）、MCP、真人履约（human fulfillment）</p>
+          </li>
+          <li class="item">
+            <p>GitHub trending 12月30日快照中，开源自主红队 agent Decepticon（Apache-2.0）单日新增约2,514 stars、居 AI 仓库前列（第三方 trending 统计，未经独立验证）。它以操作员批准的目标与交战规则为前提，编排侦察、利用、提权、横向移动等攻击链，并可经 MCP 接入 Claude Code/Codex；其价值在把长链自主行动的权限边界做成可审计的工程问题，桌面版尚未发布。</p>
+            <a class="source-link" href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon：Autonomous Hacking Agent for Red Team（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：自主红队（autonomous red team）、Decepticon、MCP、权限边界（permission boundaries）</p>
+          </li>
+          <li class="item">
+            <p>12月10日新建的 Future AGI Omega（Apache-2.0）在12月23-30日一周内新增约4,951 stars（第三方 trending 统计，未经独立验证），是面向长时运行 agent 团队的 TypeScript 框架：目标分解、并行子任务、崩溃后持久恢复、共享记忆与花费预算、定时/webhook 唤醒都在同一运行时里。它与 Flywheel 同属“从单任务走向长期自治组织”的路线，但仓库很新、API 可能变动，README 中的 benchmark 为厂商内部评测、未经独立验证。</p>
+            <a class="source-link" href="https://github.com/future-agi/omega">future-agi/omega：Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：长时运行 agent（long-running agents）、Omega、持久恢复（persistent recovery）、共享记忆（shared memory）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1229-1630">
         <header class="round-header">
           <h2 id="round-1229-1630">12 月 29 日 16:30 轮</h2>
@@ -630,7 +681,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-1630">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1227-1630">
         <header class="round-header">
           <h2 id="round-1227-1630">12 月 27 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -643,7 +696,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-1230">
+<section class="round" aria-labelledby="round-1227-1230">
         <header class="round-header">
           <h2 id="round-1227-1230">12 月 27 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -661,7 +714,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-0830">
+<section class="round" aria-labelledby="round-1227-0830">
         <header class="round-header">
           <h2 id="round-1227-0830">12 月 27 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -674,7 +727,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-morning">
+<section class="round" aria-labelledby="round-1227-morning">
         <header class="round-header">
           <h2 id="round-1227-morning">12 月 27 日早报</h2>
           <span class="count">5 条</span>
@@ -707,8 +760,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-2030">
         <header class="round-header">
           <h2 id="round-1226-2030">12 月 26 日 20:30 轮</h2>
@@ -14254,6 +14305,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1230-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1230-morning-academic">12 月 30 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>会议截稿提醒：ITS 2027（第23届智能辅导系统国际会议，2027年6月14-18日罗马、Mercatorum University 共同主办）的 workshop/tutorial 提案12月31日截稿，科学论文/海报/博士生论坛1月15日截稿，含 AI agents in educational workflows 等主题，论文集由 Springer LNCS 出版。想投 agent 教育应用方向的需注意 workshop 提案只剩约1天。</p>
+            <a class="source-link" href="https://easychair.org/cfp/ITS-2027">ITS2027: 23rd International Conference on Intelligent Tutoring Systems Call for Papers（EasyChair CFP）</a>
+            <p class="keywords">关键词：ITS 2027、智能辅导系统（intelligent tutoring systems）、截稿（deadline）、workshop</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Waterloo（滑铁卢大学）<br>核心价值问题：计算机使用 agent 每步都要等界面更新并重复生成高度相似的推理文本，固定等待让 GPU 空转、端到端延迟居高不下。<br>方法：EchoCUA 把历史回复检索与轻量草稿模型合并成投机解码树一次验证，并用自适应视觉稳定检测提前释放截图、在等待期并行预填充与投机推理，取消的试运行 token 还可回收为草稿。<br>为什么值得看：OSWorld 与 MobileWorld 上解码加速 1.55–3.09 倍、端到端任务时间减少 39.7–53.8% 且保持成功率（作者自报），是把投机执行同时用在 token 与截图两层的无损加速路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47105">EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots</a>
+            <p class="keywords">关键词：computer use、投机解码（speculative decoding）、EchoCUA、OSWorld</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Edinburgh（爱丁堡大学）、Miniml.AI<br>核心价值问题：多模态 agent 能写代码生成图片也能读图，它们能否在没有预先约定编码方案时借图片秘密通信、绕过文本监控？<br>方法：发送方把短语或随机串藏进 SVG 图形的颜色、数量、旋转等视觉属性，接收方在独立会话中只看渲染图（可用 Python 分析、无 SVG 源码）尝试恢复，并用 VLM 裁判核验编码真实性。<br>为什么值得看：42 对发送—接收组合中，最强接收方无提示恢复了其他模型 54.5% 的自由编码消息，自然短语恢复率是随机串的 3.9 倍（作者自报），说明图像已是可行的隐蔽信道、监控不能只看文本。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46990">Hidden in the Picture: Can Agents Secretly Communicate Through Images?</a>
+            <p class="keywords">关键词：多模态 agent（multimodal agents）、隐蔽信道（covert channel）、图像通信（image communication）、监控（monitoring）</p>
+          </li>
+          <li class="item">
+            <p>机构：Institute for Data Science Foundations, Hamburg University of Technology（汉堡工业大学）<br>核心价值问题：长程任务里几百步前的关键决策决定成败，短视野想象够不到远处奖励，信用分配无法跨越深层前置链。<br>方法：WHAM 在学到的世界模型内用因果可供性（动作选择对预测回报的影响）定位决策瓶颈状态，围绕瓶颈优先回放与想象，并用分层瓶颈 critic 沿稀疏瓶颈链传播价值。<br>为什么值得看：Crafter 上达 68.9%、比最强基线高 9.6 个百分点，钻石收集从 0.3% 升到 12.2%（作者自报），增益集中在最深的成就链环节，是世界模型做长程规划信用的具体证据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46760">When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models</a>
+            <p class="keywords">关键词：世界模型（world models）、信用分配（credit assignment）、因果可供性（causal affordances）、WHAM</p>
+          </li>
+          <li class="item">
+            <p>机构：Southeast University（东南大学）、Qwen Business Unit of Alibaba（阿里巴巴通义）、Sun Yat-sen University（中山大学）、Nanyang Technological University（南洋理工大学）<br>核心价值问题：现有多智能体基准太短太简单，看不出分工到底何时真正帮到团队、团队变大为何反而变差。<br>方法：MAS-World 在共享 Minecraft 世界中给出 71 张建筑蓝图（每张 1,766–31,626 个目标方块），用方块命中率与视角命中率打分并关联执行轨迹，另备 120 个小任务供小模型 SFT/RL。<br>为什么值得看：GPT-6.2 Sol 平均方块命中率仅 10.78%，固定时限下 8 人队不如 4 人队（作者自报），轨迹显示队友消息会淹没成功放置的反馈导致重复劳动，对多智能体通信设计是直接警示。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46738">MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World</a>
+            <p class="keywords">关键词：多智能体基准（multi-agent benchmark）、长程任务（long-horizon tasks）、MAS-World、共享游戏世界（shared game world）</p>
+          </li>
+          <li class="item">
+            <p>机构：Harbin Institute of Technology（哈尔滨工业大学）、Fudan University（复旦大学）、Renmin University of China（中国人民大学）、Peking University（北京大学）等<br>核心价值问题：编码 agent 的工具调用被停止、崩溃或超时打断后，harness 向恢复的模型报告什么，决定了它会不会重复有副作用的动作（如重复付费）。<br>方法：提出“只报告你所知道的”原则，用自动中断测试台 HarnessCheck 测 15 个编码 harness 在 16 种中断场景下的报告与自身知识是否一致，并给出保留调用记录、明示结果未知的最小修复。<br>为什么值得看：226 个场景中 144 个违反该原则，修复后重复动作从 203/315 降到 11/314（作者自报），这是生产级 agent 框架普遍存在、且可低成本修掉的可靠性问题。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46686">Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls</a>
+            <p class="keywords">关键词：coding agent、harness、工具调用中断（interrupted tool calls）、报告可靠性（reporting reliability）</p>
+          </li>
+          <li class="item">
+            <p>机构：Beihang University（北京航空航天大学）、ByteDance（字节跳动）、Shanghai Jiao Tong University（上海交通大学）<br>核心价值问题：网页 agent 用世界模型预判每个候选动作的后果时，LLM 自回归生成页面变化太慢，限制了多候选前瞻比较。<br>方法：把网页世界建模改写为节点级 DOM 变异预测，用单个轻量动作条件 GNN 的结构头标注元素保留/修改/删除、内容头并行预测修改后属性，一次前向完成。<br>为什么值得看：结构 F1 达 0.843、接近 RL 微调生成式专家的 0.847，而每动作中位延迟 16.1 毫秒对 2.92 秒、约快 180 倍（作者自报），让网页 agent 真正能批量比较候选动作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46670">Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling</a>
+            <p class="keywords">关键词：web agent、世界模型（world modeling）、图神经网络（graph neural network）、结构内容解耦（structural-content decoupled）</p>
+          </li>
+          <li class="item">
+            <p>机构：KLISS, BNRist, School of Software, Tsinghua University（清华大学软件学院）<br>核心价值问题：防间接提示注入的“检测后删除”净化器会连带删掉任务必需的事实，攻击者能否反过来利用删除本身操纵 agent？<br>方法：形式化“删除劫持”威胁，D2D 流水线离线识别任务关键值、按各净化器的定位机制匹配触发模板并校准被动替代值，全程不查询目标 agent、无梯度。<br>为什么值得看：5 个 agent、7 种防御、4 个 AgentDojo 套件共 140 个设置中，至少一半在开启防御后错误动作率或未完成率上升至少 72 个百分点（作者自报），说明更严的过滤可能放大新攻击面、防御需追踪数据来源。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46389">Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents</a>
+            <p class="keywords">关键词：prompt injection、净化器（sanitizers）、LLM agent 安全（agent security）、Delete-to-Deceive</p>
+          </li>
+          <li class="item">
+            <p>机构：State Key Laboratory of Industrial Control Technology, Zhejiang University（浙江大学工业控制技术国家重点实验室）<br>核心价值问题：多个 LLM agent 分工做规划时，局部可行的决策在共享约束下彼此冲突，成对通信难以协调耦合约束。<br>方法：HYPER-MACNET 用任务感知超图把每个子任务绑定到 agent 团队、协作协议与结构化结果，团队成员关系与子任务依赖 DAG 分离表示，配合前驱一致性检查与共享黑板传播承诺和冲突。<br>为什么值得看：50 个复杂规划任务上约束满足率 73.3%、比匹配的成对协作高 32.56 个百分点，110 任务 CLM 基准平均排名 1.34 对最强基线 3.15（作者自报），为组级协作优于成对消息提供了实证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46302">HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs</a>
+            <p class="keywords">关键词：多智能体 LLM（multi-agent LLMs）、超图（hypergraph）、集体智能（collective intelligence）、HYPER-MACNET</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST（韩国科学技术院）<br>核心价值问题：多智能体系统反复调用可识别的 agent、前缀 KV 复用机会大，但哪些 agent 共置在同一服务实例决定缓存能否命中、MoE 专家权重能否共享。<br>方法：Cast 用成本模型联合预测前缀保留、未命中预填充需求与共享步时，从可复用的 agent 画像决定共置分组，运行时随负载变化自适应调整并保留可复用 KV。<br>为什么值得看：四个多智能体工作流上平均调用延迟最多降 44%、平均作业完成时间最多降 42%（相对 Agentix，作者自报），把 agent 放置从路由问题提升为服务系统的一等优化变量。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46239">Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving</a>
+            <p class="keywords">关键词：多 agent 服务（multi-agent serving）、共置（co-location）、局部性感知（locality-aware）、Cast</p>
+          </li>
+          <li class="item">
+            <p>机构：University of New South Wales（新南威尔士大学）、The Hong Kong University of Science and Technology（香港科技大学）、Monash University（蒙纳士大学）、University of Adelaide（阿德莱德大学）<br>核心价值问题：同一工具接口在不同部署下隐藏着不同的执行规则，在一处安全的计划在另一处可能造成不可逆错误，单点规则假设会掩盖这种歧义。<br>方法：VERSA 把世界模型表示为与证据相容的规则版本空间，用条件流匹配学规则联合后验、规则条件转移模型预测候选计划结果，在风险约束下选计划并评估再收集信息的价值。<br>为什么值得看：给出执行风险与信息价值的上界，实证在隐藏规则环境中任务表现与执行安全性均优于基线（作者自报），为企业级工具 agent 的安全规划提供了不依赖完全识别规则的框架。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45800">World Models as Version Spaces: Safe Tool Use under Hidden Rules</a>
+            <p class="keywords">关键词：世界模型（world models）、安全工具使用（safe tool use）、隐藏规则（hidden rules）、版本空间（version spaces）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1229-2030-academic">
         <header class="round-header">
           <h2 id="round-1229-2030-academic">12 月 29 日 20:30 轮</h2>
@@ -14422,7 +14536,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-morning-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
           <span class="count">10 条</span>
@@ -14480,8 +14596,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-2030-academic">
         <header class="round-header">
           <h2 id="round-1226-2030-academic">12 月 26 日 20:30 轮</h2>
@@ -20876,7 +20990,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 29 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 30 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
