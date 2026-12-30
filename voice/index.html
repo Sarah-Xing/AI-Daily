@@ -383,6 +383,49 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1230-morning">
+        <header class="round-header">
+          <h2 id="round-1230-morning">12 月 30 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>阿里 12 月 30 日发布 Qwen-Audio-4 系列三款专项模型：Live 为原生全双工实时交互（边听边说、可在连续对话中执行/修改/取消任务，Live 起价 0.18 元/分钟），TTS 支持 138 种语言与 24 种方言、据阿里称登顶 Artificial Analysis 语音合成与声音复刻榜（Artificial Analysis 的 LinkedIn 帖亦称其英文 TTS 榜第一），ASR 扩展至 153 种语言并支持实时分角色转写与视觉上下文辅助识别；部分后训练在平头哥真武 810 芯片上完成，三款均经千问 AI 平台提供 API、也可经 CosyVoice 体验。榜单与评测数字为厂商口径、未经独立验证；未找到阿里官方发布页原文，故用媒体链接并注明为媒体消息（报道称原文由阿里提供）。</p>
+            <a class="source-link" href="https://www.ithome.com/1/049/674.htm">阿里发布新一代语音模型 Qwen-Audio-4，语音合成登顶全球第一（IT之家，媒体消息）</a>
+            <p class="keywords">关键词：Qwen-Audio-4、全双工语音（full-duplex speech）、TTS、ASR</p>
+          </li>
+          <li class="item">
+            <p>TelegramMessenger/TinyASR 在 12 月 30 日 HF 快照中居 trending 模型首位：轻量多语种 ASR 库与 INT4 量化模型集，每模型约 30–38 MiB、覆盖约 75 种语言，可跑移动/桌面/浏览器（WebAssembly），另有 float32 checkpoint 供微调。值得看的是端侧 ASR 的体积/多语种取舍与 YODAS v3 训练路线；注意其 fork/转换仓库 12 月 28 日已出现，原始发布时间以模型卡为准，性能数字为项目自报。</p>
+            <a class="source-link" href="https://huggingface.co/TelegramMessenger/TinyASR">TelegramMessenger/TinyASR — 轻量多语种语音识别模型集（Hugging Face）</a>
+            <p class="keywords">关键词：TinyASR、端侧 ASR（on-device ASR）、多语种（multilingual）、INT4 量化（INT4 quantization）</p>
+          </li>
+          <li class="item">
+            <p>Brooke Hopkins 分享 Coval Voice AI Report：音频质量如何改变语音转文字准确率——34 个 STT 模型在干净录音棚音频上中位 WER 2.5%，低质量音频上升至 7.2%。对选型与评测的提醒很直接：只用干净音频测出的榜单会系统性高估生产环境表现。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7544069803033133056/">Brooke Hopkins：Coval Voice AI Report——音频质量对 STT 准确率的影响</a>
+            <p class="keywords">关键词：Coval、STT、音频质量（audio quality）、WER</p>
+          </li>
+          <li class="item">
+            <p>ElevenLabs 分享一则声音修复故事：Barbara Bergin 2025 年确诊后用 AI 修复了自己的声音。属品牌故事而非产品发布，但能看到语音克隆在医疗/无障碍场景的实际落地叙事。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/in-2025-barbara-bergin-was-diagnosed-with-ugcPost-7541853832256049152-tPLj/">ElevenLabs：Barbara Bergin 用 AI 修复声音的故事</a>
+            <p class="keywords">关键词：声音修复（voice restoration）、语音克隆（voice cloning）、ElevenLabs、无障碍（accessibility）</p>
+          </li>
+          <li class="item">
+            <p>Olewave 发布说话人分离（speaker diarization）相关帖子（Wei Chu 同步分享同一内容），聚焦 speech AI / ASR 场景下的 diarization。帖子细节以原文为准，值得留意其在真实通话音频上的分离效果口径。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/speakerdiarization-speechai-asr-share-7543977148068548609-2uu6/">Olewave：说话人分离与语音 AI / ASR 动态</a>
+            <p class="keywords">关键词：说话人分离（speaker diarization）、Olewave、ASR、通话音频（call audio）</p>
+          </li>
+          <li class="item">
+            <p>Coval 的 ElevenLabs Wrapped：对其 10 个 STT/TTS 模型做基准回顾，STT 从 Scribe v2 Realtime 到 Scribe v3 Live 提速 47%（Coval 自报口径，未经独立验证）。可作为 ElevenLabs 实时转写迭代速度的一个侧面参照。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:share:7543737651955245057/">Coval ElevenLabs Wrapped：10 个 STT/TTS 模型基准与 Scribe v3 Live 提速</a>
+            <p class="keywords">关键词：Coval、Scribe v3 Live、STT 基准（STT benchmark）、实时转写（realtime transcription）</p>
+          </li>
+          <li class="item">
+            <p>Anam 重构了其 avatar 的 Pipecat transport，包含 avatar 转写（transcriptions）支持。对做实时数字人/语音 agent 的人，Pipecat 传输层如何与 avatar 渲染、转写对齐是个可参考的工程样本。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/a-rebuilt-pipecat-transport-for-anam-avatars-share-7543358879104135168-SU5G/">Anam：为 avatar 重构 Pipecat transport（含转写支持）</a>
+            <p class="keywords">关键词：Anam、Pipecat、avatar、转写（transcriptions）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1229-1630">
         <header class="round-header">
           <h2 id="round-1229-1630">12 月 29 日 16:30 轮</h2>
@@ -569,7 +612,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-1630">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1227-1630">
         <header class="round-header">
           <h2 id="round-1227-1630">12 月 27 日 16:30 轮</h2>
           <span class="count">3 条</span>
@@ -592,7 +637,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-1230">
+<section class="round" aria-labelledby="round-1227-1230">
         <header class="round-header">
           <h2 id="round-1227-1230">12 月 27 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -605,7 +650,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-morning">
+<section class="round" aria-labelledby="round-1227-morning">
         <header class="round-header">
           <h2 id="round-1227-morning">12 月 27 日早报</h2>
           <span class="count">4 条</span>
@@ -633,8 +678,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-morning">
         <header class="round-header">
           <h2 id="round-1226-morning">12 月 26 日早报</h2>
@@ -8811,6 +8854,79 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1230-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1230-morning-academic">12 月 30 日早报</h2>
+          <span class="count">13 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Interspeech 2027 预选 challenge RIMAY（Puno Quechua 语音识别与合成）发出第 2 次征集：ASR 赛道转写约 5 小时盲测音频、TTS 赛道合成约 200 句匿名语音；注册 2027 年 1 月 11 日截止，盲测数据 1 月 13 日放出，提交 1 月 31 日截止，系统描述论文 2 月 9 日随 Interspeech 截稿。低资源语言 ASR/TTS 的完整评测闭环，适合关注小语种与数据稀缺方法的读者。另：Interspeech 2027 tutorial 提案 2027 年 2 月 5 日截止、卫星活动提案 1 月 8 日截止；未发现值得推的新高校/大厂语音课程。</p>
+            <a class="source-link" href="https://quechuabase.github.io/rimay-challenge/">RIMAY Challenge — Speech Recognition and Synthesis for Puno Quechua（Interspeech 2027 Challenge）</a>
+            <p class="keywords">关键词：Interspeech 2027、RIMAY、低资源语言（low-resource language）、ASR/TTS</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、华为<br>核心价值问题：截断预训练语音编码器能省推理成本，但对神经音频编码的鲁棒性影响不明——编码器越深，伪造检测就一定越好吗？<br>方法：冻结 WavLM Large 并在不同深度截断、各自训练注意力统计池化头，在 ASVspoof 2021 deepfake 基准上对同一批语句做配对评测，比较 EnCodec 与 Descript Audio Codec、不同码率下的等错误率（EER）与误报。<br>为什么值得看：保留前三分之一编码器即可把中位推理延迟降 46%、平均 EER 4.47%；更关键的是深度效应随 codec 反转——EnCodec 下越深 EER 越低，DAC 6 kb/s 下越深 EER 越高，EnCodec 码率翻倍还会逆转两深度的排名。部署侧选层数不能只看干净语音精度，必须按实际传输 codec 与码率测。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46938">When Does Encoder Depth Improve Speech Deepfake Detection? A Study Across Neural Audio Codecs and Bitrates</a>
+            <p class="keywords">关键词：深度伪造检测（deepfake detection）、神经音频编码（neural audio codec）、WavLM、EER</p>
+          </li>
+          <li class="item">
+            <p>机构：谢菲尔德大学（University of Sheffield）计算机科学系<br>核心价值问题：构音障碍语音个体差异极大、数据稀缺，ASR 很难泛化到未见说话人；长录音里同一说话人的重复样本能否在测试时无监督自适应？<br>方法：把 Speech Accessibility Project 中同一说话人的短句拼接成长录音，比较两种长上下文适应法——in-context adaptation（ICA，靠超长输入隐式适应）与 test-time self-training（TTST，用模型自身预测更新模型），均只用当前录音、无需标注。<br>为什么值得看：两种方法在所有设置下都改善识别：零样本时 TTST 最好、WER 相对降幅最高 18.8%；微调后 ICA 最好、平均相对降幅最高 18%，ALS 说话人微调后适应收益超 25%。对无障碍 ASR 是可直接落地的测试时适应路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46818">Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech</a>
+            <p class="keywords">关键词：构音障碍语音（dysarthric speech）、长上下文适应（long-context adaptation）、测试时自训练（test-time self-training）、ASR</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、上海交通大学、中国科学院大学、复旦大学<br>核心价值问题：机器人 agent 通常等用户说完才反应，但用户何时开口、是否开口被当作给定——人只能对自己知道的步骤提出异议。<br>方法：DuoRUA 是全双工机器人 agent：一知道下一步就先说出来，边说边动边听回答，只修改回答所指的那一步；嘴、耳、手共享同一时钟与一份由视觉语言模型写出的带版本号和&quot;不可逆点&quot;的议程。在仿真中以合成语音、模拟用户测试（多数测试物体位置已知）。<br>为什么值得看：首选错误时，提前一句话把按时成功率从 44.0% 提到 67.8%，约等于&quot;完美耳朵&quot;的收益，因为用户更常、更早开口；说话时关麦要付出 46.1 个百分点的代价，证明全双工监听不可省。对语音 agent 的交互设计是个干净的实证：先播报意图本身就能改变用户行为。注：结果为仿真口径。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46803">DuoRUA: Full-Duplex Human-Robot Interaction While Acting</a>
+            <p class="keywords">关键词：全双工（full-duplex）、机器人 agent（robot agent）、DuoRUA、意图播报（intent announcement）</p>
+          </li>
+          <li class="item">
+            <p>机构：深圳河套学院、香港中文大学（深圳）、哈尔滨工业大学（深圳）<br>核心价值问题：全双工多模态助手需要&quot;边看边听边说&quot;的数据，但大规模、能刻画语音与不断变化的视觉场景持续对齐的开放数据集几乎没有。<br>方法：VisualFD 框架从 170 万源视频中筛选适合持续交互的视频，用 62 万用户画像构建分层视觉上下文，再以 Streaming Causal Vision-Speech Rollout 把对话与视频展开因果同步，合成 27.3K 小时、近 60 万段对话（30 万真实视频、中英均衡），并配 VisualFD-Bench 基准。<br>为什么值得看：80.8% 的对话含打断或句中自我修正、95.5% 的打断有视觉依据，正是现有语音全双工数据缺的行为；用它微调 MiniCPM-o 4.5 后意图跟踪 70%→81%、实时自我修正成功率 8.16%→15.31%，且在四个流式视频基准与 HumDial-FDBench（平均 +11.00 分）上都有跨任务增益。是目前少有的音视频全双工规模数据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46430">VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout</a>
+            <p class="keywords">关键词：音视频全双工（audio-visual full-duplex）、VisualFD、打断（interruption）、流式对话（streaming dialogue）</p>
+          </li>
+          <li class="item">
+            <p>机构：Naseej Innovation Lab（沙特 Naseej 技术公司，利雅得）<br>核心价值问题：海湾阿拉伯语方言（尤其沙特中部的 Najdi）在端到端语音模型里严重缺席，能否用极少可训练参数把现成音频大模型改造成方言语音到语音助手？<br>方法：NAJD 在一个已发布的 20 亿参数音频语言模型上冻结语言模型，只训 24.1M 参数（约 1.4%）：冻结的阿拉伯语自监督编码器加小适配器负责听，低秩适配器负责答，说话模块单独训练、答完才开启以免改动文本；并给出针对小 talker 的受控偏好优化。<br>为什么值得看：留出 Najdi 语音 CER 从 64.0% 降到 7.7%（六个系统第二低），复述问题式回复从 85% 降到至多 2%，500 个口语问题答对率 26.6% 对基线 1.2%。是低资源方言 S2S 的参数高效范例，也实证了标准偏好优化在小语音头上会失效。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46332">NAJD: A Parameter-Efficient End-to-End Speech-to-Speech Assistant for Gulf Arabic with a Focus on Najdi</a>
+            <p class="keywords">关键词：海湾阿拉伯语（Gulf Arabic）、语音到语音（speech-to-speech）、参数高效（parameter-efficient）、NAJD</p>
+          </li>
+          <li class="item">
+            <p>机构：国立台湾师范大学、国立暨南国际大学<br>核心价值问题：基于语音语言模型（SLM）的说话人日志与识别（SDR，&quot;谁在何时说了什么&quot;）在重叠语音区域性能封顶，转写与日志精度同时受损。<br>方法：RAPTORS 给骨干 LLM 注入重叠声学线索：提出 overlap event vector 适配重叠区域的语音表征，可对接任意现成的重叠语音检测器，并用扰动训练增强对检测错误的鲁棒性。<br>为什么值得看：在 AMI-SDM 与 AliMeeting 上、跨不同水平的重叠检测器都优于多个前沿基线。把&quot;重叠&quot;做成显式声学提示而非指望 LLM 自己悟，是 SLM 化 SDR 的一条实用补强路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46221">RAPTORS: Overlap-aware Speech-augmented Language Modeling for Speaker Diarization and Recognition via Overlap Event Vector</a>
+            <p class="keywords">关键词：说话人分离（speaker diarization）、重叠语音（overlap-aware）、语音增强语言模型（speech-augmented LM）、RAPTORS</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学、巴勒莫大学<br>核心价值问题：会议录音里除了说话人，还有反复出现的非语音声音（铃声、键盘、笑声等）；能否在无说话人注册、无预定义事件词表的情况下，把两者一起做匿名日志？<br>方法：UniDiar 从单通道音频同时预测说话人轨与声音事件轨：两类 query 在共享解码器中交互、各有输出头、用置换不变匹配训练，在每个窗口内按说话人/声音类别分组。<br>为什么值得看：三个会议语料上说话人 DER 宏平均 13.30%，几乎不输纯说话人基线的 13.06%，同一模型在 DESED 上音频 DER 38.31%；合成混合上事件 DER 比&quot;学习 query 角色&quot;的系统低 1.94 个百分点、说话人 DER 只贵 0.10。证明说话人与声音事件可以共用一套匿名轨机制，通用声音分离与日志的边界在融合。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.46179">UniDiar: Joint Diarization of Speakers and Anonymous Sound Events</a>
+            <p class="keywords">关键词：说话人分离（speaker diarization）、声音事件（sound events）、联合分离（joint diarization）、UniDiar</p>
+          </li>
+          <li class="item">
+            <p>机构：首尔市立大学（University of Seoul）AI 系<br>核心价值问题：目标说话人提取（TSE）通常假设有干净的目标注册语音，噪声多说话人环境里拿不到；正/负注册（目标在场/不在场的一对录音）此前只有判别式方法，生成式方法未被探索。<br>方法：首个面向正/负注册的 flow-based TSE：用估计的混合比例做一步推理，配 MR-Jitter 抗混合比例估计误差、DualDSO 做端点与轨迹双监督、DSSS 采样策略兼顾说话人重复曝光与多样性。<br>为什么值得看：四种混合/注册条件下 SI-SNRi 比正/负注册基线高 2.32–2.41 dB，STOI 与 DNSMOS 一致提升。把生成式 TSE 的强项带进更现实的注册设定，一步推理也兼顾了延迟。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45974">Flow-Based Target Speaker Extraction with Positive and Negative Enrollments</a>
+            <p class="keywords">关键词：目标说话人提取（target speaker extraction）、流匹配（flow-based）、正负注册（positive/negative enrollments）、语音分离（speech separation）</p>
+          </li>
+          <li class="item">
+            <p>机构：电子科技大学、上海交通大学、阿里巴巴<br>核心价值问题：双语歌声转换要在极端发声韵律下解耦音素内容、旋律与说话人身份：语义表征在变调长元音上丢声学连续性，全残差 codec 又在局部片段泄漏源音色，扩散式方法还依赖整句上下文、做不了统一流式。<br>方法：TideSVC 是单 checkpoint 的中英歌声转换模型，离线与有界上下文流式共用：基于 codec 子空间探针把源输入限制在内容码本并加多语言音素/身份监督，Relative Pitch-Aware Neighborhood Interaction 保跨音高连续性，参考相对对齐与确定性去噪器权重融合零推理成本地平衡身份、音高与自然度。<br>为什么值得看：双语基准、跨音域与变调压力审计、16 人盲听中客观相似度与音高保真居首、局部音色泄漏更低、人类自然度第一；流式模式 RTF 0.035、计算 TTFB 10.1 ms、RTX 4090 上显存 0.68 GiB，代码与 demo 已公开。流式歌声转换的延迟指标很能打。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45736">TideSVC: Disentangled Bilingual Singing Voice Conversion with Pitch-Aware Interaction and Unified Streaming</a>
+            <p class="keywords">关键词：歌唱语音转换（singing voice conversion）、双语（bilingual）、流式（streaming）、TideSVC</p>
+          </li>
+          <li class="item">
+            <p>机构：香港科技大学（广州）、OneRobotics<br>核心价值问题：多模态基础模型仍是&quot;停-等&quot;半双工，请求之间又盲又聋；拼凑语音/视觉/规划模型会割裂上下文、放大转写错误，每帧跑全层又太慢且 KV cache 线性增长。<br>方法：OmniRUA 把持续监听、原生语音打断与有界记忆统一进一个混合视觉语言模型：词表锚定的语音桥加 token 门控适配器（保非音频输出）、中层早退加异步 KV 回填、O(1) 分层记忆加打断回滚（不谎称未说出口的话已说）。<br>为什么值得看：12 个未见双语音频测试中 27B 版在 10 dB 噪声英文指令上比外接 ASR 管线高 13.7–27.5 个百分点、零误停；9B 单卡（RTX 5090）以 27–35 Hz 监听、57–85 ms 发出停臂指令，六个实时桌面任务成功率 86.7%–100%。注：厂商/作者自报数字，未经独立验证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.45239">OmniRUA: A Unified Model for Real-Time and Full-Duplex Robot-Use Agents</a>
+            <p class="keywords">关键词：机器人 agent（robot-use agents）、全双工（full-duplex）、实时（real-time）、OmniRUA</p>
+          </li>
+          <li class="item">
+            <p>机构：Knowledge Work Inc.<br>核心价值问题：会议转写读者靠文本行动，ASR 错误严重程度天差地别（漏语气词无害、否定翻转致命），但 CER 把每个错误等权计数——按情境划分的严重程度分级与人类判断对得上吗？<br>方法：构造 112 条各含单个错误的日本商务会话转写，请真人给三档分级并打 0–10 分，与 LLM 分级、CER、BERTScore、句嵌入距离逐一对照。<br>为什么值得看：LLM 分级与人类多数一致率 79%（最高档几乎全对），LLM 分数与人类分数相关 0.92、约 20 条人类标注即可校准其水平偏移；CER 与 BERTScore 则不跟随人类分数。给&quot;用 LLM 当 ASR 错误严重度裁判&quot;提供了受控实证，也说明最高档内否定翻转比日期/专名/条件更严重。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44355">Do Situational Severity Tiers for ASR Errors Match Human Judgment?: A Controlled Single-Error Study of Japanese Business Conversations</a>
+            <p class="keywords">关键词：ASR 错误（ASR errors）、严重程度（severity tiers）、人类判断（human judgment）、日语（Japanese）</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学、西湖大学、天津大学、西湖高等研究院<br>核心价值问题：混响损害语音质量、可懂度与下游 ASR；变分贝叶斯推断式去混响此前主要靠神经语音先验引导，推断起点离目标远、收敛慢。<br>方法：VING 在卷积传递函数（CTF）近似下建概率信号模型做 MAP 估计，用多任务网络同时提供神经语音先验与神经初始化（多方面引导），并按混响程度自适应调整 CTF 长度分配算力。<br>为什么值得看：PESQ、ESTOI 与 WER 全面优于已有方法；&quot;初始化+先验&quot;双引导和混响感知算力分配是信号处理与神经网络结合的干净改进，对室内语音通信与人机交互的去混响有直接参考价值。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.44178">Variational Bayesian Inference with Multi-Aspect Neural Guidance for Speech Dereverberation</a>
+            <p class="keywords">关键词：语音去混响（speech dereverberation）、变分贝叶斯（variational Bayesian）、神经引导（neural guidance）、多方面（multi-aspect）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1229-morning-academic">
         <header class="round-header">
           <h2 id="round-1229-morning-academic">12 月 29 日早报</h2>
@@ -8908,7 +9024,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1227-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 27 日及之前）</summary>
+<section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
           <span class="count">1 条</span>
@@ -8921,8 +9039,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 26 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-0830-academic">
         <header class="round-header">
           <h2 id="round-1226-0830-academic">12 月 26 日 08:30 轮</h2>
@@ -13620,7 +13736,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 29 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 30 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
