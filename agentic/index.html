@@ -383,6 +383,57 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1231-0830">
+        <header class="round-header">
+          <h2 id="round-1231-0830">12 月 31 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Alan Paris 以《Twenty-Five Agents and a Dispatcher》讨论 agent 授权边界：他提到 JPMorgan 12 月 17 日披露了一个在 25 个以上 agent 之间做选择的 AI 协调器，并对照 Robinhood agent 默认需人工批准等做法，提出董事会应追问的五个问题。调度器越强，&quot;谁批准、授权到哪一步结束&quot;越是企业 agent 落地的核心治理问题。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7544430421141401600/">Alan Paris：AGENT AUTHORITY: Twenty-Five Agents and a Dispatcher——25 个以上 agent 与一个调度器的授权边界</a>
+            <p class="keywords">关键词：agent 授权（agent authority）、调度器（dispatcher）、治理（governance）、人工批准（human approval）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1231-morning">
+        <header class="round-header">
+          <h2 id="round-1231-morning">12 月 31 日早报</h2>
+          <span class="count">6 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>腾讯云 12 月 31 日预告开源 agent 沙箱 Cube Sandbox 1.0 即将 GA：每个 agent 在独立 microVM（RustVMM+KVM、自带内核）里跑代码和工具调用，1.0 补上持久工作区、空闲暂停/跨节点恢复与生产集群运维，兼容 E2B SDK 接口、Apache-2.0。它值得看的是把长时 agent 的执行环境做成可自托管的基础设施；官方称单沙箱冷启动平均低于 60 毫秒、底层技术累计约 100 亿次生产调用，均为厂商自报、未经独立验证，且 1.0 尚未正式发布、无确切日期，主机故障冷重建不恢复进程内存。</p>
+            <a class="source-link" href="https://github.com/TencentCloud/CubeSandbox">TencentCloud/CubeSandbox：Open-source elastic sandbox platform for AI agents（GitHub 官方仓库，12 月 31 日 PRNewswire 厂商预告）</a>
+            <p class="keywords">关键词：Cube Sandbox、agent 沙箱（agent sandbox）、microVM、腾讯云（Tencent Cloud）</p>
+          </li>
+          <li class="item">
+            <p>华为云企业级 agent 平台 AgentArts 按此前官方公告于 12 月 30 日在中国以外市场正式商用，与开源版 openJiuwen 共享内核，官方称两者开放 5,000+ 通用 MCP 资产与 1,000+ 行业资产，支持拖拽低代码与代码两种构建方式。值得看的是大厂 agent 平台从发布会演示进入可采购、可比价阶段，数据驻留与模型选择成为选型变量；资产数量与已服务企业数为厂商自报、未经独立验证，12 月 30 日商用日期源自华为官方 9 月公告的既定计划、媒体 12 月 31 日确认已到该日期。</p>
+            <a class="source-link" href="https://www.huaweicloud.com/intl/en-us/news/20260918131810473.html">Huawei Cloud Rolls Out Enterprise AI Products Across the Board, Building an Open Agentic Cloud（华为云官方公告，载明 AgentArts 12 月 30 日海外商用）</a>
+            <p class="keywords">关键词：AgentArts、华为云（Huawei Cloud）、企业 agent 平台（enterprise agent platform）、MCP</p>
+          </li>
+          <li class="item">
+            <p>中国电信星辰 AGI 实验室 12 月 30 日在 Hugging Face 开源 Xing4.1-Flash（Apache-2.0）：285B 总参数、17B 激活的稀疏 MoE，原生 1M 上下文，面向 agentic coding 与长程 agent 任务，提供转换后的 PyTorch safetensors 供 vLLM/SGLang 加载。官方称其在 8,192 张华为昇腾 910C 上用 MindSpore 训练、Terminal-Bench 4.1 得 50 分，训练规模与基准多为厂商自报、未经独立验证；BF16 权重约 572GB、无托管 API，实际部署门槛是服务器级硬件。（一手 Hugging Face 模型卡链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://growthengineer.ai/news/china-telecom-open-sources-285b-xing4-1-flash-trained-on-huawei-ascend">China Telecom open-sources 285B Xing4.1-Flash trained on Huawei Ascend（媒体报道）</a>
+            <p class="keywords">关键词：Xing4.1-Flash、稀疏 MoE（sparse MoE）、agentic coding、昇腾（Ascend）</p>
+          </li>
+          <li class="item">
+            <p>Cloudflare 12 月 30 日发布 Agents SDK 0.39.0：ai.decision() 新增 Clef 2 与 Clef Omni 决策模型（可传四张以上图片，Omni 还接受音频/视频），兼容 Pi 1.12 与 capnweb 0.13，并修复 Workers AI 回复在未设 maxTokens 时截断于 256 token 的问题。值得注意的是这版带破坏性变更——agents/schedule 改为 agents/schedules/parser、chat 导入迁到 @cloudflare/ai-chat、实验性 WebMCP 入口移除，升级前须先改导入路径。</p>
+            <a class="source-link" href="https://github.com/cloudflare/agents/releases/tag/agents%400.39.0">cloudflare/agents agents@0.39.0 Release（GitHub 官方发布说明）</a>
+            <p class="keywords">关键词：Cloudflare Agents SDK、决策模型（decision models）、Workers AI、WebMCP</p>
+          </li>
+          <li class="item">
+            <p>deepin 12 月 30 日发布 27.0.0 正式版，内置 AI Assistant 向“桌面 Agent OS”迈进一步：可跨桌面规划并执行任务、通过内置浏览器操作网页、跨会话记住偏好并把常用流程存为可复用技能，记忆可查看/编辑/清除。值得看的是操作系统层开始为 agent 提供身份、权限与审计的治理底座，而不只是塞一个聊天框；桌面级执行能力为官方发布说明自述，尚无独立实测验证。</p>
+            <a class="source-link" href="https://www.deepin.org/en/deepin-27-0-0-release/">deepin 27.0.0 Release Note（deepin 官方发布说明）</a>
+            <p class="keywords">关键词：deepin、桌面 Agent OS（desktop Agent OS）、AI Assistant、技能（skills）</p>
+          </li>
+          <li class="item">
+            <p>韩国 Channel Corporation 12 月 30 日宣布个人 AI agent MOMO 将于 2027 年 1 月正式上线，现仅向预注册与邀请用户开放：它通过电话、消息、网站与外部服务代办日常事务，并计划与自家企业客服 agent ALF 做 agent-to-agent 直连，处理售前咨询、改约、退换货等需消费者亲自联系商家的流程。值得看的是 A2A 从协议演示走向“个人 agent 对企业 agent”的真实商务场景；九家合作公司仍是推进中而非已签约集成，确切上线日与定价未公布，能力为厂商声明、未经独立验证。（未检索到可逐字核对的官方公告链接，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://www.ajupress.com/view/20261230100470248">Channel Corporation to Launch AI Agent &#x27;MOMO&#x27; in January（Aju Press 媒体报道）</a>
+            <p class="keywords">关键词：MOMO、个人 agent（personal agents）、agent-to-agent、Channel Corporation</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1230-2030">
         <header class="round-header">
           <h2 id="round-1230-2030">12 月 30 日 20:30 轮</h2>
@@ -610,7 +661,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-2030">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 28 日及之前）</summary>
+<section class="round" aria-labelledby="round-1228-2030">
         <header class="round-header">
           <h2 id="round-1228-2030">12 月 28 日 20:30 轮</h2>
           <span class="count">3 条</span>
@@ -633,7 +686,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-1630">
+<section class="round" aria-labelledby="round-1228-1630">
         <header class="round-header">
           <h2 id="round-1228-1630">12 月 28 日 16:30 轮</h2>
           <span class="count">5 条</span>
@@ -666,7 +719,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-1230">
+<section class="round" aria-labelledby="round-1228-1230">
         <header class="round-header">
           <h2 id="round-1228-1230">12 月 28 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -679,7 +732,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-0830">
+<section class="round" aria-labelledby="round-1228-0830">
         <header class="round-header">
           <h2 id="round-1228-0830">12 月 28 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -692,7 +745,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-morning">
+<section class="round" aria-labelledby="round-1228-morning">
         <header class="round-header">
           <h2 id="round-1228-morning">12 月 28 日早报</h2>
           <span class="count">5 条</span>
@@ -725,8 +778,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1227-1630">
         <header class="round-header">
           <h2 id="round-1227-1630">12 月 27 日 16:30 轮</h2>
@@ -14349,6 +14400,82 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1231-0830-academic">
+        <header class="round-header">
+          <h2 id="round-1231-0830-academic">12 月 31 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：King Abdullah University of Science and Technology (KAUST)<br>核心价值问题：递归自改进靠种群分支搜索时，有用发现散落在不同谱系、没有单个 agent 同时实现，且任务能力与自改进能力被绑在一起继承、反馈信号却不同。<br>方法：Looped-RSI 周期性做种群级 consolidation——汇总整个种群的修改、评测与轨迹证据构造后继 agent，并按后代质量单独 consolidation improver（改进器）；在 Qwen 与 Gemini 模型、多个交互环境上与 HyperAgent 对比。<br>为什么值得看：作者自报在同等或更低推理成本下最佳分数最高达 HyperAgent 的 9.9 倍，还能从全员零奖励的种群里恢复进展、改进器可迁移到未见环境——&quot;集体学到的东西如何遗传&quot;给自改进 agent 提供了一个新机制。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47265v1">Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts</a>
+            <p class="keywords">关键词：Looped-RSI、递归自改进（recursive self-improvement）、种群整合（population consolidation）、自改进 agent（self-improving agents）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-1231-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1231-morning-academic">12 月 31 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>会议截稿提醒：AGORA 2027（The Web Conference 2027 的 Agentic Web 架构、治理、编排与推理研讨会，2027 年 5 月 10 日都柏林线下举行）论文 1 月 4 日（AoE）截稿，只剩约 4 天，主题覆盖 Web agent 架构与标准、多智能体协调、治理与评测，录用论文可进 WWW Companion Proceedings。想投 agentic web 方向的需抓紧，投稿走 OpenReview。</p>
+            <a class="source-link" href="https://agora.univ-tours.fr/">AGORA 2027 — Architectures, Governance, Orchestration and Reasoning for the Agentic Web（研讨会官方站）</a>
+            <p class="keywords">关键词：AGORA 2027、Agentic Web、多智能体协调（multi-agent coordination）、WWW 2027</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Oklahoma、INRIA<br>核心价值问题：工具调用执行前的“再看一眼”检查到底何时有用、检查时该展示什么信息，端到端分数无法拆解。<br>方法：在 BFCL 与 τ-bench 上用 5 个开源权重模型做受控实验，随机化检查时机并改变检查所展示的信息，区分首个错误前后的检查效果。<br>为什么值得看：作者自报，基于发现构建的检查把 Qwen3-8B 在 BFCL 的成功率从 18.1% 提到 39.3%，且无修改迁移到 ToolSandbox 与 τ²-bench 三个领域中的两个也提升；结论是工具应解释拒绝原因并允许试运行。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48948">When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks</a>
+            <p class="keywords">关键词：工具调用检查（pre-execution checks）、tool-using agents、BFCL、τ-bench</p>
+          </li>
+          <li class="item">
+            <p>机构：Microsoft Frontier Co.、University of Oxford<br>核心价值问题：多智能体靠工作流图和类型检查协调，仍会死锁、决策不传播或抢先行动，交互安全性没有保证。<br>方法：ProtoGuard 用多方会话类型（MPST）把交互写成形式化协议，LLM 起草全局协议、经形式化校验与修正后派生各角色契约，运行时以提示、确定性监控、投递前门控和协议感知调度强制执行。<br>为什么值得看：作者自报，宏平均目标完成率从仅技能基线的 4.1% 升至 98.9%，运行时违规投递被消除，平均执行时间从 249.6 秒降到 47.6 秒、token 成本降 91.5%；形式化协议作为随机智能体的执行层值得关注。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48936">ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols</a>
+            <p class="keywords">关键词：ProtoGuard、多方会话类型（MPST）、形式化协议（formal protocols）、多智能体（multi-agent）</p>
+          </li>
+          <li class="item">
+            <p>机构：Peking University、University of Science and Technology of China、Southeast University、Institute of Science Tokyo、National University of Singapore、Shenzhen University、BYD Company Limited<br>核心价值问题：智能体改完 harness（提示、工具、控制逻辑）后做对了题，到底是改动有效还是本来就能做对，自我改进的功劳归因不可靠。<br>方法：EviMap 把任务历史做成共享的实测证据记忆来指导编辑，并把整体增益与单次“修复”分开评估；先在 OfficeQA 独立复测 63 个表观修复。<br>为什么值得看：作者自报，复测发现即使此前全失败的 23 例，原 harness 六次新试验平均通过率也有 31.9%；EviMap 相对 Meta-Harness 基线在 OfficeQA 和 BrowseComp-Plus 分别高 6.3 和 8.6 个百分点。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48915">EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses</a>
+            <p class="keywords">关键词：EviMap、harness 自我改进（self-improving harnesses）、证据记忆（evidence memory）、功劳归因（credit attribution）</p>
+          </li>
+          <li class="item">
+            <p>机构：Shanghai Jiao Tong University、Accio Team, Alibaba Group、Eastern Institute of Technology, Ningbo、Institute of Automation, Chinese Academy of Sciences<br>核心价值问题：computer-use 智能体每次点击前都生成推理轨迹，延迟太高，难以实时反应。<br>方法：SkyCUA 双速框架在共享冻结骨干上学直接动作预测：用可学习 thinking slots 与结构化头一次前向预测点击，把慢教师的动作前隐状态蒸馏进快动作槽，难步骤再路由给冻结模型显式推理并留下短计划。<br>为什么值得看：作者自报，在桌面、网页与移动网页任务上一致降低推理时间，并在多数多步基准上超过原生推理；快慢协作是实时 computer-use 的实用路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48821">SkyCUA: Towards Real-Time Computer-Use Agents</a>
+            <p class="keywords">关键词：SkyCUA、computer-use、实时推理（real-time inference）、双速框架（dual-speed framework）</p>
+          </li>
+          <li class="item">
+            <p>作者：Youtu-VL-GUI Team<br>核心价值问题：开源模型在纯 GUI 控制（只看截图、用鼠标键盘）下仍落后闭源系统，且最强结果常靠 shell 或应用 API，纯屏幕能走多远不清楚。<br>方法：Youtu-VL-GUI 用紧凑模型控制 macOS、Windows、Ubuntu：对可程序验证的演示做选择性轮次 SFT 并与基座合并恢复通用能力，再在真实桌面上用强化学习训练、用前缀树做轮次级信用分配，同一 harness 贯穿数据、训练与评测。<br>为什么值得看：作者自报，macOS 上 MacAgentBench 75.0%、MacArena 89.6% 领跑其比较中的开源模型，Ubuntu OSWorld 2.1 长程工作流 56.1%、Windows Agent Arena 67.5%，且只激活远小于最强开源智能体的参数量；代码与模型将开放。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48633">Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use</a>
+            <p class="keywords">关键词：Youtu-VL-GUI、GUI agent、纯屏幕控制（screen-only control）、OSWorld</p>
+          </li>
+          <li class="item">
+            <p>机构：MangoBoost<br>核心价值问题：长程智能体每轮都烧前沿模型 token，前沿模型单独用最贵、小模型单独用又解得少。<br>方法：TokenArb 免训练的服务层做非对称测试时扩展：前沿模型开启每轮并在不确定时继续写，随后小模型并行生成多个续写尝试、首个有效者直接提交、无需裁判，可叠加在已有大小模型部署之上。<br>为什么值得看：作者自报，在两个开源权重前沿模型、两个小模型与两个智能体基准上，每任务成本比只用前沿模型低 34–65%，解题数为其 85.1–99.5%，折合每美元解题数 1.4–2.9 倍。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48596">Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System</a>
+            <p class="keywords">关键词：TokenArb、测试时扩展（test-time scaling）、大小模型协作（frontier-small model collaboration）、服务成本（serving cost）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of New South Wales、DataCruiser、The Hong Kong University of Science and Technology (Guangzhou)、Mohamed Bin Zayed University of Artificial Intelligence<br>核心价值问题：同伴的成功演示可能与接收方策略冲突，整段照搬反而比没有记忆更差，智能体该向同伴学什么。<br>方法：FLEET 免训练地选择性转移经验：成功轨迹中遮蔽被判定为策略相关的动作及其紧邻结果，失败轨迹仅在有证据指出改法时才生成条件规则，示例与规则结合使用。<br>为什么值得看：作者自报，示例加规则在 11 个程序性转移设置中的 10 个优于单独任一者；策略冲突的 Airline 任务上，Qwen 的违规错误从未编辑演示的 112 次中 63 次降到 16 次。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48281">What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET</a>
+            <p class="keywords">关键词：FLEET、经验转移（experience transfer）、同伴学习（peer learning）、策略冲突（policy conflict）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Oxford、Federal University of Rio Grande do Sul、Linköping University<br>核心价值问题：LLM 在自动规划里多是直接生成计划或写单个组件，能否让现成 AI 智能体从零构建并验证完整的最先进规划器。<br>方法：三个案例分别用不同人机工作流（卡住时给领域提示、编排智能体群、周期性回喂大规模验证结果）开发 HTN 规划器 Hadar、代价最优经典规划器 Orion 与敏捷经典规划器 Altair。<br>为什么值得看：作者自报，每个项目 76–123 小时主动开发即成功，在近 9000 个基准任务上都超过各自领域最强已发表规划器与所有参考的虚拟最佳；177 个组件中仅 6 个是新想法，合成多于发明。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48240">Automating Planning Research with AI Agents</a>
+            <p class="keywords">关键词：自动规划研究（automating planning research）、HTN 规划器（HTN planner）、经典规划（classical planning）、AI agents</p>
+          </li>
+          <li class="item">
+            <p>机构：MIT CSAIL、Cornell University、New York University<br>核心价值问题：网页智能体的动作空间（UI 操作、代码、站点工具、编译程序）要么表达力不足、要么轨迹冗长，导致成功率低、延迟与成本高。<br>方法：SQLAct 把 SQL 作为动作空间：builder 智能体为每个网站一次性生成虚拟网页表规格，把 SQL 操作绑定到网站动作，运行时智能体只发 SQL 语句，网页 SQL 引擎以谓词下推等优化在真实网站上执行。<br>为什么值得看：作者自报，在 WebArena 与 WebChoreArena 全部 1344 个任务、5 个 LLM 上每个模型都取得两基准最高成功率，最高比最强基线高 5.2 个百分点，速度快 2.5–3 倍、成本低至 1/5。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47759">SQLAct: SQL as the Action Space for Web Agents</a>
+            <p class="keywords">关键词：SQLAct、SQL 动作空间（SQL action space）、web agent、WebArena</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Michigan, Ann Arbor<br>核心价值问题：实验 know-how 是隐性的、随人走，智能体靠自身物理实验获得的经验能否转移给其他智能体推进实验研究，此前未被证明。<br>方法：eSPIRIT 让协作智能体在建模—实验—自我进化闭环中把经验教训、工具协调与工作流连同数据沉淀进共享记忆，在量子光学接收器与耦合环光子芯片两个物理平台上验证。<br>为什么值得看：作者自报，继承六态任务记忆的智能体在八态任务上以不到一半时间达到相同误差，实测接收器误差比最佳传统设计低 29% 并称首次超越标准量子极限；光子芯片上带记忆的智能体跨芯片到达孤子、无记忆者一小时内未做到。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48797">Self-evolving AI agents acquire and transfer experimental know-how</a>
+            <p class="keywords">关键词：eSPIRIT、实验 know-how（experimental know-how）、共享记忆（shared memory）、量子光学（quantum optics）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1230-1630-academic">
         <header class="round-header">
           <h2 id="round-1230-1630-academic">12 月 30 日 16:30 轮</h2>
@@ -14524,7 +14651,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-2030-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 28 日及之前）</summary>
+<section class="round" aria-labelledby="round-1228-2030-academic">
         <header class="round-header">
           <h2 id="round-1228-2030-academic">12 月 28 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -14537,7 +14666,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-0830-academic">
+<section class="round" aria-labelledby="round-1228-0830-academic">
         <header class="round-header">
           <h2 id="round-1228-0830-academic">12 月 28 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -14550,7 +14679,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-morning-academic">
+<section class="round" aria-labelledby="round-1228-morning-academic">
         <header class="round-header">
           <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
           <span class="count">8 条</span>
@@ -14598,8 +14727,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
@@ -21052,7 +21179,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 30 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 31 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
