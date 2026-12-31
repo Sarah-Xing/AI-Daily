@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1231-morning">
+        <header class="round-header">
+          <h2 id="round-1231-morning">12 月 31 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Magenta Labs 12 月 30 日发布 SPARTA：基于 Qwen4-35B-A3B、仅在 MuJoCo 仿真中用纯强化学习（GRPO 式目标、二元可验证奖励）训练的 3B 激活参数 robot-use agent，无示范、无前沿模型蒸馏，在持久 Python REPL 里读实时 RGB 画面与机器人 URDF 自写感知/运动学/恢复代码。官方自报真机双臂五项未见任务零样本成功率 74%（37/50），单张 RTX 5090 本地运行，计划 2027 年 1 月初开 hosted API、Q1 开源，未经独立验证（媒体消息，一手为 Magenta Labs 技术博客 sparta.blog，未取得完整链接）。</p>
+            <a class="source-link" href="https://ashutoshai.com/ai-compass/2026/12/30/magenta-labs-sparta-rl-robot-agent/">Magenta Labs unveils SPARTA 3B-active RL robot-use agent</a>
+            <p class="keywords">关键词：SPARTA、机器人 agent（robot-use agents）、纯强化学习（pure RL）、GRPO</p>
+          </li>
+          <li class="item">
+            <p>慕尼黑初创 Vesoma 12 月 30 日公布三项真机自学实验：Unitree G1 无人类示范、仅靠传感器反馈与入杯奖励在真机上练习不到 24 小时学会 ball-in-cup，成品自报 100/100 次接住；双臂盒间转移 4 小时内从 2.9 提到 10.3 次/分钟；自有 57 自由度 Alpha 原型在数字孪生中达 100%（仿真口径）。是“机器人靠自主练习而非示范学物理技能”路线的又一实证，但均为公司自报、关键评测细节未披露（媒体消息，一手为 Vesoma 官方 X @vesoma_ai 12-30 帖，未取得帖子完整链接）。</p>
+            <a class="source-link" href="https://interestingengineering.com/ai-robotics/unitree-g1-humanoid-learns-ball-in-cup-trick">Unitree G1 humanoid learns tricky ball-in-cup game in under 24 hours</a>
+            <p class="keywords">关键词：Unitree G1、真机自学（real-robot self-learning）、ball-in-cup、Vesoma</p>
+          </li>
+          <li class="item">
+            <p>Hugging Face TRL v1.21.0（12 月 29 日发布，昨日早报未推）核心是 AsyncGRPO 的 tree attention：共享前缀的样本打包成一棵树、每条样本路径只读一次，官方基准注意力前后向 48.8→25.3 ms、峰值显存 22.8→11.8 GiB，约减半。对长程 agentic RL 训练的显存与速度是直接利好。</p>
+            <a class="source-link" href="https://github.com/huggingface/trl/releases/tag/v1.21.0">Release v1.21.0 · huggingface/trl</a>
+            <p class="keywords">关键词：Hugging Face TRL、AsyncGRPO、tree attention、agentic RL</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1230-morning">
         <header class="round-header">
           <h2 id="round-1230-morning">12 月 30 日早报</h2>
@@ -409,7 +432,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-1630">
+                  <details class="archive">
+        <summary>历史归档（12 月 28 日及之前）</summary>
+<section class="round" aria-labelledby="round-1228-1630">
         <header class="round-header">
           <h2 id="round-1228-1630">12 月 28 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -422,7 +447,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-morning">
+<section class="round" aria-labelledby="round-1228-morning">
         <header class="round-header">
           <h2 id="round-1228-morning">12 月 28 日早报</h2>
           <span class="count">1 条</span>
@@ -435,8 +460,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1226-1630">
         <header class="round-header">
           <h2 id="round-1226-1630">12 月 26 日 16:30 轮</h2>
@@ -1632,6 +1655,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1231-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1231-morning-academic">12 月 31 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：苏黎世联邦理工学院动态系统与控制研究所、Amazon FAR<br>核心价值问题：单策略跟踪十万级人形动作此前靠世界模型或可微仿真器反传，无模型 off-policy RL 能否同样做到？<br>方法：QMimic 放大 HE-FastSAC 并简化动作采样器，在 BONES-SEED 的 129,514 个动作上用单张 RTX 5090 训练模拟 Unitree G1。<br>为什么值得看：自报 10 分钟在单卡上学会跟踪全部动作、精度与世界模型方法 MimicNow 相当，把人形动作跟踪的训练成本压到分钟级。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49114">QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning</a>
+            <p class="keywords">关键词：QMimic、人形动作跟踪（humanoid motion tracking）、off-policy RL、Unitree G1</p>
+          </li>
+          <li class="item">
+            <p>机构：苏黎世联邦理工学院动态系统与控制研究所、Amazon FAR<br>核心价值问题：大规模并行仿真器上 off-policy RL 的 actor/critic 共用单一训练目标、超参需逐任务调，能否一套超参通吃？<br>方法：HE-FastSAC 把并行环境分组、每组用不同目标熵与折扣因子，共享以这两个量为条件的 actor/critic，且每组用全体数据训练。<br>为什么值得看：自报在 4 个基准共 56 个连续控制任务上以一套固定超参超过强 off-policy 基线的样本效率与最终分数，是 QMimic 的底座方法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48879">HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning</a>
+            <p class="keywords">关键词：HE-FastSAC、off-policy RL、并行仿真（parallel simulation）、超参泛化（hyperparameter generalization）</p>
+          </li>
+          <li class="item">
+            <p>机构：Meta Superintelligence Labs、斯坦福大学、卡内基梅隆大学<br>核心价值问题：开放式任务没有现成验证器、验证-生成差距不存在时，agent 能否在部署时自己构造奖励信号？<br>方法：Meta-Rubrics 用自然语言 rubric 表示奖励，rubric 生成器与 LLM judge 在分支 rollout 上用 RL 联合优化，使打分能恢复留出轨迹上的 oracle 排序。<br>为什么值得看：把 RL 从&quot;有验证器才行&quot;推向部署时自发现奖励，是开放式 agent 任务适应的一条新路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49083">Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation</a>
+            <p class="keywords">关键词：Meta-Rubrics、rubric 奖励（rubric rewards）、部署时适应（deployment-time adaptation）、LLM judge</p>
+          </li>
+          <li class="item">
+            <p>机构：塞尔维亚科学与艺术学院数学研究所、贝尔格莱德大学组织科学学院<br>核心价值问题：self-play 偏好优化要对 K 个回答两两比较、成本随 K 平方增长，最少需要多少次比较？<br>方法：把回答随机放进稀疏比较图、只判边上的对，再线性无偏重构每个回答的 round-robin 分数，并给出 minimax 最优图与超立方调度。<br>为什么值得看：理论上证明相对平方误差 ε 只需 Θ(min{K², K/ε}) 次比较；自报超立方在同预算下梯度平方误差比均匀随机配对低 59–69%、K=16 时端到端训练快 47%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48333">How Many Comparisons Does Self-Play Need? Sparse Tournaments for Preference Optimization</a>
+            <p class="keywords">关键词：self-play、偏好优化（preference optimization）、稀疏比较图（sparse comparison graph）、超立方调度（hypercube scheduling）</p>
+          </li>
+          <li class="item">
+            <p>机构：西安交通大学自动化科学与工程学院、制造系统工程国家重点实验室<br>核心价值问题：合作 MARL 迁移到新团队时，队员数量和能力同时变化、同一动作效果不同且无能力描述符，如何零样本泛化？<br>方法：RAEV 把协调差距用 agent 一步能造成的状态变化来度量，本地估计候选动作效果并在可见关系上统一评估，给出稳定动作选择的充分条件。<br>为什么值得看：自报在 Hallway、Cooperative Navigation、SMAX 共 24 个场景中 21 个取得无能力描述符方法里的最高零样本平均分。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48261">Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning</a>
+            <p class="keywords">关键词：合作 MARL（cooperative MARL）、零样本泛化（zero-shot generalization）、团队规模（team sizes）、RAEV</p>
+          </li>
+          <li class="item">
+            <p>机构：KlingAI Research（快手可灵）<br>核心价值问题：扩散/流模型用终端奖励做在线 RL 对齐时，步级信用分配噪声大、成本高，能否用生成模型自身的轨迹结构？<br>方法：FMPI 用 flow map 作 critic——把任意噪声状态直映到干净终点、在终端奖励下满足 Bellman 方程，策略评估化为 flow map 蒸馏，再用反向 SDE 扰动做零阶策略改进。<br>为什么值得看：无需 prompt 分组和价值模型即可得到步级信用的策略梯度，且自报收敛更快、对齐更强，还顺带产出对齐的少步 flow map。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48168">Flow Map Credit Assignment for Diffusion Reinforcement Learning</a>
+            <p class="keywords">关键词：FMPI、扩散 RL（diffusion RL）、flow map、信用分配（credit assignment）</p>
+          </li>
+          <li class="item">
+            <p>机构：南开大学、中国科学院计算机网络信息中心、字节跳动、清华大学<br>核心价值问题：长程 GUI 任务上 GRPO 只有二元结果奖励、无中间进度信号且优势均匀分配，小 VLM 的信用分配语义盲，怎么办？<br>方法：PAGE 从成功轨迹迭代抽取结构化评估准则、多轮聚合出连续进度奖励，再把 rollout 间进度优势与 LVLM 切分的子任务级优势分层组合。<br>为什么值得看：自报 8B 小 VLM 在三个长程 GUI 场景平均成功率 79.3%、比 GRPO 基线高 16.0 个百分点，与所评闭源大 VLM 可比。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48089">PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents</a>
+            <p class="keywords">关键词：PAGE、GUI agent、GRPO、进度奖励（progress rewards）</p>
+          </li>
+          <li class="item">
+            <p>机构：Scale AI、加州大学圣地亚哥分校<br>核心价值问题：RLVR 文献对策略梯度噪声与跨 prompt 梯度几何多有断言，却没人直接测过，真实量级如何？<br>方法：用 CountSketch 压缩在线 rollout 的逐序列梯度，离线分析 RLVR 目标、rollout 分配与基线对策略梯度估计的影响。<br>为什么值得看：自报每 prompt 16 个 rollout 时梯度估计与高预算留出估计的中位余弦相似度仅 0.02–0.20，为 RLVR 方差与基线设计提供了实测依据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47910">Measuring Gradient Geometry in Language-Model RLVR With Sketched Gradients</a>
+            <p class="keywords">关键词：RLVR、梯度几何（gradient geometry）、策略梯度噪声（policy gradient noise）、CountSketch</p>
+          </li>
+          <li class="item">
+            <p>机构：Meta<br>核心价值问题：递归自改进需要可靠反馈，但验证靠答案钥匙时模型只能练自己已会解的题，能否无参考解自训练？<br>方法：CREST 让 proposer 写题、可行基线和可执行验证器，solver 用 RL 超过基线并把自己的发现升格为更难目标，无需更强教师或外部语料。<br>为什么值得看：自报 Qwen3-8B 在 AlgoTune 上超过 Qwen3-Coder-30B-A3B-Instruct、KernelBench-40 有效 CUDA kernel 生成翻三倍多，而在人工 APPS 题上做 RL 反而让其他基准全面退化。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47817">CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments</a>
+            <p class="keywords">关键词：CREST、自进化 LLM（self-evolving LLMs）、无参考解（reference-solution-free）、验证器（verifiers）</p>
+          </li>
+          <li class="item">
+            <p>机构：阿尔伯塔大学计算科学系、Alberta Machine Intelligence Institute (Amii)、得克萨斯大学奥斯汀分校<br>核心价值问题：离线 RL 能否不用深度价值函数、靠把不同轨迹的步子拼起来到达目标，且子目标不被无关坐标绑死？<br>方法：NTS 从目标条件策略的权重中读出需成组指定的观测坐标（slot），冻结策略后把 slot 离散化、在有限图上解 Bellman 方程选子目标，全程无网络用 Bellman 目标训练。<br>为什么值得看：自报在 47 个 OGBench 数据集平均成功率 73.0%、24 个上超过所有已发表均值；三四立方体任务平均 69.9%，而无已发表基线在任一上超过 17%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47550">Neural Transition Stitching: Offline RL without Deep Value Functions</a>
+            <p class="keywords">关键词：离线 RL（offline RL）、轨迹拼接（trajectory stitching）、目标条件策略（goal-conditioned policies）、NTS</p>
+          </li>
+          <li class="item">
+            <p>机构：杜克大学、Accentrust、佐治亚理工学院、马萨诸塞大学阿默斯特分校、伊利诺伊大学厄巴纳-香槟分校<br>核心价值问题：LLM RL 后训练论文报告的增益，到底有多少超过了独立训练运行之间的种子噪声？<br>方法：随机抽 300 篇 RL 方法论文、由语言模型读者按统一手册分类其主比较，再汇编 30 篇论文的 823 个种子噪声估计按模型规模与任务制表对照。<br>为什么值得看：自报仅 10.6% 的论文明确报告了主比较的重复训练，主比较增益中位数 1.9 个百分点、与种子噪声中位标准差 0.60–3.26 点同量级，是读 RL 后训练结果时的重要校准。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47345">Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?</a>
+            <p class="keywords">关键词：RL 后训练（RL post-training）、种子噪声（seed noise）、可重复性（reproducibility）、LLM</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1230-morning-academic">
         <header class="round-header">
           <h2 id="round-1230-morning-academic">12 月 30 日早报</h2>
@@ -1751,7 +1837,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 28 日及之前）</summary>
+<section class="round" aria-labelledby="round-1228-morning-academic">
         <header class="round-header">
           <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
           <span class="count">8 条</span>
@@ -1799,8 +1887,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1227-1230-academic">
         <header class="round-header">
           <h2 id="round-1227-1230-academic">12 月 27 日 12:30 轮</h2>
@@ -5943,7 +6029,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 30 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 31 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

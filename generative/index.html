@@ -383,6 +383,39 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-1231-morning">
+        <header class="round-header">
+          <h2 id="round-1231-morning">12 月 31 日早报</h2>
+          <span class="count">5 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>字节跳动 12 月 30 日在 Hugging Face 发布 DreamLite2 权重与推理代码：0.39B 扩散 Transformer，单模型做文生图与单图/多图指令编辑，分 20 步 Base 与蒸馏 4 步 Mobile 两版，面向手机端侧运行。团队自报 iPhone 17 Pro 上 1024×1024 生成约 1.93 秒、单图编辑约 2.78 秒，未经独立验证；权重为 CC BY-NC 4.0、禁止商用（代码 Apache 2.0），且长文本渲染仍是自认短板。</p>
+            <a class="source-link" href="https://ailerondaily.com/bytedance-releases-dreamlite2-an-ai-image-model-that-makes-a-picture-on-an-iphone-17-pro-in-about-two-seconds-but-its-license-bars-commercial-use/">ByteDance DreamLite2: AI Image Model That Runs on an iPhone（媒体报道，指向 Hugging Face 官方仓库 ByteDance/DreamLite2）</a>
+            <p class="keywords">关键词：DreamLite2、端侧文生图（on-device text-to-image）、图像编辑（image editing）、扩散 Transformer（diffusion Transformer）</p>
+          </li>
+          <li class="item">
+            <p>Meshy 12 月 30 日正式发布 Smart Topology 的 T3 模型（替代 T3 Preview），已上线网页、桌面端与 API v1/v2：原生四边形低多边形拓扑，面数上限从 15,000 提升到 25,000 quads（三角形模式至 50,000），默认 7,500 quads，API 计价与 Preview 相同为每网格 10 credits。厂商称边环更干净、角色面部更完整并可与 N1 Texture 搭配，未经独立验证；值得看的是生成式 3D 的竞争点正从“能生成”转向拓扑是否可编辑、可绑定。</p>
+            <a class="source-link" href="https://docs.meshy.cn/en/api/changelog">Changelog | Meshy Docs（Meshy 官方文档）</a>
+            <p class="keywords">关键词：Meshy、Smart Topology、3D 拓扑（3D topology）、四边形网格（quad mesh）</p>
+          </li>
+          <li class="item">
+            <p>Sber 旗下 ai-forever 团队 12 月 30 日开源新版 Kandinsky3D（Apache-2.0）：单张图片两阶段生成三角网格，再生成 albedo 与金属度/粗糙度 PBR 贴图并导出 GLB，仓库自带 ComfyUI 几何节点。团队自报约 900 个内部物体上 H100 中位生成 105.6 秒、峰值显存 37.4 GiB，未经独立验证，且依赖的 DINOv3 为 gated 权重、16GB 消费卡不保证跑得动。</p>
+            <a class="source-link" href="https://comfyui-wiki.com/en/news/2026-12-30-kandinsky3d">Kandinsky3D: Open Image-to-3D With PBR Textures and ComfyUI Nodes（第三方报道，指向官方仓库）</a>
+            <p class="keywords">关键词：Kandinsky3D、图生 3D（image-to-3D）、PBR 贴图（PBR textures）、ComfyUI</p>
+          </li>
+          <li class="item">
+            <p>Unsloth 12 月 30 日发布 v0.1.944-beta，新增 Creative Studio：在同一本地应用里做图像生成/编辑、图生视频、音乐与语音克隆，点名支持 MiniMax-H3、FLUX 3、Qwen-Image-2.1、LTX-2.5 等模型，覆盖 Mac/Windows/Linux。新装 Windows/Linux 版默认不再下载 PyTorch、省 1–2GB，厂商自报多项消费级 GPU 加速数字，未经独立验证；其看点是把本地多模态生成从拼装脚本收敛成一个桌面入口。</p>
+            <a class="source-link" href="http://explainx.ai/blog/unsloth-v0-1-944-creative-studio-local-image-video-audio-pytorch-on-demand-december-2026">Unsloth Creative Studio: Local Image, Video, Audio（媒体报道，指向 Unsloth 官方发布说明）</a>
+            <p class="keywords">关键词：Unsloth、Creative Studio、本地生成（local generation）、多模态（multimodal）</p>
+          </li>
+          <li class="item">
+            <p>Sand.ai 的 MAGI-2（482B 总参数、约 27B 激活，一次生成视频加立体声）权重 12 月 28–29 日上架后，社区 ComfyUI 节点包 12 月 30 日更新到可在单卡本地运行：105–256 GiB 量化构建从 NVMe 流式加载，最低宣称 12GB 显存、32GB 内存、150GB 空闲 NVMe，另有 6 步蒸馏 LoRA。官方原版需 8 张约 240GB 显存的卡，社区量化的速度与质量损失为作者自报、未经独立验证，且权重为 MAGI 社区许可、商用须 Sand.ai 书面授权。</p>
+            <a class="source-link" href="https://comfyui-wiki.com/en/news/2026-12-30-magi2-comfyui-nodes">MAGI-2 on One Card: ComfyUI Node Pack Runs the 482B Model Locally（第三方报道）</a>
+            <p class="keywords">关键词：MAGI-2、视频生成（video generation）、ComfyUI、量化（quantization）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1230-2030">
         <header class="round-header">
           <h2 id="round-1230-2030">12 月 30 日 20:30 轮</h2>
@@ -522,7 +555,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-2030">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 28 日及之前）</summary>
+<section class="round" aria-labelledby="round-1228-2030">
         <header class="round-header">
           <h2 id="round-1228-2030">12 月 28 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -535,7 +570,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-1630">
+<section class="round" aria-labelledby="round-1228-1630">
         <header class="round-header">
           <h2 id="round-1228-1630">12 月 28 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -548,7 +583,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-1230">
+<section class="round" aria-labelledby="round-1228-1230">
         <header class="round-header">
           <h2 id="round-1228-1230">12 月 28 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -561,7 +596,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-morning">
+<section class="round" aria-labelledby="round-1228-morning">
         <header class="round-header">
           <h2 id="round-1228-morning">12 月 28 日早报</h2>
           <span class="count">4 条</span>
@@ -589,8 +624,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1227-1630">
         <header class="round-header">
           <h2 id="round-1227-1630">12 月 27 日 16:30 轮</h2>
@@ -6237,6 +6270,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-1231-morning-academic">
+        <header class="round-header">
+          <h2 id="round-1231-morning-academic">12 月 31 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>会议截稿提醒：Computer Vision Conference 2027 的 Generative AI &amp; Vision 轨道 Late Breaking 轮 2027 年 1 月 15 日截稿（AoE），主题含扩散/流匹配生成模型、文生图/文生视频、NeRF 与 Gaussian Splatting，会议 2027 年 4 月 15–16 日举行。想投生成式视觉方向的还有约两周。</p>
+            <a class="source-link" href="https://SAIConference.com/CVC/CallforPapers/generative-ai-vision">Generative AI &amp; Vision Conference - Call for Papers - Computer Vision Conference 2027（会议官网）</a>
+            <p class="keywords">关键词：Computer Vision Conference 2027、生成式视觉（generative vision）、扩散模型（diffusion models）、截稿（deadline）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学、Microsoft Research、中国科学技术大学<br>核心价值问题：3D 生成长期被拆成多个专用模型和固定流水线，agent 难以在同一模型上灵活组合生成、检查、局部编辑、补全与场景扩展。<br>方法：TRELLIS.3 把多样 3D 操作统一为指定空间域内的条件几何生成，用无 VAE 的 local-global 3D Diffusion Transformer 直接在显式表面位移场上做 flow matching，支持开放与非流形拓扑且保留未触及区域。<br>为什么值得看：这是把 3D 生成从单次合成推向可组合几何引擎的一步，作者自报其 image-to-3D 质量达到 state-of-the-art，并展示超高分辨率资产、大场景、多轮编辑等闭环工作流。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49085">A Unified 3D Generation Model for the Agent Era</a>
+            <p class="keywords">关键词：TRELLIS.3、3D 生成（3D generation）、几何引擎（geometry engine）、flow matching</p>
+          </li>
+          <li class="item">
+            <p>机构：马来亚大学（Universiti Malaya）及独立研究者<br>核心价值问题：潜空间图像生成器普遍建模为像素重构而保留的细粒度表示，但场景结构确定后细节本可有多种合理实现，过细表示浪费采样算力。<br>方法：GiR 遵循“先生成场景、再渲染细节”，用冻结视觉编码器的全局特征定义紧凑场景状态并以 flow matching 训练 State Prior，再用中间特征监督一步式随机 Generative Renderer 多样化渲染细节。<br>为什么值得看：作者自报粗粒度 4×4 网格端到端生成 FID 最好，GiR-B 在 ImageNet-256 达 FID 2.31 且 FLOPs 约为 SD-VAE 解码的五分之一，对潜表示设计很有启发。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49053">Image Generation Is Not Pixel Reconstruction</a>
+            <p class="keywords">关键词：GiR、图像生成（image generation）、场景状态（scene state）、潜表示（latent representation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Johns Hopkins University、Microsoft AI、Visko Platform、Nanyang Technological University、Rutgers University<br>核心价值问题：时空自回归视频生成的注意力计算集中在后期高分辨率尺度，历史 KV cache 又持续膨胀，稀疏注意力与缓存压缩通常用不同代理目标优化、难以协同。<br>方法：ResAR 以“池化校正后仍未解释的输出残差”为统一量，用 Output-Sensitive Routing 按残差风险分配 token 级注意力，用 Residual-Interaction Quantization 以低比特拟合残差 K-V 交互压缩历史。<br>为什么值得看：作者自报在 InfinityStar 上 720p/5s 端到端加速最高 1.86×（加 FP8 达 2.01×），480p/10s 达 1.50× 加速与 5.74× KV 压缩且 VBench 相对退化至多 0.31%。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48955">ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation</a>
+            <p class="keywords">关键词：ResAR、视频生成（video generation）、稀疏注意力（sparse attention）、KV cache 压缩（KV cache compression）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学、香港大学、北京大学<br>核心价值问题：长篇多镜头音视频叙事要在跨镜头时保住人物与场景身份、动作和声音连续性，现有数据标注与记忆机制都难以支撑。<br>方法：构建 CineLong-709K 数据集（作者自报 708,794 条视频、约 20k 小时、最长 148 秒，全局到局部标注连接身份与事件、对话），框架结合长期记忆与短期记忆，推理时由 Goal-Driven Memory Agent 按目标提示检索历史片段，训练时用 Audio-Visual Error Recycling 注入模型自身误差增强鲁棒性。<br>为什么值得看：把长视频生成从“延长单镜头”推进到多镜头叙事一致性，作者自报在 CineLong-Bench 的主体/背景召回、跨片段音频连续性与剧本遵循上超过现有基线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48799">CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation</a>
+            <p class="keywords">关键词：CineLong、多镜头叙事（multi-shot narrative）、长视频生成（long video generation）、音视频一致性（audio-visual consistency）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST AI、KAIST InnoCORE LLM<br>核心价值问题：扩散模型扩容主要靠增加采样步数（收益递减）或堆大去噪器（参数与内存昂贵），缺少一条不增唯一参数的计算缩放轴。<br>方法：R-DiT 让共享 Transformer 块递归精炼隐藏表示，把递归深度作为新的计算缩放轴，并用同时条件于扩散时间与递归时间的 recursion modulation 及时间自适应递归分配预算。<br>为什么值得看：作者自报 ImageNet 256×256 上仅 1 个和 3 个 Transformer 块即达 FID 2.25 与 1.65，单个多模态块内扩递归深度使 GenEval 从 13.46 升至 81.12，且在图像、语言、分子扩散上一致改善质量-计算-参数权衡。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48479">R-DiT: Recursive Diffusion Transformers</a>
+            <p class="keywords">关键词：R-DiT、递归扩散 Transformer（recursive diffusion Transformers）、计算缩放（compute scaling）、FID</p>
+          </li>
+          <li class="item">
+            <p>机构：重庆大学<br>核心价值问题：相机可控视频生成有相机跟随不足、背景几何漂移、主体崩塌三类典型失败，但缺少系统化的诊断与针对性修复。<br>方法：CamDoctor 是免训练即插即用的诊断-修复闭环，先对生成视频做主体与背景共享分析定位失败，再分别做相机响应精炼、背景修复与主体恢复，候选视频复诊通过才接受；同时发布 CamFailBench（作者自报 960 组提示-轨迹对）。<br>为什么值得看：作者自报在 7 个相机可控生成器上对被标记视频的宏平均完全修复率达 83.45%，为可控视频生成提供了可落地的质检与返修范式。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48447">CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation</a>
+            <p class="keywords">关键词：CamDoctor、相机可控视频（camera-controlled video）、诊断修复（diagnosis and correction）、CamFailBench</p>
+          </li>
+          <li class="item">
+            <p>机构：Inria、École normale supérieure、CNRS、PSL Research University<br>核心价值问题：文生图在线 RL 的外部奖励只评最终图像、不评中间去噪状态，单奖励优化还会牺牲其他质量维度，多奖励/多教师又成本高昂。<br>方法：FlowMentor 把预训练 flow-matching 模型改造成单一潜空间生成式 critic（Mentor），同时充当 RL 的稠密判别评估器与 on-policy distillation 的教师，在策略潜空间内直接提供对齐奖励与去噪目标。<br>为什么值得看：作者自报 FlowMentor 配 SD3.5-M 在三个基准上超过此前 RL 与蒸馏方法、策略训练成本比多奖励多教师方案降低 10× 以上，配 FLUX.1-dev 在 GenEval-2 达 64.5 分为开源权重最佳。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48368">FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation</a>
+            <p class="keywords">关键词：FlowMentor、生成式 critic（generative critic）、文生图 RL（text-to-image RL）、on-policy distillation</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院自动化研究所 MAIS &amp; NLPR、中国科学院大学、中央民族大学<br>核心价值问题：统一多模态模型能诊断自身生成错误，但这类图像级反馈通常只作稀疏奖励，难以把信用分配到各时间步的具体生成状态。<br>方法：T2I-OPSD 让同一模型兼任学生与自教师，自教师额外以学生生成图像和文本反思为条件，在学生诱导的共享状态上匹配两者速度预测，把反思转成稠密方向监督，并用参考中心残差蒸馏稳定训练。<br>为什么值得看：无需额外采样步数与推理内存即可把自我反思变成状态级监督，作者自报在多个文生图基准的组合生成上取得领先表现。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47972">Learning from Reflection: On-Policy Self-Distillation for Text-to-Image Generation</a>
+            <p class="keywords">关键词：T2I-OPSD、自蒸馏（self-distillation）、自我反思（self-reflection）、文生图（text-to-image）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学技术大学、华为<br>核心价值问题：HDR 视频生成几乎空白，直接在稀缺 HDR 数据上微调 SDR 生成器会破坏生成先验，级联 SDR 转 HDR 又有高光截断不可逆与时序闪烁。<br>方法：解耦扩散框架把生成拆为 SDR 内容与增益图（gain map）双分支，保留原生成先验，用 Shared-Latent Coupling 同步双分支时空结构、用 Token Cache 选择性更新增益图 token，并构建 HDRVid-18K 数据集（作者自报 18K 以上文本标注 SDR-HDR 视频对）。<br>为什么值得看：作者自报增益图合成真实加速 2.5× 且质量效率均显著超过基线，同一增益图模型可在共享潜空间内跨文生视频、图生视频、可控生成与编辑复用、无需任务专用微调。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.47711">Empowering Video Generators with High Dynamic Range via Decoupled Diffusion</a>
+            <p class="keywords">关键词：HDR 视频生成（HDR video generation）、增益图（gain map）、扩散模型（diffusion models）、HDRVid-18K</p>
+          </li>
+          <li class="item">
+            <p>机构：慕尼黑工业大学、吉林大学、ZYT AI Team、湖南大学<br>核心价值问题：闭环仿真需要对规划机动给出及时视觉反馈，但录制驾驶日志只能提供特定视角，现有生成器要么臆想合理场景、要么依赖显式重建几何重渲染。<br>方法：DriveROM 把录制日志当作只读记忆，相机位姿在两个尺度进入生成器（绝对外参与相对自车运动增量统一到共享坐标系），用非对称注意力保证日志到目标帧的单向信息流，并延续到 KV cache 实现 4 步逐帧自回归 rollout。<br>为什么值得看：作者自报在真实驾驶视频上取得所评方法中最佳 PSNR 与轨迹精度且感知质量有竞争力，为“按任意查询轨迹重演同一地点”的驾驶世界渲染提供了新路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.48156">DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory</a>
+            <p class="keywords">关键词：DriveROM、驾驶世界模型（driving world model）、只读记忆（read-only memory）、自回归生成（autoregressive generation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1230-morning-academic">
         <header class="round-header">
           <h2 id="round-1230-morning-academic">12 月 30 日早报</h2>
@@ -6361,7 +6457,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1228-morning-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 28 日及之前）</summary>
+<section class="round" aria-labelledby="round-1228-morning-academic">
         <header class="round-header">
           <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
           <span class="count">8 条</span>
@@ -6409,8 +6507,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 27 日及之前）</summary>
 <section class="round" aria-labelledby="round-1227-morning-academic">
         <header class="round-header">
           <h2 id="round-1227-morning-academic">12 月 27 日早报</h2>
@@ -11188,7 +11284,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 30 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2026 年 12 月 31 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
