@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-0101-morning">
+        <header class="round-header">
+          <h2 id="round-0101-morning">1 月 1 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Apodex 1 月 1 日发布面向科学发现的 MoE 基础模型 Flash 1.0，总参数 200B、每 token 激活约 7B，经 API 提供。公司称发布版已完成强化学习、在数百万可执行研究环境中训练，但公布的 Artificial Analysis 分数（AA Index 31、FrontierPhysics 4.00%）全部来自 RL 之前的 SFT 版本，发布版尚无公开分数，技术报告待发——厂商自报、未经独立验证，RL 增益目前无据可查。</p>
+            <a class="source-link" href="https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html">Introducing Apodex Flash 1.0, the first foundation model of 2027 -- born in Silicon Valley and built for scientific discovery</a>
+            <p class="keywords">关键词：Apodex Flash 1.0、MoE 基础模型（MoE foundation model）、科学发现（scientific discovery）、强化学习（reinforcement learning）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1231-morning">
         <header class="round-header">
           <h2 id="round-1231-morning">12 月 31 日早报</h2>
@@ -419,7 +432,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-morning">
+                  <details class="archive">
+        <summary>历史归档（12 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1229-morning">
         <header class="round-header">
           <h2 id="round-1229-morning">12 月 29 日早报</h2>
           <span class="count">1 条</span>
@@ -432,8 +447,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1228-1630">
         <header class="round-header">
           <h2 id="round-1228-1630">12 月 28 日 16:30 轮</h2>
@@ -1655,6 +1668,79 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-0101-morning-academic">
+        <header class="round-header">
+          <h2 id="round-0101-morning-academic">1 月 1 日早报</h2>
+          <span class="count">13 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>ICML 2027 截稿临近：投稿系统 1 月 8 日开放，摘要截稿 1 月 14 日 AoE、全文 1 月 22 日 AoE，会议 7 月 31 日至 8 月 6 日在里约；本届新增 $20 投稿费、强制 AI 披露、两阶段评审。RL 论文若投 ICML，只剩约两周。</p>
+            <a class="source-link" href="https://blog.icml.cc/category/icml-2027/">ICML 2027 – ICML Blog</a>
+            <p class="keywords">关键词：ICML 2027、截稿（deadline）、投稿（submission）、里约（Rio）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学数学系、中国科学院自动化研究所模式识别国家重点实验室（NLPR/MAIS）、中关村学院、北京师范大学-香港浸会大学联合国际学院高等研究院<br>核心价值问题：RLVR 用结果奖励给整条推理轨迹统一信用分配，在前提被扰动/冲突的题目上会把与提示耦合的关键步骤和套话混为一谈，并触发负样本熵爆炸；而给思维链逐段打分又容易被模型钻空子遮蔽。<br>方法：先证明&quot;零奖励自由偏差定理&quot;——在与结果无关的奖励下，符号对称是条件优势中性的充要条件、且给出零期望的预优化器 on-policy 梯度（off-policy PPO 裁剪会破坏它）；再提出符号对称的冻结参考扰动信用（Premise-Lift RLVR），只需对一条无标注的前提编辑做一次冻结参考前向，不打分思维链、不额外采样、不加权重。<br>为什么值得看：44 次运行、4 个 4B–8B 模型上，Qwen3-8B 比 Dr.GRPO 高 6.4 个百分点且胜过 GRPO 与全部对照，Qwen3-4B 比 Dr.GRPO 高 13.4 个百分点；连保义编辑都能拿到大部分增益（+7.4 个百分点），说明信用分配的对称性本身就是可迁移的杠杆。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51113">Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading</a>
+            <p class="keywords">关键词：RLVR、信用分配（credit assignment）、符号对称（sign symmetry）、冲突推理（conflict reasoning）</p>
+          </li>
+          <li class="item">
+            <p>机构：南洋理工大学、北京邮电大学、新加坡国立大学、南京理工大学、VinUniversity<br>核心价值问题：全模态 agent 要原生读取文本、文档页、音视频帧作证据，长轨迹会在调用预算用完前先撑爆上下文窗口，压缩又会丢证据，且跨折叠段的信用分配困难。<br>方法：OmniPlex-RL 用分段在窗口填满前主动压缩上下文，把每次观测存进全模态超图记忆并保留重开原始媒体的调用入口；训练采用单 rollout RL，每段作为独立样本、用按模态的移动批次基线算优势。<br>为什么值得看：12 个文本/多模态/全模态基准（5 个为训练外留出）全部领先，平均 F1 27.0、比 8 个基线中最强者高 4.5 个 F1 点，代码与数据已公开；是&quot;上下文压缩+RL 信用分配&quot;在全模态 agent 上的完整落地。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50992">OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning</a>
+            <p class="keywords">关键词：OmniPlex-RL、全模态 agent（omni-modal agents）、上下文压缩（context compaction）、超图记忆（hypergraph memory）</p>
+          </li>
+          <li class="item">
+            <p>机构：Microsoft（HTML/PDF 第一页脚注 &quot;Work done at Microsoft&quot;，作者邮箱为 Northwestern University）<br>核心价值问题：Score Centering（SC）原本只是消除 off-policy 梯度漂移的一阶修正，它到底对应什么目标、能否在不增加 rollout 的前提下把同批数据用得更充分？<br>方法：把 SC 恢复为一个 token 级目标在无正则极限下的梯度——采样器任意固定、无需重要性采样、且与经典 KL 正则奖励目标共享最优解；再把目标改写为最小二乘回归，在同一批数据上做多步优化，第一步恢复 KL 正则 SC，后续步补入一阶代理丢掉的二阶信息。<br>为什么值得看：INTELLECT-2 Math 上 800 次更新、同等 rollout 预算下，多步回归比最佳 GRPO 峰值/均值准确率高 4.30/5.46 个百分点，比单步 SC 高 2.05/5.25 个百分点；是近期 GRPO 替代路线里少见的&quot;同数据多榨一遍&quot;实证。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50712">Score Centering Beyond The First Step</a>
+            <p class="keywords">关键词：Score Centering、GRPO、off-policy RL、最小二乘回归（least-squares regression）</p>
+          </li>
+          <li class="item">
+            <p>机构：Roblox Corporation<br>核心价值问题：off-policy RL 的 score centering 需要 rollout 策略全词表期望，工程上只传 top-K 概率近似尾部——到底哪部分近似误差值得花通信成本去修？<br>方法：证明在裁剪重要性采样下，一个标量即可精确恢复每个头部 token 的修正，剩余误差只在尾部质量的内部分布；并提出 LN-SC，用已传概率比的离散程度估计尾部有效质量。<br>为什么值得看：结论反直觉——占 logit 空间误差大头的尾部残差单独修正反而让 4B 模型平均准确率掉 8.1 个百分点，总质量修对后差距只剩 0.3 个百分点；LN-SC 每 token 只传 8 个条目即可与 top-32 centering 竞争，通信成本降到四分之一，对分布式 rollout 训练很实用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49984">Which Score Centering Errors Matter? Tail Approximation and Optimizer Dynamics in LLM Reinforcement Learning</a>
+            <p class="keywords">关键词：LN-SC、Score Centering、尾部近似（tail approximation）、分布式 rollout（distributed rollout）</p>
+          </li>
+          <li class="item">
+            <p>机构：Spellbrush<br>核心价值问题：GRPO 的多条 rollout 若共享同一前缀（如树搜索/前缀复用采样），组内中心化会悄悄改变共享 token 的期望信用，采样分布没变、学到的更新却变了。<br>方法：在固定 rollout 树上解析推导——被 G 条答案中 n 条共享的一次抽样，中心化后只保留 (G-n)/(G-1) 的期望信用；把其后代排除出基线即可恢复缺失信用。但除以组标准差后问题质变：即便二值奖励，修正后的更新也未必是某个目标的梯度，作者另构造了保住未共享 token 标准化信用的联合目标。<br>为什么值得看：冻结 Qwen3-14B 上仅改两个起点的权重，投影更新就从独立采样的 0.424 倍变到 0.584 倍，与理论预测 3/7、4/7 吻合；凡用前缀共享/树形采样省算力的 GRPO 实现都该检查这一偏差（但作者也如实报告训练中修正未确立准确率增益）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50673">Credit Assignment When Rollouts Share a Prefix</a>
+            <p class="keywords">关键词：GRPO、前缀共享（prefix sharing）、信用分配（credit assignment）、rollout 树（rollout tree）</p>
+          </li>
+          <li class="item">
+            <p>机构：同济大学、湖南大学<br>核心价值问题：数学模型常在写完正确答案后还继续生成；token 预算固定时，该把预算花在&quot;多做几道题、每题少采样&quot;还是&quot;组内挑着续写&quot;？<br>方法：按每项梯度需要多少条完整回答来分解组中心化策略梯度，得到无偏估计量和&quot;更细粒度选择何时有用&quot;的判据；在线版用每题一条采样加二值&quot;首个方框答案&quot;先验做选择性续写。<br>为什么值得看：768 组冻结审计中，跨题重分配 token 使梯度均方误差比 PAIR 低 29.50%，加学习先验后低 39.04%，而组内更细选择只再降 2.54%；在线训练半预算下平均准确率反超全量生成 4.952 个百分点——预算分配的答案偏向&quot;跨题&quot;而非&quot;组内精挑&quot;。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49920">Across Prompts or Within Groups? Selective Continuation for Group-Relative Reinforcement Learning</a>
+            <p class="keywords">关键词：组相对 RL（group-relative RL）、选择性续写（selective continuation）、token 预算（token budget）、梯度估计（gradient estimation）</p>
+          </li>
+          <li class="item">
+            <p>机构：Surge AI<br>核心价值问题：专业工作（医疗、金融、法律、税务）常取决于请求里没明说的关键细节，专家编写的任务加 rubric 奖励做 RL，到底能把模型推多远？<br>方法：用 3,874 个专家任务分别后训练开源权重模型 Inkling 2 Small（医疗、金融、法律各一个，税务与会计共一个），奖励由每题专家 rubric 计算；在 Surge 的长时职场任务基准 Dayjob 上评估（通过线为满足至少 95% 判据，法律另查虚假陈述）。<br>为什么值得看：通过率医疗 10.1%→37.2%、金融 14.0%→24.8%、法律 2.0%→11.0%、税务 1.2%→6.4%，医疗一项就弥合了与公开榜 56 个模型最佳者约三分之二的差距；且训练/评估的工具、时限、判据模型都不同，是 rubric-RL 迁移到真实专业工作的少见量化证据。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49801">What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work</a>
+            <p class="keywords">关键词：rubric 奖励（rubric rewards）、专业工作（professional work）、专家任务（expert tasks）、Inkling</p>
+          </li>
+          <li class="item">
+            <p>机构：Amazon Web Services<br>核心价值问题：RL 后训练后的 LLM 常自信地答错；现有置信度校准要么靠昂贵多次采样，要么把置信度与答案生成耦合，难以实用。<br>方法：RLCC 教模型在动笔解题前先报置信度——用组级 L1 置信奖励并证明它是 proper scoring rule、如实报告最优；系统比较置信度放在答案前 vs 答案后。<br>为什么值得看：两个模型家族（1.5B–32B）、6 个推理基准上同时提升推理与校准，期望校准误差比基座最多降 65%、比标准 RL 基线降 51%；答前置信度校准质量不输答后，还能用于路由/级联省推理成本。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50123">Teaching LLMs to Know What They Don&#x27;t Know Before They Try</a>
+            <p class="keywords">关键词：RLCC、置信度校准（confidence calibration）、proper scoring rule、RL 后训练（RL post-training）</p>
+          </li>
+          <li class="item">
+            <p>机构：首尔大学、亚洲大学（Ajou University）<br>核心价值问题：长程目标条件 RL 中，目标越远、候选原始动作之间的价值差异越被估计噪声淹没，策略分不清哪个动作真有用；分层方法又引入子目标生成与分层执行的复杂度。<br>方法：IGIS 构造目标条件动作打分器（状态-动作与状态-目标表示），并把离线轨迹上中间目标的短程信息蒸馏进远目标表示，强化打分判别力；测试时不需要子目标生成、也不需要分层执行。<br>为什么值得看：在长程运动与操作基准上对强基线一致增益，思路是&quot;用短程可学信号校准长程打分&quot;而非堆层级结构，对离线 GCRL 的信噪比问题给出了轻量解法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49737">Intermediate-Goal-Informed Scorer for Long-Horizon Goal-Conditioned RL</a>
+            <p class="keywords">关键词：IGIS、目标条件 RL（goal-conditioned RL）、长程任务（long-horizon tasks）、离线 RL（offline RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：悉尼大学（The University of Sydney）<br>核心价值问题：长程双臂灵巧操作同时需要双臂协调、指尖灵巧控制和任务推理，但每种监督只覆盖一部分能力——模仿学不到遥操作演示里没有的掌内动作，RL 探索长任务又太难，语言模型 agent 控制不了手指。<br>方法：DexFacet 按能力拆分监督：agent 为每只手给阶段目标，模仿学习演示中的协调动作，局部 RL 学单手缺失的掌内动作，部署时交替执行模仿与局部 RL 策略。<br>为什么值得看：真机上完成了刷立方体、扫条码、拧螺丝三项任务，验证&quot;能力-监督对齐&quot;能拼出单一监督做不成的长程双臂任务，是 IL+RL+agent 分工的清晰范例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49599">DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation</a>
+            <p class="keywords">关键词：DexFacet、双臂灵巧操作（bimanual dexterous manipulation）、模仿学习（imitation learning）、局部 RL（local RL）</p>
+          </li>
+          <li class="item">
+            <p>机构：KAIST 人工智能研究生院、LG Electronics<br>核心价值问题：人形机器人要连续翻越一串障碍，现有 RL 方法靠跟踪人类参考动作，障碍几何一变演示就不适用，而补采动作数据又贵又慢。<br>方法：DOTS 只用 5 段单障碍人类动作片段（无障碍间过渡示例），用 off-policy RL 训练单一策略：片段只引导探索、鼓励类人动作，不要求跟踪固定轨迹，并配障碍课程学习过渡与几何适配。<br>为什么值得看：在未见几何与排列的模拟十障碍赛道上成功率 91.57%，而同样 5 段数据的三个 SOTA 基线接近零——&quot;演示引导探索而非跟踪&quot;对动作泛化的增益非常醒目。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49972">DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions</a>
+            <p class="keywords">关键词：DOTS、人形机器人（humanoid robots）、障碍翻越（obstacle traversal）、演示引导探索（demonstration-guided exploration）</p>
+          </li>
+          <li class="item">
+            <p>机构：重庆大学机械与运载工程学院、清华大学车辆与运载学院、重庆长安汽车、吉利汽车研究院（宁波）<br>核心价值问题：世界-动作模型给一步式驾驶规划器提供场景先验，但场景条件与策略探索同动作噪声纠缠，世界特征冗余且对噪声敏感，一步规划器的探索既受限又低效。<br>方法：PolarFlow 把多视角动力学聚合成紧凑场景寄存器，经非对称联合注意力注入动作生成；训练时 ExploreNet 查询同一寄存器、在控制空间（纵向加速度+横摆角速度）做吸引-排斥式组采样，再用一步式 RL 流蒸馏把组内奖励差映射为单一速度目标，联合更新世界模型与规划器。<br>为什么值得看：仅用 NAVSIM 训练、一步生成单条轨迹，navtest 上 PDMS 93.76 / EPDMS 93.00，并在 nuScenes 零样本规划与 HUGSIM、WorldEngine 闭环驾驶上刷新 SOTA，代码已公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50734">PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies</a>
+            <p class="keywords">关键词：PolarFlow、世界模型（world model）、一步驾驶规划（one-step driving planning）、RL 流蒸馏（RL flow distillation）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1231-morning-academic">
         <header class="round-header">
           <h2 id="round-1231-morning-academic">12 月 31 日早报</h2>
@@ -1776,7 +1862,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-0830-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1229-0830-academic">
         <header class="round-header">
           <h2 id="round-1229-0830-academic">12 月 29 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -1789,7 +1877,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-morning-academic">
+<section class="round" aria-labelledby="round-1229-morning-academic">
         <header class="round-header">
           <h2 id="round-1229-morning-academic">12 月 29 日早报</h2>
           <span class="count">8 条</span>
@@ -1837,8 +1925,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1228-morning-academic">
         <header class="round-header">
           <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
@@ -6029,7 +6115,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 31 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2027 年 1 月 1 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

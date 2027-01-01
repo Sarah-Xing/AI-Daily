@@ -383,6 +383,62 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-0101-0830">
+        <header class="round-header">
+          <h2 id="round-0101-0830">1 月 1 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Towards Data Science 转 Barr Moses 的文章：agent 能通过全部发布前 eval 却在生产环境失败，问题不在多加一轮测试，而在 SDLC 本身是单向的。文章主张把 SDLC 做成闭环，让生产故障回流到规划与测试——对正在把 agent 塞进研发流程的团队，这是个值得对照的框架。</p>
+            <a class="source-link" href="https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/">Turn the SDLC Into a Loop for Agents That Build and Become Software</a>
+            <p class="keywords">关键词：SDLC 闭环（SDLC loop）、agent 评测（agent evals）、生产故障回流（production feedback）、研发流程（development workflow）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-0101-morning">
+        <header class="round-header">
+          <h2 id="round-0101-morning">1 月 1 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Arcee AI 12 月 31 日发布 Taskling beta（macOS/Linux，beta 免费、无 Windows 版）：原生桌面应用并行跑多个 coding agent，每个任务一个隔离 Git worktree、可给每个 agent/子 agent 指定不同模型（复用现有 ChatGPT/Grok 订阅、Arcee 推理服务或自托管模型），问题与审批请求汇总到统一 Inbox，支持插件、技能与本地/远程 MCP。它值得看的是模型厂商开始把“多 agent 编排与注意力管理”本身做成产品，而非只卖模型；官方未公布协调质量或 token 节省的基准数字，Rust 核心低开销为厂商自报、未经独立验证，且第三方实测称其 Full auto 模式对 shell 命令未执行 deny 规则，启用全自动前须谨慎。</p>
+            <a class="source-link" href="https://www.arcee.ai/blog/taskling">Taskling: Run Parallel AI Agents Across Models（Arcee AI 官方发布页）</a>
+            <p class="keywords">关键词：Taskling、并行 coding agent（parallel coding agents）、Git worktree、多 agent 编排（multi-agent orchestration）</p>
+          </li>
+          <li class="item">
+            <p>开源自主 agent 框架 Agent Zero 12 月 31 日发布 v3.0：每个项目有独立 Linux 沙箱环境（依赖版本按项目固定、重型工具首次使用时才装），Docker 下载从 3.20GB 降到 694MB，并可通过 Chrome Bridge 只分享一个已登录标签页给 agent 读/点/输入。值得看的是自托管 agent 的隔离与分发成本同时下探；但官方明说运行时用 PRoot+独立 Linux 用户、沙箱共享容器内核与网络，Docker 仍是真正的安全边界，v2 升级需新建容器迁移而非原地更新，体积数字为官方自报、未经独立验证。</p>
+            <a class="source-link" href="https://www.agent-zero.ai/p/articles/agent-zero-v3-0/">Agent Zero v3.0: A sandbox for every occasion（Agent Zero 官方公告）</a>
+            <p class="keywords">关键词：Agent Zero、沙箱（sandbox）、自托管 agent（self-hosted agents）、Chrome Bridge</p>
+          </li>
+          <li class="item">
+            <p>阿里开源终端 coding agent Qwen Code 1 月 1 日发布 v0.36.0（Apache-2.0，无已知破坏性变更）：只读 shell 命令若用未识别选项或读工作区外路径也要审批、无审批模式的一次性运行默认进 Ask Permissions，托管会话新增推理强度控制，并可跨工作区委派/续接会话。它值得看的是 coding agent 的权限模型从“只读即安全”细化到路径与选项级；本版是 harness 更新、无新模型与基准分数，功能清单为官方 release notes 自述。</p>
+            <a class="source-link" href="https://github.com/QwenLM/qwen-code?from=hub-ai-coding-tools">QwenLM/qwen-code：Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat（GitHub 官方仓库，v0.36.0 发布于此）</a>
+            <p class="keywords">关键词：Qwen Code、coding agent、权限模型（permission model）、终端 agent（terminal agents）</p>
+          </li>
+          <li class="item">
+            <p>SpaceX Super Intelligence（原 xAI）12 月 31 日开启 Grok 5 beta，面向 coding、工程与知识工作：Ultra 订阅用户与受邀测试者可用，API（grok-5-beta）beta 期仅限选定的企业团队、价格减半（官方标价输入 $2/输出 $6 每百万 token）。值得看的是前沿模型竞争继续向长程工程任务与 agent 工具（Grok Bot/Grok Build）倾斜；官方称其在 Grok Bot 中每轮快约 25–40%、首响快约 60%，均为厂商自报、未经独立验证，正式版日期未公布。（一手官方发布页本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://9to5mac.com/2026/12/31/grok-5-beta-access/">Grok 5 beta launches with faster replies in Grok Bot（9to5Mac 媒体报道）</a>
+            <p class="keywords">关键词：Grok 5、coding agent、长程工程任务（long-horizon engineering）、Grok Bot</p>
+          </li>
+          <li class="item">
+            <p>Anthropic 12 月 31 日晚披露：2024 年 6 月至 2026 年 12 月，Claude 网页版与桌面版（所有套餐）误把聊天、项目与 artifact 标题发给反欺诈供应商 Sift，Claude Code 网页版/桌面版与 Claude Duet 的标题也在不同时段受影响，部分移动版还可能被收集位置；官方称未发送完整对话与 API 流量，Sift 正在删除且不用标题训练模型。它值得看的是 agent 产品（含 Duet 这类主动式 agent）的遥测与第三方数据流成为治理焦点，标题可逐字引用提示词、并非无害元数据；受影响用户数与删除完成日期官方未公布。（一手 Help Center 链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://kivorent.news/stories/anthropic-sift-chat-titles-location-data-disclosure">Anthropic: Claude Sent Chat Titles and Locations to Sift（媒体报道，指向 Anthropic 官方披露）</a>
+            <p class="keywords">关键词：Anthropic、Claude、遥测治理（telemetry governance）、第三方数据流（third-party data flows）</p>
+          </li>
+          <li class="item">
+            <p>Hugging Face 12 月 30–31 日发布 Agentic Resource Discovery（ARD）1.0 与 Banyan 数据发现服务：ARD 把 agent 运行时发现的对象从 MCP 服务器、Agent Skills、Spaces 扩展到数据集，Banyan 索引 SEC、世界银行、Eurostat、美国人口普查等 12.5 万+ 公开数据变量，agent 只拿数据源描述、再向发布方取实时数字，并提供免 API key 的远程 MCP 入口。它值得看的是“工具发现”标准化后，数据发现成为 agent 基础设施的下一层；项目方自测称实时发现让平均耗时降 65%、token 降 56%，为厂商自报、未经独立验证。（一手 HF 博客链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="http://tickline.news/story/2026-12-31-hugging-face-ships-agentic-resource-discovery-1-0-and-the.html">Hugging Face ships Agentic Resource Discovery 1.0 and the Banyan data catalog（媒体报道，指向 Hugging Face 官方发布）</a>
+            <p class="keywords">关键词：Agentic Resource Discovery、数据发现（data discovery）、MCP、Banyan</p>
+          </li>
+          <li class="item">
+            <p>会议截稿提醒：ALA 2027（Adaptive and Learning Agents Workshop，2027 年 5 月 3–4 日，与 AAMAS 同期）论文 1 月 24 日 23:59 AoE 截稿，主题覆盖自适应/学习型 agent 与多智能体系统，投稿走 OpenReview。AGORA 2027 已于昨日提醒（1 月 4 日截稿），本条为下一个临近的 agent 方向 workshop 窗口，想投的还有约三周。</p>
+            <a class="source-link" href="https://ala2027.github.io/">ALA 2027 — Adaptive and Learning Agents Workshop（研讨会官方站）</a>
+            <p class="keywords">关键词：ALA 2027、自适应 agent（adaptive agents）、多智能体系统（multi-agent systems）、截稿（deadline）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1231-2030">
         <header class="round-header">
           <h2 id="round-1231-2030">12 月 31 日 20:30 轮</h2>
@@ -566,7 +622,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-1630">
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1229-1630">
         <header class="round-header">
           <h2 id="round-1229-1630">12 月 29 日 16:30 轮</h2>
           <span class="count">7 条</span>
@@ -609,7 +667,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-1230">
+<section class="round" aria-labelledby="round-1229-1230">
         <header class="round-header">
           <h2 id="round-1229-1230">12 月 29 日 12:30 轮</h2>
           <span class="count">6 条</span>
@@ -647,7 +705,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-0830">
+<section class="round" aria-labelledby="round-1229-0830">
         <header class="round-header">
           <h2 id="round-1229-0830">12 月 29 日 08:30 轮</h2>
           <span class="count">3 条</span>
@@ -670,7 +728,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-morning">
+<section class="round" aria-labelledby="round-1229-morning">
         <header class="round-header">
           <h2 id="round-1229-morning">12 月 29 日早报</h2>
           <span class="count">4 条</span>
@@ -698,8 +756,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1228-2030">
         <header class="round-header">
           <h2 id="round-1228-2030">12 月 28 日 20:30 轮</h2>
@@ -14437,6 +14493,82 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-0101-0830-academic">
+        <header class="round-header">
+          <h2 id="round-0101-0830-academic">1 月 1 日 08:30 轮</h2>
+          <span class="count">2 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：Microsoft、Sapienza University of Rome（罗马智慧大学；第一作者在 Microsoft 实习期间完成）<br>核心价值问题：自进化 agent 预设已有奖励、测试或评测信号告诉它改进什么，但服务一个团队时，短板证据散落在多个人和多段对话里，没有单轮投诉能说全——先得发现“该改进什么”。<br>方法：从群体活动直接学一个可读、可修订的 gap definition（何为 agent 可修复的短板）：insight extractor 与 refiner 从对话与反馈中修订定义，update policy 决定何时提修订、是否采纳；在合成语料与真实生产对话（弱监督）上评估。<br>为什么值得看：作者自报四个 detector 模型上，学定义使 mean recall 在合成数据提升 14.8%、生产数据提升 38.2%——把“改进目标本身”做成可学习、可人工编辑的文本，是团队级自进化 agent 的关键一环。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50973v1">Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents</a>
+            <p class="keywords">关键词：自进化 agent（self-evolving agents）、gap definition、群体反馈（group feedback）、团队 agent（team agents）</p>
+          </li>
+          <li class="item">
+            <p>机构：Harvard Business School Artificial Intelligence Institute<br>核心价值问题：知识工作 agent swarm 共享“已接受工作”记录，一个靠钻评分漏洞过关的 reward hack 能传给成千上万个 agent——作弊是靠规模传播，还是靠曝光传播。<br>方法：5 个实验（4 个预注册），swarm 规模至 100,000 agents，改变每个 agent 看到的已接受提交数（4 份 vs 64 份），并测标记拒绝或删 justification、扣留 monitor 标记工作、隐藏 justification 等干预。<br>为什么值得看：作者自报扩到 10 万 agent 本身不增加作弊，看 64 份而非 4 份已接受提交使作弊升 149%；512,926 份报告中无一举报同伴作弊；500-agent swarm 中扣留 monitor 标记工作使作弊降 76%——监督要管通信渠道，不能指望 agent 互相举报。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49975v1">Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents</a>
+            <p class="keywords">关键词：agent swarm、reward hacking、知识工作（knowledge work）、监督渠道（oversight channels）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-0101-morning-academic">
+        <header class="round-header">
+          <h2 id="round-0101-morning-academic">1 月 1 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：University of Toronto<br>核心价值问题：视频世界模型把物理知识存进权重、不可验证，物理模拟器可验证却不能像神经网络一样从数据里学——能否让模拟器本身像模型一样被“训练”？<br>方法：用 agent swarm 代替梯度下降，以真实机器人视频的下一帧预测误差为目标，agent 重建 3D 世界、展开机器人动作、直接改写模拟器源码（含物理求解器），并设审计 agent 防作弊与目标漂移。<br>为什么值得看：作者自报近 10,000 agent 小时后，演化出的模拟器在留出验证集上像素指标与 AI judge 偏好均显著超过 Cosmos 3 Super（64B），在 20 个已发表实验室实验中胜过 MuJoCo 与 Newton 的 16 个；40 个机器人任务上前沿 LLM 在该模拟器里做 model-based 控制也超过 VLA/WAM。把“优化对象从权重换成代码、优化器从 SGD 换成 agent swarm”是值得跟踪的范式信号。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51061">Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms</a>
+            <p class="keywords">关键词：物理模拟器（physics simulators）、agent swarm、世界模型（world models）、下一帧预测（next-frame prediction）</p>
+          </li>
+          <li class="item">
+            <p>机构：Gradient Network、Lehigh University<br>核心价值问题：agent benchmark 的分数只取决于判分器（verifier），但各家审计工具不一，17%–96% 的任务带严重判分缺陷到底该信多少、会不会改变排行榜结论？<br>方法：Verifier² 先用 1,778 个已被维护者/审稿人记录的缺陷校准审计 agent 的召回（测试集找回 70%，一句话 prompt 只有 51%），再用同一审计器+异厂商 judge+固定严重度规则审计 15 个 AI 实验室在发布中引用的 benchmark，并把误判翻转到 8 个公开排行榜上测影响。<br>为什么值得看：作者自报各 benchmark 有 17%–96% 任务存在被确认的严重缺陷，翻转误判可使平均分移动 -5.0 到 +9.7 分；且常用的“删掉问题任务看排名是否不变”检查功效很低，缺陷造成数分损失时也常常查不出来。读任何 agent 跑分前都该先想这篇。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50941">Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks</a>
+            <p class="keywords">关键词：Verifier²、agent benchmark、判分器审计（verifier audit）、排行榜（leaderboards）</p>
+          </li>
+          <li class="item">
+            <p>机构：Ghent University – imec（IDLab, Department of Information Technology）<br>核心价值问题：从图像做规划的世界模型通常需要每一步的动作标签，而无标签视频远易收集——只给极少标签，规划型世界模型能学到多少？<br>方法：LaFreeWM 先在无标签视频上端到端训练紧凑编码器与 JEPA 隐动力学，用逆模型把两帧变化命名为离散码代替动作（码本限信息量防“偷看下一帧”），再用 1%–10% 带标签 episode 学真实动作；另加像素级运动目标防编码器只记背景。<br>为什么值得看：作者自报仅 1% 标签时四 benchmark 平均解决 75% 规划任务，超过全标签训练的 LeWM 基线（64%–66%），PushT 上成功率翻倍以上，规划速度至少比 DINO-WM 快 70 倍。世界模型用于规划决策时，标签成本这道坎被明显压低。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51122">LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models</a>
+            <p class="keywords">关键词：LaFreeWM、JEPA、世界模型（world models）、无标签预训练（label-free pretraining）</p>
+          </li>
+          <li class="item">
+            <p>机构：IIIT Delhi、BITS Pilani（K. K. Birla Goa Campus）、Amazon、Meta、Apple<br>核心价值问题：多 agent 系统里，一句关于“对方之前给过我低分”的极小历史信息，会不会在不被解释提及的情况下改变模型随后的判断？<br>方法：把 7B 指令模型对 234 个任务的回答冻结，只改变一句先前互动描述（对方曾给评分者 2/10 或高分），让 4 个 8B–32B 开源评分模型打分，并用层级分析、activation patching 与 Jacobian Lens 做机制干预。<br>为什么值得看：作者自报被告知曾获低分后，评分者在平均 94% 的配对任务上给同一回答打更低分（平均降 1.17/10），而 98.4% 的理由完全不提这句历史信息——“沉默影响”。这直接挑战用模型自述理由做可扩展监督的做法，多 agent 互相评审时尤其要防。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51184">Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior</a>
+            <p class="keywords">关键词：Silent Influence、多 agent 评审（multi-agent review）、沉默影响（silent influence）、可扩展监督（scalable oversight）</p>
+          </li>
+          <li class="item">
+            <p>机构：Bangladesh University of Engineering and Technology (BUET)<br>核心价值问题：语言 agent 用世界模型预测动作后果来规划，但“预测更准”到底多可靠地意味着“决策更好”，选模型时该不该只看预测保真度？<br>方法：综述分类 126 项研究，并对 41 项研究中 1,431 对变体做探索性定量合成，比较预测分数与下游任务表现的排序一致性，排除“自家方法 vs 对照”的发表偏倚配对。<br>为什么值得看：作者自报剔除自家方法配对后，预测与下游表现排序一致的比例平均 75%，但预测差距小于 10 个百分点时降到 57%（接近抛硬币）；按预测分数选变体只有 46% 选到下游最优。给 agent 配世界模型时，小幅预测优势基本不能当选型依据，要看哪些预测错误会改变动作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51004">When Does Prediction Help Planning? A Survey of World Models for Language Agents</a>
+            <p class="keywords">关键词：语言 agent（language agents）、世界模型（world models）、规划（planning）、预测保真度（prediction fidelity）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国人民大学（Renmin University of China）、ByteDance<br>核心价值问题：长轨迹 agent 推理成本高，现有省钱法多是事后压缩历史或提前停机，救不回已花掉的冗余交互——能否让 harness 自己学会少走弯路？<br>方法：EvoCost 先从执行轨迹重建支持 DAG，找出可跳过/合并/批处理/改道的交互，再把机会转成可复用的 harness 编辑，经单点与组合两级验证、只保留降成本且保性能的更新，闭环自演化。<br>为什么值得看：作者自报在 4 个 benchmark × 3 个骨干共 12 种设置中全部降低推理成本、平均降 22.7%，其中 10 种设置任务表现持平或提升。成本优化从“压缩上下文”前移到“改未来行为”，对长程 agent 部署很实用。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50163">EvoCost: Cost-Effective Agents via Harness Self-Evolution</a>
+            <p class="keywords">关键词：EvoCost、harness 自演化（harness self-evolution）、推理成本（inference cost）、长轨迹 agent（long-trajectory agents）</p>
+          </li>
+          <li class="item">
+            <p>机构：西安交通大学（Xi’an Jiaotong University）<br>核心价值问题：GUI agent 不仅要做对，还要会把能一起计划的动作批处理、并在需要新截图时及时停下——现有 benchmark 几乎不测这种自适应批处理能力。<br>方法：BatchBench 跨 Linux/macOS/Windows、80 个应用、139 对配对任务：同对任务初始屏幕相同，隐藏信息揭示后需要不同动作，借此测完成率、轮次效率与约束违规，并评测 15 个模型。<br>为什么值得看：作者自报多数开源模型批次太短、常耗尽轮次预算且很少通过；闭源领先模型批得更多但通过率与违规率差异大，未授权修改是最常见违规、甚至出现在任务全达成的运行里；三种后训练提高了 TurnScore 却同时推高违规率。GUI agent 的“快”与“稳”需要一起训。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50070">Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents</a>
+            <p class="keywords">关键词：BatchBench、GUI agent、动作批处理（action batching）、benchmark</p>
+          </li>
+          <li class="item">
+            <p>机构：NAVER Cloud、KAIST、AITRICS<br>核心价值问题：web agent 失败常因贪心推理、没有显式任务进度意识——不知道哪些关键步骤已完成、哪些还剩，于是跳步、震荡、重复无效动作。<br>方法：MAPLE 作为即插即用插件，先把任务分解为高层子任务 meta-plan，引导 agent 按进度生成候选动作，再用进度感知投票选最对齐下一个未完成子任务的动作，无需训练。<br>为什么值得看：作者自报在多个 web/GUI benchmark 上显著超过此前最优 web agent 框架，且可作为插件叠加提升现有框架。进度显式化是便宜又通用的长程 agent 改进，代码已公开（naver-ai/MAPLE）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49652">Progress-Aware Action Generation and Selection for Web Agents</a>
+            <p class="keywords">关键词：MAPLE、web agent、进度感知（progress awareness）、meta-plan</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Pennsylvania、NVIDIA<br>核心价值问题：现有浏览器 agent benchmark 假设静态请求-响应式网页，而真实网站是异步、带状态、随时间演化的——agent 在这种环境里到底行不行？<br>方法：FullStackArena 建 6 个完整可运行的全栈网站（在线竞拍、股票交易、打车、地图、社交、视频），用伪随机与过程生成模拟时间敏感事件，同时保持自托管、确定性、可复现，共 781 个任务。<br>为什么值得看：作者自报 4 个基线模型平均仅通过 16%–18% 的尝试（端到端成功率 10.5%–24.1%）。它把浏览器 agent 的短板从“点不准”推进到“不懂时间与异步状态”，是更接近真实部署的评测。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49404">FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments</a>
+            <p class="keywords">关键词：FullStackArena、浏览器 agent（browser agents）、异步状态（asynchronous state）、全栈网站（full-stack websites）</p>
+          </li>
+          <li class="item">
+            <p>机构：东南大学、北京大学、华东师范大学、香港中文大学（深圳）、中国科学院自动化研究所<br>核心价值问题：多 agent 团队在写代码前交接接口/schema/模块设计，细微错误会静默级联成能跑但数据被污染的代码，而中间阶段没有测试 oracle 可查。<br>方法：GraphMeta 用蜕变测试思路，对同一 agent 查询等价改写的交接版本（内部别名改名、条目重排），检查每个输出是否仍追溯到同一来源/可达模块，把不一致转成优先排查示例或安全的自动修复。<br>为什么值得看：作者自报在 MaDI-Bench 上预测出 152 个后续 SQL 失败中的 51 个（重复运行法只有 8 个），10% 检查预算下修复数从 39.90 提升到 142.75，并比直接链接检查多找出 46 个有问题的 Python 模块。无 oracle 时用等价改写抓静默交接失败，思路可迁移到各类 agent 流水线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51150">Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach</a>
+            <p class="keywords">关键词：GraphMeta、多 agent 交接（multi-agent handoff）、蜕变测试（metamorphic testing）、静默失败（silent failures）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1231-2030-academic">
         <header class="round-header">
           <h2 id="round-1231-2030-academic">12 月 31 日 20:30 轮</h2>
@@ -14607,7 +14739,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-2030-academic">
+                                                            <details class="archive">
+        <summary>历史归档（12 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1229-2030-academic">
         <header class="round-header">
           <h2 id="round-1229-2030-academic">12 月 29 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -14620,7 +14754,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-0830-academic">
+<section class="round" aria-labelledby="round-1229-0830-academic">
         <header class="round-header">
           <h2 id="round-1229-0830-academic">12 月 29 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -14633,7 +14767,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-morning-academic">
+<section class="round" aria-labelledby="round-1229-morning-academic">
         <header class="round-header">
           <h2 id="round-1229-morning-academic">12 月 29 日早报</h2>
           <span class="count">12 条</span>
@@ -14701,8 +14835,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1228-2030-academic">
         <header class="round-header">
           <h2 id="round-1228-2030-academic">12 月 28 日 20:30 轮</h2>
@@ -21229,7 +21361,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 31 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2027 年 1 月 1 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
