@@ -383,6 +383,29 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-0101-morning">
+        <header class="round-header">
+          <h2 id="round-0101-morning">1 月 1 日早报</h2>
+          <span class="count">3 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Nous Research 的 Hermes Agent 于 12 月 31 日合并 PR #180057，把本地语音转文字默认引擎从 Whisper base 换成 Telegram 的 TinyASR（TinyASR 本身 12 月 30 日早报已推，此为下游采用的新动态）：首次下载从 237 MB 降到约 40 MB，支持 75 种语言自动识别，Nous 自测（单 CPU 核、每组 20 条）11 秒片段转写 0.24 秒、英文错误率 5.2%（项目自报口径）；1 月 1 日又有后续修复合并，稳定版尚未包含。值得看的是端侧小 ASR 开始被 agent 产品当默认引擎采用，而非只停留在模型发布。未检索到 GitHub PR 原页，故用媒体链接并注明为媒体消息。</p>
+            <a class="source-link" href="https://i10x.ai/news/hermes-agent-tinyasr-default-voice-transcription-whisper">Hermes Agent Voice Transcription: TinyASR Replaces Whisper（i10X News，媒体消息）</a>
+            <p class="keywords">关键词：Hermes Agent、TinyASR、端侧 ASR（on-device ASR）、语音转文字（speech-to-text）</p>
+          </li>
+          <li class="item">
+            <p>James Zammit 发布本周 Voice AI 周报，实测 OpenAI 的 GPT-Live 1.2——该模型 12 月 18 日发布，是 ChatGPT Plus/Pro/Business/Enterprise 的默认语音模型，全双工边听边说并新增实时视频与屏幕共享。周报式实测对判断这类闭源实时语音模型的实际对话体验比官方指标更直观，值得扫一眼他的结论。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/zammitjames_this-week-in-voice-ai-the-newest-version-share-7544786114084102145-4tUm/">James Zammit：本周 Voice AI 周报——实测 GPT-Live 1.2</a>
+            <p class="keywords">关键词：GPT-Live 1.2、全双工语音（full-duplex voice）、实时视频（real-time video）、Voice AI 周报（Voice AI weekly）</p>
+          </li>
+          <li class="item">
+            <p>OpenAI 的 tts-1、tts-1-hd 与 gpt-4o-mini-tts 1 月 6 日停服在即（12 月 29 日早报已提醒，官方指定替代为 Realtime API 的 gpt-realtime-2.1-mini），Muhammad Usman Bashir 扫描了 174 个 LiveKit voice agent，发现约五分之一仍在用将被关停的模型，LiveKit 1.9.8 已因此改默认配置。离停服只剩 5 天，还在用独立 TTS 端点的语音 agent 需要尽快迁移，Realtime API 不是改个模型名就能换的。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/muhammdusmanbashir786_voiceai-livekit-aiagents-share-7544775326711562240-Urbv/">Muhammad Usman Bashir：OpenAI TTS 模型 1 月 6 日停服，约五分之一 LiveKit voice agent 受波及</a>
+            <p class="keywords">关键词：OpenAI TTS 停服（TTS deprecation）、LiveKit、voice agent、Realtime API</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1231-1630">
         <header class="round-header">
           <h2 id="round-1231-1630">12 月 31 日 16:30 轮</h2>
@@ -497,7 +520,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-1630">
+                                                                              <details class="archive">
+        <summary>历史归档（12 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1229-1630">
         <header class="round-header">
           <h2 id="round-1229-1630">12 月 29 日 16:30 轮</h2>
           <span class="count">2 条</span>
@@ -515,7 +540,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-1230">
+<section class="round" aria-labelledby="round-1229-1230">
         <header class="round-header">
           <h2 id="round-1229-1230">12 月 29 日 12:30 轮</h2>
           <span class="count">2 条</span>
@@ -533,7 +558,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-0830">
+<section class="round" aria-labelledby="round-1229-0830">
         <header class="round-header">
           <h2 id="round-1229-0830">12 月 29 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -546,7 +571,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-morning">
+<section class="round" aria-labelledby="round-1229-morning">
         <header class="round-header">
           <h2 id="round-1229-morning">12 月 29 日早报</h2>
           <span class="count">8 条</span>
@@ -594,8 +619,6 @@
           </li>
         </ol>
       </section>
-                                                                              <details class="archive">
-        <summary>历史归档（12 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1228-1630">
         <header class="round-header">
           <h2 id="round-1228-1630">12 月 28 日 16:30 轮</h2>
@@ -8925,6 +8948,49 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-0101-morning-academic">
+        <header class="round-header">
+          <h2 id="round-0101-morning-academic">1 月 1 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：清华大学、浙江大学、ETH Zürich、LingX Intelligence<br>核心价值问题：全双工交互研究分散在语音、多模态与 agentic 三条线，缺一个统一框架回答“新信息何时、如何影响模型正在说和正在做的事”。<br>方法：综述以全双工交互为统一视角，系统梳理语音交互、视听感知与生成、agentic 交互的架构、表示、数据构造与训练范式，并分析现有数据集与基准的评测覆盖。<br>为什么值得看：这是把全双工语音对话、视听交互与工具执行放进同一框架的最新综述，可作为判断语音 agent 下一阶段能力边界（边听边说、边聊边办事）的地图。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51085">Interaction Models: Foundations, Advances, and Opportunities</a>
+            <p class="keywords">关键词：全双工交互（full-duplex interaction）、语音 agent（voice agents）、视听交互（audio-visual interaction）、综述（survey）</p>
+          </li>
+          <li class="item">
+            <p>机构：山东大学、华为、中国科学院自动化研究所<br>核心价值问题：现有基准只测全双工语音 agent 工具调用生命周期的局部，测不出它在实时对话中调用工具、异步交付结果全过程的决策质量。<br>方法：提出 FD-ToolBench，含 1,420 个实时对话场景，覆盖实时工具调用与异步结果交付两个阶段的七类核心决策，联合评估任务正确性与交互时机，并评测 11 个商用与开源 agent。<br>为什么值得看：结果显示两阶段能力差距显著、不同架构失败模式各异；这是目前少有的把“边聊边调工具、结果回来怎么插话汇报”测全的公开基准与代码。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50110">FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery</a>
+            <p class="keywords">关键词：FD-ToolBench、全双工语音 agent（full-duplex voice agents）、工具调用（tool calling）、异步交付（asynchronous delivery）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Pennsylvania<br>核心价值问题：专家级压缩器（如音频 codec）设计周期长、靠人工，通用压缩又达不到率失真要求，能否让 AI agent 自动发现压缩器。<br>方法：Peacodec 给定代表性数据、率失真规格与时间预算，用多会话递归自改进（MS-RSI）工作流引导 agent 迭代发现压缩器，在九个数据集、五种规格、四种 agent 上评测。<br>为什么值得看：其最佳压缩器在每个任务上都超过最强基线，3 小时、约 10 美元一次运行即超过 JPEG XL 与 Opus 等专家设计的媒体 codec，提示 codec 设计本身可被 agent 化（作者自报结果，未经独立验证）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51042">Peacodec: Automatic Compressor Discovery with AI</a>
+            <p class="keywords">关键词：Peacodec、音频 codec（audio codec）、压缩器发现（compressor discovery）、递归自改进（recursive self-improvement）</p>
+          </li>
+          <li class="item">
+            <p>机构：The Ohio State University、香港中文大学（深圳）<br>核心价值问题：流式 ASR 要抗噪声、混响和干扰说话人，常用的多条件训练需大量数据且损害干净语音识别。<br>方法：解耦框架——在线语音分离前端 + 只用干净语音训练的流式 ASR 后端，在 LibriSpeech、CHiME-4、LibriCSS 上与多条件训练基线对比，并验证对大型预训练语音模型的泛化。<br>为什么值得看：解耦方案一致优于多条件训练基线，且无需任务专属重训练，为实时转写提供模块化抗干扰路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49410">Robust Streaming ASR with Decoupled Separation and Recognition</a>
+            <p class="keywords">关键词：流式 ASR（streaming ASR）、语音分离（speech separation）、抗干扰（noise robustness）、解耦识别（decoupled recognition）</p>
+          </li>
+          <li class="item">
+            <p>作者：Haoran He<br>核心价值问题：神经音频 codec 的 RVQ 逐帧独立选码，但解码器把相邻帧一起合成，某帧最优码取决于邻帧已选的码，逐帧贪心会错过更优组合。<br>方法：冻结 codec，用小型时序网络估计每帧 10 个候选码组解码后的 log-Mel 谱，回归头以局部谱误差与量化器几何校准替换收益，分组并行更新且下一组立即用新序列。<br>为什么值得看：128 名留出说话人上三级 DAC 在 2.584 kb/s 下宽带 PESQ 从 2.262 升至 2.571，六个 codec 中五个的 PESQ 增益置信区间在零以上，且不改解码器与码率——纯编码端搜索优化。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50528">Inter-Frame RVQ Search with a Calibrated Spectral Proxy for Neural Audio Codecs</a>
+            <p class="keywords">关键词：神经音频 codec（neural audio codecs）、RVQ、帧间搜索（inter-frame search）、谱代理（spectral proxy）</p>
+          </li>
+          <li class="item">
+            <p>机构：ACI Chinese Fansub Group、University of Washington<br>核心价值问题：现代流式 VAD 依赖不透明神经网络与外部运行时，决策不可审计，体积也大。<br>方法：code-vad 用 1,532 行独立 C99、无神经网络与运行时实现 16 kHz 流式会话 VAD，全部学得状态压缩为 857 个闭式高斯参数（13 类正则化 QDA + 两状态 HMM），含白化音高运动、8 谐波相位声码器与最小统计噪声线索。<br>为什么值得看：剥离后仅 17.9 KiB（Silero v5 ONNX 权重的 0.79%）、单核 801 倍实时，作者称在冻结开发集上精度与 SOTA 竞争（留出集验证待完成，属作者自报），是极小体积可解释 VAD 的新参照。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49265">code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99</a>
+            <p class="keywords">关键词：code-vad、流式 VAD（streaming VAD）、可解释性（explainability）、极小体积（tiny footprint）</p>
+          </li>
+          <li class="item">
+            <p>机构：国立阳明交通大学电子研究所<br>核心价值问题：Transformer ASR 在边缘设备部署受矩阵乘法算力与数据搬运双重约束，功耗与面积难压。<br>方法：算法上只对 K/V 投影输入做 16-token 局部窗口 token 合并（KV-LTM）、保留敏感的 Q 输入；硬件上相位感知调度并行/流水两个矩阵乘法引擎、权重空间复用，16nm 实现。<br>为什么值得看：1 GHz 下功耗 60.6 mW、核心面积 0.386 mm² 且性能损失可忽略，给端侧 Whisper 类 ASR 的低功耗硬件实现提供了具体参照。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50550">A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling</a>
+            <p class="keywords">关键词：ASR 加速器（ASR accelerator）、token 合并（token merging）、低功耗（low power）、边缘部署（edge deployment）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1231-morning-academic">
         <header class="round-header">
           <h2 id="round-1231-morning-academic">12 月 31 日早报</h2>
@@ -9051,7 +9117,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-morning-academic">
+                              <details class="archive">
+        <summary>历史归档（12 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1229-morning-academic">
         <header class="round-header">
           <h2 id="round-1229-morning-academic">12 月 29 日早报</h2>
           <span class="count">10 条</span>
@@ -9109,8 +9177,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1228-2030-academic">
         <header class="round-header">
           <h2 id="round-1228-2030-academic">12 月 28 日 20:30 轮</h2>
@@ -13860,7 +13926,7 @@ Vspoof 2019 LA 上 8.45% EER 接近全监督基线 7.86%，但 2021 DF 域偏移
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 31 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2027 年 1 月 1 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

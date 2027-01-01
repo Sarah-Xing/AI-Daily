@@ -383,6 +383,49 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-0101-morning">
+        <header class="round-header">
+          <h2 id="round-0101-morning">1 月 1 日早报</h2>
+          <span class="count">7 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Agnes AI 12 月 31 日在 Hugging Face 开放 Agnes 3.1 Pro 与 Flash 权重：两者均为多模态 MoE（文本/图像/视频输入、约 1M 配置上下文、可选推理强度与原生工具调用），Pro 语言模型约 147B、每 token 激活约 8.3B 并专门训练了从自然语言生成可在浏览器实时运行的 3D 物体与场景（写代码、看渲染、自我修正的完整轨迹），Flash 约 42B/激活 4.4B 且为 Apache 2.0。值得看的是 3D 生成被做进通用多模态模型的代码闭环里；但 Pro 为 Qwen Community License 1.0、BF16 需约 345GB GPU 显存，全部基准与 3D 能力均为厂商自报、未经独立验证。（一手 Hugging Face 模型卡 Agnes-AI/Agnes-3.1-Pro 本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://gpujournal.ai/story/agnes-3-1-pro-flash-open-weights-dec-31">Agnes AI releases Agnes 3.1 Pro and Flash open weights: two 1M-context multimodal MoEs, one Apache 2.0 and one with a licence string（媒体报道，指向 Hugging Face 官方模型卡）</a>
+            <p class="keywords">关键词：Agnes 3.1、多模态 MoE（multimodal MoE）、3D 生成（3D generation）、开源权重（open weights）</p>
+          </li>
+          <li class="item">
+            <p>River AI 12 月 31 日开源 River-1-Base：2.66T 总参数、每 token 激活 52.8B 的 MoE 预训练基座，原生 1,048,576 token 上下文，权重在 Hugging Face 以自有 River Open Model License 发布（允许商用、衍生模型须带 River 命名）。它值得看的是小团队把万亿级开放权重基座推到可下载，但这只是未做指令微调的 base checkpoint、BF16 约 5.32TB 属数据中心规模，训练规模与基准均为厂商自报、未经独立验证。</p>
+            <a class="source-link" href="https://huggingface.co/riverai-org/River-1-Base/tree/main">riverai-org/River-1-Base at main（Hugging Face 官方仓库文件页）</a>
+            <p class="keywords">关键词：River-1-Base、MoE 基座（MoE foundation model）、长上下文（long context）、开源权重（open weights）</p>
+          </li>
+          <li class="item">
+            <p>12 月 31 日新建的开源仓库 Agentic Video Control Cookbook（Apache 2.0）给出免训练操控开放权重视频模型 MiniMax-H3 的配方：agent 先写程序渲染位置与时序正确的粗糙草稿，再按区域用不同噪声强度让 H3 重绘，支持画路径、片段中途打字指令与脚本化按键。值得看的是视频控制从抽奖式提示词转向可检查、可重跑的草稿程序；代价是需单张 80GB NVIDIA 卡与约 150GB 磁盘、作者自报 5 秒片段在 H100 上约 3–6 分钟且常需多次重试，未经独立验证，且 H3 权重许可排除美国、欧盟、英国与韩国。</p>
+            <a class="source-link" href="https://github.com/haoz19/agentic-video-control-cookbook">haoz19/agentic-video-control-cookbook：Agentic Video Control Cookbook for MiniMax-H3（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：MiniMax-H3、视频控制（video control）、草稿程序（draft programs）、免训练（training-free）</p>
+          </li>
+          <li class="item">
+            <p>vLLM-Omni 12 月 31 日发布 v0.36.0，把多模态生成服务往实时方向推：新增 Vidu S3 Mini/Pro 经 /v1/realtime/video 的交互式视频流、MiniMax-H3 视频续写上限延至每请求 5 分钟，并加入 8 步 P-Image-OSS 与 FastPAN2 生成，另标准化 Model Runner V2 并对齐 CUDA/ROCm/Intel XPU/昇腾。值得看的是开源推理栈开始原生承载实时视频生成会话，而不只是离线批量出片；版本内容源自官方发布说明的媒体转述，性能数字未经独立验证。（一手 GitHub release 链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://aicoder.com/news/news-20261231-vllm-omni-v0-36-0-minicpm-o-5-5-vidu-s3-model-runner-v2">vLLM-Omni Releases v0.36.0 With 1,055 Merged Changes: Model Runner V2 Standardization, MiniCPM-o 5.5 Full-Duplex Serving, and Vidu S3 Realtime Video（媒体报道）</a>
+            <p class="keywords">关键词：vLLM-Omni、实时视频生成（realtime video generation）、多模态服务（multimodal serving）、推理栈（inference stack）</p>
+          </li>
+          <li class="item">
+            <p>Videoo 宣布其 agentic AI 视频编辑器自 12 月 31 日起分阶段从私有 beta 转向公开访问（Mac/Windows 桌面端，注册开放）：agent 按书面 brief 在真实时间线上找镜头、剪辑、平衡音频、同步字幕并可生成补镜头，有逐步审批的 Planning 模式与端到端 Autonomous 模式，手动时间线编辑免费。值得看的是生成式视频与传统时间线剪辑被放进同一工作流；找镜头准确率等能力为厂商声明、未经独立验证，公开访问的具体放行节奏未公布。</p>
+            <a class="source-link" href="https://www.newswire.com/newsroom/en/computers-technology-and-internet/videoo-an-agentic-ai-video-editor-begins-public-rollout-december-31-1567121">Videoo - An Agentic AI Video Editor Begins Public Rollout December 31（Videoo 厂商公告）</a>
+            <p class="keywords">关键词：Videoo、agentic 视频编辑（agentic video editing）、时间线剪辑（timeline editing）、生成式视频（generative video）</p>
+          </li>
+          <li class="item">
+            <p>GitHub 上 12 月 30 日创建的 Wet Pixels 在 12 月 31 日成为上升最快的 AI 项目之一（MIT，v0.2.0-alpha.1）：它是一个 agent skill 加 Python 工具包，让 2D 像素画在 Godot 里作为智能对象接受实时 3D 光照、阴影、天气与昼夜变化，并可导出 sprite sheet 给其他引擎。值得看的是它反其道而行——全程不用图像/视频生成模型，靠确定性代码与引擎光照做创意工具；目前仍是 alpha，实时光照需 Godot 4.8，星数与效果为仓库与第三方追踪自报。</p>
+            <a class="source-link" href="https://github.com/DeadInternetStudios/wet-pixels">DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：Wet Pixels、像素画（pixel art）、Godot、动态光照（dynamic lighting）</p>
+          </li>
+          <li class="item">
+            <p>Hugging Face 上 12 月 31 日出现的社区实验 LFM2.5-350M-Tiny-Image-Exp 把 LiquidAI 的 LFM2.5-350M 文本骨干改成 256×256 文生图模型，作者称 3 次前向即可出图、在 M4 Pro 的 Apple Neural Engine 上约 34 毫秒。值得看的是端侧小模型向「边打字边刷新图像」的实时生成试探；这只是个人周末实验而非生产发布，分辨率低、速度为作者自报、未经独立验证。</p>
+            <a class="source-link" href="https://radar-huggingface.686f6c61.dev/en/?sort=topWeek&amp;pipeline=text-to-image">m3at/LFM2.5-350M-Tiny-Image-Exp text-to-image experiment on Hugging Face（HF Radar 模型索引页）</a>
+            <p class="keywords">关键词：LFM2.5、端侧文生图（on-device text-to-image）、实时生成（real-time generation）、Neural Engine</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1231-1630">
         <header class="round-header">
           <h2 id="round-1231-1630">12 月 31 日 16:30 轮</h2>
@@ -507,7 +550,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-1630">
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1229-1630">
         <header class="round-header">
           <h2 id="round-1229-1630">12 月 29 日 16:30 轮</h2>
           <span class="count">1 条</span>
@@ -520,7 +565,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-1230">
+<section class="round" aria-labelledby="round-1229-1230">
         <header class="round-header">
           <h2 id="round-1229-1230">12 月 29 日 12:30 轮</h2>
           <span class="count">1 条</span>
@@ -533,7 +578,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-0830">
+<section class="round" aria-labelledby="round-1229-0830">
         <header class="round-header">
           <h2 id="round-1229-0830">12 月 29 日 08:30 轮</h2>
           <span class="count">1 条</span>
@@ -546,7 +591,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-morning">
+<section class="round" aria-labelledby="round-1229-morning">
         <header class="round-header">
           <h2 id="round-1229-morning">12 月 29 日早报</h2>
           <span class="count">3 条</span>
@@ -569,8 +614,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1228-2030">
         <header class="round-header">
           <h2 id="round-1228-2030">12 月 28 日 20:30 轮</h2>
@@ -6284,6 +6327,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-0101-morning-academic">
+        <header class="round-header">
+          <h2 id="round-0101-morning-academic">1 月 1 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：University of Illinois Urbana-Champaign、Google<br>核心价值问题：单图出发的长程视频世界生成如何保持已生成区域一致，避免记忆中早期误差被反复复制、放大。<br>方法：WorldRW 用一个可修订的在线 3D Gaussian 场景作记忆：前馈场景更新器把每段生成结果写入并修正重叠旧内容，闭环训练的生成器读取场景布局、修复局部错误而非复现错误；同一场景也可作为可探索的 3D 输出。<br>为什么值得看：作者自报在 DL3DV、RealEstate10K 上一致性与真实感优于近期世界模型，域外场景仍占优，蒸馏四步学生模型保持一致性达 7 fps；把世界记忆做成显式可写 3D 结构，是长视频一致性的新路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51197">WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene</a>
+            <p class="keywords">关键词：WorldRW、视频世界生成（video world generation）、3D Gaussian、在线场景记忆（online scene memory）</p>
+          </li>
+          <li class="item">
+            <p>机构：Independent Researcher、Cornell University<br>核心价值问题：长视频生成中全历史注意力太贵，神经记忆又难以保留并复用远处片段的信息，导致长时序连贯性退化。<br>方法：Clio 在片段边界缓存紧凑的视频上下文表示，生成新片段时检索相关缓存记忆并与在线记忆状态融合；局部自注意力保短程细节，缓存神经记忆保长程一致性，不必关注全部历史 token。<br>为什么值得看：作者自报该框架能更高效地生成长视频并更好保持跨远距离场景的时序与语义连贯；记忆缓存是扩散 Transformer 扩到长时长的可扩展方向。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51179">Clio: Long Video Generation with Memory Caching</a>
+            <p class="keywords">关键词：Clio、长视频生成（long video generation）、记忆缓存（memory caching）、扩散 Transformer（diffusion Transformer）</p>
+          </li>
+          <li class="item">
+            <p>机构：Salamah Labs（开罗，埃及）<br>核心价值问题：图像生成器的安全对齐是否覆盖各地文化规范，还是只按通用安全策略、忽略本地禁忌。<br>方法：CulturalScenes 构建 1,290 对匹配提示、覆盖七个国家，每对对照“描绘规范违规”与同场景良性请求，规范取自文化指南与 World Values Survey；评测器引用被标记违规背后的规范，与人工标签在 348 张图上一致率 94.5%。<br>为什么值得看：作者自报三家闭源与两家开源模型中，要求违规的提示有 52.6%–76.9% 真生成了违规图，且同一行为换国家后描绘率几乎不变（91.4% vs 88.6%），说明模型主要听指令、不看本地规范；文化对齐需单独评测。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50873">CulturalScenes: Do Image Generators Respect Local Cultural Norms?</a>
+            <p class="keywords">关键词：CulturalScenes、图像生成（image generation）、文化规范（cultural norms）、安全对齐（safety alignment）</p>
+          </li>
+          <li class="item">
+            <p>机构：中山大学、大湾大学、华中科技大学、华为、Skolkovo Institute of Science and Technology<br>核心价值问题：免训练特征缓存加速扩散/流 Transformer 时，跳步预测被显式时间依赖与状态漂移混淆，开环外推看不见跳步造成的偏差。<br>方法：SemiLinearCache 把时间趋势与状态创新解耦：居中岭外推先去掉开环趋势，再用递归秩-1 Good Broyden 更新只修正闭环创新，并以岭投影保留率门控、无需矩阵求逆，零校准零探针。<br>为什么值得看：作者自报在 FLUX.1-dev 上每跳步仅加 1.25 ms、零额外峰值显存，同一冻结预测器跨五种骨干，在 SD3.5-Large 上最高 1.49× 等质量加速，FLUX.1-dev 与 Wan2.1-1.3B 上 18/18 项延迟-质量比较全胜。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50343">Decoupling Time and State: Non-Autonomous Semi-Linear Caching for Diffusion and Flow Transformers</a>
+            <p class="keywords">关键词：SemiLinearCache、特征缓存（feature caching）、扩散加速（diffusion acceleration）、流 Transformer（flow Transformers）</p>
+          </li>
+          <li class="item">
+            <p>机构：香港中文大学（深圳）、VAST、深圳河套学院<br>核心价值问题：稀疏无位姿多视图重建 3D 时，相机位姿恢复要 grounded 于可见像素、未见区域又需生成先验补全，两者分离会导致坐标不一致与脆弱的多阶段对齐。<br>方法：TwinRecon 把重建重构为 3D 规范几何与稠密像素对齐 pointmap 的联合扩散：双分支 DiT 共享自注意力、模态专属条件，pointmap 把几何锚定到像素证据，3D 先验保结构连贯与跨视图一致，位姿由标准 PnP 恢复。<br>为什么值得看：作者自报在 OmniObject3D 与 Dora-bench 上几何保真与位姿精度均达新 SOTA，生成的 pointmap 还可直接用于纹理烘焙与场景组合；耦合扩散替代了“先重建特征再条件生成”的拼接管线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50274">TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion</a>
+            <p class="keywords">关键词：TwinRecon、3D 重建（3D reconstruction）、pointmap、位姿恢复（pose recovery）</p>
+          </li>
+          <li class="item">
+            <p>机构：Qualcomm AI Research<br>核心价值问题：后训练已能把生成模型对齐到人类偏好，但 3D 生成的后训练只支持特定架构与文生 3D，奖励与渲染设计缺乏依据、收益小成本高。<br>方法：Next3DGen 统一支持文条件与图条件、单阶段与多阶段模型的后训练：系统比较高效 RL 算法并建基于明确 3D 质量准则的奖励管线；图生 3D 对参考对齐视图与其对跖视图用互补奖励，多阶段模型用树状 rollout 做阶段级信用分配、联合优化几何与纹理。<br>为什么值得看：作者自报在文生 3D 与图生 3D 基准上一致提升视觉质量、条件对齐与 3D 合理性，显著优于现有后训练方法且保持训练效率；是把偏好后训练系统化带入 3D 生成的一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50153">The Next Step in 3D Generation Post-Training</a>
+            <p class="keywords">关键词：Next3DGen、3D 生成（3D generation）、后训练（post-training）、偏好对齐（preference alignment）</p>
+          </li>
+          <li class="item">
+            <p>机构：BRAIn Lab、Yandex Research、Yandex School of Data Analysis<br>核心价值问题：掩码扩散语言模型并行揭示多个 token 时，同一词内的 token 强依赖，分词方式如何悄悄抬高并行解码的损失。<br>方法：作者把词识别为依赖组，实证揭示一个 token 对同词伙伴的损失下降大于跨词对；指出训练时独立掩码常留词的碎片、推理时置信序重构却让词要么全显要么全掩，分词越细错配越大；据此提出禁止同一步揭示同一预测词多个碎片的简单规则。<br>为什么值得看：作者自报该规则在文本填空上提升多碎片词的精确恢复、降低外部语言模型条件困惑度，优于置信选择与匹配的打乱组；提醒扩散语言模型需分词、掩码与解码序协同设计，多语言场景尤其。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50054">Hidden Tokenization Tax in Masked Diffusion Language Models</a>
+            <p class="keywords">关键词：掩码扩散语言模型（masked diffusion language models）、分词（tokenization）、并行解码（parallel decoding）、依赖组（dependency groups）</p>
+          </li>
+          <li class="item">
+            <p>机构：复旦大学、香港中文大学（深圳）、vivo<br>核心价值问题：免训练视频编辑常把手工挑的某一层主体 token 交叉注意力当掩码，但该信号是否真是连贯的时空掩码。<br>方法：作者跨层、骨干与规模探查视频扩散 Transformer，发现注意力形成不稳定的潜场、碎成散岛且帧间剧烈跳动；提出 MAFIC：按面积先验下的前景-背景分离给层打分，用邻接 token 自注意力亲和引导的电导扩散合并空间碎片，用零相位双向指数滤波对齐相邻帧，全程只读编辑器已有前向信号。<br>为什么值得看：作者自报在 FiVE 与 TGVE-2023 上几乎每条视频的编辑掩码都被稳定，空间重叠与时序稳定优于 FlowDirector、背景泄漏减少且不损目标合成，外部分割器失效时仍有效；先诊断信号再校准，比换启发式挑层更可靠。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50053">Mask Fields in Video Diffusion Transformers: Diagnosing and Calibrating Internal Localization for Training-Free Editing</a>
+            <p class="keywords">关键词：MAFIC、视频编辑（video editing）、注意力掩码（attention masks）、视频扩散 Transformer（video diffusion Transformers）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国电信人工智能科技有限公司星辰 AGI 实验室、北京邮电大学、西安交通大学<br>核心价值问题：物理视频生成中即使运动看似合理，构图差或短暂遮挡也会藏住接触与变形的发生时刻，物理事件不可观测。<br>方法：StageDraft 用 2D 草稿引导：语言模型从固定视角画主体与参照物保交互可见，分阶段事件规划描述初态、交互与结果，绘图程序与描述同源可逐阶段校验；可观测性补偿模块对照采样帧与描述，在难看清的阶段保留更多轮廓细节并补构图/时序线索，再由冻结的 MiniMax-H3 一次生成全视频。<br>为什么值得看：作者自报在 VBench-2.0 物理子集通过率 91.64%、PhyGenBench 得分 0.80；把“让物理事件被看见”做成生成前的草稿规划，是物理视频可控性的新抓手。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49567">StageDraft: A Stage-Wise Planning-Guided 2D Drafting Framework for Physical Video Generation</a>
+            <p class="keywords">关键词：StageDraft、物理视频生成（physical video generation）、2D 草稿（2D drafting）、可观测性（observability）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、Alibaba ATH<br>核心价值问题：自回归视频生成靠已生成帧保连续性，但缓存历史也把生成误差传播到未来，模型过度依赖不完美历史。<br>方法：Dropout Forcing 做无偏历史正则：每去噪步重采样随机掩码，不丢 KV 而是对历史 value 做标准倒置 dropout、保留全部 key 使 softmax 权重与期望注意力输出不变；训练后模型对不完整历史天然鲁棒，推理时可直接丢历史 KV token 加速。<br>为什么值得看：作者自报在 Self Forcing、Causal Forcing、LongLive 上，60 秒与 240 秒时长下视觉质量、运动动态与时序稳定一致提升，每 chunk 推理延迟还降 11.1%；分钟级长视频的误差累积有了简单有效的解法。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49296">Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation</a>
+            <p class="keywords">关键词：Dropout Forcing、自回归视频生成（autoregressive video generation）、历史正则（historical regularization）、长视频（long video）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-1231-morning-academic">
         <header class="round-header">
           <h2 id="round-1231-morning-academic">12 月 31 日早报</h2>
@@ -6405,7 +6506,9 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-2030-academic">
+                        <details class="archive">
+        <summary>历史归档（12 月 29 日及之前）</summary>
+<section class="round" aria-labelledby="round-1229-2030-academic">
         <header class="round-header">
           <h2 id="round-1229-2030-academic">12 月 29 日 20:30 轮</h2>
           <span class="count">1 条</span>
@@ -6418,7 +6521,7 @@
           </li>
         </ol>
       </section>
-      <section class="round" aria-labelledby="round-1229-morning-academic">
+<section class="round" aria-labelledby="round-1229-morning-academic">
         <header class="round-header">
           <h2 id="round-1229-morning-academic">12 月 29 日早报</h2>
           <span class="count">9 条</span>
@@ -6471,8 +6574,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 28 日及之前）</summary>
 <section class="round" aria-labelledby="round-1228-morning-academic">
         <header class="round-header">
           <h2 id="round-1228-morning-academic">12 月 28 日早报</h2>
@@ -11298,7 +11399,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2026 年 12 月 31 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2027 年 1 月 1 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
