@@ -383,6 +383,19 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-0102-morning">
+        <header class="round-header">
+          <h2 id="round-0102-morning">1 月 2 日早报</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>MARL-BattleGrounds（JAX 多智能体 RL 基准）1 月 1 日公布 Season 1 团队死斗结果，并在 Hugging Face 放出十支 IPPO 队伍的全部训练存档（每支约 525 个 checkpoint、训到 2.5 亿步，Apache-2.0）。这类"基准+完整训练轨迹存档"的开放方式让多智能体 RL 的复现与二次分析有了现成材料，值得关注其后续赛季。</p>
+            <a class="source-link" href="https://huggingface.co/MARL-BattleGrounds/tdm-season-1-feedforward-ippo">MARL-BattleGrounds Season 1 Feedforward IPPO 模型存档（Hugging Face）</a>
+            <p class="keywords">关键词：多智能体强化学习（multi-agent RL）、MARL-BattleGrounds、IPPO、训练存档（training checkpoints）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-0101-morning">
         <header class="round-header">
           <h2 id="round-0101-morning">1 月 1 日早报</h2>
@@ -419,6 +432,8 @@
           </li>
         </ol>
       </section>
+                  <details class="archive">
+        <summary>历史归档（12 月 30 日及之前）</summary>
       <section class="round" aria-labelledby="round-1230-morning">
         <header class="round-header">
           <h2 id="round-1230-morning">12 月 30 日早报</h2>
@@ -432,8 +447,6 @@
           </li>
         </ol>
       </section>
-                  <details class="archive">
-        <summary>历史归档（12 月 29 日及之前）</summary>
 <section class="round" aria-labelledby="round-1229-morning">
         <header class="round-header">
           <h2 id="round-1229-morning">12 月 29 日早报</h2>
@@ -1668,6 +1681,67 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-0102-0830-academic">
+        <header class="round-header">
+          <h2 id="round-0102-0830-academic">1 月 2 日 08:30 轮</h2>
+          <span class="count">1 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Adithya S Kolavi 整理了一份 The Ultimate Post-Training Guide：416 篇文章/指南/视频/论文，拆成 72 步、16 条目标路径，顺序从基础与 eval 到 SFT、蒸馏/RL 与 reward design、RL environments，再到训练 agents 并规模化，还给了 coding agent 路径和一个周末跑完一次 SFT、一次 RL、一个 RL environment 的 First weekend 路径。作者自述 post-train 过 100+ 模型，这份合集对想系统补 RL 后训练的人是个现成的路线图。</p>
+            <a class="source-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7545152812888838144/">The Ultimate Post-Training Guide（Adithya S Kolavi 的 LinkedIn 帖子）</a>
+            <p class="keywords">关键词：后训练指南（post-training guide）、SFT、RL 环境（RL environments）、奖励设计（reward design）</p>
+          </li>
+        </ol>
+      </section>
+      <section class="round" aria-labelledby="round-0102-morning-academic">
+        <header class="round-header">
+          <h2 id="round-0102-morning-academic">1 月 2 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：上海交通大学、Pegasus AI、UC Berkeley、Stanford University、上海人工智能实验室、香港中文大学、McGill University、Orphlux、同济大学、UCL<br>核心价值问题：机器人通过物理交互自我改进（physical RSI）的方法各用各的框架，无法系统比较；且只看任务分数，看不出改进能否持续、旧经验对新任务到底帮了多少。<br>方法：Physical RSI Gym 把自我改进方法与支撑基础设施解耦，在统一框架里接入 7 种 physical RSI 方法与 3 个机器人基准（LIBERO-PRO、RoboDojo、robosuite），并建立衡量改进收益、可持续性与不稳定性的统一评测协议，跨任务区分能力保留与先验经验对初始表现/后续改进的影响。<br>为什么值得看：结论很泼冷水——66.7% 的多次更新轨迹出现性能回退，遗忘比过拟合常见 2.6 倍，83.0% 的正迁移案例里初始优势在目标任务适配中缩小；说明"单任务变好"离"能力持续累积"还差很远，是给机器人自改进热潮的一次系统体检。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50975">Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement</a>
+            <p class="keywords">关键词：机器人自我改进（robot self-improvement）、Physical RSI Gym、评测框架（evaluation framework）、遗忘（forgetting）</p>
+          </li>
+          <li class="item">
+            <p>机构：XPENG Robotics、北京大学<br>核心价值问题：机器人 agent 的端到端任务表现需要从交互中可扩展地学习，但场景搭建、数据生成、训练、评测靠人工协调效率低，固定训练分布又跟不上不断变化的学习需求。<br>方法：RoboLesson 是闭环学习系统，把弱点诊断、按需练习供给、模型更新与独立复评串成自动流水线；自适应课程根据完整模拟执行的反馈，联合选择哪些场景条件需要更多曝光、哪些学生决策需要纠正监督，再按需检索/编辑/生成场景扩充可执行任务与经参考验证的经验，留出任务复评后进入下一轮。<br>为什么值得看：三轮学习把 Qwen3.6-35B 的任务成功率从 16.79% 提到 64.12% 且保持通用视觉能力，2B/27B/35B 上自适应课程一致优于静态课程，低层任务的增益还能无直接监督迁移到高层任务——是"诊断弱点→造练习→再考"这条 RL 课程闭环的完整落地。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50057">RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula</a>
+            <p class="keywords">关键词：RoboLesson、自适应课程（adaptive curricula）、机器人智能体（robot-use agents）、闭环学习（closed-loop learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：UC Santa Barbara、Georgia Institute of Technology<br>核心价值问题：发现新无机晶体是搜索问题，评估只能告诉你候选稳不稳定、不告诉你怎么改；且 agent 容易反复提交同一个好材料刷分。<br>方法：训练 4B LLM agent 做定向材料搜索：给计算工具、用 Wyckoff 表示提候选、查新颖性、多轮评估稳定性与性质；把一组尝试一起打分、在重复结构间分摊信用，抑制重复提交。在 MP-20 域内、WBM 域外与带隙目标上用留出的 MLIP 评判每个结构。<br>为什么值得看：RL 使稳定、唯一、新颖（S.U.N.）结构产出率比 SFT 近乎翻倍（已知与未知成分都如此），4B agent 超过 GLM-5.3 Flash、接近教师模型 Gemini 3.1 Pro；带隙目标上找到的宽带隙 S.U.N. 材料最多是 SOTA 晶体生成语言模型的 7 倍，还演示了无铅钙钛矿搜索。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50434">The Materials Scientist Agent: Reinforcement Learning for Crystal Discovery</a>
+            <p class="keywords">关键词：材料发现（materials discovery）、晶体搜索（crystal search）、LLM 智能体（LLM agents）、强化学习（reinforcement learning）</p>
+          </li>
+          <li class="item">
+            <p>机构：清华大学交叉信息研究院<br>核心价值问题：此前 AI 只在固定筹码与规则下击败多人扑克职业选手，真实牌桌的筹码与规则都在变，不完全信息博弈的超人表现能否迁移到变化的牌桌？<br>方法：AlphaBelief 只用单台服务器自对弈训练一个模型（不用人类牌局数据），在牌桌上实时计算每个决策；12,000 多手牌、三种规则变体、每手重抽筹码，两位世界前 100 职业选手各对阵五个 AlphaBelief 副本。<br>为什么值得看：两位职业选手合计每手估计输 97±38 毫大盲注——单个自对弈模型加实时搜索就支撑了变化多人牌桌上的超人水平，是游戏 RL 从"固定设定刷榜"走向"真实条件泛化"的标志性结果，代码已公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50198">Superhuman AI for real-world multiplayer poker</a>
+            <p class="keywords">关键词：AlphaBelief、多人扑克（multiplayer poker）、自对弈（self-play）、不完全信息博弈（imperfect-information games）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、上海创新研究院、北京中关村学院、Yinwang Intelligent Technology、复旦大学<br>核心价值问题：多个 RL 训练的驾驶专家各有长处，如何合并成一个闭环表现强的统一规划器？专家训练探索效率低，分布偏移又阻碍闭环能力迁移。<br>方法：DriveOPD 在二阶差分空间做结构化探索（时间相关的轨迹扰动）高效训练 RL 专家，按不同失败模式划分子集各训一个专家；再用闭环多教师 on-policy 蒸馏把互补能力蒸进统一的 flow-matching 学生规划器，专家同时在学生决策诱导的环境状态与轨迹生成的中间 flow 状态上监督，全程不反传完整 flow 积分。<br>为什么值得看：nuPlan 与 interPlan 上刷新 SOTA，Test14-hard 上比最强先前方法高 4.84/2.28 分（NR/R），interPlan10/Full 高 3.41/7.09 分；"多专家 RL + on-policy 蒸馏合并"是把 RL 能力收进单一部署模型的一条可复用路线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49845">DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving</a>
+            <p class="keywords">关键词：DriveOPD、自动驾驶（autonomous driving）、on-policy 蒸馏（on-policy distillation）、多教师（multi-teacher）</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学、同济大学、Yale University<br>核心价值问题：消融实验要决定测什么、怎么测（只改目标因素的受控比较），论文的消融章节常省略基线与协议细节，LLM 设计出的消融因此不可靠。<br>方法：ABForge 把两个决策形式化为 Ablation Objective Identification 与 Ablation Experiment Synthesis 两项任务：从论文重建完整消融规格（补回消融章节省掉的基线与协议），用审计闭环合成推理轨迹（只看任务输入的生成器起草、看全论文的审计器批评），再对 Qwen-3-8B 做 SFT 后 GRPO（任务专属奖励）得到 ABForge-8B；评测用 1,000 条专家标注的 Ablation-Eval。<br>为什么值得看：200 条评测子集上目标识别 45.8→59.2、实验合成 51.8→67.8，超过此前所有开源模型（含大得多的），去掉审计闭环合成分数掉 10.3 分；是 GRPO 后训练教模型"设计可靠实验"的少见量化证据，代码与权重已公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49973">ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design</a>
+            <p class="keywords">关键词：ABForge、消融实验设计（ablation design）、GRPO、实验推理（experimental reasoning）</p>
+          </li>
+          <li class="item">
+            <p>作者：Yuanshuo Wang、Xiaolei Hou<br>核心价值问题：用大推理教师做 on-policy 蒸馏（OPD）本被期待能增强小模型，但在有限 token 预算下，教师的冗长思考会不会传染给学生、让它学会说个不停却收不了尾？<br>方法：在 Qwen3（0.6B–8B）上做短程、有限预算（1k–4k token）、严格 think 标签的受控审计，诊断 token 级 Exact-RKL 下的"过度思考传染崩溃"；再用零教师、长度感知的 RL（Budget-GRPO 及其零验证器孪生 SelfSup-Budget-GRPO）尝试修复。<br>为什么值得看：把冗长 4B 教师蒸进 0.6B 使 MATH-500@2048 掉 18–22 个百分点、未闭合截断从 55.0% 升到 77.2%–81.2%，且换 KL 变体、拉长训练都救不回来；而零教师长度感知 RL 把 MATH@2048 提升 +15.8 个百分点（0.6B）/+23.9 个百分点（1.7B），无验证器版本几乎同分——有限预算下 RL 比蒸馏更稳的直接证据（作者也如实标注了小样本统计功效的局限）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49677">Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery</a>
+            <p class="keywords">关键词：on-policy 蒸馏（on-policy distillation）、过度思考（overthinking）、Budget-GRPO、有限预算（finite budget）</p>
+          </li>
+          <li class="item">
+            <p>机构：Independent Researcher<br>核心价值问题：可变循环 Transformer 每 token 重复循环层块、用纵向算力换横向 CoT 长度；长度惩罚 RL 会不会把多循环模型推向把顺序推理藏进隐藏循环、少写文字？<br>方法：在 Thinking Machines Lab 的 26.4B MoE 可变循环模型上做受控 GRPO（固定基座权重、提示、LoRA 布局与种子），任务为程序生成的 d 跳指针追踪（d=2–16），对比无约束 L=3、预算挤压 L=1 与同样挤压 L=3 三组，并用逐循环线性探针检查隐藏状态里有没有未来跳的信息。<br>为什么值得看：挤压后的 L=3 比 L=1 少用 30–37% token 且准确率 95.8–100%，但探针显示未来跳在每个循环都处于随机水平——它没有学会潜在多跳组合，只是把每跳的脚手架文字从约 9 token 压到约 5 token；是给"循环深度=隐藏推理"叙事的一次干净证伪，单作者受控实验设计值得一看。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51096">Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer</a>
+            <p class="keywords">关键词：可变循环 Transformer（variable-loop Transformer）、GRPO、潜在推理（latent reasoning）、token 压缩（token squeezing）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-0101-morning-academic">
         <header class="round-header">
           <h2 id="round-0101-morning-academic">1 月 1 日早报</h2>
@@ -1804,6 +1878,8 @@
           </li>
         </ol>
       </section>
+                              <details class="archive">
+        <summary>历史归档（12 月 30 日及之前）</summary>
       <section class="round" aria-labelledby="round-1230-morning-academic">
         <header class="round-header">
           <h2 id="round-1230-morning-academic">12 月 30 日早报</h2>
@@ -1862,8 +1938,6 @@
           </li>
         </ol>
       </section>
-                              <details class="archive">
-        <summary>历史归档（12 月 29 日及之前）</summary>
 <section class="round" aria-labelledby="round-1229-0830-academic">
         <header class="round-header">
           <h2 id="round-1229-0830-academic">12 月 29 日 08:30 轮</h2>
@@ -6115,7 +6189,7 @@ on>
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2027 年 1 月 1 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2027 年 1 月 2 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
