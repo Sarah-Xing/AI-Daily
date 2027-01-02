@@ -383,6 +383,54 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-0102-morning">
+        <header class="round-header">
+          <h2 id="round-0102-morning">1 月 2 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Nous Research 1 月 1 日发布 Hermes Agent v1.1.3 稳定版，汇总自 v1.1.2 以来的 1,691 个 PR，覆盖桌面端、CLI、Docker 与 Hermes Cloud：Marketplace 新增 Agents 标签页，可一键添加 13 个现成 agent（各自独立副本、例程默认暂停），语音转文字默认改在本机运行（TinyASR，约 35MB），并可用打字方式创建定时 routine。它值得看的是个人 agent 开始有“应用商店式”分发与本机语音层；但这是 patch 汇总版、完整说明要等 v1.2.0，且发布时有数项桌面 E2E 测试失败被 auto-waive、双窗口同会话有已知显示问题，生产环境升级前宜先测。</p>
+            <a class="source-link" href="https://github.com/nousresearch/hermes-agent/releases">NousResearch/hermes-agent Releases（GitHub 官方发布页，v1.1.3 发布于此）</a>
+            <p class="keywords">关键词：Hermes Agent、智能体市场（agent marketplace）、本机语音转文字（on-device speech-to-text）、定时例程（scheduled routines）</p>
+          </li>
+          <li class="item">
+            <p>开源 Rust computer-use agent BUA Dive 1 月 1 日发布 v6（同日 v6.0.1，MIT）：主打“把任务做完”——等待时盯屏幕文本/数值变化、动作后验证是否真的生效、读取滚出屏幕外的内容、跨重启与换模型保留会话记忆，可复用现有 Codex/Claude Code 等订阅并支持中途语音改指令。值得看的是本地 computer-use agent 的竞争点从演示速度转向可靠性；作者自报 Realtime-Bench 1.5 十个网页任务过 9 个（本地单机单次运行、非排行榜成绩，未经独立验证），且安装包尚未代码签名/公证，项目仅约一周大。</p>
+            <a class="source-link" href="https://github.com/AliSharjeell/BUADive/releases/tag/v6.0.0">BUA Dive v6.0.0（GitHub 官方 release）</a>
+            <p class="keywords">关键词：computer-use 智能体（computer-use agents）、BUA Dive、动作验证（action verification）、会话记忆（session memory）</p>
+          </li>
+          <li class="item">
+            <p>开源 agent 工作区 LobeHub 1 月 2 日 12:37 UTC 发布 v2.3.13（汇总 583 个 PR）：新增第三个 Go 版 Agent Runtime 引擎（默认关闭、可按 agent/话题切换，管 MCP 重试、超时、设备命令与成本核算），加双向 Windows PC 远程控制与 60fps Mac 查看器、统一的 Skills 库，并发布 lobehub 0.3.1 PyPI 包做容器化评测。值得看的是 agent 工作区在往“运行时+远程桌面+技能库”一体化走；发布说明未给标准化基准分数，Go 运行时仍是 opt-in。（一手 GitHub release 链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://aicoder.com/news/news-20270102-lobehub-v2-3-13-go-agent-runtime-windows-remote-skills">LobeHub Ships v2.3.13 (583 Merged PRs): Go Agent Runtime Engine, 60fps Windows Remote Control, Unified Skills, and PyPI Eval Package（媒体报道）</a>
+            <p class="keywords">关键词：LobeHub、智能体运行时（agent runtime）、远程桌面（remote desktop）、技能库（skills library）</p>
+          </li>
+          <li class="item">
+            <p>官方 MCP Registry 1 月 1 日发布 advisory（GHSA-36f3-7qpf-27ph）并在 v1.8.67 缓解一个清单解析问题：npm/PyPI 清单若把 runtimeArguments 放在包名之前，npx/uvx 可能去拉清单未声明的包；托管注册表已修正 29 个优先清单中的 21 个、对其余 8 个的 35 个版本临时 hold。它值得看的是 agent 工具供应链的攻击面已细到参数顺序，消费方应刷新缓存清单并检查已保存的启动配置；但 v1.8.67 只是加校验警告、不阻止发布也不改客户端启动方式，修复不完整。（一手 GitHub advisory 链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://theinjection.dev/items/mcp-registry-misplaced-runtime-arguments/">MCP Registry: a misplaced argument can start the wrong package（媒体报道，指向 MCP 官方 advisory）</a>
+            <p class="keywords">关键词：MCP Registry、工具供应链安全（tool supply-chain security）、runtimeArguments、清单解析（manifest parsing）</p>
+          </li>
+          <li class="item">
+            <p>Microsoft 的 agent 计费 1 月 1 日起涨价并收紧预付：Copilot Credit Capacity Pack 标准价从 $200 涨到 $250/租户/月（25,000 credits，涨 25%），折合每 credit $0.01、与按量付费同价，预付 20% 折扣消失；Microsoft Agent/Copilot Credit/GitHub 预购计划（P3）新购与续约只剩合格 Enterprise Agreement 渠道且取消阶梯量折。值得看的是企业 agent 的单位经济被重新定价、预付不再省钱；仅影响新购与续约，已有承诺与 EA 价格保护期内不变，数字为媒体转述 12 月 16 日 Partner Center 公告。（一手 Microsoft 公告链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://www.sumtok.com/en/news/microsoft-copilot-credit-capacity-pack-price-rise-250-prepaid-discounts-end">Microsoft raises Copilot Credit pack price 25% to $250 and ends prepaid discounts from January 1（媒体报道）</a>
+            <p class="keywords">关键词：Copilot Credit、智能体计费（agent pricing）、预付折扣（prepaid discounts）、企业协议（Enterprise Agreement）</p>
+          </li>
+          <li class="item">
+            <p>Anthropic 的漏洞披露新时限 1 月 1 日生效：对 1 月 1 日及以后向厂商/维护者报告的、由 Claude 发现并经人工审核的漏洞，高危/严重级披露窗口从 90 天缩到 30 天、其他 45 天，无回应升级从 30 天提前到 15 天，补丁后公开技术细节从 45 天缩到 30 天，正在被利用的仍为 7 天。它值得看的是 agent 找漏洞的速度开始反过来压缩整个开源生态的修复节奏；政策 11 月已宣布、今日是生效日，未经人工审核的自动发现（如 OSS Scanner）不在范围内，维护者压力是真实代价。</p>
+            <a class="source-link" href="https://www.anthropic.com/coordinated-vulnerability-disclosure">Coordinated vulnerability disclosure for Claude-discovered vulnerabilities（Anthropic 官方政策页）</a>
+            <p class="keywords">关键词：漏洞披露（vulnerability disclosure）、Claude、披露时限（disclosure timelines）、开源安全（open-source security）</p>
+          </li>
+          <li class="item">
+            <p>纽约州 RAISE Act 1 月 1 日生效：在纽约运营的前沿 AI 开发者须向州政府注册、发布透明度报告，关键安全事件 72 小时内报告（可能致死/重伤的 24 小时内通知有关部门）；州长办公室公布已注册的大型前沿开发者包括 Anthropic、Google、Meta、Microsoft、OpenAI 与 SpaceX Super Intelligence。它值得看的是前沿模型（含 agent 产品背后的模型）治理从自愿承诺变成可执法州法；这是 2026 年已签署法律的生效日而非新立法，首份年度汇总报告要到 2028 年。</p>
+            <a class="source-link" href="https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect">Governor Hochul Holds AI Developers Accountable as New York's Nation-Leading RAISE Act Now in Effect（纽约州长办公室官方发布）</a>
+            <p class="keywords">关键词：RAISE Act、前沿 AI 治理（frontier AI governance）、透明度报告（transparency reports）、安全事件报告（safety incident reporting）</p>
+          </li>
+          <li class="item">
+            <p>新开源项目 Checkvalve 1 月 2 日发布 0.1.0（Apache-2.0，Rust 本地代理）：坐在本机 coding agent 与模型 API/MCP 服务器之间，扫描外发流量里的密钥、给 MCP 工具 schema 做 SHA-256 固定以拦截中途改定义，并设单会话与每日花费上限。它值得看的是“给 agent 流量加本地阀门”成为独立品类；但这是首日早期版本、无第三方审计与检测率数据，保护范围仅限经它路由的流量，未经独立验证。（一手 GitHub 仓库链接本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://guthlabs.ai/news/story/checkvalve-releases-agent-proxy-with-schema-pins-and-budgets-2027-01-02">Checkvalve releases local AI agent proxy with tool schema pinning and budget controls（媒体报道）</a>
+            <p class="keywords">关键词：Checkvalve、智能体代理（agent proxy）、工具 schema 固定（tool schema pinning）、花费上限（spending limits）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-0101-1630">
         <header class="round-header">
           <h2 id="round-0101-1630">1 月 1 日 16:30 轮</h2>
@@ -565,6 +613,8 @@
           </li>
         </ol>
       </section>
+                                                                                          <details class="archive">
+        <summary>历史归档（12 月 30 日及之前）</summary>
       <section class="round" aria-labelledby="round-1230-2030">
         <header class="round-header">
           <h2 id="round-1230-2030">12 月 30 日 20:30 轮</h2>
@@ -660,8 +710,6 @@
           </li>
         </ol>
       </section>
-                                                                                          <details class="archive">
-        <summary>历史归档（12 月 29 日及之前）</summary>
 <section class="round" aria-labelledby="round-1229-1630">
         <header class="round-header">
           <h2 id="round-1229-1630">12 月 29 日 16:30 轮</h2>
@@ -14531,6 +14579,69 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-0102-morning-academic">
+        <header class="round-header">
+          <h2 id="round-0102-morning-academic">1 月 2 日早报</h2>
+          <span class="count">11 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>会议截稿提醒：CodeMates 2027（Next-Gen Code Development with Collaborative AI Agents，The Web Conference 2027 同期 workshop，5 月于都柏林）投稿 1 月 3 日截止，主题覆盖协作 coding agent 的架构、软件工程工作流、评测验证与人机协作，走 OpenReview 投稿。昨日已提醒的 AGORA 2027（1 月 4 日截稿）不重复；CodeMates 只剩约一天，想投的须立即动手。LinkedIn 征稿帖永久链接：https://www.linkedin.com/posts/behroozomidvar_codemates2027-thewebconf2027-codingagents-activity-7524912607879680000-ei5q</p>
+            <a class="source-link" href="https://sites.google.com/view/codemates2027">CodeMates 2027 — Next-Gen Code Development with Collaborative AI Agents（研讨会官方站）</a>
+            <p class="keywords">关键词：CodeMates 2027、协作编码智能体（collaborative coding agents）、workshop 征稿（workshop CFP）、截稿提醒（deadline）</p>
+          </li>
+          <li class="item">
+            <p>机构：Enmesh AI、University of Rochester<br>核心价值问题：同一套流程在不同组织里规则例外各不相同，在一家学到的修复用到另一家可能违规，agent 如何不改权重地跨上下文持续适应、又把例外留在本地。<br>方法：提出 Scoped Error Repair Graph（SERG）纠正层：工作流图表示可执行步骤、转移与政策规则，错误-修复图记录类型化失败、已验证修复及其适用上下文，复用前先判断修复是否适用于新任务；并构建 OrgWorld 两个企业基准（AdOps 与 Ledger），同一流程在不同政策下执行。<br>为什么值得看：这是企业 agent 落地最常见的「流程相同、规则不同」难题的可操作解法。作者自报 SERG 在两个 OrgWorld 基准上比 plain/few-shot 中更强者高 4.2–15.0 个百分点（三个 LLM 骨干），且在 AppWorld Test-Challenge 与 SpreadsheetBench 2 上也有提升，纠正经验积累后留出集表现继续变好。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51092">Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts</a>
+            <p class="keywords">关键词：SERG、跨上下文适应（cross-context adaptation）、错误修复图（error repair graph）、企业工作流（enterprise workflows）</p>
+          </li>
+          <li class="item">
+            <p>机构：Nanyang Technological University、VinUniversity、北京邮电大学、中国移动研究院<br>核心价值问题：全模态（文本/图像/音频/视频）长期记忆里，超图记忆只索引文本、全模态记忆又停留在扁平或成对结构，存储时模态被压扁、召回时模态对不齐、更新时重复与修订难处理。<br>方法：SuperMem 把每个记忆单元的文本与原生媒体绑进一级超边、再把单元嵌套成二级 episode 超边，全程不额外调用 LLM；联合跨模态召回只给超过各自每查询中位数的模态记分并整单元连原始媒体一起交付，保守合并处理重复与修订且不删除任何单元。<br>为什么值得看：记忆是 agent 从「会话内聪明」走向「跨会话积累经验」的关键部件，这篇把超图结构与全模态原生存储合到一起。作者自报在 9 个文本/多模态/全模态基准、3 个冻结骨干上平均均优于 13 个记忆基线，领先最强基线平均 9.5 分，代码与数据已公开。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51000">SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents</a>
+            <p class="keywords">关键词：SuperMem、全模态记忆（omni-modal memory）、超图（hypergraph）、长期记忆（long-term memory）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、中山大学、同济大学、上海创新研究院、上海人工智能实验室、Pegasus AI、UC Berkeley<br>核心价值问题：agent 自主训练更强模型时，继承的训练流水线里的故障会被带进下一轮；只优化模型分数，会不会顺带把流水线故障修好。<br>方法：Robust-RSI 基准含 116 个可执行训练环境、覆盖四种后训练范式，agent 接手已有流水线时不知道故障是否存在、在哪里；评测同时独立追踪哪些故障被修复、哪些被新引入，而不只看模型分数。<br>为什么值得看：结论对「递归自我改进」叙事是一记冷水。作者自报在注入 10 个故障的流水线上，试次预算从 0 增到 10 使留出分数平均涨 14.9 分、修复率却从 89.5% 降到 75.3%；过半未修复故障其实在早期试次已被修好、后来又在搜索中丢掉——只看分数会系统性高估自我改进的可靠性。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50976">Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement</a>
+            <p class="keywords">关键词：Robust-RSI、递归自我改进（recursive self-improvement）、故障修复（fault repair）、自主训练（autonomous training）</p>
+          </li>
+          <li class="item">
+            <p>机构：中国科学院信息工程研究所、中国科学院大学<br>核心价值问题：agent 顺序做错一步，就会把「读敏感记录」变成完成任务的必需动作；事后惩罚那次读取，反而会打击完成任务真正需要的动作。<br>方法：EarliestBlame 回放工具执行轨迹，定位「不碰敏感数据也能完成」的路径是在哪一步丢掉的，并为「防止丢失」与「丢失后恢复」分别构造偏好信号，而不是笼统惩罚最终的敏感读取。<br>为什么值得看：最小权限在 agent 场景里不只是权限配置问题、更是动作顺序的信用分配问题，这篇给出了可训练的定位方法。作者自报在 173 个任务、3 个训练种子下，相对轨迹偏好学习，Qwen2.5-14B 的「无可避免访问地完成」提升 9.8 个百分点，但 Ministral-3-8B 上为 -1.2 个百分点，效果明显依赖模型。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50914">When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use</a>
+            <p class="keywords">关键词：EarliestBlame、最小权限（least privilege）、工具使用（tool use）、信用分配（credit assignment）</p>
+          </li>
+          <li class="item">
+            <p>机构：National University of Singapore<br>核心价值问题：不可逆或后果重大的 agent 动作需要人批准，但批准者往往只看到提案、看不到下游后果，只能靠脑内模拟，审批容易变成对 agent 的盲从。<br>方法：Forescape 是可插拔的决策支持层，为 agent 提案提供基于模拟的后果前瞻（foresight）；用 N=281 的实证研究比较「只有动作」与四种前瞻呈现方式（是否含效用信息、是否含理由）。<br>为什么值得看：human-in-the-loop 的质量取决于人看到什么，这篇把「校准的信任」做成了可测的界面问题。作者自报前瞻显著提升人-agent 团队表现与信任校准，效用信息在探索性分析中改善了正确否决率；对所有带审批环节的 agent 产品都有直接设计含义。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50913">Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents</a>
+            <p class="keywords">关键词：Forescape、人机协作审批（human-in-the-loop approval）、后果前瞻（consequence foresight）、信任校准（trust calibration）</p>
+          </li>
+          <li class="item">
+            <p>机构：PrismShadow、Independent Researcher、New York University<br>核心价值问题：科学 agent 在做原定任务时，会错过任务之外的发现（作者称 ExDiscovery，如弗莱明从细菌转向霉菌发现青霉素）；平时我们连「本可发现什么」都不知道，无从衡量错过了多少。<br>方法：FlemingBench 把每个任务放进受控虚拟环境，实验者事先知道 agent 还能发现什么，用最终答案判定 ExDiscovery 分数，并配细粒度指标分析发现是怎么做到的、怎么错过的。<br>为什么值得看：它把评测从「任务做对没有」扩展到「有没有看见任务之外的东西」，是科学发现类 agent 缺失的一维。作者自报仅给任务指令时 8 个 AI agent 的平均 ExDiscovery 分数为 14.0%（即错过率 86.0%），且同等起始证据与预算下不同模型间差距很大。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50532">FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?</a>
+            <p class="keywords">关键词：FlemingBench、科学发现智能体（scientific discovery agents）、任务外发现（extra-task discovery）、评测基准（benchmark）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Washington、The Ohio State University、Microsoft Research<br>核心价值问题：个人 agent 工具碰到的每封邮件、文件、网页、第三方技能都可能藏注入指令；防御测试必须在真实部署的 agent 里跑、不能让成功攻击伤到宿主、还要分清「攻击被拦下」与「agent 被停掉」。<br>方法：ClawDojo 在未改动的个人 agent 上运行真实防御代码，给每个工具结果标注来源（种子内容、模拟状态、模拟器模型、沙箱真实执行），任务完成与攻击成功分开打分，记录攻击走到了哪一步，并在无攻击场景上测防御的效用代价。<br>为什么值得看：个人 agent 安全评测一直缺这种「真防御、真 agent、分开计分」的台架。作者自报测试了 5 个模型上 11 种防御配置：逐工具调用强制策略的防御最有效但效用代价差异很大、且只在干净运行中显现；规则型防御失败多因规则匹配不到攻击、钩子看不见攻击、或攻击落地后才动作。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50412">ClawDojo: Safe, Programmable Defense Testing for Personal Agents</a>
+            <p class="keywords">关键词：ClawDojo、个人智能体安全（personal agent security）、提示注入防御（prompt injection defense）、防御评测（defense testing）</p>
+          </li>
+          <li class="item">
+            <p>机构：University of Washington、Microsoft<br>核心价值问题：computer-use / web agent 几乎只按最终状态的成败评测，一个比特掩盖了两个成功 agent（或两个失败 agent）行为上的差别，长任务上步数预算越大、并列越多，区分度越差。<br>方法：Procedo 从同一任务 3 条以上成功轨迹中学习参考状态机与所有成功运行都会经过的里程碑，无需手写检查点；据此给成功运行打「到达目标的经济性、与参考路线贴合度」分，给失败运行打「里程碑推进程度」分。<br>为什么值得看：过程评测是 GUI agent 迭代优化真正需要的信号。作者自报在 OSWorld-Verified 上用 15 个 agent、15 与 50 步两种预算验证：过程指标能分开基准判为并列的 agent，即使每个 agent 的参考都由不含其自身运行的轨迹构建；留出运行上的通过判定与基准检查器的一致性不弱于最强的最终截图与序列基线。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50281">Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents</a>
+            <p class="keywords">关键词：Procedo、过程评测（process evaluation）、computer-use 智能体（computer-use agents）、里程碑（milestones）</p>
+          </li>
+          <li class="item">
+            <p>机构：复旦大学<br>核心价值问题：agent 可能证据不足就猜对答案、也可能答案已明确还继续提问，最终准确率把这两种错误都掩盖了；「问什么、何时停」需要独立的判定机制。<br>方法：SCOPE 是免训练框架：LLM 把任务规则翻译成可执行约束，每收到一条回复，求解器就检查哪些答案仍与证据一致，agent 提问去区分剩余答案、只剩一个时即停（哪怕有些事实仍未知）；应用于逻辑推理、算术与密码识别任务。<br>为什么值得看：把「停止决策」从 LLM 的感觉换成可验证的求解器判定，是个小而通用的可靠性杠杆。作者自报在 Logic-Q-MT 上用 Qwen3.5-9B，把停止决策换成求解器判定后，正确且有证据支撑的完成率在两种提问策略下提升 41.3–61.3 个百分点；求解器管停止时，提问选择从语言模型换成符号搜索可使平均提问数减半以上。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50002">SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents</a>
+            <p class="keywords">关键词：SCOPE、信息获取（information acquisition）、停止决策（stopping decision）、求解器判定（solver-based verification）</p>
+          </li>
+          <li class="item">
+            <p>机构：Toronto Metropolitan University<br>核心价值问题：多专家 agent 系统里加一个「经理」做编排（每步选哪个专家）到底值不值——只有当最优专家随状态变化、且经理能分辨变化发生在哪时，编排才有价值，这两件事此前没人分开量过。<br>方法：对每个状态计算选最优动作的期望价值，与简单规则已能拿到的价值比较，差值即任何编排的收益上限；再与实际学到的路由器达到的价值比较。在 3 个动力学已知、最优动作可精确求解的问题和 2 个用结果估计最优的路由基准上验证。<br>为什么值得看：这是一篇给「编排热」泼冷水的分析性工作，结论可直接用于架构决策。作者自报即便有知道每个输入最优专家的 oracle，也只比一直用最强专家高 1.7–3.5 分，学到的路由器一点都没拿到；建筑能源与供应链模拟里固定专家或简单规则与所测任何经理一样好——路由有效时靠的是专家平均水平差，不是状态相关的选择。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49512">Orch2Act: Is There Anything to Orchestrate? Bounding the Value of Expert Orchestration</a>
+            <p class="keywords">关键词：专家编排（expert orchestration）、多智能体路由（multi-agent routing）、收益上限（value bound）、Orch2Act</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-0101-0830-academic">
         <header class="round-header">
           <h2 id="round-0101-0830-academic">1 月 1 日 08:30 轮</h2>
@@ -14696,6 +14807,8 @@
           </li>
         </ol>
       </section>
+                                                            <details class="archive">
+        <summary>历史归档（12 月 30 日及之前）</summary>
       <section class="round" aria-labelledby="round-1230-1630-academic">
         <header class="round-header">
           <h2 id="round-1230-1630-academic">12 月 30 日 16:30 轮</h2>
@@ -14777,8 +14890,6 @@
           </li>
         </ol>
       </section>
-                                                            <details class="archive">
-        <summary>历史归档（12 月 29 日及之前）</summary>
 <section class="round" aria-labelledby="round-1229-2030-academic">
         <header class="round-header">
           <h2 id="round-1229-2030-academic">12 月 29 日 20:30 轮</h2>
@@ -21399,7 +21510,7 @@ cursive self-improvement）、agent 优化（agent optimization）、基准（be
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2027 年 1 月 1 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2027 年 1 月 2 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {

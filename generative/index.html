@@ -383,6 +383,54 @@
       </div>
 
       <div class="tabpanel" role="tabpanel" id="panel-industry" aria-labelledby="tab-industry">
+      <section class="round" aria-labelledby="round-0102-morning">
+        <header class="round-header">
+          <h2 id="round-0102-morning">1 月 2 日早报</h2>
+          <span class="count">8 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>Arcee AI 1 月 1 日在 Hugging Face 开放第二代预训练基座 Neo-Flash-Base（426B 总参数、单次前向激活 7.04B）与 Neo-Lite-Base（206B、激活 4.07B），均为稀疏 MoE、512K 上下文、OpenMDW-1.1 许可；Flash 把中间 24 层以共享权重循环跑三遍，有效深度 48→96 层，Lite 则以 65T token 训练（厂商称或为开放权重最大公开训练量）。值得看的是开放权重竞争从堆参数转向层循环与超长训练两种极端路线；但两者都是未指令微调的 base checkpoint、无聊天模板与公开基准表，BF16 分别约 852GB/413GB，训练与质量数字均为厂商自报、未经独立验证，后训练版与技术报告待发布。</p>
+            <a class="source-link" href="https://www.linkedin.com/posts/mark-mcquade_neo-flash-neo-lite-looped-ultra-sparse-activity-7544841335040786432-PVt9">Neo-Flash &amp; Neo-Lite: Looped, Ultra-Sparse MoEs（Arcee 官方人员 LinkedIn 帖子永久链接）</a>
+            <p class="keywords">关键词：Neo-Flash、稀疏 MoE（sparse MoE）、层循环（layer looping）、开放权重（open weights）</p>
+          </li>
+          <li class="item">
+            <p>UT Austin 与 UC Berkeley 研究者 1 月 1 日开源 FreeDirector（Apache 2.0 代码），把 AI 视频编辑做成局部操作：标记主体并写一句话，即可移除、移动、镜像、复制、替换或换风格，其余画面、运镜与音频保持不变，agent 用 Grounding DINO 找物体、SAM 3.1/2.1 跟踪并自查接缝；同日本地视频工作室 FreeVideo 0.9.2 加入插件系统，FreeDirector 插件版作者称 8GB 显存、16GB 内存可跑。值得看的是视频生成从整段重抽转向可控的局部修订；但底层 MiniMax-H3 社区许可排除美国、欧盟、英国与韩国（含输出），完整引擎需 Linux 与约 150GB 磁盘，效果与硬件数字为作者自报、未经独立验证。</p>
+            <a class="source-link" href="https://github.com/FlashML-org/FreeDirector">FlashML-org/FreeDirector: Precise and efficient video editing with latent-pixel control systems（GitHub 官方仓库）</a>
+            <p class="keywords">关键词：FreeDirector、视频编辑（video editing）、局部修订（local editing）、物体跟踪（object tracking）</p>
+          </li>
+          <li class="item">
+            <p>加州 AI Transparency Act 的平台与模型托管义务 1 月 1 日生效：月活超 200 万的大型在线平台须检测所分发内容的来源数据（provenance）、在界面明示其是否由生成式 AI 生成或大幅修改及系统名称、允许用户查验，且在技术可行范围内不得故意剥除来源数据与数字签名；向加州居民提供生成式模型源码/权重下载的托管平台不得明知而提供未按规定加披露的系统。值得看的是披露责任从创作者勾选扩展到平台读取与模型托管环节，实际指向 C2PA 类开放标准；违规每项罚 5,000 美元、按日计，各平台界面落地情况尚未公开核实。</p>
+            <a class="source-link" href="https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=BPC&amp;division=8.&amp;title&amp;part&amp;chapter=25.&amp;article">California Business and Professions Code Chapter 25. AI Transparency Act（加州立法信息官方条文）</a>
+            <p class="keywords">关键词：AI 透明度法案（AI Transparency Act）、内容来源数据（content provenance）、C2PA、平台披露（platform disclosure）</p>
+          </li>
+          <li class="item">
+            <p>微软研究院 TRELLIS.3 的形状生成推理代码 1 月 2 日以 MIT 许可登上 GitHub 并登顶 Hacker News：3.88B 参数、去掉 3D VAE、直接在显式几何上做 flow matching，最高 2048³ 分辨率，支持最多 8 张参考图加文本，并把整体生成、局部编辑、表面细化与部件分解做成可组合操作。值得看的是 3D 生成向 agent 可编排的几何操作演进；但预训练权重仍待审批未公开、训练代码未放出、输出为无纹理几何，现阶段克隆仓库并不能端到端运行，性能为作者自报、未经独立验证。（一手 GitHub 仓库 microsoft/TRELLIS.3 本轮未检索到可逐字核对的完整 URL，以下为媒体报道链接。）</p>
+            <a class="source-link" href="https://vokwire.com/en/2027-01-02-microsoft-trellis-3-agent-3d">Microsoft Releases MIT Code for 3.88B Agent 3D Model TRELLIS.3 While Weights Await Approval（媒体报道，指向 Microsoft Research 官方仓库）</a>
+            <p class="keywords">关键词：TRELLIS.3、3D 生成（3D generation）、flow matching、几何编辑（geometry editing）</p>
+          </li>
+          <li class="item">
+            <p>开源 Pocket Avatar 1 月 1 日发布 v1.7.0，把单张照片变成全程在浏览器本地运行的会眨眼、说话、倾听并回答的 avatar：大网络只读一次照片提取紧凑人脸表示，之后 2.1MB painter 网络逐帧绘制（作者称 WebGPU 下最高 60fps），新版无可用 GPU 时可由 CPU 绘制，附 38 个虚构角色并可导出视频。值得看的是数字人从云端渲染下放到端侧且照片/录音不上传；但项目仅数天大、版本迭代极快，速度数字为作者自报、未经独立验证，使用他人照片与声音须取得同意。</p>
+            <a class="source-link" href="https://github.com/kerpopule/pocket-avatar/releases/tag/v1.7.0">kerpopule/pocket-avatar 1.7.0: no graphics card needed（GitHub 官方发布页）</a>
+            <p class="keywords">关键词：Pocket Avatar、端侧数字人（on-device avatar）、浏览器本地运行（browser-local inference）、WebGPU</p>
+          </li>
+          <li class="item">
+            <p>Sand.ai 的 482B 音视频生成模型 MAGI-2（权重 12 月 28 日开放、约 27B 激活）在 1 月 1 日迎来社区瘦身版：作者分析低频使用部分并删去约四分之一，文件由 113GB 降至 87GB，作者称 8GB 显存卡上生成 5 秒 640×352 带音频视频约 5–9 分钟。值得看的是万亿级以下开放视频模型正被社区压缩到消费级硬件可试；代价是需 32GB 内存与约 115GB 高速 SSD、语音与快速运动质量下降，且 MAGI 社区许可仅限非商业，数字为作者自报、未经独立验证。（一手 Hugging Face 模型卡本轮未检索到可逐字核对的完整 URL，以下为媒体/索引报道链接。）</p>
+            <a class="source-link" href="https://www.airadar.tv/ai-radar/oss/zz-oss-2027-01-01-2">MAGI-2 Slimmed Down Again: 8 GB GPUs Can Now Generate Videos with Audio（AI Radar 索引报道，指向 Hugging Face 模型页）</a>
+            <p class="keywords">关键词：MAGI-2、音视频生成（audio-video generation）、模型瘦身（model slimming）、消费级 GPU（consumer GPUs）</p>
+          </li>
+          <li class="item">
+            <p>社区模型 MaoPaJia H3 1 月 1 日晚（美西时间）在 Hugging Face 更新：基于 MiniMax-H3、融合社区模型 Singularity V3 的视觉风格并单独处理音频，作者称中英文对白更清晰、口型同步更准、多参考声音更稳定，保留文本、图像、首尾帧与参考声音输入，提供 40.23GB 与 20.97GB 两个版本供不同显存的 ComfyUI 用户使用。值得看的是开源视频生态的竞争点正细化到对白与口型这类可感知短板；但仓库虽标 Apache-2.0，商用仍受 MiniMax-H3 许可约束且排除美国、欧盟、英国与韩国，效果为作者自报、未经独立验证。（一手 Hugging Face 模型卡本轮未检索到可逐字核对的完整 URL，以下为索引报道链接。）</p>
+            <a class="source-link" href="https://www.airadar.tv/ai-radar/oss/zz-oss-2027-01-02-1">MaoPaJia H3: A talking video model with clearer speech（AI Radar 索引报道，指向 Hugging Face 模型页）</a>
+            <p class="keywords">关键词：MaoPaJia H3、MiniMax-H3、口型同步（lip sync）、对白清晰度（dialogue clarity）</p>
+          </li>
+          <li class="item">
+            <p>1 月 1 日新建的开源项目 Pominis（AGPL-3.0）是互动剧集工作室：AI 与用户共同写、画、配音并拍摄分支剧情，检查器遍历全部可达状态（作者称最高 20 万个）以证明每条路径都有结局，故事存为可离线播放的开放格式单文件并可按集收费。值得看的是生成式叙事开始补上分支完整性验证这一工程短板；但媒体生成依赖自备 OpenRouter key 或平台积分，免费积分作品仅限非商业，且其安全说明称 Studio 会代用户批准编码 agent 的权限请求，须谨慎。（一手 GitHub 仓库本轮未检索到可逐字核对的完整 URL，以下为简报报道链接。）</p>
+            <a class="source-link" href="https://fervorcreativeai.com/briefings/2027-01-02-0507/">Creative AI Briefing: January 2, 2027 (Morning)（含 Pominis 项目介绍的简报报道）</a>
+            <p class="keywords">关键词：Pominis、互动剧集（interactive series）、分支叙事（branching narrative）、完整性验证（completeness verification）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-0101-2030">
         <header class="round-header">
           <h2 id="round-0101-2030">1 月 1 日 20:30 轮</h2>
@@ -505,6 +553,8 @@
           </li>
         </ol>
       </section>
+                                                                  <details class="archive">
+        <summary>历史归档（12 月 30 日及之前）</summary>
       <section class="round" aria-labelledby="round-1230-2030">
         <header class="round-header">
           <h2 id="round-1230-2030">12 月 30 日 20:30 轮</h2>
@@ -582,8 +632,6 @@
           </li>
         </ol>
       </section>
-                                                                  <details class="archive">
-        <summary>历史归档（12 月 29 日及之前）</summary>
 <section class="round" aria-labelledby="round-1229-1630">
         <header class="round-header">
           <h2 id="round-1229-1630">12 月 29 日 16:30 轮</h2>
@@ -6359,6 +6407,64 @@
       </div>
 
       <div class="tabpanel hidden" role="tabpanel" id="panel-academic" aria-labelledby="tab-academic">
+      <section class="round" aria-labelledby="round-0102-morning-academic">
+        <header class="round-header">
+          <h2 id="round-0102-morning-academic">1 月 2 日早报</h2>
+          <span class="count">10 条</span>
+        </header>
+        <ol class="items">
+          <li class="item">
+            <p>机构：首尔大学（Seoul National University）、韩国科学技术院（KAIST）<br>核心价值问题：从单段 RGB 视频重建室内数字孪生时，既要忠实保留已观测的几何与外观，又要补全未见区域并让场景经得起物理仿真与物体重排，现有方法往往改动观测表面、物体不完整或物理不稳定。<br>方法：FIRST 保留观测表面，用生成先验补全未见几何，再在观测、接触与支撑约束下精修得到完整且物理稳定的物体；同时重建实例级网格与高斯泼溅、构建编码物体间物理关系的结构图，并把网格锚定的高斯联合拟合到真实图像与几何接地的合成视角，把观测外观一致地延展到未见表面。<br>为什么值得看：作者自报在 ScanNet++ 与 Seasoned Place 上实例匹配召回与渲染质量均优于现有最强基线，且物理仿真后仍保持重建保真度；物体重排测试进一步验证了新露表面的几何与外观——这是生成补全与可仿真 3D 场景结合的一个完整范例。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.51199">FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins</a>
+            <p class="keywords">关键词：FIRST、室内数字孪生（indoor digital twins）、3D 重建（3D reconstruction）、物理仿真（physical simulation）</p>
+          </li>
+          <li class="item">
+            <p>机构：广东工业大学、vivo<br>核心价值问题：文本引导图像编辑要在按复杂指令修改的同时保住未编辑区域与主体身份，扩散编辑长期在重建保真与可编辑性之间两难。<br>方法：Forgedit-XL 建在冻结的 Stable Diffusion XL 之上，只学轻量的参考交叉注意力投影；推理时做选择性交叉注意力遗忘（剪掉深层中间块、浅层编码/解码层保留非对称权重），反向扩散从源图像的加噪潜变量出发锚定布局，并用源/目标文本嵌入的逐 token 向量插值引导编辑。<br>为什么值得看：作者自报在 TEdBench 上兼顾身份保持与指令遵循；不微调骨干、只动注意力投影的轻量路线，对已有 SDXL 流水线的落地成本低，值得看它剪块策略的消融是否可迁移到其他编辑模型。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50970">Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing</a>
+            <p class="keywords">关键词：Forgedit-XL、图像编辑（image editing）、交叉注意力遗忘（cross-attention forgetting）、SDXL</p>
+          </li>
+          <li class="item">
+            <p>机构：卡内基梅隆大学机器人研究所（Carnegie Mellon University, Robotics Institute）<br>核心价值问题：驾驶世界模型用专家驾驶日志训练、却被用来评估其他动作的后果——本文指出它可能把动作效应学反符号：司机因逼近前车而刹车，单帧只部分呈现逼近速度，模型便把速度的效应归到动作上，预测刹车越狠、与前车间距越小。<br>方法：在高速公路仿真器中量化这一"反转动作效应"，并在 9 个真实驾驶数据集的回归与 5 个数据集上训练的世界模型中复现；系统比较单帧、动作加噪、可见运动等组合对符号的纠正效果。<br>为什么值得看：作者自报仿真中一步后的学得效应为真实效应的 -14 倍，且专家驾驶上的预测误差根本暴露不出反转；强噪声与可见运动结合才能把符号纠正（潜变量模型 0.58 倍、图像生成模型 1.05 倍）。这是对一切"用日志训世界模型再做反事实评估"路线的直接警告，验证必须用多样的动作、不能只看专家轨迹误差。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50937">Reversed Action Effects in Driving World Models</a>
+            <p class="keywords">关键词：驾驶世界模型（driving world models）、动作效应反转（reversed action effects）、反事实评估（counterfactual evaluation）、专家日志（expert logs）</p>
+          </li>
+          <li class="item">
+            <p>机构：延世大学（Yonsei University）、NAVER AI Lab<br>核心价值问题：统一多模态模型用大语言模型生成图像，却系统性忽略否定——要求"不戴墨镜的女人"时照样画上墨镜，否定信息到底在哪一环丢失？<br>方法：提出贡献分数，把 MLP 神经元的激活追溯回每个提示 token 的值向量，在 LANCE-3B、Show-o2-7B、Ovis-U1-3B 三个统一多模态模型上追踪否定词（not/no/without）在语言骨干中的传递；再在单层放大否定词的值向量做免训练干预。<br>为什么值得看：作者自报否定只存放在句嵌入 token 处极少数 MLP 神经元中（LANCE-3B 约 14/40 万个），单个早期层神经元在 96–100% 的否定提示中把否定词排第一，但信号在深层衰减；免训练放大即可提升三个模型的否定成功率。结论很锋利：否定被"读到"了，只是没被足够强地"送达"生成器。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50392">Forget Not the "Not": Tracing and Boosting Negation in Unified Multimodal Models</a>
+            <p class="keywords">关键词：统一多模态模型（unified multimodal models）、否定理解（negation understanding）、图像生成（image generation）、免训练干预（training-free intervention）</p>
+          </li>
+          <li class="item">
+            <p>机构：东风汽车研发院、华中科技大学、北京科技大学、香港科技大学（广州）<br>核心价值问题：把车辆插入真实驾驶视频可控地造测试场景，但插入车辆只有光照与场景一致、投下与场景吻合的阴影才显得真实；阴影由光、遮挡物、承影面三者决定，视频生成模型看得到承影面、3D 资产给出遮挡物，唯独光从未被显式给出。<br>方法：ShadowFiend 从视频估计 HDR 光照 token 并以此条件化视频扩散模型，让沿 3D 轨迹渲染进场景的车辆按场景光线着色并投阴影；训练用"再插入车辆（无阴影）—真实 footage"配对，同时保持插入车辆身份；另建 ShadowFiend-Bench 评测晴/阴/夜条件下的光影和谐。<br>为什么值得看：作者自报在车辆外观与投影阴影质量上优于 7 个基线，编辑后视频的下游检测精度最高。把缺失的光照显式做成条件 token，是生成式数据增强走向可信测试场景的关键一步。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50313">ShadowFiend: HDR Lighting Tokens for Shadow-Consistent Vehicle Insertion in Driving Videos</a>
+            <p class="keywords">关键词：ShadowFiend、车辆插入（vehicle insertion）、阴影一致性（shadow consistency）、HDR 光照 token（HDR lighting tokens）</p>
+          </li>
+          <li class="item">
+            <p>机构：上海交通大学、摩尔线程（Moore Threads）、华东师范大学<br>核心价值问题：从户型图生成 3D 室内场景要同时做到遵循指定布局、又填满丰富真实的上下文细节；分解式方法（先布局再放资产）场景稀疏，整体式方法（直接生成整场景）又难以遵循复杂布局。<br>方法：FloorScape 把户型图只当作部分规格——标注的建筑元素与家具是布局锚点，纹理与额外物体等上下文细节未指定——将任务建模为条件 3D 生成，单模型学习给定户型图下完整场景的分布，锚点与细节一起合成，并把户型图与 3D 空间的俯视对应关系以空间对齐方式内建进条件中。<br>为什么值得看：作者自报视觉质量与上下文丰富度提升、布局遵循强于先前的户型图条件整体式方法。"部分规格+条件分布"的建模视角对室内设计与具身仿真都实用，也可迁移到其他结构化条件生成。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50221">FloorScape: Rich and Faithful 3D Indoor Scene Generation from Floorplans</a>
+            <p class="keywords">关键词：FloorScape、户型图条件生成（floorplan-conditioned generation）、3D 室内场景（3D indoor scenes）、条件生成（conditional generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：北京邮电大学、InSpatio Research、浙江大学 CAD&amp;CG 国家重点实验室<br>核心价值问题：用全景合成生成 3D 环境覆盖更广、歧义更少，但生成稠密全景视频算力昂贵，跨视角一致性也难保证。<br>方法：E3G 给定部分观测场景与目标相机位姿，直接在请求视角合成稀疏全景，跳过中间帧；在圆柱等面积（CEA）网格上联合去噪多张全景以协调跨视角补全并减少极区过采样，目标对齐的几何渲染作引导、CEA-RoPE 编码球面关系保全景连续性，再用少步蒸馏加速。<br>为什么值得看：作者自报在室内外场景上视觉保真与跨视角几何一致性高于对比的视频基线、生成速度大幅更快。"只生成需要的视角+等面积网格"是对全景视频路线算力浪费的直接修正。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50051">E3G: Efficient 3D Scene Generation via Consistent Equal-Area Panoramic Synthesis</a>
+            <p class="keywords">关键词：E3G、全景合成（panoramic synthesis）、3D 场景生成（3D scene generation）、等面积网格（equal-area grid）</p>
+          </li>
+          <li class="item">
+            <p>机构：浙江大学 CAD&amp;CG 国家重点实验室、InSpatio<br>核心价值问题：从参考图像/视频实时交互探索 4D 场景时，相机移开再返回，生成内容必须保持不变；现有记忆机制即使历史观测可得，重访时仍会改动先前生成的物体、布局与外观。<br>方法：TTT-Scene 把持久的测试时训练（TTT）状态与基于检索的历史注意力结合：TTT 在固定大小状态中持续累积场景信息，历史注意力按相机视锥覆盖在固定预算内检索先前生成帧，两条通路在生成器每一层联合精修特征；四步蒸馏实现实时探索，保存的 TTT 状态与生成帧支持重访并可分享给他人独立探索同一场景。<br>为什么值得看：作者自报在基于 RealEstate10K 测试集构建的重访一致性基准上，四个聚合指标均优于 10 个基线。持久场景记忆是交互式世界生成从"演示"走向"可回访世界"的核心部件。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.50049">TTT-Scene: Persistent Scene Memory for Real-Time Interactive 4D Scene Generation</a>
+            <p class="keywords">关键词：TTT-Scene、场景记忆（scene memory）、4D 场景生成（4D scene generation）、测试时训练（test-time training）</p>
+          </li>
+          <li class="item">
+            <p>机构：佐治亚理工学院（Georgia Institute of Technology）、杜克大学（Duke University）<br>核心价值问题：连续扩散语言模型及其蒸馏出的流映射（flow-map）模型把一整块 token 在连续状态中联合计算，但一次调用的终点却分解为逐位置独立分布——某位置选了什么 token，不改变其他位置的分布，这限制了它作推测解码草稿模型与少步生成器的能力。<br>方法：提出 state writing：把已选 token 写回状态、其余位置重置为噪声，下一次调用即以已选 token 为条件；证明最优去噪器在每个位置返回精确条件分布，且一个从未训练过"写入 token"的已发布流映射模型已自发表现出这种条件化；生成侧则用任务奖励学习"写哪些位置"。<br>为什么值得看：作者自报推测解码中写入验证树前缀在 Qwen3-8B 上达 6.5 倍加速（免训练、输出不变），微调 32-token 草稿模型达 7.0 倍；四次调用的困难数独准确率从 71.8% 升至 82.2%。这是对扩散/流映射语言模型结构性短板的一个干净修补，理论与实证都齐。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49495">Verified and Learned State Writing for Few-Step Flow-Map Language Models</a>
+            <p class="keywords">关键词：state writing、流映射语言模型（flow-map language models）、推测解码（speculative decoding）、少步生成（few-step generation）</p>
+          </li>
+          <li class="item">
+            <p>机构：东京大学（The University of Tokyo）、早稻田大学（Waseda University）、东京科学大学（Institute of Science Tokyo）<br>核心价值问题：计算机图形学能从紧凑的场景描述渲染整段视频——反过来，能否用代码压缩视频，让编码 agent 写程序重建场景、再在给定比特预算下压缩程序与数据？<br>方法：Video-as-Code 让编码 agent 先写程序在 3D 中重建场景，再做两级优化：agent 修订程序结构并分配比特，梯度精修连续场景参数；可微着色模块用紧凑神经纹理加全视频共享的神经着色器高效编码细视觉细节。<br>为什么值得看：作者自报在 UVG 与 HEVC-B 上 0.010–0.015 bits/pixel 的极低码率下，平均 LPIPS、DISTS、FID 为所评方法中最低，PSNR 比 GLC-Video、GVC-RT、YODA 高 3.48–4.14 dB。把生成式重建与经典压缩的比特预算正面结合，是个值得跟踪的新范式信号（数字为自报）。</p>
+            <a class="source-link" href="https://arxiv.org/abs/2612.49045">Video-as-Code: Compressing Videos into Executable Scene Programs</a>
+            <p class="keywords">关键词：Video-as-Code、视频压缩（video compression）、程序化重建（programmatic reconstruction）、编码智能体（coding agents）</p>
+          </li>
+        </ol>
+      </section>
       <section class="round" aria-labelledby="round-0101-1630-academic">
         <header class="round-header">
           <h2 id="round-0101-1630-academic">1 月 1 日 16:30 轮</h2>
@@ -6494,6 +6600,8 @@
           </li>
         </ol>
       </section>
+                        <details class="archive">
+        <summary>历史归档（12 月 30 日及之前）</summary>
       <section class="round" aria-labelledby="round-1230-morning-academic">
         <header class="round-header">
           <h2 id="round-1230-morning-academic">12 月 30 日早报</h2>
@@ -6552,8 +6660,6 @@
           </li>
         </ol>
       </section>
-                        <details class="archive">
-        <summary>历史归档（12 月 29 日及之前）</summary>
 <section class="round" aria-labelledby="round-1229-2030-academic">
         <header class="round-header">
           <h2 id="round-1229-2030-academic">12 月 29 日 20:30 轮</h2>
@@ -11445,7 +11551,7 @@
       </details>
       </div>
 
-      <footer class="page-footer">内容快照 · 2027 年 1 月 1 日（America/Los_Angeles）</footer>
+      <footer class="page-footer">内容快照 · 2027 年 1 月 2 日（America/Los_Angeles）</footer>
     </main>
     <script>
       (function () {
